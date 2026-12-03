@@ -589,8 +589,11 @@ def card_eligibility(c: Card, n: dict[str, Any], a: dict[str, Any], extra: dict[
             conv_short = f"가능(최대 {pct.group(1)}%)" if pct else "가능"
         else:
             conv_short = "공고문 확인"
+        lease = str(lim.get("lease_term") or "-")
+        lease_main = re.split(r"[(（]", lease)[0].strip() or lease
+        lease_sub = re.search(r"[(（](.*?)[)）]", lease)
         tiles = [
-            ("임대 기간", lim.get("lease_term", "-"), "최장 기간"),
+            ("임대 기간", lease_main, (lease_sub.group(1) if lease_sub else "재계약 조건 공고문")),
             ("보증금↔월세 전환", conv_short, "상호 전환 여부"),
             ("전대·양도", "금지", "적발 시 계약 해지"),
         ]
@@ -687,7 +690,7 @@ def card_location(c: Card, n: dict[str, Any], a: dict[str, Any], loc: dict[str, 
     if big and big >= cfg["large_complex_households"]:
         c.pill(64 + half - 118, y + 12, "대단지", 20, YELLOW, INK, pad_x=14, pad_y=5)
     elif tot and sup and tot != sup:
-        c.text((64 + half - 20, y + 16), f"일반 {sup:,}", 20, MUTED, bold=False, anchor="ra")
+        c.text((64 + half - 20, y + 16), f"이번 공급 {sup:,}", 20, MUTED, bold=False, anchor="ra")
     x1 = 64 + half + 16
     c.d.rounded_rectangle([x1, y, W - 64, y + 106], radius=18, fill=PURPLE_L)
     c.text((x1 + 20, y + 14), "시공사" if n.get("kind") == "sale" else "공급기관", 21, MUTED, bold=False)
@@ -699,8 +702,8 @@ def card_location(c: Card, n: dict[str, Any], a: dict[str, Any], loc: dict[str, 
 
     # --- C. 평면 구성
     c.panel(40, 868, W - 40, 1190)
-    y = c.section(64, 886, "평면 구성 (주택형별 세대수)")
     units = [u for u in (n.get("units") or []) if u.get("area")]
+    y = c.section(64, 886, "평면 구성 (주택형별 세대수)" if units or n.get("kind") == "sale" else "주택형별 임대 조건")
     if units:
         agg: dict[str, dict[str, Any]] = {}
         for u in units:
@@ -728,14 +731,15 @@ def card_location(c: Card, n: dict[str, Any], a: dict[str, Any], loc: dict[str, 
             c.text((224 + max(8, w), y + (row_h - 24) // 2 - 3), f"{g['count']}세대" + ("  국민평형" if nat else ""), 24, PURPLE_D if nat else SUB)
             y += row_h
     elif [r for r in n.get("rents") or [] if r.get("area")]:
-        for r in [r for r in n["rents"] if r.get("area")][:5]:
+        rows_ = sorted([r for r in n["rents"] if r.get("area")], key=lambda r: r["area"])[:4]
+        for r in rows_:
             nat = 80 <= r["area"] <= 86
             c.text((64, y), f"{int(r['area'])}㎡", 28, PURPLE_D if nat else INK)
             info = f"보증금 {money(r['deposit'])}" if r.get("deposit") else ""
             if r.get("monthly"):
                 info += f" · 월 {money(r['monthly'])}"
             c.text((210, y + 2), info, 26, SUB, bold=False)
-            y += 52
+            y += 46
     else:
         c.para(64, y + 6, "주택형(면적)별 구성은 공고문 확인", W - 128, 26, SUB)
         y += 50
@@ -761,16 +765,21 @@ def timeline_events(n: dict[str, Any], same_day: list[str]) -> list[dict[str, An
         if isinstance(v, (list, tuple)):
             s, e = v[0], (v[1] if len(v) > 1 else None)
             if s and e and s != e:
-                return f"{md(s)}~{md(e, False)}", s
-            return md(s or e), (s or e)
-        return md(v), v
+                return f"{md(s)}~{md(e, False)}", s, e
+            return md(s or e), (s or e), (s or e)
+        return md(v), v, v
 
     ev = []
 
     def add(key, label, note="", tone="normal"):
         r = rng(d.get(key))
         if r:
-            ev.append({"date": r[0], "sort": r[1], "label": label, "note": note, "tone": tone})
+            t = today_kst()
+            ds, de = parse_date(r[1]), parse_date(r[2])
+            if ds and de and ds <= t <= de and key not in ("announce", "winner"):
+                note = ("지금 진행 중 · " + note) if note else "지금 진행 중"
+                tone = "now" if tone == "normal" else tone
+            ev.append({"date": r[0], "sort": r[1], "end": r[2], "label": label, "note": note, "tone": tone})
 
     add("announce", "입주자 모집공고", "★ 자격 기준일 (나이·거주기간·무주택·통장)", "star")
     add("special", "특별공급 접수")
@@ -792,7 +801,7 @@ def timeline_events(n: dict[str, Any], same_day: list[str]) -> list[dict[str, An
     add("contract", "계약")
     mv = d.get("move_in")
     if mv:
-        ev.append({"date": ym_text(mv), "sort": f"{mv}-28", "label": "입주 예정", "note": "지금 사는 집 전월세 만기와 맞춰 보세요", "tone": "home"})
+        ev.append({"date": ym_text(mv), "sort": f"{mv}-28", "end": f"{mv}-28", "label": "입주 예정", "note": "지금 사는 집 전월세 만기와 맞춰 보세요", "tone": "home"})
     ev.sort(key=lambda e: e["sort"] or "9999")
     return ev
 
@@ -811,8 +820,8 @@ def card_schedule(c: Card, n: dict[str, Any], a: dict[str, Any], same_day: list[
         c.d.line([(x_line, y + 20), (x_line, y + step * (len(ev) - 1) + 20)], fill=(196, 181, 253), width=4)
         today = today_kst()
         for e in ev:
-            past = (parse_date(e["sort"]) or today) < today
-            color = YELLOW if e["tone"] == "star" else (RED if e["tone"] == "warn" else (GREEN if e["tone"] == "home" else PURPLE))
+            past = (parse_date(e.get("end") or e["sort"]) or today) < today
+            color = YELLOW if e["tone"] == "star" else (RED if e["tone"] == "warn" else (GREEN if e["tone"] in ("home", "now") else PURPLE))
             if past:
                 color = (203, 213, 225)
             dt, dz = c.one(e["date"], 205, 28, 18)
@@ -821,7 +830,7 @@ def card_schedule(c: Card, n: dict[str, Any], a: dict[str, Any], same_day: list[
             c.text((320, y + 2), e["label"], 30, MUTED if past else INK)
             if e["note"]:
                 s, z = c.one(e["note"], W - 400, 21, 15, bold=False)
-                c.text((320, y + 42), s, z, RED if e["tone"] == "warn" else MUTED, bold=False)
+                c.text((320, y + 42), s, z, RED if e["tone"] == "warn" else (GREEN if e["tone"] == "now" else MUTED), bold=False)
             y += step
         if need:
             main = a.get("main_unit") or {}

@@ -42,6 +42,30 @@ jobs:
           python cli_housing.py --limit 1 --regions 서울 || true
           rm -f .env
           cat ../HOUSING.md | head -60
+      - name: (점검) 만든 카드를 글자로 출력
+        continue-on-error: true
+        run: |
+          python - <<'PY'
+          import base64, io, glob
+          from PIL import Image
+          paths = sorted(glob.glob("../cards/housing/sh-*/[1-4].png"))[:4]
+          print("CARDS", paths)
+          if paths:
+              ims = [Image.open(p).convert("RGB") for p in paths]
+              W, H = ims[0].size
+              sheet = Image.new("RGB", (W * 2, H * 2), "white")
+              for i, im in enumerate(ims):
+                  sheet.paste(im, ((i % 2) * W, (i // 2) * H))
+              sheet = sheet.resize((W, H))
+              buf = io.BytesIO(); sheet.save(buf, "JPEG", quality=80)
+              b = base64.b64encode(buf.getvalue()).decode()
+              print("B64LEN", len(b))
+              for i in range(0, len(b), 3000):
+                  print("B64:" + b[i:i + 3000])
+          PY
+          cat ../drafts/housing/pending/01.json 2>/dev/null | head -60 || true
+          ls ../drafts/housing/cache/ 2>/dev/null && cat ../drafts/housing/cache/*.json | head -80 || true
+
       - name: 예시 카드
         run: python cli_housing.py --sample
       - uses: actions/upload-artifact@v4

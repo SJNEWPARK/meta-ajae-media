@@ -147,14 +147,18 @@ def _via_osm(address: str, name: str) -> dict[str, Any] | None:
 );
 out center tags;"""
     resp = None
-    for endpoint in OVERPASS_MIRRORS:
-        try:
-            r = session().post(endpoint, data={"data": q}, timeout=45, headers={"User-Agent": OSM_UA})
-        except Exception:
-            continue
-        if r.status_code == 200 and "json" in r.headers.get("content-type", ""):
-            resp = r
+    for attempt in range(2):
+        for endpoint in OVERPASS_MIRRORS:
+            try:
+                r = session().post(endpoint, data={"data": q}, timeout=45, headers={"User-Agent": OSM_UA})
+            except Exception:
+                continue
+            if r.status_code == 200 and "json" in r.headers.get("content-type", ""):
+                resp = r
+                break
+        if resp is not None:
             break
+        time.sleep(8)
     if resp is None:
         raise SourceError("OSM(Overpass) 응답 없음")
     best: dict[str, dict[str, Any]] = {}

@@ -33,29 +33,30 @@ jobs:
           import re, requests
           UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0 Safari/537.36"}
           url = "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=313843"
-          h = requests.get(url, headers=UA, timeout=30).text
-          print("LEN", len(h))
-          for pat in [r"existFile[^\n]{0,300}", r"function\s+\w*[Dd]own\w*\s*\([^)]*\)\s*\{[^}]{0,400}", r"downList[^\n]{0,400}", r"htmlConverter[^\"']{0,200}", r"\.(?:pdf|hwp|hwpx)[^\n]{0,120}", r"<div[^>]+class=\"[^\"]*(?:view|cont|txt|board)[^\"]*\"[^>]*>", r"fileDown[^\n]{0,200}", r"down\.do[^\n]{0,200}"]:
-              ms = re.findall(pat, h)[:4]
-              print("==", pat[:30], len(ms))
-              for m in ms: print("   ", m[:400])
-          i = h.find("첨부")
-          print("ATTACH CONTEXT:", re.sub(r"\s+", " ", h[i-200:i+2500]) if i > 0 else "none")
-          pv = re.findall(r'href="([^"]*htmlConverter[^"]*)"', h)
-          if pv:
-              u = pv[0].replace("&amp;", "&")
-              u = u if u.startswith("http") else "https://www.i-sh.co.kr" + u
-              r = requests.get(u, headers=UA, timeout=30)
-              print("PREVIEW", r.status_code, r.headers.get("content-type"), len(r.text))
-              for pat in [r"src=\"[^\"]+\"", r"(?:url|href)\s*[:=]\s*['\"][^'\"]+['\"]", r"\.(?:xml|json|html)[^'\" ]{0,80}"]:
-                  print("  P==", pat[:25], re.findall(pat, r.text)[:8])
-          for name, u, kw in [("nominatim", "https://nominatim.openstreetmap.org/search", dict(params={"q":"서울특별시 강동구 고덕동","format":"json","countrycodes":"kr","limit":1}, headers={"User-Agent":"MetaAjaeCardNews/1.0 (+https://github.com/SJNEWPARK/meta-ajae-media)"}))]:
-              r = requests.get(u, timeout=30, **kw); print(name, r.status_code, r.text[:300])
+          s = requests.Session(); s.headers.update(UA)
+          h = s.get(url, timeout=30).text
+          for pat in [r"function\s+existFile[\s\S]{0,1500}", r"function\s+FSubmit[\s\S]{0,800}", r"[\w/.-]+\.do(?=[\"'?])", r"<form[^>]*>", r"<script[^>]+src=\"[^\"]+\""]:
+              ms = sorted(set(re.findall(pat, h)))[:25] if ".do" in pat or "script" in pat or "form" in pat else re.findall(pat, h)[:1]
+              print("==", pat[:28], len(ms))
+              for m in ms: print("   ", re.sub(r"\s+", " ", m)[:1500])
+          i = h.find('id="hwpEditorBoardContent"')
+          body = h[i:i+200000]
+          txt = re.sub(r"<[^>]+>", " ", body); txt = re.sub(r"\s+", " ", txt)
+          print("BODYTEXT", len(txt), txt[:1500])
+          for js in re.findall(r'<script[^>]+src="([^"]+)"', h):
+              if any(k in js for k in ("common", "board", "brd", "file", "ui")):
+                  u = js if js.startswith("http") else "https://www.i-sh.co.kr" + js
+                  try:
+                      t = s.get(u, timeout=20).text
+                  except Exception as e:
+                      continue
+                  for m in re.findall(r"function\s+existFile[\s\S]{0,1200}|existFile\s*=\s*function[\s\S]{0,1200}", t)[:1]:
+                      print("JS", js, re.sub(r"\s+", " ", m)[:1200])
           q = '[out:json][timeout:25];node(around:1500,37.555,127.155)[railway=station];out tags;'
-          for ep in ["https://overpass-api.de/api/interpreter", "https://overpass.kumi.systems/api/interpreter"]:
+          for ep in ["https://overpass.private.coffee/api/interpreter", "https://maps.mail.ru/osm/tools/overpass/api/interpreter", "https://overpass-api.de/api/interpreter"]:
               try:
-                  r = requests.post(ep, data={"data": q}, timeout=40, headers={"User-Agent":"MetaAjaeCardNews/1.0 (+https://github.com/SJNEWPARK/meta-ajae-media)", "Accept":"application/json"})
-                  print("overpass", ep, r.status_code, r.text[:300])
+                  r = requests.post(ep, data={"data": q}, timeout=40, headers={"User-Agent":"MetaAjaeCardNews/1.0 (+https://github.com/SJNEWPARK/meta-ajae-media)"})
+                  print("overpass", ep, r.status_code, r.headers.get("content-type"), r.text[:200].replace("\n"," "))
               except Exception as e:
                   print("overpass", ep, "ERR", e)
           PY

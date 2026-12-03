@@ -14,9 +14,10 @@ import time
 from dotenv import load_dotenv
 
 from services.draft_store import load_pending, move_to_published, repo_root, write_drafts_md
-from services.instagram_publisher import InstagramPublisher
+from services.instagram_publisher import InstagramPublisher, PublishBlocked
 
-WAIT_BETWEEN_POSTS_SEC = 40
+# 짧은 시간에 여러 개를 올리면 인스타가 스팸으로 보고 게시를 막는다 → 3분 간격
+WAIT_BETWEEN_POSTS_SEC = 180
 
 
 def parse_numbers(spec: str, available: list[int]) -> list[int]:
@@ -59,6 +60,8 @@ def run(numbers_spec: str) -> int:
         return 2
 
     print(f"[발행] 대상 {len(targets)}개: {', '.join(map(str, targets))}", flush=True)
+    if len(targets) > 3:
+        print("[발행] ※ 한 번에 4개 이상 올리면 인스타가 게시를 막을 수 있어요 (하루 2~3개 권장)", flush=True)
     publisher = InstagramPublisher()
     try:
         info = publisher.check_connection()
@@ -81,11 +84,20 @@ def run(numbers_spec: str) -> int:
             media_id = str(result.get("published_media_id", ""))
             move_to_published(root, draft, media_id)
             ok += 1
-            print(f"[{num}] 발행 완료! Media ID: {media_id}", flush=True)
+            note = f" ({result['note']})" if result.get("note") else ""
+            print(f"[{num}] 발행 완료! Media ID: {media_id}{note}", flush=True)
+        except PublishBlocked as exc:
+            fail += 1
+            print(f"[{num}] 발행 실패: {exc}", flush=True)
+            rest = targets[i + 1:]
+            if rest:
+                print(f"[발행] 인스타가 막은 상태라 {', '.join(map(str, rest))}번은 시도하지 않고 멈췄어요.", flush=True)
+            break
         except Exception as exc:
             fail += 1
             print(f"[{num}] 발행 실패: {exc}", flush=True)
         if i < len(targets) - 1:
+            print(f"[발행] 다음 게시물은 {WAIT_BETWEEN_POSTS_SEC // 60}분 뒤에 올려요...", flush=True)
             time.sleep(WAIT_BETWEEN_POSTS_SEC)
 
     write_drafts_md(root)

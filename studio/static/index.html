@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>메타아재 카드뉴스 스튜디오 (@metamon.zip)</title>
+  <link rel="stylesheet" href="/static/style.css?v=13" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <img src="/static/assets/meta_ajae_profile.png" alt="메타아재" class="brand-avatar" onerror="this.style.display='none'" />
+      <div>
+        <h1>메타아재 카드뉴스 스튜디오</h1>
+        <span class="subtitle">@metamon.zip · 기사 팩트 기반 카드뉴스 · Instagram Carousel</span>
+      </div>
+    </div>
+
+    <div class="status-pills" id="statusPills">
+      <span class="pill" id="pillGemini">대본: 확인 중</span>
+      <span class="pill" id="pillImageGen">이미지: 확인 중</span>
+      <span class="pill" id="pillHost">호스팅: 확인 중</span>
+      <span class="pill" id="pillIg">Instagram: 확인 중</span>
+    </div>
+
+    <div class="topbar-actions">
+      <div class="segmented" role="group" aria-label="카드 수 선택">
+        <button class="seg-btn active" data-panels="5">5장(표지1+요약4)</button>
+        <button class="seg-btn" data-panels="4">4장</button>
+        <button class="seg-btn" data-panels="6">6장</button>
+      </div>
+      <button class="btn btn-secondary" id="btnDownloadAll" disabled>PNG 일괄 저장</button>
+      <button class="btn btn-primary" id="btnPublishIg" disabled>인스타 한꺼번에 올리기</button>
+    </div>
+  </header>
+
+  <main class="workspace">
+    <!-- 좌측: 트렌드 레이더 -->
+    <aside class="panel-left">
+      <div class="panel-header">
+        <div class="live-title">
+          <span class="dot-live"></span>
+          <h2>트렌드 레이더</h2>
+          <span class="badge-live">LIVE</span>
+        </div>
+        <button class="btn-icon" id="btnRefreshNews" title="뉴스 새로고침">↻</button>
+      </div>
+
+      <div class="keyword-box">
+        <input
+          type="text"
+          id="keywordInput"
+          placeholder="경제, 부동산, AI 반도체, KBO 야구"
+        />
+        <button class="btn btn-small" id="btnSearchNews">수집</button>
+      </div>
+
+      <div class="news-list" id="newsList">
+        <div class="empty-hint">실시간 뉴스를 불러오는 중...</div>
+      </div>
+
+      <div class="custom-topic">
+        <h3>기사 본문 직접 붙여넣기</h3>
+        <input type="text" id="customTitle" placeholder="기사 제목 (예: 매체명 / 날짜)" />
+        <textarea id="customSummary" rows="4" placeholder="기사 본문 전체를 붙여넣으세요 (여러 매체면 맨 위에 '매체명 / 날짜' 표기)"></textarea>
+        <button class="btn btn-accent full-width" id="btnGenerateCustom">
+          이 주제로 5장(표지1+요약4) 생성
+        </button>
+      </div>
+    </aside>
+
+    <!-- 중앙: 카드뉴스 캔버스 -->
+    <section class="canvas-area">
+      <div class="canvas-toolbar">
+        <div>
+          <span class="canvas-label">CANVAS · 1080×1080 (1:1)</span>
+          <strong id="seriesTitleDisplay">트렌드를 선택해 매거진 카드뉴스를 생성해 보세요</strong>
+        </div>
+        <div class="toolbar-right">
+          <label class="toggle-inline">
+            <input type="checkbox" id="chkGenImages" checked />
+            <span>뉴스 사진 자동 (실제 사진 우선)</span>
+          </label>
+          <label class="toggle-inline">
+            <input type="checkbox" id="chkMetaChar" checked />
+            <span>메타아재 넣기</span>
+          </label>
+          <label class="toggle-inline">
+            <input type="checkbox" id="chkAiLabel" checked />
+            <span>AI 이미지 표기</span>
+          </label>
+        </div>
+      </div>
+
+      <div class="canvas-grid" id="canvasGrid">
+        <div class="canvas-placeholder">
+          <img src="/static/assets/meta_ajae_profile.png" alt="메타아재" class="placeholder-avatar" onerror="this.style.display='none'" />
+          <h3>왼쪽 트렌드 레이더에서 뉴스를 클릭하세요</h3>
+          <p>
+            <strong>표지 1장 + 서로 다른 매거진 레이아웃의 핵심 요약 4장</strong>으로 자동 생성됩니다.<br />
+            카드마다 레이아웃 스타일과 텍스트 위치(상단·중앙·하단)를 자유롭게 바꿀 수 있습니다.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 우측: 선택 카드 편집 & 인스타 발행 -->
+    <aside class="panel-right">
+      <div class="panel-header">
+        <h2>카드 편집 &amp; 발행</h2>
+      </div>
+
+      <div class="inspector-section" id="panelEditor">
+        <h3>선택된 카드 편집 <span id="selectedPanelTag" class="tag-muted">없음</span></h3>
+
+        <div class="row-gap">
+          <div style="flex: 1;">
+            <label class="field-label">레이아웃 스타일</label>
+            <select id="editLayout" disabled>
+              <option value="cover">표지 · 매거진 풀블리드</option>
+              <option value="glass">요약 · 글래스 플로팅</option>
+              <option value="editorial">요약 · 라운드 포토 매거진</option>
+              <option value="darkroom">요약 · 다크 뉴스룸</option>
+              <option value="outro">결론 · 메타아재 한 줄 평</option>
+            </select>
+          </div>
+          <div style="width: 105px;">
+            <label class="field-label">텍스트 위치</label>
+            <select id="editTextPos" disabled>
+              <option value="middle">중앙</option>
+              <option value="top">상단</option>
+              <option value="bottom">하단</option>
+            </select>
+          </div>
+        </div>
+
+        <label class="field-label">상단 태그 / 단계</label>
+        <input type="text" id="editStage" placeholder="예: 경제 속보 / 01 핵심 배경" disabled />
+
+        <label class="field-label">메인 제목 (줄바꿈 가능)</label>
+        <textarea id="editHeadline" rows="2" placeholder="카드를 클릭해 편집하세요" disabled></textarea>
+
+        <label class="field-label" id="lblPointsOrSub">핵심 요약 (한 줄에 1항목, 최대 3줄)</label>
+        <textarea id="editPoints" rows="3" placeholder="요약 문장 입력" disabled></textarea>
+
+        <div class="row-gap">
+          <div style="width: 120px;">
+            <label class="field-label">메타아재 표정</label>
+            <select id="editMood" disabled>
+              <option value="smile">기본</option>
+              <option value="happy">기쁨</option>
+              <option value="surprised">놀람</option>
+              <option value="sad">슬픔</option>
+              <option value="mourning">추모</option>
+              <option value="serious">진지</option>
+              <option value="worried">걱정</option>
+              <option value="angry">화남</option>
+              <option value="thinking">생각</option>
+            </select>
+          </div>
+          <div style="flex: 1;">
+            <label class="field-label">메타아재 말풍선 (14자 이내)</label>
+            <input type="text" id="editAjaeLine" placeholder="예: 90%를 지수에?!" disabled />
+          </div>
+        </div>
+
+        <label class="field-label">메타아재 한 줄 평</label>
+        <input type="text" id="editAjaeComment" placeholder="메타아재 한마디 (5장)" disabled />
+
+        <label class="field-label">출처 (5장 하단 표기)</label>
+        <input type="text" id="editSources" placeholder="예: 연합뉴스 · 2026-12-03" disabled />
+
+        <label class="field-label">하단 고지 문구 (마지막 장)</label>
+        <input type="text" id="editDisclaimer" placeholder="예: 투자 권유가 아닌 정보 제공 목적입니다" disabled />
+
+        <div class="row-gap">
+          <div style="flex: 1;">
+            <label class="field-label">사진 인물·대상</label>
+            <input type="text" id="editSubject" placeholder="예: 워런 버핏" disabled />
+          </div>
+          <div style="flex: 1;">
+            <label class="field-label">영문 이름</label>
+            <input type="text" id="editSubjectEn" placeholder="Warren Buffett" disabled />
+          </div>
+        </div>
+        <label class="field-label">사진 출처 표기 (실제 사진은 꼭 표기)</label>
+        <input type="text" id="editCredit" placeholder="예: 사진: 작가명 / CC BY-SA 2.0 / Wikimedia Commons" disabled />
+
+        <label class="field-label">AI 사진 프롬프트 (영문, 실제 사진이 없을 때)</label>
+        <textarea id="editPrompt" rows="2" placeholder="AI 뉴스 사진 프롬프트" disabled></textarea>
+
+        <div class="row-gap">
+          <button class="btn btn-small btn-secondary" id="btnFindPhoto" disabled>실제 사진 찾기</button>
+          <button class="btn btn-small btn-secondary" id="btnRegenImage" disabled>AI 사진 재생성</button>
+          <label class="btn btn-small btn-secondary file-btn" id="lblUploadImage">
+            내 사진 넣기
+            <input type="file" id="filePanelImage" accept="image/*" hidden disabled />
+          </label>
+        </div>
+      </div>
+
+      <div class="inspector-section">
+        <h3>인스타그램 게시물 캡션</h3>
+        <textarea id="captionInput" rows="4" placeholder="생성 후 본문과 해시태그가 자동으로 채워집니다."></textarea>
+
+        <button class="btn btn-small btn-secondary" id="btnCheckIg" style="margin: 6px 0;">인스타 연결 확인</button>
+        <label class="toggle-inline dry-run-box">
+          <input type="checkbox" id="chkDryRun" />
+          <span>테스트 저장만 하기 (인스타 발행 안 함, output_cards 저장)</span>
+        </label>
+      </div>
+
+      <div class="inspector-section log-section">
+        <h3>실행 로그</h3>
+        <div class="log-console" id="logConsole">
+          <div class="log-line">[준비] 메타아재 매거진 스튜디오가 시작되었습니다.</div>
+        </div>
+      </div>
+    </aside>
+  </main>
+
+  <script src="/static/app.js?v=14"></script>
+</body>
+</html>

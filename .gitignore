@@ -1,0 +1,7 @@
+# 내 PC 설정(키)·가상환경·실행 결과는 올리지 않음
+studio/.env
+studio/.venv/
+studio/output_cards/
+studio/public_media/
+__pycache__/
+*.pyc

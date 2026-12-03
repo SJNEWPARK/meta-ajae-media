@@ -1,0 +1,55 @@
+name: (임시) 청약 카드 점검
+
+# 기능 개발 브랜치에서만 도는 임시 점검용. 합치기 전에 지웁니다.
+on:
+  push:
+    branches: [housing-cards]
+
+permissions:
+  contents: read
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    defaults:
+      run:
+        working-directory: studio
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: studio/requirements.txt
+      - name: 폰트·패키지
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq fonts-noto-cjk
+          pip install -q -r requirements.txt
+      - name: 수집 확인 (서울 SH 웹 수집·입지)
+        env:
+          DATA_GO_KR_KEY: ${{ secrets.DATA_GO_KR_KEY }}
+        run: python cli_housing.py --probe
+      - name: 서울 1건 실제 카드 (공고문 Gemini 읽기 포함, 저장소엔 안 올림)
+        env:
+          ENV_FILE: ${{ secrets.ENV_FILE }}
+          DATA_GO_KR_KEY: ${{ secrets.DATA_GO_KR_KEY }}
+          GITHUB_IMAGE_REPO: ${{ github.repository }}
+        run: |
+          if [ -n "$ENV_FILE" ]; then printf '%s\n' "$ENV_FILE" | tr -d '\r' > .env; fi
+          unset ENV_FILE
+          if [ -z "$DATA_GO_KR_KEY" ]; then unset DATA_GO_KR_KEY; fi
+          python cli_housing.py --limit 1 --regions 서울 || true
+          rm -f .env
+          cat ../HOUSING.md | head -60
+      - name: 예시 카드
+        run: python cli_housing.py --sample
+      - uses: actions/upload-artifact@v4
+        with:
+          name: housing-cards-test
+          path: |
+            cards/housing/
+            HOUSING.md
+            drafts/housing/
+          if-no-files-found: ignore
+          retention-days: 7

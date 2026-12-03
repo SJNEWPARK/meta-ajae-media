@@ -1,8 +1,8 @@
-"""카드뉴스 '초안'을 저장소에 보관하고, GitHub에서 눈으로 확인할 수 있는 목록(DRAFTS.md)을 만드는 모듈.
+"""카드뉴스 '초안'을 저장소에 보관하고, 저장소 첫 화면(README.md)에 카드 미리보기 목록을 쓰는 모듈.
 
 흐름
 1) cli_draft.py 가 초안을 만들어 drafts/pending/NN.json 과 cards/<날짜>/*.png 에 저장
-2) GitHub에서 DRAFTS.md 를 열면 카드 사진과 캡션이 보임
+2) GitHub 저장소 첫 화면(README.md)에 카드 사진과 캡션이 보임
 3) cli_publish.py 가 고른 번호만 인스타에 발행하고 drafts/published/ 로 옮김
 """
 
@@ -17,7 +17,8 @@ from typing import Any
 KST = timezone(timedelta(hours=9))
 PENDING_DIR = "drafts/pending"
 PUBLISHED_DIR = "drafts/published"
-DRAFTS_MD = "DRAFTS.md"
+DRAFTS_MD = "README.md"  # 저장소 첫 화면
+CHEONGYAK_REPO_URL = "https://github.com/SJNEWPARK/meta-ajae-cheongyak"
 
 
 def repo_root(start: str | Path | None = None) -> Path:
@@ -92,20 +93,38 @@ def raw_url(root: Path, rel_path: str) -> str:
 
 
 def write_drafts_md(root: Path) -> Path:
-    """GitHub에서 보는 초안 목록 파일을 다시 만든다."""
+    """저장소 첫 화면(README.md)에 오늘의 카드뉴스 초안 미리보기를 쓴다."""
     drafts = load_pending(root)
     repo = os.getenv("GITHUB_IMAGE_REPO", "").strip()
-    actions_url = f"https://github.com/{repo}/actions" if repo else "Actions 탭"
+    actions_url = f"https://github.com/{repo}/actions" if repo else "Actions"
 
     lines: list[str] = [
-        f"# 오늘의 카드뉴스 초안 ({now_kst().strftime('%Y-%m-%d %H:%M')} 기준)",
+        "# 메타아재 카드뉴스",
+        "",
+        "메타아재(@metamon.zip) 카드뉴스를 매일 아침 7시에 만들고, 고른 것만 인스타그램에 올리는 저장소입니다.",
+        f"청약 카드는 [meta-ajae-cheongyak]({CHEONGYAK_REPO_URL}) 저장소에 있어요.",
+        "",
+        "> 처음 설정(키 넣기)과 자세한 사용법은 **[사용법.md](사용법.md)** 를 보세요.",
+        "",
+        "## 인스타에 올리는 법",
+        "",
+        f"1. 위쪽 **[Actions]({actions_url})** → 왼쪽 **카드뉴스 발행**",
+        "2. 오른쪽 **Run workflow** → 올릴 **번호** 입력 (예: `1` 또는 `1,3` — 한 번에 2개까지, 하루 2~3개 권장)",
+        "3. 초록색 **Run workflow** 클릭",
+        "",
+        "> 인스타가 막지 않도록 한 번에 2개까지만, 5분 간격으로 올립니다. 최근 24시간 동안 청약 카드를 포함해 5개를 올렸으면 멈춥니다.",
+        "> 번호 대신 `확인` 을 넣으면 아무것도 올리지 않고 토큰 상태와 최근 올린 개수만 보여 줍니다.",
+        "",
+        "---",
+        "",
+        f"## 오늘의 카드뉴스 ({now_kst().strftime('%Y-%m-%d %H:%M')} 기준)",
         "",
     ]
     if not drafts:
         lines += [
-            "지금은 기다리는 초안이 없습니다.",
+            "지금은 올리기를 기다리는 초안이 없습니다.",
             "",
-            f"[Actions]({actions_url}) → **카드뉴스 초안 만들기** → Run workflow 를 누르면 새 초안이 만들어집니다.",
+            f"매일 아침 7시에 자동으로 만들어집니다. 바로 만들려면 [Actions]({actions_url}) → **카드뉴스 초안 만들기** → Run workflow.",
             "",
         ]
         out = root / DRAFTS_MD
@@ -113,24 +132,14 @@ def write_drafts_md(root: Path) -> Path:
         return out
 
     lines += [
-        f"**초안 {len(drafts)}개**가 발행을 기다리고 있습니다.",
-        "",
-        "## 올리는 방법",
-        "",
-        f"1. [Actions]({actions_url}) → **카드뉴스 발행** → **Run workflow** 클릭",
-        "2. 올리고 싶은 번호를 적습니다. 예: `1,3,7` / 전부 올리려면 `all`",
-        "3. 초록색 **Run workflow** 클릭",
-        "",
-        "> 올린 초안은 이 목록에서 사라집니다. 올리지 않은 초안은 다음 초안이 만들어질 때 교체됩니다.",
-        "",
-        "---",
+        f"**초안 {len(drafts)}개**가 올리기를 기다리고 있습니다. 올린 초안은 이 목록에서 사라지고, 올리지 않은 초안은 다음 초안이 만들어질 때 바뀝니다.",
         "",
     ]
 
     for d in drafts:
         warn = d.get("warnings") or []
         lines += [
-            f"## {d['number']}. [{d.get('keyword', '')}] {d.get('series_title') or d.get('title', '')}",
+            f"### {d['number']}. [{d.get('keyword', '')}] {d.get('series_title') or d.get('title', '')}",
             "",
             f"- 기사: [{d.get('title', '')}]({d.get('link', '')}) · {d.get('source', '')}",
             f"- 작성 모델: `{d.get('used_model', '')}` · 기사 {d.get('article_count', 1)}건 / 본문 {d.get('article_chars', 0)}자",
@@ -144,12 +153,12 @@ def write_drafts_md(root: Path) -> Path:
 
         titles = d.get("card_titles") or []
         if titles:
-            lines += ["| 장 | 제목 |", "| --- | --- |"]
+            lines += ["<details><summary>장별 제목 보기</summary>", "", "| 장 | 제목 |", "| --- | --- |"]
             lines += [f"| {i + 1} | {t} |" for i, t in enumerate(titles)]
-            lines.append("")
+            lines += ["", "</details>", ""]
 
         lines += [
-            "<details><summary>인스타 캡션 보기</summary>",
+            "<details><summary>인스타 글(캡션) 보기</summary>",
             "",
             "```",
             str(d.get("caption", "")).strip(),

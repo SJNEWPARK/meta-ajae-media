@@ -107,4 +107,4 @@ Instagram API는 공개 `image_url`을 요구합니다([Content Publishing 가�
 python cli_autopost.py --keyword "경제" --panels 5 --dry-run
 ```
 
-GitHub에서 매일 자동 발행하는 설정은 저장소 맨 위 [README](../README.md)를 보세요.
+GitHub에서 매일 자동 발행하는 설정은 저장소 맨 위 [사용법.md](../사용법.md)를 보세요.

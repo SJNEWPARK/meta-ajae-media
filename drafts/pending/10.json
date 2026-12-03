@@ -1,0 +1,44 @@
+{
+  "number": 10,
+  "keyword": "KBO",
+  "title": "NPB 212홈런 용병이 풀렸다! → 1루+거포 필요한 팀 과연.. KBO 가능성은",
+  "source": "스포츠조선",
+  "link": "https://www.sportschosun.com/baseball/2026-12-03/202612030100019970001185",
+  "series_title": "NPB 212홈런 소토 FA 시장",
+  "used_model": "gemini-3.5-flash-lite",
+  "article_count": 1,
+  "article_chars": 1115,
+  "warnings": [
+    "기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요."
+  ],
+  "card_titles": [
+    "NPB 212홈런 소토 FA 시장",
+    "지바 롯데 소토, FA 공시",
+    "일본 무대 9시즌 거포 역사",
+    "소토의 2026시즌 성적표",
+    "KBO리그행 가능성은 낮아"
+  ],
+  "caption": "📌 NPB 212홈런 소토 FA 시장\n지바 롯데 소토 자유계약선수 공시\n\n✔️ 지바 롯데 소토, FA 공시\n✔️ 일본 무대 9시즌 거포 역사\n✔️ 소토의 2026시즌 성적표\n✔️ KBO리그행 가능성은 낮아\n\n💬 메타아재 한마디: 나이가 걸림돌이지만 거포 매력은 충분해\n🗞️ 출처: 스포츠조선 · 2026-12-03\n\n#메타아재 #스포츠 #카드뉴스 #뉴스정리 #네프탈리소토 #지바롯데",
+  "alt_texts": [
+    "NPB 212홈런 소토 FA 시장.",
+    "지바 롯데 소토, FA 공시. 닛칸스포츠 3일 소토 자유계약선수 공시 보도 / 푸에르토리코 출신 우투우타 내야수 소토 / 2026년 연봉 3억엔 받으며 지바 롯데 활약",
+    "일본 무대 9시즌 거포 역사. 2018년 요코하마 입성해 타율 3할1푼 기록 / 일본에서 9시즌 동안 두 자리 홈런 달성 / 올해 외국인선수 신분으로 팀 주장 맡아",
+    "소토의 2026시즌 성적표. 2026년 115경기 출전해 17홈런 기록 / 타율 2할2푼1리 및 OPS 0.698 기록 / 2024년 21홈런에서 지난해 13홈런으로 주춤",
+    "KBO리그행 가능성은 낮아. KBO리그 구단이 영입하기엔 37세 나이가 걸림돌 / 최근 트렌드는 젊은 유망주 선호하는 추세 / 일부 구단은 외국인타자 계약 완료 및 고민 중"
+  ],
+  "image_paths": [
+    "cards/20261203/draft10_01.png",
+    "cards/20261203/draft10_02.png",
+    "cards/20261203/draft10_03.png",
+    "cards/20261203/draft10_04.png",
+    "cards/20261203/draft10_05.png"
+  ],
+  "image_urls": [
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261203/draft10_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261203/draft10_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261203/draft10_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261203/draft10_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261203/draft10_05.png"
+  ],
+  "created_at": "2026-12-03T16:48:07+09:00"
+}

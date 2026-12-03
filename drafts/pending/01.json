@@ -1,0 +1,44 @@
+{
+  "number": 1,
+  "keyword": "경제",
+  "title": "美, 대이란 경제압박 강화 방침… 현시점서 군사행동 필요없어",
+  "source": "연합뉴스 on MSN",
+  "link": "https://www.msn.com/ko-kr/news/other/美-대이란-경제압박-강화-방침-현시점서-군사행동-필요없어/ar-AA2iJlEW",
+  "series_title": "미국, 대이란 경제압박 100일",
+  "used_model": "gemini-3.5-flash-lite",
+  "article_count": 3,
+  "article_chars": 6120,
+  "warnings": [
+    "기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요."
+  ],
+  "card_titles": [
+    "미국, 대이란 경제압박 100일",
+    "군사행동 대신 경제적 왕따 작전 지속",
+    "경제 타격 뚜렷해 군사조치 불필요",
+    "미국 압박 지속 vs 이란 자금줄 고갈",
+    "화폐가치 추락과 주변국 이란 절연"
+  ],
+  "caption": "📌 미국, 대이란 경제압박 100일\n군사 행동 대신 전방위 경제 제재로 이란 압박\n\n✔️ 군사행동 대신 경제적 왕따 작전 지속\n✔️ 경제 타격 뚜렷해 군사조치 불필요\n✔️ 미국 압박 지속 vs 이란 자금줄 고갈\n✔️ 화폐가치 추락과 주변국 이란 절연\n\n💬 메타아재 한마디: 이란 화폐가치가 1년 새 60% 이상 폭락했어\n🗞️ 출처: 연합뉴스 · 2026-12-03\n📷 사진: Daniel Torok / Public domain / Wikimedia Commons\n📷 사진: AgnosticPreachersKid / CC BY-SA 3.0 / Wikimedia Commons\n📷 사진: U.S. Department of State / Public domain / Wikimedia Commons\n\n#메타아재 #국제외교 #카드뉴스 #뉴스정리 #도널드트럼프미국행정부 #스콧베선트미재무장관",
+  "alt_texts": [
+    "미국, 대이란 경제압박 100일.",
+    "군사행동 대신 경제적 왕따 작전 지속. 미국 2일 대이란 경제압박 강화 방침 발표 / 베선트 장관이 작전 100일 맞아 성명 발표 / 이란 핵무기 포기 유도 위해 모든 수단 동원",
+    "경제 타격 뚜렷해 군사조치 불필요. 8월 24일 미 재무부, 대이란 제재 돌입 / 미국 해상 봉쇄로 이란 원유 적재 차단 / 루비오 장관 군사행동 불필요성 천명",
+    "미국 압박 지속 vs 이란 자금줄 고갈. 미 재무부 ▸ 핵무기 포기할 때까지 압박 / 루비오 장관 ▸ 경제 제재가 치명적 타격 / 이란 측 ▸ 부패 겹쳐 원유 대금 회수 난항",
+    "화폐가치 추락과 주변국 이란 절연. 이란 리알화 환율 사상 최저치 기록 / 튀르키예·UAE 등 이란 은행 영업 제한 / 미국은 이란 정권의 제재 위험 거듭 경고"
+  ],
+  "image_paths": [
+    "cards/20261203/draft01_01.png",
+    "cards/20261203/draft01_02.png",
+    "cards/20261203/draft01_03.png",
+    "cards/20261203/draft01_04.png",
+    "cards/20261203/draft01_05.png"
+  ],
+  "image_urls": [
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261203/draft01_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261203/draft01_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261203/draft01_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261203/draft01_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261203/draft01_05.png"
+  ],
+  "created_at": "2026-12-03T16:43:12+09:00"
+}

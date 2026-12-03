@@ -1,0 +1,44 @@
+{
+  "number": 3,
+  "keyword": "AI",
+  "title": "전 국민이 쓸 수 있는 무료 AI, 드디어 나온다…성능 따져봤더니",
+  "source": "매일경제 on MSN",
+  "link": "https://www.msn.com/ko-kr/news/other/전-국민이-쓸-수-있는-무료-ai-드디어-나온다-성능-따져봤더니/ar-AA2iJnPm",
+  "series_title": "전 국민 무료 AI 뜬다",
+  "used_model": "gemini-3.5-flash-lite",
+  "article_count": 3,
+  "article_chars": 4694,
+  "warnings": [
+    "기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요."
+  ],
+  "card_titles": [
+    "전 국민 무료 AI 뜬다",
+    "오는 15일 대국민 AI 개시",
+    "AI 대중화와 보안 강화 배경",
+    "기업별 맞춤형 서비스 전략",
+    "국산 AI 접근성 확대와 과제"
+  ],
+  "caption": "📌 전 국민 무료 AI 뜬다\n오는 15일 '모두의 AI' 정식 출시\n\n✔️ 오는 15일 대국민 AI 개시\n✔️ AI 대중화와 보안 강화 배경\n✔️ 기업별 맞춤형 서비스 전략\n✔️ 국산 AI 접근성 확대와 과제\n\n💬 메타아재 한마디: 국산 AI가 일상에 안착할지 지켜보자\n🗞️ 출처: 매일경제 · 2026-12-02 / 뉴스톱 · 2026-12-02 / ㅍㅍㅅㅅ · 2026-12-02\n📷 사진: N509FZ / CC BY-SA 4.0 / Wikimedia Commons\n📷 사진: 星組背番号10 / CC BY-SA 3.0 / Wikimedia Commons\n\n#메타아재 #정부정책 #카드뉴스 #뉴스정리 #과학기술정보통신부",
+  "alt_texts": [
+    "전 국민 무료 AI 뜬다.",
+    "오는 15일 대국민 AI 개시. SK텔레콤·KT·카카오 3사 컨소시엄 참여 / 공동 브랜드 '모두의 AI'로 오는 15일 동시 출시 / 해외 유료 AI 서비스 대비 90% 수준의 성능",
+    "AI 대중화와 보안 강화 배경. 2026-12-02 배경훈 장관, 무료 제공 방침 재확인 / AI 기술 보편화에 따른 고도화된 사이버 위협 대응 / 공공 및 민간 서비스 연계 에이전틱 AI 지향",
+    "기업별 맞춤형 서비스 전략. SK텔레콤 '에이닷올', 전화·문자로 고령층 접근성 강화 / KT '이음큐브', TV와 생활밀착형 정보 제공에 집중 / 카카오 '톡톡박사', 정보 검색과 공공 서비스 신청 지원",
+    "국산 AI 접근성 확대와 과제. 해외 AI 의존도 낮추고 국내 이용 환경 진입 / 데이터센터 운영 등 지속가능한 재원 확보가 관건 / 실제 이용 환경에서 한국어 처리 능력 검증 필요"
+  ],
+  "image_paths": [
+    "cards/20261203/draft03_01.png",
+    "cards/20261203/draft03_02.png",
+    "cards/20261203/draft03_03.png",
+    "cards/20261203/draft03_04.png",
+    "cards/20261203/draft03_05.png"
+  ],
+  "image_urls": [
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261203/draft03_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261203/draft03_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261203/draft03_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261203/draft03_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261203/draft03_05.png"
+  ],
+  "created_at": "2026-12-03T16:44:19+09:00"
+}

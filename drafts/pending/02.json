@@ -1,0 +1,44 @@
+{
+  "number": 2,
+  "keyword": "경제",
+  "title": "[경제읽기] 뉴욕증시 반도체주 약세…젠슨황 칩 반출 첫 인정",
+  "source": "연합뉴스",
+  "link": "https://www.yna.co.kr/view/MYH20261203011400038",
+  "series_title": "뉴욕증시 반도체주 약세 마감",
+  "used_model": "gemini-3.5-flash-lite",
+  "article_count": 3,
+  "article_chars": 10926,
+  "warnings": [
+    "기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요."
+  ],
+  "card_titles": [
+    "뉴욕증시 반도체주 약세 마감",
+    "엔비디아 칩 중국 우회 반출 인정",
+    "반도체주 하락과 규제 불확실성",
+    "뉴욕증시 주요 지수 엇갈린 흐름",
+    "추가 청문회와 고용지표 주목"
+  ],
+  "caption": "📌 뉴욕증시 반도체주 약세 마감\n젠슨 황 칩 우회 반출 첫 인정 여파\n\n✔️ 엔비디아 칩 중국 우회 반출 인정\n✔️ 반도체주 하락과 규제 불확실성\n✔️ 뉴욕증시 주요 지수 엇갈린 흐름\n✔️ 추가 청문회와 고용지표 주목\n\n💬 메타아재 한마디: 규제 리스크와 고용지표가 핵심 변수다\n🗞️ 출처: 연합뉴스 · 2026-12-03 / 뉴스퀘스트 · 2026-12-03 / 스페셜타임스 · 2026-12-03\n※ 투자 권유가 아닌 정보 제공 목적입니다\n\n#메타아재 #증권경제 #카드뉴스 #뉴스정리 #엔비디아 #젠슨황",
+  "alt_texts": [
+    "뉴욕증시 반도체주 약세 마감.",
+    "엔비디아 칩 중국 우회 반출 인정. 젠슨 황 CEO 하원 청문회 비공개 출석 / 엔비디아 반도체 중국 우회 반출 첫 인정 / 미 의원들 불법 수출 책임 여부 집중 추궁",
+    "반도체주 하락과 규제 불확실성. 엔비디아 주가 전장 대비 3.00% 하락 / 필라델피아반도체지수 2.59% 하락 기록 / 미국 대중국 수출통제 강화 경계감 확산",
+    "뉴욕증시 주요 지수 엇갈린 흐름. 다우존스30지수 51,257.32로 상승 마감 / 나스닥종합지수 24,689.01로 하락 마감 / S&P500지수 7,401.26으로 약보합 기록",
+    "추가 청문회와 고용지표 주목. 상원 은행위원회 추가 청문회 일정 대기 / 미국 11월 비농업 고용보고서 발표 주목 / 연방공개시장위원회 금리 결정 예의주시"
+  ],
+  "image_paths": [
+    "cards/20261203/draft02_01.png",
+    "cards/20261203/draft02_02.png",
+    "cards/20261203/draft02_03.png",
+    "cards/20261203/draft02_04.png",
+    "cards/20261203/draft02_05.png"
+  ],
+  "image_urls": [
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261203/draft02_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261203/draft02_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261203/draft02_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261203/draft02_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261203/draft02_05.png"
+  ],
+  "created_at": "2026-12-03T16:43:44+09:00"
+}

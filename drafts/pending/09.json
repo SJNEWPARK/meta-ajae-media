@@ -1,0 +1,44 @@
+{
+  "number": 9,
+  "keyword": "부동산 분양",
+  "title": "[부동산캘린더] 내주 남양주 3기 신도시 등 4천215가구 분양",
+  "source": "연합뉴스 on MSN",
+  "link": "https://www.msn.com/ko-kr/money/일반/부동산캘린더-내주-남양주-3기-신도시-등-4천215가구-분양/ar-AA2ionZR",
+  "series_title": "남양주 등 4215가구 분양 시작",
+  "used_model": "gemini-3.5-flash-lite",
+  "article_count": 3,
+  "article_chars": 1518,
+  "warnings": [
+    "기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요."
+  ],
+  "card_titles": [
+    "남양주 등 4215가구 분양 시작",
+    "전국 12개 단지에서 청약 접수 진행",
+    "12월 첫째 주 청약 일정 본격화",
+    "수도권 주요 공공분양 및 견본주택 현황",
+    "분양가상한제 적용과 청약 시장 전망"
+  ],
+  "caption": "📌 남양주 등 4215가구 분양 시작\n12월 첫째 주 전국 청약 일정 발표\n\n✔️ 전국 12개 단지에서 청약 접수 진행\n✔️ 12월 첫째 주 청약 일정 본격화\n✔️ 수도권 주요 공공분양 및 견본주택 현황\n✔️ 분양가상한제 적용과 청약 시장 전망\n\n💬 메타아재 한마디: 분양가상한제 적용 단지에 청약 수요 몰릴 듯\n🗞️ 출처: 연합뉴스·파이낸셜뉴스·중앙신문 · 2026-11-28\n※ 투자 권유가 아닌 정보 제공 목적입니다\n📷 사진: Sadopaul / CC BY-SA 4.0 / Wikimedia Commons\n📷 사진: Jacob Ljørring / CC BY-SA 4.0 / Wikimedia Commons\n\n#메타아재 #부동산 #카드뉴스 #뉴스정리 #리얼투데이 #한신더휴센텀",
+  "alt_texts": [
+    "남양주 등 4215가구 분양 시작.",
+    "전국 12개 단지에서 청약 접수 진행. 12월 첫째 주 전국에서 총 4215가구 공급 / 오피스텔과 민간임대 포함해 12개 단지 청약 / 부동산 리서치업체 리얼투데이 주간 캘린더 공개",
+    "12월 첫째 주 청약 일정 본격화. 2026년 11월 28일 리얼투데이 분양 일정 발표 / 12월 첫째 주에 맞춰 수도권 주요 단지 공급 / 견본주택 오픈과 청약 접수가 동시에 진행",
+    "수도권 주요 공공분양 및 견본주택 현황. 남양주 왕숙 한신더휴 센텀 공공분양 379가구 공급 / 고양 더샵 일산센트로 및 의왕 백운밸리 공급 / 서초 롯데캐슬 아트팰리스 등 견본주택 2곳 개관",
+    "분양가상한제 적용과 청약 시장 전망. 남양주 왕숙 민간참여 공공분양 분양가상한제 적용 / 주변 시세 대비 저렴한 가격으로 공급될 전망 / 용인반도체클러스터 동일하이빌 등 견본주택 오픈 지켜봐야"
+  ],
+  "image_paths": [
+    "cards/20261203/draft09_01.png",
+    "cards/20261203/draft09_02.png",
+    "cards/20261203/draft09_03.png",
+    "cards/20261203/draft09_04.png",
+    "cards/20261203/draft09_05.png"
+  ],
+  "image_urls": [
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261203/draft09_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261203/draft09_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261203/draft09_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261203/draft09_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261203/draft09_05.png"
+  ],
+  "created_at": "2026-12-03T16:47:40+09:00"
+}

@@ -1,0 +1,44 @@
+{
+  "number": 8,
+  "keyword": "부동산 분양",
+  "title": "12월 전국 아파트 2만3223가구 분양 예정…전년 동월比 49%↑",
+  "source": "조선비즈 on MSN",
+  "link": "https://www.msn.com/ko-kr/news/other/12월-전국-아파트-2만3223가구-분양-예정-전년-동월比-49/ar-AA2iuWEs",
+  "series_title": "코스피 5500선 탈환",
+  "used_model": "gemini-3.5-flash-lite",
+  "article_count": 3,
+  "article_chars": 7666,
+  "warnings": [
+    "기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요."
+  ],
+  "card_titles": [
+    "코스피 5500선 탈환",
+    "코스피 5518.27로 마감",
+    "외국인·기관의 순매수 유입",
+    "지표로 보는 증시 수급",
+    "단기 급등 이후의 증시 흐름"
+  ],
+  "caption": "📌 코스피 5500선 탈환\n외국인 1.1조 순매수에 21거래일 만에 반등\n\n✔️ 코스피 5518.27로 마감\n✔️ 외국인·기관의 순매수 유입\n✔️ 지표로 보는 증시 수급\n✔️ 단기 급등 이후의 증시 흐름\n\n💬 메타아재 한마디: 외국인 순매수로 코스피 5500선 탈환\n🗞️ 출처: 한국거래소 · 2026-12-03\n※ 투자 권유가 아닌 정보 제공 목적입니다\n\n#메타아재 #증권 #카드뉴스 #뉴스정리 #한국거래소 #코스피",
+  "alt_texts": [
+    "코스피 5500선 탈환.",
+    "코스피 5518.27로 마감. 3일 코스피 지수의 5518.27 거래 마감 / 전 거래일 대비 169.41포인트 급등 기록 / 3.17%의 상승률로 강세 시현",
+    "외국인·기관의 순매수 유입. 외국인과 금융투자 및 연기금의 순매수 유입 / 밸류에이션 정상화에 따른 반등세 지속 / 코스피의 6거래일 연속 상승세 기록",
+    "지표로 보는 증시 수급. 21거래일 만의 코스피 5500선 고지 탈환 / 개인 투자자의 코스피 시장 2.8조원 순매도 / 외국인 투자자의 코스피 시장 1.1조원 순매수",
+    "단기 급등 이후의 증시 흐름. 코스피의 21거래일 만에 5500선 탈환 / 개인과 외국인의 엇갈린 수급 방향성 주목 / 밸류에이션 정상화에 따른 추가 반등세 점검"
+  ],
+  "image_paths": [
+    "cards/20261203/draft08_01.png",
+    "cards/20261203/draft08_02.png",
+    "cards/20261203/draft08_03.png",
+    "cards/20261203/draft08_04.png",
+    "cards/20261203/draft08_05.png"
+  ],
+  "image_urls": [
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261203/draft08_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261203/draft08_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261203/draft08_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261203/draft08_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261203/draft08_05.png"
+  ],
+  "created_at": "2026-12-03T16:47:17+09:00"
+}

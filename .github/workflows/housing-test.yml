@@ -30,16 +30,26 @@ jobs:
         continue-on-error: true
         run: |
           python - <<'PY'
-          import re, requests, io
+          import re, requests
           UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0 Safari/537.36"}
           s = requests.Session(); s.headers.update(UA)
           url = "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=313843"
           h = s.get(url, timeout=30).text
+          for pat in [r"downloadUrl[^\n]{0,300}", r"presetDownloadFiles[^\n]{0,300}", r"innoFD[^\n]{0,200}", r"initParam\s*=\s*\{[^\n]{0,600}", r"/com/file/[\w./]+"]:
+              print("==", pat[:24], [re.sub(r"\s+", " ", m)[:600] for m in re.findall(pat, h)[:4]])
           t = s.get("https://www.i-sh.co.kr/main/inno/common/innorix.config.js", timeout=20).text
-          for name in ("singleDownload", "getContextPath", "checkInstallInno"):
-              for m in re.findall(r"function\s+" + name + r"[\s\S]{0,1500}", t)[:1]:
-                  print("JS", name, re.sub(r"\s+", " ", m)[:1500])
-          print("CTX", re.findall(r"contextPath[^;\n]{0,80}", h)[:3], re.findall(r"innoType[^;\n]{0,60}", h + t)[:3])
+          for pat in [r"downloadUrl[^\n]{0,300}", r"/com/file/[\w./]+", r"innoFD[^\n]{0,200}"]:
+              print("JS==", pat[:24], sorted(set(re.sub(r"\s+", " ", m)[:300] for m in re.findall(pat, t)))[:8])
+          r = s.post("https://www.i-sh.co.kr/main/com/file/existFile.do", data={"brdId": "GS0401", "seq": "313843", "fileSeq": "1", "fileTp": "A"}, timeout=20)
+          print("EXIST", r.status_code, r.text[:200])
+          for u in ["https://www.i-sh.co.kr/main/com/file/innoFD.do?brdId=GS0401&seq=313843&fileSeq=1&fileTp=A",
+                    "https://www.i-sh.co.kr/main/com/file/download.do?brdId=GS0401&seq=313843&fileSeq=1&fileTp=A",
+                    "https://www.i-sh.co.kr/main/com/file/fileDown.do?brdId=GS0401&seq=313843&fileSeq=1&fileTp=A"]:
+              try:
+                  r = s.get(u, timeout=30)
+                  print("TRY", u.split("/file/")[1][:20], r.status_code, r.headers.get("content-type"), r.headers.get("content-disposition"), r.content[:8])
+              except Exception as e:
+                  print("TRY", u, "ERR", e)
           PY
 
       - name: 수집 확인 (서울 SH 웹 수집·입지)

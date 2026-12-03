@@ -31,7 +31,7 @@ def probe() -> int:
     notices, nationwide, status = collect_all()
     print(f"\n수도권 접수 중/예정: {len(notices)}건 (전국 청약홈 비교용 {len(nationwide)}건)")
     for n in sorted(notices, key=lambda x: (x["source"], x.get("category", "")))[:80]:
-        print(f"  [{n['source']}] {cards.badge_text(n):<10} {cards.region_text(n):<16} {n.get('name', '')[:34]:<34} {cards.schedule_line(n)}")
+        print(f"  [{n['source']}] {cards.badge_text(n):<10} {cards.region_text(n):<16} {n.get('name', '')[:34]:<34} {cards.schedule_line(n)}  {n.get('url', '')[:90]}")
     print("\n경로 상태:")
     for k, v in status.items():
         print(f"  {k}: {v}")

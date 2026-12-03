@@ -734,15 +734,18 @@ def collect_seoul(lookback_days: int = 45) -> list[dict[str, Any]]:
                     continue
                 if "마감" in status or SH_SKIP.search(title):
                     continue
-                link = next((l for l in row["_links"] if "i-sh.co.kr" in l or "seq=" in l), "")
-                seq = re.search(r"seq=(\d+)", link)
-                key = f"sh-{seq.group(1)}" if seq else f"sh-{abs(hash(title)) % 10**8}"
+                links = [l.replace("&amp;", "&") for l in row["_links"]]
+                sh_link = next((l for l in links if "i-sh.co.kr" in l), "")
+                portal = next((l for l in links if "seq=" in l and "i-sh.co.kr" not in l), "")
+                link = sh_link or (urljoin(f"{SEOUL_HOUSING}{path}", portal) if portal else "")
+                seq = re.search(r"seq=(\d+)", sh_link or portal)
+                key = f"sh-{seq.group(1)}" if sh_link and seq else f"sh-p{seq.group(1) if seq else abs(hash(title)) % 10**8}"
                 n = new_notice(
                     key=key, source="SH", kind=kind,
                     category=_pick(row, "청약유형", "유형") or ("SH 공공분양" if kind == "sale" else "SH 공공임대"),
                     name=title, title=title, provider="서울주택도시개발공사(SH)",
                     region={"sido": "서울", "sigungu": None, "dong": None, "address": "", "lawd": []},
-                    url=urljoin(SH_BASE, link) if link else "", status=status,
+                    url=link, status=status,
                 )
                 n["dates"]["announce"] = iso(posted)
                 win = parse_date(_pick(row, "발표일"))
@@ -800,6 +803,11 @@ def sh_detail(n: dict[str, Any]) -> str:
         return ""
     resp = http_get(n["url"])
     html = resp.text
+    if "i-sh.co.kr" not in n["url"]:
+        inner = re.search(r'href="(https?://www\.i-sh\.co\.kr/[^"]+seq=\d+[^"]*)"', html)
+        if inner:
+            n["url"] = inner.group(1).replace("&amp;", "&")
+            html = http_get(n["url"]).text
     texts = []
     body = re.search(r'<div[^>]+class="[^"]*(?:view_cont|viewCont|board_view|cont)[^"]*"[^>]*>(.*?)</div>', html, re.S)
     texts.append(strip_tags(body.group(1) if body else html)[:6000])

@@ -12,12 +12,13 @@ import re
 import time
 from typing import Any
 
-from .common import SourceError, clean_address, http_get
+from .common import SourceError, clean_address, http_get, session
 
 KAKAO = "https://dapi.kakao.com/v2/local"
 NOMINATIM = "https://nominatim.openstreetmap.org/search"
 OVERPASS = "https://overpass-api.de/api/interpreter"
 WALK_M_PER_MIN = 67  # 성인 보행 속도 약 4km/h
+OSM_UA = "MetaAjaeCardNews/1.0 (+https://github.com/SJNEWPARK/meta-ajae-media)"
 
 
 def _kakao_key() -> str:
@@ -119,7 +120,7 @@ def _osm_geocode(address: str, name: str) -> tuple[float, float, bool] | None:
             tries.append((" ".join(parts[:3]), False))
     for q, precise in tries:
         resp = http_get(NOMINATIM, {"q": q, "format": "json", "countrycodes": "kr", "limit": 1},
-                        headers={"User-Agent": "MetaAjaeCardNews/1.0 (github.com)"}, timeout=20)
+                        headers={"User-Agent": OSM_UA}, timeout=20)
         time.sleep(1.1)  # Nominatim 이용 규칙: 초당 1회
         if resp.status_code == 200 and resp.json():
             d = resp.json()[0]
@@ -141,9 +142,18 @@ def _via_osm(address: str, name: str) -> dict[str, Any] | None:
   nwr(around:5000,{lat},{lon})[amenity=hospital][name~"병원$|의료원$"];
 );
 out center tags;"""
-    resp = http_get(OVERPASS, {"data": q}, timeout=40)
-    if resp.status_code != 200:
-        raise SourceError(f"OSM HTTP {resp.status_code}")
+    resp = None
+    for endpoint in (OVERPASS, "https://overpass.kumi.systems/api/interpreter"):
+        try:
+            r = session().post(endpoint, data={"data": q}, timeout=45,
+                               headers={"User-Agent": OSM_UA, "Accept": "application/json"})
+        except Exception:
+            continue
+        if r.status_code == 200:
+            resp = r
+            break
+    if resp is None:
+        raise SourceError("OSM(Overpass) 응답 없음")
     best: dict[str, dict[str, Any]] = {}
     for el in resp.json().get("elements", []):
         tags = el.get("tags") or {}

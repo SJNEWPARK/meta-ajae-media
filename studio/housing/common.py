@@ -293,11 +293,13 @@ def safe_key(text: str) -> str:
 
 
 def strip_tags(html: str) -> str:
-    text = re.sub(r"<(script|style)[^>]*>.*?</\1>", " ", html or "", flags=re.S | re.I)
+    text = re.sub(r"<!--.*?-->", " ", html or "", flags=re.S)
+    text = re.sub(r"<(script|style)[^>]*>.*?</\1>", " ", text, flags=re.S | re.I)
     text = re.sub(r"<br\s*/?>|</p>|</tr>|</li>|</h\d>", "\n", text, flags=re.I)
     text = re.sub(r"<[^>]+>", " ", text)
     import html as _html
 
     text = _html.unescape(text)
     text = re.sub(r"[ \t\r\f\v]+", " ", text)
+    text = re.sub(r"^\s*-->\s*", "", text)
     return re.sub(r"\n\s*\n+", "\n", text).strip()

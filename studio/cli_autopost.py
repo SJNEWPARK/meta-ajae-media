@@ -27,6 +27,7 @@ from services.news_collector import collect_article_bundle, fetch_google_news
 from services.photo_finder import attach_images
 
 MAX_WARNINGS_TO_PUBLISH = 2
+DAILY_SAFE_MAX = 5  # 최근 24시간 동안 이 계정에 API로 올린 수가 이만큼이면 올리지 않음
 MIN_ARTICLE_CHARS = 600
 
 
@@ -132,11 +133,24 @@ def run_pipeline(keyword: str, panel_count: int = 5, dry_run: bool = False, forc
         print(f"       {out_dir} 의 PNG와 caption.txt를 확인한 뒤 직접 올리거나 --force로 다시 실행하세요.")
         return 2
 
+    # 인스타 스팸 방지 제한: 최근 24시간에 이미 많이 올렸으면 이번에는 올리지 않는다
+    publisher = InstagramPublisher()
+    try:
+        row = (publisher.check_publishing_limit().get("data") or [{}])[0]
+        used = int(row.get("quota_usage") or 0)
+        if used >= DAILY_SAFE_MAX:
+            print(
+                f"[보류] 최근 24시간에 이미 {used}개를 올려서, 인스타가 막지 않도록 이번에는 올리지 않았습니다. "
+                "몇 시간 뒤나 내일 다시 실행하세요."
+            )
+            return 2
+    except Exception:
+        pass
+
     print("[4/5] 완성된 PNG를 무료 이미지 호스팅에 업로드 중...")
     public_urls = [upload_image_file(p) for p in rendered_paths]
 
     print("[5/5] Instagram API 캐러셀 발행 중...")
-    publisher = InstagramPublisher()
     result = publisher.publish_carousel(
         image_urls=public_urls,
         caption=caption,

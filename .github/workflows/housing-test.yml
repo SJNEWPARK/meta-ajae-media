@@ -30,35 +30,16 @@ jobs:
         continue-on-error: true
         run: |
           python - <<'PY'
-          import re, requests
+          import re, requests, io
           UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0 Safari/537.36"}
-          url = "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=313843"
           s = requests.Session(); s.headers.update(UA)
+          url = "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=313843"
           h = s.get(url, timeout=30).text
-          for pat in [r"function\s+existFile[\s\S]{0,1500}", r"function\s+FSubmit[\s\S]{0,800}", r"[\w/.-]+\.do(?=[\"'?])", r"<form[^>]*>", r"<script[^>]+src=\"[^\"]+\""]:
-              ms = sorted(set(re.findall(pat, h)))[:25] if ".do" in pat or "script" in pat or "form" in pat else re.findall(pat, h)[:1]
-              print("==", pat[:28], len(ms))
-              for m in ms: print("   ", re.sub(r"\s+", " ", m)[:1500])
-          i = h.find('id="hwpEditorBoardContent"')
-          body = h[i:i+200000]
-          txt = re.sub(r"<[^>]+>", " ", body); txt = re.sub(r"\s+", " ", txt)
-          print("BODYTEXT", len(txt), txt[:1500])
-          for js in re.findall(r'<script[^>]+src="([^"]+)"', h):
-              if any(k in js for k in ("common", "board", "brd", "file", "ui")):
-                  u = js if js.startswith("http") else "https://www.i-sh.co.kr" + js
-                  try:
-                      t = s.get(u, timeout=20).text
-                  except Exception as e:
-                      continue
-                  for m in re.findall(r"function\s+existFile[\s\S]{0,1200}|existFile\s*=\s*function[\s\S]{0,1200}", t)[:1]:
-                      print("JS", js, re.sub(r"\s+", " ", m)[:1200])
-          q = '[out:json][timeout:25];node(around:1500,37.555,127.155)[railway=station];out tags;'
-          for ep in ["https://overpass.private.coffee/api/interpreter", "https://maps.mail.ru/osm/tools/overpass/api/interpreter", "https://overpass-api.de/api/interpreter"]:
-              try:
-                  r = requests.post(ep, data={"data": q}, timeout=40, headers={"User-Agent":"MetaAjaeCardNews/1.0 (+https://github.com/SJNEWPARK/meta-ajae-media)"})
-                  print("overpass", ep, r.status_code, r.headers.get("content-type"), r.text[:200].replace("\n"," "))
-              except Exception as e:
-                  print("overpass", ep, "ERR", e)
+          t = s.get("https://www.i-sh.co.kr/main/inno/common/innorix.config.js", timeout=20).text
+          for name in ("singleDownload", "getContextPath", "checkInstallInno"):
+              for m in re.findall(r"function\s+" + name + r"[\s\S]{0,1500}", t)[:1]:
+                  print("JS", name, re.sub(r"\s+", " ", m)[:1500])
+          print("CTX", re.findall(r"contextPath[^;\n]{0,80}", h)[:3], re.findall(r"innoType[^;\n]{0,60}", h + t)[:3])
           PY
 
       - name: 수집 확인 (서울 SH 웹 수집·입지)

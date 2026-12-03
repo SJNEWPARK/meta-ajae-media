@@ -1,9 +1,6 @@
-name: 메타아재 카드뉴스 자동 발행
+name: 카드뉴스 한 건 즉시 발행 (수동)
 
 on:
-  schedule:
-    # 매일 한국시간(KST) 오전 8시 = UTC 전날 23:00
-    - cron: '0 23 * * *'
   workflow_dispatch:
     inputs:
       keyword:
@@ -32,7 +29,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: cardnews-autopost
+  group: cardnews
   cancel-in-progress: false
 
 jobs:

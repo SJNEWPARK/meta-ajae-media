@@ -79,7 +79,7 @@ def build_caption(n: dict[str, Any], a: dict[str, Any], mk: dict[str, Any] | Non
     head = rules_mod.headline_numbers(n, a, mk)
     lim = a.get("limits") or {}
     facts: list[str] = []
-    lines = [f"[{badge}] {region} {n.get('name', '')}", ""]
+    lines = [f"[{badge}] {region} {cards.display_name(n)}", ""]
     lines.append(f"📅 {cards.schedule_line(n)}" + (f" · 발표 {md(n['dates']['winner'])}" if (n.get('dates') or {}).get('winner') else ""))
     if n.get("kind") == "sale":
         money_bits = [x for x in (head.get("price"), head.get("market")) if x]
@@ -237,7 +237,7 @@ def process(n: dict[str, Any], root: Path, all_notices: list[dict[str, Any]], lo
         "keyword": "청약",
         "badge": cards.badge_text(n),
         "region_text": cards.region_text(n),
-        "series_title": n.get("name") or n.get("title"),
+        "series_title": cards.display_name(n),
         "title": n.get("title") or n.get("name"),
         "source": n.get("source"),
         "link": n.get("url"),
@@ -248,7 +248,7 @@ def process(n: dict[str, Any], root: Path, all_notices: list[dict[str, Any]], lo
         "card_titles": ["돈: 분양가·대출·현금" if n.get("kind") == "sale" else "돈: 보증금·월세",
                         "자격·규제", "입지·상품성", "일정"],
         "caption": caption,
-        "alt_texts": [f"{n.get('name')} {t}" for t in ("자금 계획", "청약 자격과 규제", "입지와 단지 정보", "청약 일정")],
+        "alt_texts": [f"{cards.display_name(n)} {t}" for t in ("자금 계획", "청약 자격과 규제", "입지와 단지 정보", "청약 일정")],
         "image_paths": rel_paths,
         "image_urls": [raw_url(root, p) for p in rel_paths],
         "created_at": now_kst().isoformat(timespec="seconds"),
@@ -300,7 +300,7 @@ def run(root: Path, limit: int = 6, regions: list[str] | None = None, log: Calla
         "made": made,
         "skipped_published": len(notices) - len(fresh),
         "list_only": [{
-            "category": cards.badge_text(n), "name": n.get("name") or n.get("title"),
+            "category": cards.badge_text(n), "name": cards.display_name(n),
             "region": cards.region_text(n), "schedule": cards.schedule_line(n),
             "source": n.get("source"), "url": n.get("url"),
         } for n in list_only],

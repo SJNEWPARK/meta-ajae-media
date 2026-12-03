@@ -39,7 +39,7 @@ jobs:
           if [ -n "$ENV_FILE" ]; then printf '%s\n' "$ENV_FILE" | tr -d '\r' > .env; fi
           unset ENV_FILE
           if [ -z "$DATA_GO_KR_KEY" ]; then unset DATA_GO_KR_KEY; fi
-          python cli_housing.py --limit 1 --regions 서울 || true
+          python cli_housing.py --limit 2 --regions 서울 || true
           rm -f .env
           cat ../HOUSING.md | head -60
       - name: (점검) 만든 카드를 글자로 출력

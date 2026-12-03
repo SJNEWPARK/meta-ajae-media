@@ -9,6 +9,7 @@
 
 from __future__ import annotations
 
+import re
 from pathlib import Path
 from typing import Any
 
@@ -226,6 +227,19 @@ def badge_text(n: dict[str, Any]) -> str:
     return TYPE_BADGE.get(cat, cat[:10] or ("분양" if n.get("kind") == "sale" else "임대"))
 
 
+def display_name(n: dict[str, Any]) -> str:
+    """'2026-2차 신내의료안심주택 잔여세대 입주자 모집공고(26. 11. 30.)' → '2026-2차 신내의료안심주택 잔여세대'"""
+    import re as _re
+
+    name = (n.get("name") or n.get("title") or "").strip()
+    name = _re.sub(r"\(\s*\d{2,4}[.\-/]\s*\d{1,2}[.\-/]\s*\d{1,2}\.?\s*(공고)?\)\s*$", "", name).strip()
+    name = _re.sub(r"\s*예비\s*입주자\s*모집\s*공고(?:문)?$", " 예비입주자 모집", name).strip()
+    name = _re.sub(r"\s*입주자\s*모집\s*공고(?:문)?$", "", name).strip()
+    name = _re.sub(r"\s*모집\s*공고(?:문)?$", "", name).strip()
+    name = _re.sub(r"\s*공고(?:문)?$", "", name).strip()
+    return name or (n.get("name") or "")
+
+
 def region_text(n: dict[str, Any]) -> str:
     r = n.get("region") or {}
     parts = [r.get("sido"), r.get("sigungu"), r.get("dong")]
@@ -250,7 +264,7 @@ def hero(c: Card, n: dict[str, Any], mood: str) -> None:
     x = c.pill(x, 44, badge_text(n), 28, YELLOW, INK) + 12
     x = c.pill(x, 44, region_text(n), 26, None, WHITE, outline=(255, 255, 255)) + 12
     c.ajae(W - 28, 330, 236, mood, 330)
-    name = n.get("name") or n.get("title") or ""
+    name = display_name(n)
     lines, sz = c.fit(name, 700, 1, 64, 50)
     if c.tw(lines[0], sz) > 700 or lines[0].endswith("…"):
         lines, sz = c.fit(name, 700, 2, 54, 40)
@@ -278,7 +292,7 @@ def small_header(c: Card, step: int, title: str, n: dict[str, Any], mood: str) -
     c.pill(x, 36, badge_text(n), 22, None, WHITE, pad_x=14, pad_y=6, outline=(255, 255, 255))
     t, sz = c.one(title, 720, 52, 40)
     c.text((56, 86), t, sz, WHITE)
-    name, nz = c.one(f"{n.get('name') or ''} · {region_text(n)}", 720, 26, 20, bold=False)
+    name, nz = c.one(f"{display_name(n)} · {region_text(n)}", 720, 26, 20, bold=False)
     c.text((56, 150), name, nz, (199, 210, 254), bold=False)
 
 
@@ -568,7 +582,13 @@ def card_eligibility(c: Card, n: dict[str, Any], a: dict[str, Any], extra: dict[
         ]
     else:
         conv = str(lim.get("conversion") or "")
-        conv_short = "공고문 확인" if ("공고문" in conv or not conv) else conv[:8]
+        if "불가" in conv:
+            conv_short = "불가"
+        elif "가능" in conv:
+            pct = re.search(r"(\d+)\s*%", conv)
+            conv_short = f"가능(최대 {pct.group(1)}%)" if pct else "가능"
+        else:
+            conv_short = "공고문 확인"
         tiles = [
             ("임대 기간", lim.get("lease_term", "-"), "최장 기간"),
             ("보증금↔월세 전환", conv_short, "상호 전환 여부"),
@@ -625,7 +645,10 @@ def card_location(c: Card, n: dict[str, Any], a: dict[str, Any], loc: dict[str, 
             ("병", "병원", "hospital", 1500, "병원 가까움")]
     tip = "입지는 현장 확인이 최고!"
     if not loc or loc.get("error") or not any(loc.get(k) for _, _, k, _, _ in rows):
-        msg = "주소 위치를 찾지 못했어요. 카카오 키(KAKAO_REST_API_KEY)를 넣으면 더 정확합니다" if loc is not None else "위치 정보를 찾지 못했어요"
+        if loc is None:
+            msg = "위치 정보를 찾지 못했어요 (주소가 공고문에만 있는 경우)"
+        else:
+            msg = "주변 시설 정보를 가져오지 못했어요. 카카오 키(KAKAO_REST_API_KEY)를 넣으면 역·학교 거리가 정확히 나와요"
         c.para(64, y + 20, msg, W - 128, 26, SUB, max_lines=3)
     else:
         for ch, label, key, walk_m, badge in rows:
@@ -810,7 +833,7 @@ def card_schedule(c: Card, n: dict[str, Any], a: dict[str, Any], same_day: list[
     c.panel(40, 1026, W - 40, 1190)
     c.text((64, 1042), "공고문 보는 곳", 28, INK)
     where = {
-        "청약홈": f"청약홈(applyhome.co.kr) › 청약일정 및 통계 › 분양정보/경쟁률 › '{(n.get('name') or '')[:18]}' 검색",
+        "청약홈": f"청약홈(applyhome.co.kr) › 청약일정 및 통계 › 분양정보/경쟁률 › '{display_name(n)[:18]}' 검색",
         "LH": "LH청약플러스(apply.lh.or.kr) › 분양·임대 공고문",
         "마이홈": "마이홈포털(myhome.go.kr) › 공공주택찾기 › 입주자 모집공고",
         "SH": "SH 인터넷청약(i-sh.co.kr) › 고객센터 › 공고 및 공지",

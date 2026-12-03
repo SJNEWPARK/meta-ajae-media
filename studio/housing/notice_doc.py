@@ -27,12 +27,15 @@ SYSTEM_PROMPT = """너는 한국 아파트 '입주자모집공고문'에서 정�
 3. 날짜는 YYYY-MM-DD, 입주예정은 YYYY-MM. 금액은 '원' 단위 정수.
 4. 퍼센트는 숫자만 (예: 10).
 5. 문장 값은 25자 이내로 짧게, 공고문 표현을 살려서.
+5-1. 임대 공고면 '임대조건'(보증금·월임대료) 표에서 주택형(면적)별로 최대 4개까지 rents에 넣는다.
+     표 단위가 '천원'이면 1000을, '만원'이면 10000을 곱해 원으로 바꾸고, deposit_text에는 표의 숫자를 그대로 적는다.
 6. JSON 하나만 출력한다.
 
 출력 형식:
 {
   "address": "공급 위치 주소 (없으면 null)",
   "total_households": 총 세대수(정수, 일반분양 아닌 단지 전체),
+  "supply_count": 이번 공고 공급(모집) 세대수 합계(정수),
   "payment": {"contract_pct": 계약금%, "middle_pct": 중도금%, "balance_pct": 잔금%, "middle_count": 중도금 회차수},
   "middle_loan": {"group_loan": "알선|미알선|null", "interest": "이자후불제|무이자|자납|null", "note": "중도금 대출 관련 짧은 원문 요약"},
   "resale_limit": "전매제한 기간 (예: 3년, 없음)",
@@ -42,7 +45,7 @@ SYSTEM_PROMPT = """너는 한국 아파트 '입주자모집공고문'에서 정�
   "who": "신청 자격 대상 짧게 (임대·무순위)",
   "income_asset": "소득·자산 기준 짧게 (예: 월평균소득 100% 이하·자산 3.45억)",
   "layout": {"bay": "4Bay 등", "type": "판상형/타워형/혼합", "note": null},
-  "rents": [{"type": "59A", "area": 전용㎡, "deposit": 임대보증금(원), "monthly": 월임대료(원)}],
+  "rents": [{"type": "59A", "area": 전용㎡, "deposit": 임대보증금(원), "monthly": 월임대료(원), "deposit_text": "공고문에 적힌 보증금 글자 그대로"}],
   "lease_term": "임대 기간 (예: 최장 20년)",
   "conversion": "보증금 전환 가능 여부 짧게",
   "schedule": {"announce": "모집공고일", "receipt_start": "접수 시작", "receipt_end": "접수 마감", "docs": "서류제출/서류심사 발표", "winner": "당첨자 발표", "contract_start": "계약 시작", "contract_end": "계약 끝", "move_in": "입주예정 YYYY-MM"},
@@ -171,13 +174,29 @@ def _verify(data: dict[str, Any], text: str) -> dict[str, Any]:
             pay[k] = None
     if data.get("total_households") and not ok_num(data["total_households"]):
         data["total_households"] = None
+    def ok_money(v: Any, raw: Any = None) -> bool:
+        """원 단위 금액이 공고문에 원·천원·만원 단위 중 하나로 적혀 있으면 통과."""
+        try:
+            won = int(float(v))
+        except (TypeError, ValueError):
+            return False
+        if raw and re.sub(r"[,\s]", "", str(raw)) in compact:
+            return True
+        cands = {str(won)}
+        for unit in (1000, 10000):
+            if won % unit == 0:
+                cands.add(str(won // unit))
+        return any(c in nums or c in compact for c in cands)
+
     rents = []
     for r in data.get("rents") or []:
-        if isinstance(r, dict) and r.get("deposit") and ok_num(r["deposit"]):
-            if r.get("monthly") and not ok_num(r["monthly"]):
+        if isinstance(r, dict) and r.get("deposit") and ok_money(r["deposit"], r.get("deposit_text")):
+            if r.get("monthly") and not ok_money(r["monthly"]):
                 r["monthly"] = None
             rents.append(r)
     data["rents"] = rents
+    if data.get("supply_count") and not ok_num(data["supply_count"]):
+        data["supply_count"] = None
     return data
 
 
@@ -233,6 +252,8 @@ def merge(n: dict[str, Any], doc: dict[str, Any] | None) -> None:
             n["region"] = region
     if doc.get("total_households") and not n.get("total_households"):
         n["total_households"] = to_int(doc["total_households"])
+    if doc.get("supply_count") and not n.get("supply_total"):
+        n["supply_total"] = to_int(doc["supply_count"])
     sch = doc.get("schedule") or {}
     d = n.setdefault("dates", {})
     if not d.get("announce") and iso(sch.get("announce")):

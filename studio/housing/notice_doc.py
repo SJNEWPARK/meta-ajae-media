@@ -113,10 +113,14 @@ def fetch_text(n: dict[str, Any]) -> tuple[str, str]:
             from .sources import sh_detail
 
             text = sh_detail(n)
+            src_url = n.get("url", "")
             for u in n.get("doc_urls", [])[:1]:
-                text += "\n" + _download_text(u)
+                pdf = _download_text(u)
+                if pdf:
+                    text = pdf + "\n" + text
+                    src_url = u
             if len(text) > 500:
-                return text[:MAX_CHARS], n.get("url", "")
+                return text[:MAX_CHARS], src_url
         if src == "LH":
             if data_go_kr_key():
                 from .sources import enrich_lh

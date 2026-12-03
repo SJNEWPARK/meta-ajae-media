@@ -43,8 +43,13 @@ def probe() -> int:
     for n in sh:
         try:
             text = sh_detail(n)
-            print(f"\n[SH 상세] {n['name'][:40]} → 글자 {len(text):,}자, 첨부 PDF {len(n.get('doc_urls', []))}개")
-            print("  " + text[:300].replace("\n", " / "))
+            print(f"\n[SH 상세] {n['name'][:40]} → 본문 {len(text):,}자, 공고문 PDF {len(n.get('doc_urls', []))}개")
+            print("  " + text[:200].replace("\n", " / "))
+            if n.get("doc_urls"):
+                from housing.notice_doc import _download_text
+
+                pdf = _download_text(n["doc_urls"][0])
+                print(f"  공고문 PDF 글자 {len(pdf):,}자: " + pdf[:300].replace("\n", " / "))
         except Exception as exc:
             print(f"\n[SH 상세] {n['name'][:40]} → 실패: {exc}")
 

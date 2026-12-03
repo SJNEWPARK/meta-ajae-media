@@ -798,7 +798,13 @@ def _guess_rent_type(title: str) -> str:
 
 
 def sh_detail(n: dict[str, Any]) -> str:
-    """SH 공고 상세 본문 + 첨부(공고문) 미리보기 글자를 모아 돌려준다."""
+    """SH 공고 상세 본문 글자를 돌려주고, 첨부 공고문 PDF 주소를 n['doc_urls']에 넣는다.
+
+    SH 게시판 첨부는 페이지 안 downList(JSON)에 있고, 실제 파일은
+    /main/com/file/innoFD.do?brdId=..&seq=..&fileSeq=..&fileTp=.. 로 내려받는다.
+    """
+    import json as _json
+
     if not n.get("url"):
         return ""
     resp = http_get(n["url"])
@@ -808,19 +814,40 @@ def sh_detail(n: dict[str, Any]) -> str:
         if inner:
             n["url"] = inner.group(1).replace("&amp;", "&")
             html = http_get(n["url"]).text
-    texts = []
-    body = re.search(r'<div[^>]+class="[^"]*(?:view_cont|viewCont|board_view|cont)[^"]*"[^>]*>(.*?)</div>', html, re.S)
-    texts.append(strip_tags(body.group(1) if body else html)[:6000])
-    previews = re.findall(r'href="([^"]*htmlConverter\.do[^"]*)"', html)
-    for url in previews[:2]:
+    body = ""
+    i = html.find('id="hwpEditorBoardContent"')
+    if i >= 0:
+        chunk = html[i:i + 150000]
+        cut = chunk.find("이전글")
+        body = strip_tags("<div " + (chunk[:cut] if cut > 0 else chunk[:20000]))
+    files: list[dict[str, Any]] = []
+    m = re.search(r"downList\s*=\s*(\[.*?\])\s*;", html, flags=re.S)
+    if m:
         try:
-            pr = http_get(urljoin(SH_BASE, url.replace("&amp;", "&")), timeout=40)
-            texts.append(strip_tags(pr.text)[:40000])
-        except SourceError:
+            files = [f for f in _json.loads(m.group(1)) if isinstance(f, dict)]
+        except ValueError:
+            files = []
+
+    def score(f: dict[str, Any]) -> int:
+        name = str(f.get("oriFileNm") or "")
+        s_ = 0
+        if name.lower().endswith(".pdf"):
+            s_ += 10
+        if "공고" in name:
+            s_ += 5
+        if any(w in name for w in ("동의서", "위임장", "확인서", "신청서", "서식", "양식")):
+            s_ -= 8
+        return s_
+
+    for f in sorted(files, key=score, reverse=True):
+        name = str(f.get("oriFileNm") or "")
+        if not name.lower().endswith(".pdf") or score(f) < 10:
             continue
-    for m in re.finditer(r"(https?://[^\"']+\.pdf)", html):
-        n["doc_urls"].append(m.group(1))
-    return "\n".join(t for t in texts if t)
+        url = (f"{SH_BASE}/main/com/file/innoFD.do?brdId={f.get('brdId')}&seq={f.get('seq')}"
+               f"&fileSeq={f.get('fileSeq')}&fileTp={f.get('fileTp') or 'A'}")
+        if url not in n["doc_urls"]:
+            n["doc_urls"].append(url)
+    return body
 
 
 # ======================================================================

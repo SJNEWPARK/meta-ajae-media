@@ -16,7 +16,11 @@ from .common import SourceError, clean_address, http_get, session
 
 KAKAO = "https://dapi.kakao.com/v2/local"
 NOMINATIM = "https://nominatim.openstreetmap.org/search"
-OVERPASS = "https://overpass-api.de/api/interpreter"
+OVERPASS_MIRRORS = (
+    "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+    "https://overpass-api.de/api/interpreter",
+    "https://overpass.kumi.systems/api/interpreter",
+)
 WALK_M_PER_MIN = 67  # 성인 보행 속도 약 4km/h
 OSM_UA = "MetaAjaeCardNews/1.0 (+https://github.com/SJNEWPARK/meta-ajae-media)"
 
@@ -143,13 +147,12 @@ def _via_osm(address: str, name: str) -> dict[str, Any] | None:
 );
 out center tags;"""
     resp = None
-    for endpoint in (OVERPASS, "https://overpass.kumi.systems/api/interpreter"):
+    for endpoint in OVERPASS_MIRRORS:
         try:
-            r = session().post(endpoint, data={"data": q}, timeout=45,
-                               headers={"User-Agent": OSM_UA, "Accept": "application/json"})
+            r = session().post(endpoint, data={"data": q}, timeout=45, headers={"User-Agent": OSM_UA})
         except Exception:
             continue
-        if r.status_code == 200:
+        if r.status_code == 200 and "json" in r.headers.get("content-type", ""):
             resp = r
             break
     if resp is None:

@@ -12,7 +12,14 @@
 
 ## 1. GitHub에서 자동 발행 설정 (처음 한 번)
 
-**Settings → Secrets and variables → Actions → Secrets 탭 → New repository secret** 에서 아래를 등록합니다.
+**Settings → Secrets and variables → Actions → Secrets 탭 → New repository secret** 에서 키를 등록합니다. 두 방법 중 하나만 하면 됩니다.
+
+**방법 A (간단): `.env`를 통째로 하나에**
+- Name: `ENV_FILE`
+- Secret: PC 스튜디오 폴더의 `.env`를 메모장으로 열어 **전체 선택(Ctrl+A) → 복사 → 붙여넣기**
+- `.env` 파일 자체는 저장소에 올리지 마세요. 실행할 때만 GitHub 서버 안에서 잠깐 만들어 씁니다.
+
+**방법 B: 키를 하나씩**
 
 | 이름 | 값 |
 | --- | --- |
@@ -22,9 +29,9 @@
 | `IG_ACCESS_TOKEN` | 인스타 토큰 (Instagram 로그인 방식 `IG…` 토큰 권장, 60일마다 갱신) |
 | `IG_USER_ID` | (선택) 숫자 인스타 계정 ID. 비워 두면 자동으로 찾습니다 |
 
-GitHub 토큰은 필요 없습니다. 카드 이미지는 이 저장소에 자동으로 올라갑니다.
+GitHub 토큰은 필요 없습니다. 카드 이미지는 이 저장소에 자동으로 올라갑니다 (`.env`에 적힌 GitHub 설정은 무시되고 이 저장소가 쓰입니다).
 
-선택 사항: **Variables 탭**에 `AUTOPOST_KEYWORD`(매일 수집할 키워드, 기본 `경제`), `GEMINI_TEXT_MODEL`(기본 `gemini-3.8-flash`)을 넣으면 바뀝니다.
+선택 사항: **Variables 탭**에 `AUTOPOST_KEYWORD`(매일 수집할 키워드, 기본 `경제`), `GEMINI_TEXT_MODEL`을 넣으면 바뀝니다.
 
 ## 2. 직접 실행해 보기
 

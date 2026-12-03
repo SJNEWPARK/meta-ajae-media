@@ -61,13 +61,16 @@ jobs:
       - name: 카드뉴스 만들고 발행 (품질 미달이면 발행하지 않고 실패로 표시)
         env:
           # ── 저장소 Settings → Secrets and variables → Actions → Secrets 에 등록 ──
+          # 방법 A(간단): PC의 .env 내용을 통째로 ENV_FILE 하나에 붙여넣기
+          ENV_FILE: ${{ secrets.ENV_FILE }}
+          # 방법 B: 키를 하나씩 등록 (둘 다 있으면 하나씩 등록한 값이 우선)
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
           # ── 선택: Variables 에 등록하면 바뀜 ──
-          GEMINI_TEXT_MODEL: ${{ vars.GEMINI_TEXT_MODEL || 'gemini-3.8-flash' }}
+          GEMINI_TEXT_MODEL: ${{ vars.GEMINI_TEXT_MODEL }}
           IG_API_BASE: https://graph.instagram.com/v22.0
           IMAGE_GEN_PROVIDER: cloudflare
           # ── 이미지 호스팅: 이 저장소 자체를 사용 (별도 토큰 불필요) ──
@@ -81,6 +84,17 @@ jobs:
           DRY_RUN: ${{ github.event.inputs.dry_run || 'false' }}
           FORCE: ${{ github.event.inputs.force || 'false' }}
         run: |
+          # 방법 A: ENV_FILE(.env 통째)이 있으면 실행할 때만 .env 파일로 만든다 (저장소에는 올라가지 않음)
+          if [ -n "$ENV_FILE" ]; then
+            printf '%s\n' "$ENV_FILE" | tr -d '\r' > .env
+            echo "ENV_FILE 비밀값으로 .env를 만들었습니다"
+          fi
+          # 비어 있는 값은 지워서 .env 값이 쓰이게 한다
+          for v in GEMINI_API_KEY CLOUDFLARE_ACCOUNT_ID CLOUDFLARE_API_TOKEN IG_ACCESS_TOKEN IG_USER_ID GEMINI_TEXT_MODEL; do
+            if [ -z "${!v}" ]; then unset "$v"; fi
+          done
+          unset ENV_FILE
+
           EXTRA=""
           if [ "$DRY_RUN" = "true" ]; then EXTRA="$EXTRA --dry-run"; fi
           if [ "$FORCE" = "true" ]; then EXTRA="$EXTRA --force"; fi

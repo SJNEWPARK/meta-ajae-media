@@ -19,6 +19,16 @@ PENDING_DIR = "drafts/pending"
 PUBLISHED_DIR = "drafts/published"
 DRAFTS_MD = "DRAFTS.md"
 
+# 초안 목록 종류: news(뉴스 카드, DRAFTS.md) / housing(청약 공고 카드, HOUSING.md)
+QUEUES = {
+    "news": {"pending": PENDING_DIR, "published": PUBLISHED_DIR, "md": DRAFTS_MD},
+    "housing": {"pending": "drafts/housing/pending", "published": "drafts/housing/published", "md": "HOUSING.md"},
+}
+
+
+def queue_cfg(queue: str = "news") -> dict[str, str]:
+    return QUEUES.get(queue or "news", QUEUES["news"])
+
 
 def repo_root(start: str | Path | None = None) -> Path:
     """저장소 최상위 폴더(.git 이 있는 곳)를 찾는다. 못 찾으면 studio의 상위 폴더."""
@@ -33,12 +43,12 @@ def now_kst() -> datetime:
     return datetime.now(KST)
 
 
-def pending_path(root: Path) -> Path:
-    return root / PENDING_DIR
+def pending_path(root: Path, queue: str = "news") -> Path:
+    return root / queue_cfg(queue)["pending"]
 
 
-def load_pending(root: Path) -> list[dict[str, Any]]:
-    folder = pending_path(root)
+def load_pending(root: Path, queue: str = "news") -> list[dict[str, Any]]:
+    folder = pending_path(root, queue)
     if not folder.exists():
         return []
     drafts = []
@@ -50,8 +60,8 @@ def load_pending(root: Path) -> list[dict[str, Any]]:
     return sorted(drafts, key=lambda d: d.get("number", 0))
 
 
-def clear_pending(root: Path) -> int:
-    folder = pending_path(root)
+def clear_pending(root: Path, queue: str = "news") -> int:
+    folder = pending_path(root, queue)
     if not folder.exists():
         return 0
     removed = 0
@@ -61,17 +71,17 @@ def clear_pending(root: Path) -> int:
     return removed
 
 
-def save_draft(root: Path, draft: dict[str, Any]) -> Path:
-    folder = pending_path(root)
+def save_draft(root: Path, draft: dict[str, Any], queue: str = "news") -> Path:
+    folder = pending_path(root, queue)
     folder.mkdir(parents=True, exist_ok=True)
     out = folder / f"{draft['number']:02d}.json"
     out.write_text(json.dumps(draft, ensure_ascii=False, indent=2), encoding="utf-8")
     return out
 
 
-def move_to_published(root: Path, draft: dict[str, Any], media_id: str) -> None:
-    src = pending_path(root) / f"{draft['number']:02d}.json"
-    folder = root / PUBLISHED_DIR
+def move_to_published(root: Path, draft: dict[str, Any], media_id: str, queue: str = "news") -> None:
+    src = pending_path(root, queue) / f"{draft['number']:02d}.json"
+    folder = root / queue_cfg(queue)["published"]
     folder.mkdir(parents=True, exist_ok=True)
     draft = {**draft, "published_at": now_kst().isoformat(timespec="seconds"), "media_id": media_id}
     stamp = now_kst().strftime("%Y%m%d_%H%M%S")

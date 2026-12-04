@@ -1,0 +1,44 @@
+{
+  "number": 4,
+  "keyword": "AI",
+  "title": "AI 부정행위 막겠다며 학교에 책임 전가… 학생도 교사도 '부글부글'",
+  "source": "노컷뉴스 on MSN",
+  "link": "https://www.msn.com/ko-kr/news/other/ai-%EB%B6%80%EC%A0%95%ED%96%89%EC%9C%84-%EB%A7%89%EA%B2%A0%EB%8B%A4%EB%A9%B0-%ED%95%99%EA%B5%90%EC%97%90-%EC%B1%85%EC%9E%84-%EC%A0%84%EA%B0%80-%ED%95%99%EC%83%9D%EB%8F%84-%EA%B5%90%EC%82%AC%EB%8F%84-%EB%B6%80%EA%B8%80%EB%B6%80%EA%B8%80/ar-AA2iNQAO?ocid=BingNewsVerp",
+  "series_title": "수능부터 내신까지 번진 AI 부정행위",
+  "used_model": "gemini-3.5-flash-lite",
+  "article_count": 3,
+  "article_chars": 6329,
+  "warnings": [
+    "기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요."
+  ],
+  "card_titles": [
+    "수능부터 내신까지 번진 AI 부정행위",
+    "수능 112건 적발, 스마트기기 커닝",
+    "비대면에서 대면 시험으로 확산된 기록",
+    "엄격한 감독과 현장의 현실적 부담",
+    "제도 개편 요구와 남겨진 과제"
+  ],
+  "caption": "📌 수능부터 내신까지 번진 AI 부정행위\nAI 커닝에 정부와 대학이 칼을 빼들었다\n\n✔️ 수능 112건 적발, 스마트기기 커닝\n✔️ 비대면에서 대면 시험으로 확산된 기록\n✔️ 엄격한 감독과 현장의 현실적 부담\n✔️ 제도 개편 요구와 남겨진 과제\n\n💬 메타아재 한마디: 교육계가 커닝에 정면 대응을 시작했다.\n🗞️ 출처: 노컷뉴스 · 2026-12-03 / 뉴스컬처 · 2026-12-01 / 카이스트신문 · 2026-12-01\n📷 사진: Happy700 / CC BY-SA 4.0 / Wikimedia Commons\n📷 사진: Narubaru7 / CC BY-SA 4.0 / Wikimedia Commons\n📷 사진: revi / CC BY 2.0 kr / Wikimedia Commons\n\n#메타아재 #사회이슈 #카드뉴스 #뉴스정리 #교육부 #KAIST",
+  "alt_texts": [
+    "수능부터 내신까지 번진 AI 부정행위.",
+    "수능 112건 적발, 스마트기기 커닝. 수능 스마트기기 부정행위 112건으로 작년의 3.6배 / 국가자격시험에서도 스마트안경 부정행위 적발 / 세무사 수석 합격자가 초소형 카메라와 AI 자백",
+    "비대면에서 대면 시험으로 확산된 기록. 2024년 가을, 대학 비대면 과제 AI 부정행위 / 5월 소방설비기사 시험 스마트안경 첫 적발 / 11월 17일, 정부가 수능 감독 대책 발표",
+    "엄격한 감독과 현장의 현실적 부담. 교육당국 ▸ 내신 감독 강화와 금속탐지기 도입 / 학교 현장 ▸ 예산 부족과 교사 책임으로 불만 / KAIST 조교진 ▸ 노트북 대신 손코딩 시험 도입",
+    "제도 개편 요구와 남겨진 과제. 고등교육법 개정안으로 중대 부정행위 응시 제한 / AI 판별 프로그램 오류로 학교 재시험 발생 / 학교 차원의 상시 대응 체계 마련 필요"
+  ],
+  "image_paths": [
+    "cards/20261204/draft04_01.png",
+    "cards/20261204/draft04_02.png",
+    "cards/20261204/draft04_03.png",
+    "cards/20261204/draft04_04.png",
+    "cards/20261204/draft04_05.png"
+  ],
+  "image_urls": [
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261204/draft04_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261204/draft04_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261204/draft04_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261204/draft04_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261204/draft04_05.png"
+  ],
+  "created_at": "2026-12-04T19:59:29+09:00"
+}

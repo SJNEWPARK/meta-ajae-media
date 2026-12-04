@@ -1,0 +1,47 @@
+{
+  "number": 1,
+  "keyword": "경제",
+  "title": "[경제읽기] 코스피 장중 하락 전환…2년 만에 최저 비트코인",
+  "source": "연합뉴스",
+  "link": "https://www.yna.co.kr/view/MYH20261204011900038",
+  "series_title": "코스피 장중 5400선으로 하락 전환",
+  "used_model": "gemini-3.5-flash-lite",
+  "article_count": 2,
+  "article_chars": 5986,
+  "warnings": [
+    "기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요.",
+    "'5만'이(가) 3장과 4장에 반복된다. 한 장에만 쓰고 다른 장은 새 정보로 바꾼다.",
+    "4장 ajae_mood '생각 중'은 쓸 수 없다. 기본, 기쁨, 놀람, 슬픔, 추모, 진지, 걱정, 화남, 생각 중에서 고른다.",
+    "5장 ajae_line이 18자로 길다. 14자 이내로 줄인다."
+  ],
+  "card_titles": [
+    "코스피 장중 5400선으로 하락 전환",
+    "상승 출발했던 증시 하락 전환",
+    "개인 매도 폭탄과 보안 우려",
+    "지수와 거래 주체별 낙폭",
+    "변동성 장세 속 업종별 차별화"
+  ],
+  "caption": "📌 코스피 장중 5400선으로 하락 전환\n개인 순매도와 가상화폐 급락 속 증시 흔들려\n\n✔️ 상승 출발했던 증시 하락 전환\n✔️ 개인 매도 폭탄과 보안 우려\n✔️ 지수와 거래 주체별 낙폭\n✔️ 변동성 장세 속 업종별 차별화\n\n💬 메타아재 한마디: 지수 흔들리는 날엔 종목별 흐름을 잘 살피자\n🗞️ 출처: 연합뉴스 · 2026-12-04 / 아시아경제 · 2026-12-04\n※ 투자 권유가 아닌 정보 제공 목적입니다\n📷 사진: Matti Blume / CC BY-SA 4.0 / Wikimedia Commons\n📷 사진: TomasEE / CC BY 3.0 / Wikimedia Commons\n\n#메타아재 #증권 #카드뉴스 #뉴스정리 #코스피 #코스닥",
+  "alt_texts": [
+    "코스피 장중 5400선으로 하락 전환.",
+    "상승 출발했던 증시 하락 전환. 4일 오후 12시4분 코스피 79.43포인트 내려 / 상승세 타던 코스피 5438.84에 거래 중 / 강보합 출발한 코스닥도 731.86으로 주저앉아",
+    "개인 매도 폭탄과 보안 우려. 코스피 시장에서 개인이 9784억원 순매도 기록 / AI와 양자컴퓨터 발전으로 사이버 보안 우려 확산 / 비트코인 14% 넘게 급락해 5만730달러 기록",
+    "지수와 거래 주체별 낙폭. 코스피 전 거래일 대비 1.44% 하락 기록 / 코스닥 전 거래일 대비 3.21% 낙폭 키워 / 비트코인 가격 2년여 만에 5만 달러 아래 위협",
+    "변동성 장세 속 업종별 차별화. 의료 정밀기기와 통신 등 일부 업종만 상승 / 기계 장비와 오락 문화 업종은 큰 폭 하락 / 개별 종목 중심의 신중한 대응 전략 필요"
+  ],
+  "image_paths": [
+    "cards/20261204/draft01_01.png",
+    "cards/20261204/draft01_02.png",
+    "cards/20261204/draft01_03.png",
+    "cards/20261204/draft01_04.png",
+    "cards/20261204/draft01_05.png"
+  ],
+  "image_urls": [
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261204/draft01_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261204/draft01_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261204/draft01_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261204/draft01_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261204/draft01_05.png"
+  ],
+  "created_at": "2026-12-04T19:53:08+09:00"
+}

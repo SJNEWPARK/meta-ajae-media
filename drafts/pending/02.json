@@ -1,0 +1,45 @@
+{
+  "number": 2,
+  "keyword": "경제",
+  "title": "OECD, 내년 한국 성장률 3.1%로 상향… 반도체 호황에 소비 회복까지",
+  "source": "서울신문",
+  "link": "https://www.seoul.co.kr/news/economy/2026/12/04/20261204500239",
+  "series_title": "OECD, 한국 성장률 올해 3.8%·내년 3.1%",
+  "used_model": "gemini-3.1-flash-lite",
+  "article_count": 3,
+  "article_chars": 6711,
+  "warnings": [
+    "기본 모델이 붐벼서 gemini-3.1-flash-lite(으)로 대신 작성했어요.",
+    "1장(표지) 제목이 31자로 길다. 22자 이내로 줄인다."
+  ],
+  "card_titles": [
+    "OECD, 한국 성장률 올해 3.8%·내년 3.1% 상향",
+    "OECD가 바라본 한국 경제의 청신호",
+    "성장률 전망, 왜 이렇게 바뀌었을까",
+    "숫자로 확인하는 한국 경제의 기초체력",
+    "앞으로 지켜봐야 할 경제 포인트"
+  ],
+  "caption": "📌 OECD, 한국 성장률 올해 3.8%·내년 3.1% 상향\n반도체 호황과 소비 회복세에 힘입어 전망치 대폭 올려\n\n✔️ OECD가 바라본 한국 경제의 청신호\n✔️ 성장률 전망, 왜 이렇게 바뀌었을까\n✔️ 숫자로 확인하는 한국 경제의 기초체력\n✔️ 앞으로 지켜봐야 할 경제 포인트\n\n💬 메타아재 한마디: 반도체 가중치 반영 시 성장률은 더 오를 수 있어.\n🗞️ 출처: 서울신문 · 2026-12-04 / 연합뉴스 · 2026-12-04\n※ 투자 권유가 아닌 정보 제공 목적입니다\n📷 사진: kallerna / CC BY-SA 4.0 / Wikimedia Commons\n📷 사진: AnbyG / CC BY-SA 4.0 / Wikimedia Commons\n📷 사진: Minseong Kim / CC BY-SA 4.0 / Wikimedia Commons\n\n#메타아재 #경제 #카드뉴스 #뉴스정리 #경제협력개발기구OECD #재정경제부",
+  "alt_texts": [
+    "OECD, 한국 성장률 올해 3.8%·내년 3.1% 상향.",
+    "OECD가 바라본 한국 경제의 청신호. OECD가 한국의 올해 성장률을 3.8%로 상향 조정함 / 내년 성장률 전망치도 기존 2.6%에서 3.1%로 높임 / 반도체 수출 호황과 민간 소비 회복이 성장을 견인함",
+    "성장률 전망, 왜 이렇게 바뀌었을까. 2026년 6월 ▸ 잠재성장률 하락 예상하며 비관적 전망 / 2026년 9월 ▸ 중간 경제 전망 통해 소폭 상향 조정 / 2026년 12월 ▸ 반도체 호황과 소비 회복 확인해 상향",
+    "숫자로 확인하는 한국 경제의 기초체력. 올해 잠재성장률 2.1%로 반등하며 하락세 탈출 / 내년 일반정부 재정수지 GDP 대비 2.7% 흑자 전환 / 내년 소비자물가 상승률 2.3%로 오름세 한풀 꺾임",
+    "앞으로 지켜봐야 할 경제 포인트. 반도체 호황의 지속 기간이 내년 성장의 핵심 변수 / 재정 지원 축소와 미래대응기금 재정규율 강화 필요 / 에너지 가격 안정 조치의 단계적 정상화 권고"
+  ],
+  "image_paths": [
+    "cards/20261204/draft02_01.png",
+    "cards/20261204/draft02_02.png",
+    "cards/20261204/draft02_03.png",
+    "cards/20261204/draft02_04.png",
+    "cards/20261204/draft02_05.png"
+  ],
+  "image_urls": [
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261204/draft02_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261204/draft02_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261204/draft02_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261204/draft02_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261204/draft02_05.png"
+  ],
+  "created_at": "2026-12-04T19:54:09+09:00"
+}

@@ -1,45 +1,44 @@
 {
   "number": 6,
   "keyword": "수도권 청약",
-  "title": "한신공영, 수도권 2개 단지 청약 마감…평균 두 자릿수 경쟁률",
-  "source": "데일리한국 on MSN",
-  "link": "https://www.msn.com/ko-kr/news/other/한신공영-수도권-2개-단지-청약-마감-평균-두-자릿수-경쟁률/ar-AA2iKzZ6",
-  "series_title": "한신공영 수도권 2개 단지 청약 마감",
+  "title": "\"3억 챙기세요\"…군인·다자녀 특공 노린 불법청약 일당 무더기 검거",
+  "source": "연합뉴스",
+  "link": "https://www.yna.co.kr/view/MYH20261201021600038",
+  "series_title": "불법청약 일당 검거",
   "used_model": "gemini-3.5-flash-lite",
-  "article_count": 3,
-  "article_chars": 4199,
+  "article_count": 1,
+  "article_chars": 1052,
   "warnings": [
-    "기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요.",
-    "'2천'이(가) 3장과 4장에 반복된다. 한 장에만 쓰고 다른 장은 새 정보로 바꾼다."
+    "기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요."
   ],
   "card_titles": [
-    "한신공영 수도권 2개 단지 청약 마감",
-    "수도권 두 곳 청약 흥행 성공",
-    "흥행 이끈 입지와 분양 조건",
-    "주택형별 경쟁률과 분양가",
-    "앞으로 남은 분양 일정"
+    "불법청약 일당 검거",
+    "브로커 등 118명 검거",
+    "2021년부터 이어진 범행",
+    "총 419억 원 규모",
+    "계약 취소 및 과세 조치"
   ],
-  "caption": "📌 한신공영 수도권 2개 단지 청약 마감\n고양 한신더휴 퍼스트원 1순위 평균 14.12대 1\n\n✔️ 수도권 두 곳 청약 흥행 성공\n✔️ 흥행 이끈 입지와 분양 조건\n✔️ 주택형별 경쟁률과 분양가\n✔️ 앞으로 남은 분양 일정\n\n💬 메타아재 한마디: 고양 한신더휴 퍼스트원 당첨자 발표는 9일\n🗞️ 출처: 데일리한국 · 2026-12-02 / 미디어펜 · 2026-12-02\n※ 투자 권유가 아닌 정보 제공 목적입니다\n\n#메타아재 #부동산청약 #카드뉴스 #뉴스정리 #한신공영 #한국토지주택공사LH",
+  "caption": "📌 불법청약 일당 검거\n청약통장 사들여 수도권 아파트 39채 부정 당첨\n\n✔️ 브로커 등 118명 검거\n✔️ 2021년부터 이어진 범행\n✔️ 총 419억 원 규모\n✔️ 계약 취소 및 과세 조치\n\n💬 메타아재 한마디: 불법 청약은 반드시 처벌받습니다.\n🗞️ 출처: 연합뉴스 · 2026-12-01\n📷 사진: hyolee2 / CC BY-SA 3.0 / Wikimedia Commons\n📷 사진: TheSanFranRacer / CC BY-SA 4.0 / Wikimedia Commons\n📷 사진: Captainmorlypogi1959 / CC BY-SA 4.0 / Wikimedia Commons\n📷 사진: Minseong Kim / CC BY-SA 4.0 / Wikimedia Commons\n\n#메타아재 #사회 #카드뉴스 #뉴스정리 #서울경찰청광역범죄수사대 #브로커",
   "alt_texts": [
-    "한신공영 수도권 2개 단지 청약 마감.",
-    "수도권 두 곳 청약 흥행 성공. 한신공영이 경기 남양주와 고양시에서 아파트 2개 단지 공급 / 고양 한신더휴 퍼스트원 1순위 청약에서 모든 주택형 마감 / 왕숙 한신더휴 센텀도 두 자릿수 경쟁률로 청약 접수 완료",
-    "흥행 이끈 입지와 분양 조건. 고양 단지는 경의중앙선과 GTX-A로 서울 접근성 우수 / 고양 단지 59㎡ 분양가는 6억2천만 원대로 책정 / 왕숙 단지는 일반 공공분양으로 전환되어 환매 의무 없음",
-    "주택형별 경쟁률과 분양가. 고양 퍼스트원 1순위 평균 경쟁률은 14.12대 1을 기록 / 고양 퍼스트원 59㎡ 경쟁률은 44.86대 1로 최고치 / 고양 퍼스트원 전용 84㎡ 기준층 분양가는 8억2천만 원대",
-    "앞으로 남은 분양 일정. 고양 한신더휴 퍼스트원 당첨자 발표는 오는 9일에 진행 / 고양 퍼스트원 정당계약은 21일부터 사흘간 실시될 예정 / 왕숙 한신더휴 센텀 당첨자는 12월 8일에 발표될 예정"
+    "불법청약 일당 검거.",
+    "브로커 등 118명 검거. 청약통장 사들여 수도권 아파트 39채 분양권 확보 / 경찰은 브로커 26명과 명의자 89명 등 118명 검거 / 통장 14건 넘겨받은 50대 브로커 A씨는 10월 송치",
+    "2021년부터 이어진 범행. 2021년부터 청약통장 명의자에게 최대 2천만 원 지급 / SNS 미끼 광고로 다자녀 가구 및 청약통장 명의자 모집 / 장기 복무 군인 아파트 출입문에 합법 위장 전단 부착",
+    "총 419억 원 규모. 부정하게 당첨 받은 아파트 상당 금액은 총 419억 원 / 브로커들이 매입한 통장으로 진행한 총 청약은 62건 / 확보한 수도권 분양권은 서울 12가구와 인천·경기 27가구",
+    "계약 취소 및 과세 조치. 수도권 39세대는 주택 공급 계약 취소 및 청약 제한 조치 / 국토부와 국세청 등 유관기관에 소득세 등 과세 조치 통보 / 경찰은 관련 범죄수익 전수 조사 및 명의자 추가 특정 방침"
   ],
   "image_paths": [
-    "cards/20261203/draft06_01.png",
-    "cards/20261203/draft06_02.png",
-    "cards/20261203/draft06_03.png",
-    "cards/20261203/draft06_04.png",
-    "cards/20261203/draft06_05.png"
+    "cards/20261204/draft06_01.png",
+    "cards/20261204/draft06_02.png",
+    "cards/20261204/draft06_03.png",
+    "cards/20261204/draft06_04.png",
+    "cards/20261204/draft06_05.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261203/draft06_01.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261203/draft06_02.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261203/draft06_03.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261203/draft06_04.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261203/draft06_05.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261204/draft06_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261204/draft06_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261204/draft06_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261204/draft06_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261204/draft06_05.png"
   ],
-  "created_at": "2026-12-03T16:45:48+09:00"
+  "created_at": "2026-12-04T20:03:08+09:00"
 }

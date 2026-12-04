@@ -1,44 +1,42 @@
 {
   "number": 10,
   "keyword": "KBO",
-  "title": "NPB 212홈런 용병이 풀렸다! → 1루+거포 필요한 팀 과연.. KBO 가능성은",
-  "source": "스포츠조선",
-  "link": "https://www.sportschosun.com/baseball/2026-12-03/202612030100019970001185",
-  "series_title": "NPB 212홈런 소토 FA 시장",
-  "used_model": "gemini-3.5-flash-lite",
-  "article_count": 1,
-  "article_chars": 1115,
-  "warnings": [
-    "기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요."
-  ],
+  "title": "2026 KBO 윈터미팅 종료. 2027 리그 운영 계획 및 각종 사업 관련 논의",
+  "source": "뉴스엔 on MSN",
+  "link": "https://www.msn.com/ko-kr/sports/other/2026-kbo-윈터미팅-종료2027-리그-운영-계획-및-각종-사업-관련-논의/ar-AA2iQe9a",
+  "series_title": "2027 프로야구 밑그림 완성",
+  "used_model": "gemini-3.8-flash",
+  "article_count": 3,
+  "article_chars": 5249,
+  "warnings": [],
   "card_titles": [
-    "NPB 212홈런 소토 FA 시장",
-    "지바 롯데 소토, FA 공시",
-    "일본 무대 9시즌 거포 역사",
-    "소토의 2026시즌 성적표",
-    "KBO리그행 가능성은 낮아"
+    "2027 프로야구 밑그림 완성",
+    "KBO와 전 구단 곤지암 집결",
+    "비시즌 맞아 리그 체질 개선",
+    "핵심 숫자로 본 윈터미팅",
+    "데이터와 AI 품은 차기 시즌"
   ],
-  "caption": "📌 NPB 212홈런 소토 FA 시장\n지바 롯데 소토 자유계약선수 공시\n\n✔️ 지바 롯데 소토, FA 공시\n✔️ 일본 무대 9시즌 거포 역사\n✔️ 소토의 2026시즌 성적표\n✔️ KBO리그행 가능성은 낮아\n\n💬 메타아재 한마디: 나이가 걸림돌이지만 거포 매력은 충분해\n🗞️ 출처: 스포츠조선 · 2026-12-03\n\n#메타아재 #스포츠 #카드뉴스 #뉴스정리 #네프탈리소토 #지바롯데",
+  "caption": "📌 2027 프로야구 밑그림 완성\nKBO와 구단들이 윈터미팅서 차기 시즌 운영안을 정리함\n\n✔️ KBO와 전 구단 곤지암 집결\n✔️ 비시즌 맞아 리그 체질 개선\n✔️ 핵심 숫자로 본 윈터미팅\n✔️ 데이터와 AI 품은 차기 시즌\n\n💬 메타아재 한마디: 야구장도 AI와 데이터가 대세가 됐네\n🗞️ 출처: 뉴스엔 · 2026-12-03 / 파이낸셜뉴스 · 2026-12-04 / 뉴스핌 · 2026-12-04\n📷 사진: Trainholic / CC BY-SA 3.0 / Wikimedia Commons\n\n#메타아재 #스포츠 #카드뉴스 #뉴스정리 #한국야구위원회 #울산웨일즈",
   "alt_texts": [
-    "NPB 212홈런 소토 FA 시장.",
-    "지바 롯데 소토, FA 공시. 닛칸스포츠 3일 소토 자유계약선수 공시 보도 / 푸에르토리코 출신 우투우타 내야수 소토 / 2026년 연봉 3억엔 받으며 지바 롯데 활약",
-    "일본 무대 9시즌 거포 역사. 2018년 요코하마 입성해 타율 3할1푼 기록 / 일본에서 9시즌 동안 두 자리 홈런 달성 / 올해 외국인선수 신분으로 팀 주장 맡아",
-    "소토의 2026시즌 성적표. 2026년 115경기 출전해 17홈런 기록 / 타율 2할2푼1리 및 OPS 0.698 기록 / 2024년 21홈런에서 지난해 13홈런으로 주춤",
-    "KBO리그행 가능성은 낮아. KBO리그 구단이 영입하기엔 37세 나이가 걸림돌 / 최근 트렌드는 젊은 유망주 선호하는 추세 / 일부 구단은 외국인타자 계약 완료 및 고민 중"
+    "2027 프로야구 밑그림 완성.",
+    "KBO와 전 구단 곤지암 집결. 경기도 광주 곤지암 리조트에서 KBO 윈터미팅 개최 / 신규 구단 울산 웨일즈 합류로 리그 운영 안건 협의 / 시즌권 판매와 노무 리스크 등 현안 대응 방안 모색",
+    "비시즌 맞아 리그 체질 개선. 2026년 12월 ▸ 신규 구단 창단 및 리그 현안 대두 / 2026년 동계 ▸ AI와 데이터 분석 수요 확대 / 2027년 개막 ▸ 사전 준비 마친 제도와 마케팅 도입",
+    "핵심 숫자로 본 윈터미팅. 참석자 수 ▸ 신규 구단 포함 전 구단 임직원 약 250명 / 회의 기간 ▸ 12월 3일부터 4일까지 이틀에 걸쳐 진행 / 기존 구단 ▸ 신생팀 울산 웨일즈 외 기존 10개 구단",
+    "데이터와 AI 품은 차기 시즌. 바이오메카닉스와 AI 기술 접목해 선수 육성 방식 개선 / 시즌권 및 멤버십 운영 개편으로 팬 서비스 환경 변화 / 윈터미팅 논의 바탕으로 완성될 차기 시즌 제도 확정"
   ],
   "image_paths": [
-    "cards/20261203/draft10_01.png",
-    "cards/20261203/draft10_02.png",
-    "cards/20261203/draft10_03.png",
-    "cards/20261203/draft10_04.png",
-    "cards/20261203/draft10_05.png"
+    "cards/20261204/draft10_01.png",
+    "cards/20261204/draft10_02.png",
+    "cards/20261204/draft10_03.png",
+    "cards/20261204/draft10_04.png",
+    "cards/20261204/draft10_05.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261203/draft10_01.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261203/draft10_02.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261203/draft10_03.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261203/draft10_04.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261203/draft10_05.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261204/draft10_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261204/draft10_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261204/draft10_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261204/draft10_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261204/draft10_05.png"
   ],
-  "created_at": "2026-12-03T16:48:07+09:00"
+  "created_at": "2026-12-04T20:10:18+09:00"
 }

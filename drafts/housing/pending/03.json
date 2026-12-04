@@ -1,0 +1,44 @@
+{
+  "notice_key": "sh-313843",
+  "keyword": "청약",
+  "badge": "장기안심주택",
+  "region_text": "서울",
+  "series_title": "2026년 제2차 보증금지원형 장기안심주택",
+  "title": "2026년 제2차 보증금지원형 장기안심주택 입주자 모집공고",
+  "source": "SH",
+  "link": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=313843",
+  "schedule_text": "접수 12.14(월)~12.16(수)",
+  "dday": "접수 D-10",
+  "facts": [
+    "서울시 무주택시민 · 도시근로자 월평균소득 100~180% 이하·부동산 2.15억·자동차 4,542만원"
+  ],
+  "warnings": [],
+  "card_titles": [
+    "돈: 보증금·월세",
+    "자격·규제",
+    "입지·상품성",
+    "일정"
+  ],
+  "caption": "[장기안심주택] 서울 2026년 제2차 보증금지원형 장기안심주택\n\n📅 접수 12.14(월)~12.16(수) · 발표 3.18(목)\n✅ 서울시 무주택시민 · 도시근로자 월평균소득 100~180% 이하·부동산 2.15억·자동차 4,542만원\n※ 대출·규제는 2026-12-03 기준 규정으로 추정한 값이며 개인 소득·주택 수에 따라 다릅니다.\n※ 정보 제공용이며 청약 권유가 아닙니다. 반드시 입주자모집공고문을 확인하세요.\n\n출처: SH, OpenStreetMap\n\n#청약 #메타아재 #내집마련 #공공임대 #임대주택 #서울청약",
+  "alt_texts": [
+    "2026년 제2차 보증금지원형 장기안심주택 자금 계획",
+    "2026년 제2차 보증금지원형 장기안심주택 청약 자격과 규제",
+    "2026년 제2차 보증금지원형 장기안심주택 입지와 단지 정보",
+    "2026년 제2차 보증금지원형 장기안심주택 청약 일정"
+  ],
+  "image_paths": [
+    "cards/housing/sh-313843/1.png",
+    "cards/housing/sh-313843/2.png",
+    "cards/housing/sh-313843/3.png",
+    "cards/housing/sh-313843/4.png"
+  ],
+  "image_urls": [
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/housing/sh-313843/1.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/housing/sh-313843/2.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/housing/sh-313843/3.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/housing/sh-313843/4.png"
+  ],
+  "created_at": "2026-12-04T20:19:12+09:00",
+  "used_model": "gemini-3.5-flash-lite",
+  "number": 3
+}

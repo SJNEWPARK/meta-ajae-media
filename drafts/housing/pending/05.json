@@ -1,0 +1,47 @@
+{
+  "notice_key": "sh-313227",
+  "keyword": "청약",
+  "badge": "수요자맞춤형",
+  "region_text": "서울 금천구",
+  "series_title": "2026년 하반기 금천구 홀몸어르신(수요자맞춤형)주택 잔여세대",
+  "title": "2026년 하반기 금천구 홀몸어르신(수요자맞춤형)주택 잔여세대 입주자 모집 공고",
+  "source": "SH",
+  "link": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=313227",
+  "schedule_text": "접수 11.24(화)~12.7(월)",
+  "dday": "마감 D-3",
+  "facts": [
+    "보증금 1,026만~ · 월 6만~",
+    "금천구 거주 만 65세 이상 무주택 수급자 · 생계·의료·주거급여 수급자"
+  ],
+  "warnings": [
+    "입지: OSM(Overpass) 응답 없음"
+  ],
+  "card_titles": [
+    "돈: 보증금·월세",
+    "자격·규제",
+    "입지·상품성",
+    "일정"
+  ],
+  "caption": "[수요자맞춤형] 서울 금천구 2026년 하반기 금천구 홀몸어르신(수요자맞춤형)주택 잔여세대\n\n📅 접수 11.24(화)~12.7(월) · 발표 12.23(수)\n💰 보증금 1,026만~ · 월 6만~\n✅ 금천구 거주 만 65세 이상 무주택 수급자 · 생계·의료·주거급여 수급자\n※ 대출·규제는 2026-12-03 기준 규정으로 추정한 값이며 개인 소득·주택 수에 따라 다릅니다.\n※ 정보 제공용이며 청약 권유가 아닙니다. 반드시 입주자모집공고문을 확인하세요.\n\n출처: SH\n\n#청약 #메타아재 #내집마련 #공공임대 #임대주택 #서울청약 #금천구",
+  "alt_texts": [
+    "2026년 하반기 금천구 홀몸어르신(수요자맞춤형)주택 잔여세대 자금 계획",
+    "2026년 하반기 금천구 홀몸어르신(수요자맞춤형)주택 잔여세대 청약 자격과 규제",
+    "2026년 하반기 금천구 홀몸어르신(수요자맞춤형)주택 잔여세대 입지와 단지 정보",
+    "2026년 하반기 금천구 홀몸어르신(수요자맞춤형)주택 잔여세대 청약 일정"
+  ],
+  "image_paths": [
+    "cards/housing/sh-313227/1.png",
+    "cards/housing/sh-313227/2.png",
+    "cards/housing/sh-313227/3.png",
+    "cards/housing/sh-313227/4.png"
+  ],
+  "image_urls": [
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/housing/sh-313227/1.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/housing/sh-313227/2.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/housing/sh-313227/3.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/housing/sh-313227/4.png"
+  ],
+  "created_at": "2026-12-04T20:23:39+09:00",
+  "used_model": "gemini-3.5-flash-lite",
+  "number": 5
+}

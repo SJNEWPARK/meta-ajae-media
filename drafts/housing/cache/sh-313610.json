@@ -1,0 +1,77 @@
+{
+  "address": "서울특별시 강남구, 강서구, 노원구, 서초구, 중랑구 일원",
+  "total_households": null,
+  "supply_count": 1200,
+  "payment": {
+    "contract_pct": 20,
+    "middle_pct": null,
+    "balance_pct": 80,
+    "middle_count": null
+  },
+  "middle_loan": {
+    "group_loan": null,
+    "interest": null,
+    "note": null
+  },
+  "resale_limit": null,
+  "residence_duty": null,
+  "rewin_limit": null,
+  "residence_requirement": "모집공고일 현재 서울특별시에 거주하는 성년자인 무주택세대구성원",
+  "who": "영구임대주택 입주자 자격에 해당하며 소득 및 자산 기준을 충족하는 사람",
+  "income_asset": "월평균소득 70% 이하(가구원수별 차등), 총자산 24,500만원·자동차 4,542만원 이하",
+  "layout": {
+    "bay": null,
+    "type": null,
+    "note": null
+  },
+  "rents": [
+    {
+      "type": "25",
+      "area": 25.0,
+      "deposit": 1700000,
+      "monthly": 41900,
+      "deposit_text": "1,700,000"
+    },
+    {
+      "type": "33",
+      "area": 33.0,
+      "deposit": 2230000,
+      "monthly": 54700,
+      "deposit_text": "2,230,000"
+    },
+    {
+      "type": "49",
+      "area": 49.0,
+      "deposit": 4600000,
+      "monthly": 91700,
+      "deposit_text": "4,600,000"
+    },
+    {
+      "type": "39",
+      "area": 39.0,
+      "deposit": 3800000,
+      "monthly": 75700,
+      "deposit_text": "3,800,000"
+    }
+  ],
+  "lease_term": "2년 단위로 계약 갱신",
+  "conversion": null,
+  "schedule": {
+    "announce": "2026-11-19",
+    "receipt_start": "2026-11-30",
+    "receipt_end": "2026-12-04",
+    "docs": null,
+    "winner": "2027-03-25",
+    "contract_start": null,
+    "contract_end": null,
+    "move_in": "2027-04"
+  },
+  "highlights": [
+    "2026년 영구임대주택 예비입주자 모집",
+    "거주지 동 주민센터 현장 접수만 가능",
+    "계약금 임대보증금 20%, 잔금 80%"
+  ],
+  "_model": "gemini-3.5-flash-lite",
+  "_source_url": "https://www.i-sh.co.kr/main/com/file/innoFD.do?brdId=GS0401&seq=313610&fileSeq=1&fileTp=A",
+  "_hash": "c289002c7825"
+}

@@ -1,0 +1,63 @@
+{
+  "address": "서울특별시 중랑구 신내로 16길 33 (신내동 315-1)",
+  "total_households": null,
+  "supply_count": 13,
+  "payment": {
+    "contract_pct": 20,
+    "middle_pct": null,
+    "balance_pct": 80,
+    "middle_count": null
+  },
+  "middle_loan": {
+    "group_loan": null,
+    "interest": null,
+    "note": null
+  },
+  "resale_limit": null,
+  "residence_duty": null,
+  "rewin_limit": null,
+  "residence_requirement": "서울시 거주 무주택세대구성원(중랑구 우선/전용호수)",
+  "who": "1~2인 의료취약가구(고령자·만성질환자·장애인 등)",
+  "income_asset": "전년도 도시근로자 70%이하·자산 3.45억·차 4542만",
+  "layout": {
+    "bay": null,
+    "type": null,
+    "note": "철근콘크리트 벽식 구조, 중정형 아파트"
+  },
+  "rents": [
+    {
+      "type": "18㎡(1인)",
+      "area": 18.86,
+      "deposit": 9920000,
+      "monthly": 127700,
+      "deposit_text": "9,920"
+    },
+    {
+      "type": "29㎡(1,2인)",
+      "area": 29.43,
+      "deposit": 15500000,
+      "monthly": 211100,
+      "deposit_text": "15,500"
+    }
+  ],
+  "lease_term": "2년 (입주자격 충족 시 2년 단위 갱신)",
+  "conversion": "임대료-보증금 상호 최대 60%까지 전환 가능",
+  "schedule": {
+    "announce": "2026-11-30",
+    "receipt_start": "2026-12-15",
+    "receipt_end": "2026-12-17",
+    "docs": "2026-12-28",
+    "winner": "2027-03-16",
+    "contract_start": "2027-03-29",
+    "contract_end": "2027-03-31",
+    "move_in": "2027-04"
+  },
+  "highlights": [
+    "배리어프리 시설 갖춘 의료안심주택 잔여세대",
+    "3인 이상 가구는 신청 불가",
+    "임대료-보증금 상호 최대 60% 전환 가능"
+  ],
+  "_model": "gemini-3.8-flash",
+  "_source_url": "https://www.i-sh.co.kr/main/com/file/innoFD.do?brdId=GS0401&seq=314144&fileSeq=1&fileTp=A",
+  "_hash": "19a51306d3fb"
+}

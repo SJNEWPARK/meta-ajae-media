@@ -1,0 +1,32 @@
+{
+ "status": {
+  "청약홈": "건너뜀: DATA_GO_KR_KEY 없음",
+  "마이홈": "건너뜀: DATA_GO_KR_KEY 없음",
+  "LH": "건너뜀: DATA_GO_KR_KEY 없음",
+  "서울 SH": "OK 8건",
+  "실거래가": "건너뜀: 키 없음",
+  "공고문 읽기(Gemini)": "켜짐",
+  "입지": "OpenStreetMap (카카오 키 없음)"
+ },
+ "active": 8,
+ "made": 6,
+ "skipped_published": 0,
+ "list_only": [
+  {
+   "category": "수요자맞춤형",
+   "name": "2026년 마포구 신혼부부,청년(수요자맞춤형)주택 잔여세대",
+   "region": "서울",
+   "schedule": "공고 11.18(수)",
+   "source": "SH",
+   "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=313424"
+  },
+  {
+   "category": "수요자맞춤형",
+   "name": "동작구 홀몸어르신(수요자맞춤형)주택 잔여세대",
+   "region": "서울",
+   "schedule": "공고 11.16(월)",
+   "source": "SH",
+   "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=313268"
+  }
+ ]
+}

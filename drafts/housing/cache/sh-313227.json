@@ -1,0 +1,77 @@
+{
+  "address": "서울특별시 금천구 독산로47가길 38 외 4개소",
+  "total_households": 7,
+  "supply_count": 7,
+  "payment": {
+    "contract_pct": 10,
+    "middle_pct": null,
+    "balance_pct": 90,
+    "middle_count": null
+  },
+  "middle_loan": {
+    "group_loan": null,
+    "interest": null,
+    "note": null
+  },
+  "resale_limit": null,
+  "residence_duty": null,
+  "rewin_limit": null,
+  "residence_requirement": "금천구에 2년 이상 거주",
+  "who": "금천구 거주 만 65세 이상 무주택 수급자",
+  "income_asset": "생계·의료·주거급여 수급자",
+  "layout": {
+    "bay": null,
+    "type": null,
+    "note": null
+  },
+  "rents": [
+    {
+      "type": "201호",
+      "area": 14.44,
+      "deposit": 10260000,
+      "monthly": 57300,
+      "deposit_text": "10,260,000"
+    },
+    {
+      "type": "302호",
+      "area": 16.06,
+      "deposit": 12010000,
+      "monthly": 67000,
+      "deposit_text": "12,010,000"
+    },
+    {
+      "type": "304호",
+      "area": 15.36,
+      "deposit": 12550000,
+      "monthly": 104700,
+      "deposit_text": "12,550,000"
+    },
+    {
+      "type": "503호",
+      "area": 28.86,
+      "deposit": 13120000,
+      "monthly": 170900,
+      "deposit_text": "13,120,000"
+    }
+  ],
+  "lease_term": "최장 20년",
+  "conversion": null,
+  "schedule": {
+    "announce": "2026-11-19",
+    "receipt_start": "2026-11-24",
+    "receipt_end": "2026-12-07",
+    "docs": null,
+    "winner": "2026-12-23",
+    "contract_start": "2027-01-18",
+    "contract_end": "2027-01-19",
+    "move_in": "2027-02"
+  },
+  "highlights": [
+    "금천구 홀몸어르신 맞춤형 보린주택",
+    "시세보다 저렴한 공동체주택",
+    "65세 이상 재계약 횟수 제한 없음"
+  ],
+  "_model": "gemini-3.5-flash-lite",
+  "_source_url": "https://www.i-sh.co.kr/main/com/file/innoFD.do?brdId=GS0401&seq=313227&fileSeq=1&fileTp=A",
+  "_hash": "9e4a045008e3"
+}

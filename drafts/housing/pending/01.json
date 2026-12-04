@@ -1,0 +1,47 @@
+{
+  "notice_key": "sh-314144",
+  "keyword": "청약",
+  "badge": "도시형생활주택",
+  "region_text": "서울 중랑구",
+  "series_title": "2026-2차 신내의료안심주택 잔여세대",
+  "title": "2026-2차 신내의료안심주택 잔여세대 입주자 모집공고(26. 11. 30.)",
+  "source": "SH",
+  "link": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=314144",
+  "schedule_text": "접수 12.15(화)~12.17(목)",
+  "dday": "접수 D-11",
+  "facts": [
+    "보증금 992만~ · 월 13만~",
+    "1~2인 의료취약가구(고령자·만성질환자·장애인 등) · 전년도 도시근로자 70%이하·자산 3.45억·차 4542만"
+  ],
+  "warnings": [
+    "입지: OSM(Overpass) 응답 없음"
+  ],
+  "card_titles": [
+    "돈: 보증금·월세",
+    "자격·규제",
+    "입지·상품성",
+    "일정"
+  ],
+  "caption": "[도시형생활주택] 서울 중랑구 2026-2차 신내의료안심주택 잔여세대\n\n📅 접수 12.15(화)~12.17(목) · 발표 3.16(화)\n💰 보증금 992만~ · 월 13만~\n✅ 1~2인 의료취약가구(고령자·만성질환자·장애인 등) · 전년도 도시근로자 70%이하·자산 3.45억·차 4542만\n※ 대출·규제는 2026-12-03 기준 규정으로 추정한 값이며 개인 소득·주택 수에 따라 다릅니다.\n※ 정보 제공용이며 청약 권유가 아닙니다. 반드시 입주자모집공고문을 확인하세요.\n\n출처: SH\n\n#청약 #메타아재 #내집마련 #공공임대 #임대주택 #서울청약 #중랑구",
+  "alt_texts": [
+    "2026-2차 신내의료안심주택 잔여세대 자금 계획",
+    "2026-2차 신내의료안심주택 잔여세대 청약 자격과 규제",
+    "2026-2차 신내의료안심주택 잔여세대 입지와 단지 정보",
+    "2026-2차 신내의료안심주택 잔여세대 청약 일정"
+  ],
+  "image_paths": [
+    "cards/housing/sh-314144/1.png",
+    "cards/housing/sh-314144/2.png",
+    "cards/housing/sh-314144/3.png",
+    "cards/housing/sh-314144/4.png"
+  ],
+  "image_urls": [
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/housing/sh-314144/1.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/housing/sh-314144/2.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/housing/sh-314144/3.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/housing/sh-314144/4.png"
+  ],
+  "created_at": "2026-12-04T20:15:42+09:00",
+  "used_model": "gemini-3.8-flash",
+  "number": 1
+}

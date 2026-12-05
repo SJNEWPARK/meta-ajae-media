@@ -8,7 +8,7 @@
   "source": "SH",
   "link": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=313227",
   "schedule_text": "접수 11.24(화)~12.7(월)",
-  "dday": "마감 D-3",
+  "dday": "마감 D-2",
   "facts": [
     "보증금 1,026만~ · 월 6만~",
     "금천구 거주 만 65세 이상 무주택 수급자 · 생계·의료·주거급여 수급자"
@@ -41,7 +41,7 @@
     "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/housing/sh-313227/3.png",
     "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/housing/sh-313227/4.png"
   ],
-  "created_at": "2026-12-04T20:23:39+09:00",
+  "created_at": "2026-12-05T12:51:38+09:00",
   "used_model": "gemini-3.5-flash-lite",
   "number": 5
 }

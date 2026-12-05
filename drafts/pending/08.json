@@ -1,44 +1,44 @@
 {
   "number": 8,
   "keyword": "부동산 분양",
-  "title": "12월 전국 아파트 2만3223가구 분양 예정…전년 동월比 49%↑",
-  "source": "조선비즈 on MSN",
-  "link": "https://www.msn.com/ko-kr/news/other/12월-전국-아파트-2만3223가구-분양-예정-전년-동월比-49/ar-AA2iuWEs",
-  "series_title": "코스피 6일 만에 급락",
-  "used_model": "gemini-3.5-flash-lite",
+  "title": "[부동산캘린더] 내주 세종스마트시티 엘 수자인 등 9천666가구 분양",
+  "source": "연합뉴스 on MSN",
+  "link": "https://www.msn.com/ko-kr/money/일반/부동산캘린더-내주-세종스마트시티-엘-수자인-등-9천666가구-분양/ar-AA2iSMG7",
+  "series_title": "다음 주 전국 9,666가구 청약 접수 시작",
+  "used_model": "gemini-3.1-flash-lite",
   "article_count": 3,
-  "article_chars": 7512,
+  "article_chars": 3002,
   "warnings": [
-    "기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요."
+    "기본 모델이 붐벼서 gemini-3.1-flash-lite(으)로 대신 작성했어요."
   ],
   "card_titles": [
-    "코스피 6일 만에 급락",
-    "7거래일 만에 5%대 급락",
-    "급락 부른 AI 투자 심리",
-    "지표로 보는 시장 충격",
-    "변동성 장세 대응 전략"
+    "다음 주 전국 9,666가구 청약 접수 시작",
+    "전국 12개 단지에서 청약 접수 진행",
+    "스마트시티 선도지구 첫 분양 시작",
+    "주요 단지별 공급 규모 한눈에 보기",
+    "분양가상한제 적용 단지 청약 주의"
   ],
-  "caption": "📌 코스피 6일 만에 급락\n상승 랠리 끝에 5%대 추락\n\n✔️ 7거래일 만에 5%대 급락\n✔️ 급락 부른 AI 투자 심리\n✔️ 지표로 보는 시장 충격\n✔️ 변동성 장세 대응 전략\n\n💬 메타아재 한마디: 지수 변동성 커져 리스크 점검 필요\n🗞️ 출처: ETODAY · 2026-11-30\n※ 투자 권유가 아닌 정보 제공 목적입니다\n📷 사진: hyolee2 / CC BY-SA 3.0 / Wikimedia Commons\n📷 사진: Unknown author Unknown author / CC0 / Wikimedia Commons\n\n#메타아재 #증권 #카드뉴스 #뉴스정리 #한국거래소 #코스피",
+  "caption": "📌 다음 주 전국 9,666가구 청약 접수 시작\n12월 둘째 주 전국 12개 단지 분양 일정\n\n✔️ 전국 12개 단지에서 청약 접수 진행\n✔️ 스마트시티 선도지구 첫 분양 시작\n✔️ 주요 단지별 공급 규모 한눈에 보기\n✔️ 분양가상한제 적용 단지 청약 주의\n\n💬 메타아재 한마디: 분양가상한제 단지는 청약 자격을 꼭 확인해.\n🗞️ 출처: 연합뉴스 · 2026-12-04\n※ 투자 권유가 아닌 정보 제공 목적입니다\n📷 사진: TheSanFranRacer / CC BY-SA 4.0 / Wikimedia Commons\n📷 사진: Whiteghost.ink / CC BY-SA 4.0 / Wikimedia Commons\n📷 사진: Minseong Kim / CC BY-SA 4.0 / Wikimedia Commons\n\n#메타아재 #부동산 #카드뉴스 #뉴스정리 #리얼투데이 #BS한양",
   "alt_texts": [
-    "코스피 6일 만에 급락.",
-    "7거래일 만에 5%대 급락. 4일 한국거래소 기준 코스피 하락 / 전 거래일 대비 276.72포인트 내려 / 종가 5241.55 기록하며 장 마감",
-    "급락 부른 AI 투자 심리. 6거래일 연속 상승에 따른 피로감 / 오픈AI 매출 성장 둔화 전망 대두 / 엔비디아 관련 규제 불확실성 겹쳐",
-    "지표로 보는 시장 충격. 전 거래일 대비 하락률 5.01% 기록 / 직전 6거래일 동안은 연속 상승 랠리 / 양대 시장 코스닥도 4%대 급락 발생",
-    "변동성 장세 대응 전략. 빅테크 규제 리스크 추이 지속 주시 / 단기 급등에 따른 피로감 매물 소화 / 업종별 차별화 장세 흐름 파악 필요"
+    "다음 주 전국 9,666가구 청약 접수 시작.",
+    "전국 12개 단지에서 청약 접수 진행. 12월 둘째 주 전국에서 총 9,666가구 분양 / 세종스마트시티 엘 수자인 등 대단지 포함 / 오피스텔과 공공분양주택 등 주택 공급",
+    "스마트시티 선도지구 첫 분양 시작. 2018년 1월 세종 5-1생활권 국가시범도시 선정 / 합강동 일원 스마트도시 서비스 구축 사업 추진 / 스마트리빙존 내 첫 공동주택 공급 본격화",
+    "주요 단지별 공급 규모 한눈에 보기. 세종스마트시티 엘 수자인 아파트 2,191가구 / 일광 THE S 총 1,968가구 대단지 공급 / 용인 동일하이빌 파크밸리 2단지 661가구",
+    "분양가상한제 적용 단지 청약 주의. 용인 반도체클러스터 등 분양가상한제 적용 / 세종 단지는 전매제한 1년 및 거주의무 없음 / 당첨자 발표일 다른 단지 간 중복 청약 가능"
   ],
   "image_paths": [
-    "cards/20261204/draft08_01.png",
-    "cards/20261204/draft08_02.png",
-    "cards/20261204/draft08_03.png",
-    "cards/20261204/draft08_04.png",
-    "cards/20261204/draft08_05.png"
+    "cards/20261205/draft08_01.png",
+    "cards/20261205/draft08_02.png",
+    "cards/20261205/draft08_03.png",
+    "cards/20261205/draft08_04.png",
+    "cards/20261205/draft08_05.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261204/draft08_01.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261204/draft08_02.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261204/draft08_03.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261204/draft08_04.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261204/draft08_05.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261205/draft08_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261205/draft08_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261205/draft08_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261205/draft08_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261205/draft08_05.png"
   ],
-  "created_at": "2026-12-04T20:05:42+09:00"
+  "created_at": "2026-12-05T12:21:24+09:00"
 }

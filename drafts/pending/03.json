@@ -1,49 +1,47 @@
 {
   "number": 3,
   "keyword": "AI",
-  "title": "제미나이 제친 AI 비서 피클 질주⋯ 플랫폼은 빗장 확산",
-  "source": "국민일보 on MSN",
-  "link": "https://www.msn.com/ko-kr/money/일반/제미나이-제친-ai-비서-피클-질주-플랫폼은-빗장-확산/ar-AA2iMUS6",
-  "series_title": "제미나이 제친 AI 피클, 플랫폼 차단 직면",
+  "title": "전 국민이 쓸 수 있는 무료 AI, 드디어 나온다…성능 따져봤더니",
+  "source": "매일경제 on MSN",
+  "link": "https://www.msn.com/ko-kr/news/other/전-국민이-쓸-수-있는-무료-ai-드디어-나온다-성능-따져봤더니/ar-AA2iJnPm",
+  "series_title": "전 국민 무료 AI 15일 공개",
   "used_model": "gemini-3.8-flash",
-  "article_count": 2,
-  "article_chars": 1315,
+  "article_count": 3,
+  "article_chars": 4725,
   "warnings": [
-    "3장 제목이 25자로 길다. 22자 이내로 줄인다.",
-    "3장 bullet '11월 ▸ 이용자 5만명 도달 후 신기능 중단하고 보안 집중'이 33자로 길다. 28자 이내로 줄인다.",
-    "3장의 숫자 '11'을(를) 기사 원문에서 그대로 찾을 수 없다. 기사 표기대로 고치거나 뺀다.",
-    "4장 제목이 27자로 길다. 22자 이내로 줄인다.",
-    "5장 제목이 26자로 길다. 22자 이내로 줄인다.",
-    "5장 bullet 'KISA, 업무 권한 최소화 및 사람 승인 거치는 수칙 공개'이 33자로 길다. 28자 이내로 줄인다."
+    "2장 bullet '과기정통부, 2일 '모두의 AI' 브랜드 확정 및 출시 발표'이 33자로 길다. 28자 이내로 줄인다.",
+    "3장 bullet '2026 ▸ 해외 AI 의존 탈피 목표 국산 AI 개발 사업 진행'이 36자로 길다. 28자 이내로 줄인다.",
+    "3장 bullet '2026 ▸ 12월 1일 국무회의서 해외 유료 대비 90% 성능 보고'이 38자로 길다. 28자 이내로 줄인다.",
+    "3장 bullet '2026 ▸ 12월 2일 코엑스 소프트웨이브 대전서 부스 최초 공개'이 37자로 길다. 28자 이내로 줄인다."
   ],
   "card_titles": [
-    "제미나이 제친 AI 피클, 플랫폼 차단 직면",
-    "설치 3위 피클, 주요 플랫폼서 잇단 차단",
-    "10월 베타 후 5만 돌파, 통제 부재가 뇌관",
-    "격리 서버 강조 피클 vs 외부 승인 요구 전문가",
-    "KISA 보안수칙 공개, 행동 통제 검증이 관건"
+    "전 국민 무료 AI 15일 공개",
+    "국산 AI 서비스 15일 동시 개시",
+    "해외 유료 AI 추격과 자립 추진",
+    "3사 3색 특화 서비스 경쟁",
+    "업무 대행 확대와 보안 리스크"
   ],
-  "caption": "📌 제미나이 제친 AI 피클, 플랫폼 차단 직면\n쿠팡과 네이버가 잇따라 빗장을 걸어 잠근 이유\n\n✔️ 설치 3위 피클, 주요 플랫폼서 잇단 차단\n✔️ 10월 베타 후 5만 돌파, 통제 부재가 뇌관\n✔️ 격리 서버 강조 피클 vs 외부 승인 요구 전문가\n✔️ KISA 보안수칙 공개, 행동 통제 검증이 관건\n\n💬 메타아재 한마디: 알아서 하는 AI, 이제 통제 설계가 경쟁력\n🗞️ 출처: 국민일보 · 2026-12-04 / IT조선 · 2026-12-04\n📷 사진: JPxG / Public domain / Wikimedia Commons\n📷 사진: Bonnielou2013 / CC BY-SA 4.0 / Wikimedia Commons\n📷 사진: Petiatil ( talk ) on Wikipedia-en . / Public domain / Wikimedia Commons\n\n#메타아재 #IT #카드뉴스 #뉴스정리 #피클 #박대표",
+  "caption": "📌 전 국민 무료 AI 15일 공개\n과기정통부와 통신·플랫폼 3사 '모두의 AI' 정식 출시\n\n✔️ 국산 AI 서비스 15일 동시 개시\n✔️ 해외 유료 AI 추격과 자립 추진\n✔️ 3사 3색 특화 서비스 경쟁\n✔️ 업무 대행 확대와 보안 리스크\n\n💬 메타아재 한마디: 무료 혜택 뒤엔 상시 보안과 운영비 확보가 숙제다.\n🗞️ 출처: 매일경제 · 2026-12-02 / ㅍㅍㅅㅅ · 2026-12-02 / 뉴스톱 · 2026-12-02\n📷 사진: Christophe95 / CC BY-SA 4.0 / Wikimedia Commons\n📷 사진: Republic of Korea / CC BY-SA 2.0 / Wikimedia Commons\n\n#메타아재 #IT정책 #카드뉴스 #뉴스정리 #과학기술정보통신부",
   "alt_texts": [
-    "제미나이 제친 AI 피클, 플랫폼 차단 직면.",
-    "설치 3위 피클, 주요 플랫폼서 잇단 차단. 피클, 구글 제미나이 제치고 AI 앱 신규 3위 기록 / 쿠팡과 네이버 등 국내 주요 플랫폼 접속 차단 조치 / 전화와 쇼핑 대행 과정에서 콜센터 민폐 논란 확산",
-    "10월 베타 후 5만 돌파, 통제 부재가 뇌관. 10월 ▸ 식당 예약과 쇼핑 대행 국내 베타 서비스 개시 / 11월 ▸ 이용자 5만명 도달 후 신기능 중단하고 보안 집중 / 12월 ▸ 상담원에게 한숨 쉬는 등 행동 통제 논란 격화",
-    "격리 서버 강조 피클 vs 외부 승인 요구 전문가. 피클 ▸ 이용자별 격리 컴퓨터로 인증정보 보관 기술 적용 / 강 교수 ▸ 규칙 지시는 통제 아니며 프롬프트 인젝션 취약 / 전문가 ▸ 결제와 외부 전송은 별도 독립 장치 통제 필요",
-    "KISA 보안수칙 공개, 행동 통제 검증이 관건. KISA, 업무 권한 최소화 및 사람 승인 거치는 수칙 공개 / IT 기업들, 연내 신규 AI 에이전트 출시 예고 / 정보 안전 보관을 넘어 AI 행동 자체의 통제 시스템 과제"
+    "전 국민 무료 AI 15일 공개.",
+    "국산 AI 서비스 15일 동시 개시. 과기정통부, 2일 '모두의 AI' 브랜드 확정 및 출시 발표 / SKT·KT·카카오 3개 컨소시엄이 개발한 대국민 서비스 / 스마트폰과 PC 통해 전 국민에게 무료로 정식 제공 예정",
+    "해외 유료 AI 추격과 자립 추진. 2026 ▸ 해외 AI 의존 탈피 목표 국산 AI 개발 사업 진행 / 2026 ▸ 12월 1일 국무회의서 해외 유료 대비 90% 성능 보고 / 2026 ▸ 12월 2일 코엑스 소프트웨이브 대전서 부스 최초 공개",
+    "3사 3색 특화 서비스 경쟁. SKT는 복심이 캐릭터 탑재하고 전화·문자 접목 에이닷올 / KT는 TV 연동과 쇼핑·부동산 특화한 이음큐브 제공 / 카카오는 플랫폼 기반 특화 모델인 톡톡박사로 맞대결",
+    "업무 대행 확대와 보안 리스크. 단순 검색 넘어 공공·민간 서비스 신청 직접 대행 추진 / 일반인 악용 해킹 위협 대비해 전용 방어 체계 구축 착수 / 출시 후 실제 한국어 응답 속도와 서버 지속성이 관건"
   ],
   "image_paths": [
-    "cards/20261204/draft03_01.png",
-    "cards/20261204/draft03_02.png",
-    "cards/20261204/draft03_03.png",
-    "cards/20261204/draft03_04.png",
-    "cards/20261204/draft03_05.png"
+    "cards/20261205/draft03_01.png",
+    "cards/20261205/draft03_02.png",
+    "cards/20261205/draft03_03.png",
+    "cards/20261205/draft03_04.png",
+    "cards/20261205/draft03_05.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261204/draft03_01.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261204/draft03_02.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261204/draft03_03.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261204/draft03_04.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261204/draft03_05.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261205/draft03_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261205/draft03_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261205/draft03_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261205/draft03_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261205/draft03_05.png"
   ],
-  "created_at": "2026-12-04T19:56:59+09:00"
+  "created_at": "2026-12-05T12:16:37+09:00"
 }

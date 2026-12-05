@@ -1,45 +1,44 @@
 {
   "number": 9,
   "keyword": "부동산 분양",
-  "title": "이번엔 '디에이치 반포124' 뜰까… 12월 전국 2만3223가구 분양 대기 [부동산360]",
-  "source": "헤럴드경제 on MSN",
-  "link": "https://www.msn.com/ko-kr/news/other/이번엔-디에이치-반포124-뜰까-12월-전국-2만3223가구-분양-대기-부동산360/ar-AA2iuJPt",
-  "series_title": "강남 대어 '디에이치 반포124' 12월 분양",
-  "used_model": "gemini-3.1-flash-lite",
+  "title": "12월 전국 아파트 2만3223가구 분양 예정…전년 동월比 49%↑",
+  "source": "조선비즈 on MSN",
+  "link": "https://www.msn.com/ko-kr/news/other/12월-전국-아파트-2만3223가구-분양-예정-전년-동월比-49/ar-AA2iuWEs",
+  "series_title": "12월 전국 아파트 2만3223가구 분양",
+  "used_model": "gemini-3.5-flash-lite",
   "article_count": 3,
-  "article_chars": 3858,
+  "article_chars": 7532,
   "warnings": [
-    "기본 모델이 붐벼서 gemini-3.1-flash-lite(으)로 대신 작성했어요.",
-    "1장(표지) 제목이 25자로 길다. 22자 이내로 줄인다."
+    "기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요."
   ],
   "card_titles": [
-    "강남 대어 '디에이치 반포124' 12월 분양",
-    "반포주공1단지, 5007가구 대단지로 재탄생",
-    "1970년대 강남 개발의 상징, 새 옷 입다",
-    "압도적 규모의 커뮤니티와 일반분양 구성",
-    "강남권 분양 시장의 새로운 기준 될까"
+    "12월 전국 아파트 2만3223가구 분양",
+    "30개 단지 대규모 물량 쏟아진다",
+    "지난달 미룬 물량이 연말에 몰렸다",
+    "수도권 집중과 지방의 분산 공급",
+    "분양가 경쟁력이 청약 성패 가른다"
   ],
-  "caption": "📌 강남 대어 '디에이치 반포124' 12월 분양\n총 5007가구 규모의 강남권 대단지 공급 시작\n\n✔️ 반포주공1단지, 5007가구 대단지로 재탄생\n✔️ 1970년대 강남 개발의 상징, 새 옷 입다\n✔️ 압도적 규모의 커뮤니티와 일반분양 구성\n✔️ 강남권 분양 시장의 새로운 기준 될까\n\n💬 메타아재 한마디: 강남 대단지 공급이 시장에 미칠 영향이 기대되네요.\n🗞️ 출처: 헤럴드경제 · 2026-11-29 / 한국금융신문 · 2026-11-12\n※ 투자 권유가 아닌 정보 제공 목적입니다\n📷 사진: Marcopolis at English Wikipedia / Public domain / Wikimedia Commons\n\n#메타아재 #부동산 #카드뉴스 #뉴스정리 #현대건설 #반포주공1단지124주구",
+  "caption": "📌 12월 전국 아파트 2만3223가구 분양\n전년 동월 대비 49% 증가한 물량 공급 예정\n\n✔️ 30개 단지 대규모 물량 쏟아진다\n✔️ 지난달 미룬 물량이 연말에 몰렸다\n✔️ 수도권 집중과 지방의 분산 공급\n✔️ 분양가 경쟁력이 청약 성패 가른다\n\n💬 메타아재 한마디: 연말 분양시장, 자금 조건 꼼꼼히 봐야겠네\n🗞️ 출처: 조선비즈 on MSN · 2026-11-29 / ETODAY · 2026-11-30 / 매일경제 · 2026-11-30\n※ 투자 권유가 아닌 정보 제공 목적입니다\n📷 사진: Brian242 / Public domain / Wikimedia Commons\n\n#메타아재 #부동산 #카드뉴스 #뉴스정리 #직방 #서초구디에이치반포124",
   "alt_texts": [
-    "강남 대어 '디에이치 반포124' 12월 분양.",
-    "반포주공1단지, 5007가구 대단지로 재탄생. 현대건설이 12월 디에이치 반포124 분양 진행 / 지상 최고 35층, 총 50개 동 규모로 조성 / 전체 5007가구 중 1801가구를 일반분양 예정",
-    "1970년대 강남 개발의 상징, 새 옷 입다. 1970년대 강남 개발 당시 조성된 주거 단지 / 역사적 상징성 계승해 디에이치 브랜드 적용 / 2027년 하반기 입주를 목표로 사업 추진 중",
-    "압도적 규모의 커뮤니티와 일반분양 구성. 커뮤니티시설 면적은 약 7만7686㎡ 규모 / 일반분양 중 전용 84㎡가 75.4% 비중 차지 / 단지 내 실내 아이스링크 등 특화 시설 조성",
-    "강남권 분양 시장의 새로운 기준 될까. 서울 강남권 대단지 공급으로 시장 관심 집중 / 구반포역 등 우수한 교통 및 교육 환경 보유 / 향후 분양가상한제 적용 단지로서 가치 주목"
+    "12월 전국 아파트 2만3223가구 분양.",
+    "30개 단지 대규모 물량 쏟아진다. 직방 집계 결과 30개 단지 공급 / 전년 동월 대비 48.6% 증가 / 일반분양 물량은 16.4% 늘어남",
+    "지난달 미룬 물량이 연말에 몰렸다. 2026년 11월 ▸ 당초 4만4358가구 예정 / 2026년 11월 ▸ 일정 연기로 실적은 56% / 2026년 12월 ▸ 미뤄진 물량이 합쳐짐",
+    "수도권 집중과 지방의 분산 공급. 수도권 ▸ 전국 67.4% 집중 공급 / 서울 ▸ 서초구 디에이치반포124 진행 / 지방 ▸ 부산 등에 물량 집중",
+    "분양가 경쟁력이 청약 성패 가른다. 수도권은 주변 시세 대비 분양가가 변수 / 고덕 등은 대출 조건에 따라 수요 분산 / 실제 공급은 자금조달 여건을 주시함"
   ],
   "image_paths": [
-    "cards/20261204/draft09_01.png",
-    "cards/20261204/draft09_02.png",
-    "cards/20261204/draft09_03.png",
-    "cards/20261204/draft09_04.png",
-    "cards/20261204/draft09_05.png"
+    "cards/20261205/draft09_01.png",
+    "cards/20261205/draft09_02.png",
+    "cards/20261205/draft09_03.png",
+    "cards/20261205/draft09_04.png",
+    "cards/20261205/draft09_05.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261204/draft09_01.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261204/draft09_02.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261204/draft09_03.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261204/draft09_04.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261204/draft09_05.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261205/draft09_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261205/draft09_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261205/draft09_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261205/draft09_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261205/draft09_05.png"
   ],
-  "created_at": "2026-12-04T20:08:18+09:00"
+  "created_at": "2026-12-05T12:22:04+09:00"
 }

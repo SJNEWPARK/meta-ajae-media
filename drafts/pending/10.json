@@ -1,44 +1,56 @@
 {
   "number": 10,
   "keyword": "KBO",
-  "title": "누가 황금장갑의 주인공이 될까... 8일 2026 KBO 골든글러브 시상식",
-  "source": "세계일보 on MSN",
-  "link": "https://www.msn.com/ko-kr/sports/other/누가-황금장갑의-주인공이-될까-8일-2026-kbo-골든글러브-시상식/ar-AA2iSRRZ",
-  "series_title": "2026 KBO 골든글러브 시상식",
-  "used_model": "gemini-3.5-flash-lite",
+  "title": "[오피셜] 원태인 4년 196억! 삼성과 초대형 FA 계약 체결 '공식발표'…KBO리그 투수 역대 최고액 경신 \"삼성 말고 다른팀 생각 한번도 ...",
+  "source": "엑스포츠뉴스 on MSN",
+  "link": "https://www.msn.com/ko-kr/news/other/오피셜-원태인-4년-196억-삼성과-초대형-fa-계약-체결-공식발표-kbo리그-투수-역대-최고액-경신-삼성-말고-다른팀-생각-한번도-없었다/ar-AA2iWATT",
+  "series_title": "원태인 4년 195억 삼성 잔류 확정",
+  "used_model": "gemini-3.8-flash",
   "article_count": 3,
-  "article_chars": 2661,
+  "article_chars": 3714,
   "warnings": [
-    "기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요."
+    "2장 bullet '삼성, 6일 원태인과 4년 최대 195억원에 계약 공식 발표'이 33자로 길다. 28자 이내로 줄인다.",
+    "2장 bullet '계약금 100억원에 연봉 총액 80억원, 인센티브 15억원 조건'이 35자로 길다. 28자 이내로 줄인다.",
+    "2장 bullet '2024년 류현진의 8년 170억원을 넘어선 투수 역대 1위 기록'이 36자로 길다. 28자 이내로 줄인다.",
+    "3장 bullet 'NC 등 타 구단이 제시한 195억 웃도는 조건 거절하고 잔류'이 34자로 길다. 28자 이내로 줄인다.",
+    "'195억'이(가) 2장과 3장에 반복된다. 한 장에만 쓰고 다른 장은 새 정보로 바꾼다.",
+    "3장 bullet '원태인, 어릴 적부터 삼성 선수 외에 다른 팀 생각 없었다고 밝혀'이 36자로 길다. 28자 이내로 줄인다.",
+    "3장 bullet '팬들의 잔류 요청 메시지와 조카의 응원이 결정에 큰 영향 미쳐'이 34자로 길다. 28자 이내로 줄인다.",
+    "4장 bullet '연평균 48억7500만원으로 KBO 투타 역대 1위 기록 수립'이 34자로 길다. 28자 이내로 줄인다.",
+    "4장 bullet '입단 후 8시즌 동안 통산 213경기 등판해 75승 59패 달성'이 35자로 길다. 28자 이내로 줄인다.",
+    "4장 bullet '2026년 한국시리즈 5차전 선발 5이닝 1실점으로 팀 우승 견인'이 36자로 길다. 28자 이내로 줄인다.",
+    "5장 bullet '구자욱과 페덱 이탈 속 토종 에이스 사수해 전력 누수 최소화'이 33자로 길다. 28자 이내로 줄인다.",
+    "5장 bullet '2021년부터 6년 연속 규정이닝 채운 선발 투수의 연속성 확보'이 35자로 길다. 28자 이내로 줄인다.",
+    "5장 bullet '원태인은 내년 시즌 한국시리즈 2연패 도전을 향한 각오 밝혀'이 33자로 길다. 28자 이내로 줄인다."
   ],
   "card_titles": [
-    "2026 KBO 골든글러브 시상식",
-    "79명 후보 중 단 10명 영광",
-    "정규시즌 활약만 정확히 평가",
-    "치열했던 포지션별 후보 경쟁",
-    "감독상과 풍성한 부상 시상"
+    "원태인 4년 195억 삼성 잔류 확정",
+    "역대 최고액으로 고향 팀 잔류 선택",
+    "타 구단 거액 제안 뿌리친 푸른 피",
+    "기록으로 증명한 에이스의 가치",
+    "전력 유출 위기 막고 왕조 수성 시동"
   ],
-  "caption": "📌 2026 KBO 골든글러브 시상식\n8일 롯데호텔서 10명의 주인공 공개\n\n✔️ 79명 후보 중 단 10명 영광\n✔️ 정규시즌 활약만 정확히 평가\n✔️ 치열했던 포지션별 후보 경쟁\n✔️ 감독상과 풍성한 부상 시상\n\n💬 메타아재 한마디: 올해 프로야구의 마지막 대미를 장식할 시간\n🗞️ 출처: 세계일보 · 2026-12-04 / 연합뉴스 · 2026-12-03\n📷 사진: Trainholic / CC BY-SA 3.0 / Wikimedia Commons\n\n#메타아재 #스포츠 #카드뉴스 #뉴스정리 #KBO #LG트윈스",
+  "caption": "📌 원태인 4년 195억 삼성 잔류 확정\n투수 역대 최고 대우로 고향 팀과 재계약\n\n✔️ 역대 최고액으로 고향 팀 잔류 선택\n✔️ 타 구단 거액 제안 뿌리친 푸른 피\n✔️ 기록으로 증명한 에이스의 가치\n✔️ 전력 유출 위기 막고 왕조 수성 시동\n\n💬 메타아재 한마디: 돈보다 로열티를 택한 낭만 잔류의 정석\n🗞️ 출처: 한겨레 · 2026-12-06 / 스포츠경향 · 2026-12-06\n\n#메타아재 #스포츠 #카드뉴스 #뉴스정리 #원태인 #삼성라이온즈",
   "alt_texts": [
-    "2026 KBO 골든글러브 시상식.",
-    "79명 후보 중 단 10명 영광. 8일 오후 5시 20분 롯데호텔에서 개최 / 언론·방송 관계자 투표로 포지션별 선정 / 투수와 포수 등 총 10개 부문 수상",
-    "정규시즌 활약만 정확히 평가. 지난해 ▸ 투표 시점을 준플레이오프로 앞당김 / 포스트시즌 영향 최소화하려는 제도 개선 / 정규시즌 개인 타이틀 1위는 후보 자동 등록",
-    "치열했던 포지션별 후보 경쟁. LG와 삼성 및 KT는 후보 10명씩 배출 / 투수 25명과 외야수 21명으로 최다 포진 / 한화는 모든 포지션에서 후보 배출",
-    "감독상과 풍성한 부상 시상. 수상자에 500만 원 상당 ZETT 야구용품 / 동아오츠카는 유소년야구에 2천만 원 기증 / KBS 2TV와 티빙에서 생중계 진행 예정"
+    "원태인 4년 195억 삼성 잔류 확정.",
+    "역대 최고액으로 고향 팀 잔류 선택. 삼성, 6일 원태인과 4년 최대 195억원에 계약 공식 발표 / 계약금 100억원에 연봉 총액 80억원, 인센티브 15억원 조건 / 2024년 류현진의 8년 170억원을 넘어선 투수 역대 1위 기록",
+    "타 구단 거액 제안 뿌리친 푸른 피. NC 등 타 구단이 제시한 195억 웃도는 조건 거절하고 잔류 / 원태인, 어릴 적부터 삼성 선수 외에 다른 팀 생각 없었다고 밝혀 / 팬들의 잔류 요청 메시지와 조카의 응원이 결정에 큰 영향 미쳐",
+    "기록으로 증명한 에이스의 가치. 연평균 48억7500만원으로 KBO 투타 역대 1위 기록 수립 / 입단 후 8시즌 동안 통산 213경기 등판해 75승 59패 달성 / 2026년 한국시리즈 5차전 선발 5이닝 1실점으로 팀 우승 견인",
+    "전력 유출 위기 막고 왕조 수성 시동. 구자욱과 페덱 이탈 속 토종 에이스 사수해 전력 누수 최소화 / 2021년부터 6년 연속 규정이닝 채운 선발 투수의 연속성 확보 / 원태인은 내년 시즌 한국시리즈 2연패 도전을 향한 각오 밝혀"
   ],
   "image_paths": [
-    "cards/20261205/draft10_01.png",
-    "cards/20261205/draft10_02.png",
-    "cards/20261205/draft10_03.png",
-    "cards/20261205/draft10_04.png",
-    "cards/20261205/draft10_05.png"
+    "cards/20261206/draft10_01.png",
+    "cards/20261206/draft10_02.png",
+    "cards/20261206/draft10_03.png",
+    "cards/20261206/draft10_04.png",
+    "cards/20261206/draft10_05.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261205/draft10_01.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261205/draft10_02.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261205/draft10_03.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261205/draft10_04.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261205/draft10_05.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261206/draft10_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261206/draft10_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261206/draft10_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261206/draft10_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261206/draft10_05.png"
   ],
-  "created_at": "2026-12-05T12:22:43+09:00"
+  "created_at": "2026-12-06T12:07:00+09:00"
 }

@@ -4,45 +4,39 @@
   "title": "6억5000만원 있으면 평균 이상? 빚 2억원 빼보니",
   "source": "파이낸셜뉴스",
   "link": "https://www.fnnews.com/section/002008000",
-  "series_title": "가구 평균 자산 6억 육박, 한가운데는 3억",
+  "series_title": "평균 자산 6억 육박에도 한가운데는 제자리",
   "used_model": "gemini-3.8-flash",
   "article_count": 2,
   "article_chars": 9131,
-  "warnings": [
-    "'5억'이(가) 2장과 3장에 반복된다. 한 장에만 쓰고 다른 장은 새 정보로 바꾼다.",
-    "'3억'이(가) 2장과 3장에 반복된다. 한 장에만 쓰고 다른 장은 새 정보로 바꾼다.",
-    "3장 bullet '2026년 ▸ 평균 5456만원 늘 때 중앙값 43만원 하락'이 33자로 길다. 28자 이내로 줄인다.",
-    "'3억'이(가) 2장과 4장에 반복된다. 한 장에만 쓰고 다른 장은 새 정보로 바꾼다.",
-    "5장의 숫자 '2.2'을(를) 기사 원문에서 그대로 찾을 수 없다. 기사 표기대로 고치거나 뺀다."
-  ],
+  "warnings": [],
   "card_titles": [
-    "가구 평균 자산 6억 육박, 한가운데는 3억",
-    "평균 자산 늘었지만 가운데 집은 제자리",
-    "2년 사이 평균은 뛰고 중앙값은 감소세",
-    "소득별 8배 격차와 40대의 최대 빚 규모",
-    "부동산 편중 속 서울과 경북 격차 5억원"
+    "평균 자산 6억 육박에도 한가운데는 제자리",
+    "가구 평균 자산 늘었지만 중앙값은 하락세",
+    "상위 20% 자산 급증이 전체 평균치 견인",
+    "40대 부채 1위와 서울·경북 자산 격차",
+    "부동산 편중 구조 속 실수령 현금 확인 필요"
   ],
-  "caption": "📌 가구 평균 자산 6억 육박, 한가운데는 3억\n통계청 등 3개 기관 2026년 가계금융복지조사 발표\n\n✔️ 평균 자산 늘었지만 가운데 집은 제자리\n✔️ 2년 사이 평균은 뛰고 중앙값은 감소세\n✔️ 소득별 8배 격차와 40대의 최대 빚 규모\n✔️ 부동산 편중 속 서울과 경북 격차 5억원\n\n💬 메타아재 한마디: 자산 70%가 집이라 통장은 그대로네\n🗞️ 출처: 파이낸셜뉴스 · 2026-12-04\n※ 투자 권유가 아닌 정보 제공 목적입니다\n📷 사진: Mostly1 / Public domain / Wikimedia Commons\n📷 사진: LucaLindholm / CC BY-SA 4.0 / Wikimedia Commons\n\n#메타아재 #경제 #카드뉴스 #뉴스정리 #국가데이터처 #한국은행",
+  "caption": "📌 평균 자산 6억 육박에도 한가운데는 제자리\n통계청 등 2026 가계금융복지조사 결과 공개\n\n✔️ 가구 평균 자산 늘었지만 중앙값은 하락세\n✔️ 상위 20% 자산 급증이 전체 평균치 견인\n✔️ 40대 부채 1위와 서울·경북 자산 격차\n✔️ 부동산 편중 구조 속 실수령 현금 확인 필요\n\n💬 메타아재 한마디: 집 한 채 빼면 당장 쓸 돈 없는 현실\n🗞️ 출처: 파이낸셜뉴스 · 2026.12.05\n※ 투자 권유가 아닌 정보 제공 목적입니다\n📷 사진: Mostly1 / Public domain / Wikimedia Commons\n📷 사진: Raccoon Japanese / CC BY-SA 4.0 / Wikimedia Commons\n📷 사진: Tdorante10 / CC BY-SA 4.0 / Wikimedia Commons\n\n#메타아재 #경제 #카드뉴스 #뉴스정리 #국가데이터처 #한국은행",
   "alt_texts": [
-    "가구 평균 자산 6억 육박, 한가운데는 3억.",
-    "평균 자산 늘었지만 가운데 집은 제자리. 국가데이터처 등 가계금융복지조사 공식 발표 / 2026년 전국 가구 평균 자산 5억9478만원 / 자산 순 한가운데 중앙값은 3억602만원에 그쳐",
-    "2년 사이 평균은 뛰고 중앙값은 감소세. 2024년 ▸ 평균 자산 5억4022만원 기록 / 2025년 ▸ 자산 중앙값 3억270만원으로 하락 / 2026년 ▸ 평균 5456만원 늘 때 중앙값 43만원 하락",
-    "소득별 8배 격차와 40대의 최대 빚 규모. 상위 20% 자산 6103만원 늘 때 하위는 776만원 / 40대 가구 평균 부채 1억4294만원으로 최다 / 전국 순자산 3억원 미만 가구 전체의 약 56%",
-    "부동산 편중 속 서울과 경북 격차 5억원. 서울 평균 자산 8억9432만원으로 경북의 2.2배 / 가구 자산의 70.3% 부동산이라 현금 여력 부족 / 부채 차감 순자산 10억원 이상 가구는 12.7%"
+    "평균 자산 6억 육박에도 한가운데는 제자리.",
+    "가구 평균 자산 늘었지만 중앙값은 하락세. 가구 평균 자산 5억9478만원으로 전년 대비 증가 / 전국 가구 자산 중앙값 3억602만원으로 집계 / 2년간 평균치 5456만원 늘 때 중앙값 43만원 감소",
+    "상위 20% 자산 급증이 전체 평균치 견인. 소득 상위 20% 자산 6103만원 늘며 격차 확대 / 소득 하위 20% 자산 증가액은 776만원에 그침 / 전체 자산 중 부동산 비중 70.3% 달해 편중 심화",
+    "40대 부채 1위와 서울·경북 자산 격차. 40대 가구 평균 부채 1억4294만원으로 최고치 / 서울과 경북 가구 간 평균 자산 차이 4억9963만원 / 부채 제외한 전국 가구 순자산 중앙값 2억4260만원",
+    "부동산 편중 구조 속 실수령 현금 확인 필요. 전체 자산 중 실물자산 비중 75.0% 차지 / 순자산 10억원 이상 가구 비중 12.7% 기록 / 집값 올라도 거주 지속 시 통장 잔액은 동일"
   ],
   "image_paths": [
-    "cards/20261205/draft02_01.png",
-    "cards/20261205/draft02_02.png",
-    "cards/20261205/draft02_03.png",
-    "cards/20261205/draft02_04.png",
-    "cards/20261205/draft02_05.png"
+    "cards/20261206/draft02_01.png",
+    "cards/20261206/draft02_02.png",
+    "cards/20261206/draft02_03.png",
+    "cards/20261206/draft02_04.png",
+    "cards/20261206/draft02_05.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261205/draft02_01.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261205/draft02_02.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261205/draft02_03.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261205/draft02_04.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261205/draft02_05.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261206/draft02_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261206/draft02_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261206/draft02_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261206/draft02_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261206/draft02_05.png"
   ],
-  "created_at": "2026-12-05T12:15:36+09:00"
+  "created_at": "2026-12-06T11:53:55+09:00"
 }

@@ -1,4 +1,4 @@
-# 오늘의 카드뉴스 초안 (2026-12-05 12:22 기준)
+# 오늘의 카드뉴스 초안 (2026-12-06 12:07 기준)
 
 **초안 10개**가 발행을 기다리고 있습니다.
 
@@ -12,90 +12,89 @@
 
 ---
 
-## 1. [경제] 경상흑자와 미국 금리 결정
+## 1. [경제] 스마트폰 없는 AI 비서 전쟁
 
-- 기사: [[다음주 경제] 경상흑자 신기록 이어갈까…미국 또 금리 올리나](https://www.yna.co.kr/view/AKR20261205016000002) · 연합뉴스
-- 작성 모델: `gemini-3.5-flash-lite` · 기사 1건 / 본문 1613자
-- ⚠️ 확인 필요 2건: 기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요. / 4장의 숫자 '5,000'을(를) 기사 원문에서 그대로 찾을 수 없다. 기사 표기대로 고치거나 뺀다.
+- 기사: [오픈AI·메타도 'AI 비서' 출격…디지털 경제 주도권 누가 쥐나](https://www.msn.com/ko-kr/news/other/오픈ai-메타도-ai-비서-출격-디지털-경제-주도권-누가-쥐나/ar-AA2iQPHd) · 한국경제 on MSN
+- 작성 모델: `gemini-3.8-flash` · 기사 3건 / 본문 5568자
 
 <p>
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261205/draft01_01.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261205/draft01_02.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261205/draft01_03.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261205/draft01_04.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261205/draft01_05.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261206/draft01_01.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261206/draft01_02.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261206/draft01_03.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261206/draft01_04.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261206/draft01_05.png" width="150">
 </p>
 
 | 장 | 제목 |
 | --- | --- |
-| 1 | 경상흑자와 미국 금리 결정 |
-| 2 | 역대급 경상수지 흑자와 주요 경제 지표 대기 |
-| 3 | 반도체 수출 호조와 가계대출 반등 배경 |
-| 4 | 주요 경제 지표와 금리 인상 전망 수치 |
-| 5 | 미국 금리와 인구추계 발표 일정을 주목 |
+| 1 | 스마트폰 없는 AI 비서 전쟁 |
+| 2 | 빅테크 AI 비서 하드웨어 격돌 |
+| 3 | 소프트웨어에서 기기로 번진 패권 |
+| 4 | 수치로 입증된 비서 시장의 폭발력 |
+| 5 | 모바일 생태계 흔들 전용 기기 경쟁 |
 
 <details><summary>인스타 캡션 보기</summary>
 
 ```
-📌 경상흑자와 미국 금리 결정
-사상 최대 경상흑자와 연준 금리 발표
+📌 스마트폰 없는 AI 비서 전쟁
+메타와 오픈AI가 전용 기기로 맞붙는다
 
-✔️ 역대급 경상수지 흑자와 주요 경제 지표 대기
-✔️ 반도체 수출 호조와 가계대출 반등 배경
-✔️ 주요 경제 지표와 금리 인상 전망 수치
-✔️ 미국 금리와 인구추계 발표 일정을 주목
+✔️ 빅테크 AI 비서 하드웨어 격돌
+✔️ 소프트웨어에서 기기로 번진 패권
+✔️ 수치로 입증된 비서 시장의 폭발력
+✔️ 모바일 생태계 흔들 전용 기기 경쟁
 
-💬 메타아재 한마디: 역대급 흑자 속에서 금리와 인구 지표를 점검할 시점
-🗞️ 출처: 연합뉴스 · 2026-12-05
-※ 투자 권유가 아닌 정보 제공 목적입니다
-📷 사진: Mostly1 / Public domain / Wikimedia Commons
-📷 사진: Federalreserve / Public domain / Wikimedia Commons
+💬 메타아재 한마디: 화면 없는 비서가 폰 생태계를 뒤흔든다
+🗞️ 출처: 이데일리 · 2026-09-30 / 매일경제 · 2026-12-02
+📷 사진: InvadingInvader / CC BY-SA 4.0 / Wikimedia Commons
+📷 사진: HaeB / CC BY-SA 4.0 / Wikimedia Commons
+📷 사진: TechCrunch / CC BY 2.0 / Wikimedia Commons
 
-#메타아재 #경제금융 #카드뉴스 #뉴스정리 #한국은행 #미국연방준비제도
+#메타아재 #IT테크 #카드뉴스 #뉴스정리 #메타 #오픈AI
 ```
 
 </details>
 
 ---
 
-## 2. [경제] 가구 평균 자산 6억 육박, 한가운데는 3억
+## 2. [경제] 평균 자산 6억 육박에도 한가운데는 제자리
 
 - 기사: [6억5000만원 있으면 평균 이상? 빚 2억원 빼보니](https://www.fnnews.com/section/002008000) · 파이낸셜뉴스
 - 작성 모델: `gemini-3.8-flash` · 기사 2건 / 본문 9131자
-- ⚠️ 확인 필요 5건: '5억'이(가) 2장과 3장에 반복된다. 한 장에만 쓰고 다른 장은 새 정보로 바꾼다. / '3억'이(가) 2장과 3장에 반복된다. 한 장에만 쓰고 다른 장은 새 정보로 바꾼다. / 3장 bullet '2026년 ▸ 평균 5456만원 늘 때 중앙값 43만원 하락'이 33자로 길다. 28자 
 
 <p>
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261205/draft02_01.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261205/draft02_02.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261205/draft02_03.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261205/draft02_04.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261205/draft02_05.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261206/draft02_01.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261206/draft02_02.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261206/draft02_03.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261206/draft02_04.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261206/draft02_05.png" width="150">
 </p>
 
 | 장 | 제목 |
 | --- | --- |
-| 1 | 가구 평균 자산 6억 육박, 한가운데는 3억 |
-| 2 | 평균 자산 늘었지만 가운데 집은 제자리 |
-| 3 | 2년 사이 평균은 뛰고 중앙값은 감소세 |
-| 4 | 소득별 8배 격차와 40대의 최대 빚 규모 |
-| 5 | 부동산 편중 속 서울과 경북 격차 5억원 |
+| 1 | 평균 자산 6억 육박에도 한가운데는 제자리 |
+| 2 | 가구 평균 자산 늘었지만 중앙값은 하락세 |
+| 3 | 상위 20% 자산 급증이 전체 평균치 견인 |
+| 4 | 40대 부채 1위와 서울·경북 자산 격차 |
+| 5 | 부동산 편중 구조 속 실수령 현금 확인 필요 |
 
 <details><summary>인스타 캡션 보기</summary>
 
 ```
-📌 가구 평균 자산 6억 육박, 한가운데는 3억
-통계청 등 3개 기관 2026년 가계금융복지조사 발표
+📌 평균 자산 6억 육박에도 한가운데는 제자리
+통계청 등 2026 가계금융복지조사 결과 공개
 
-✔️ 평균 자산 늘었지만 가운데 집은 제자리
-✔️ 2년 사이 평균은 뛰고 중앙값은 감소세
-✔️ 소득별 8배 격차와 40대의 최대 빚 규모
-✔️ 부동산 편중 속 서울과 경북 격차 5억원
+✔️ 가구 평균 자산 늘었지만 중앙값은 하락세
+✔️ 상위 20% 자산 급증이 전체 평균치 견인
+✔️ 40대 부채 1위와 서울·경북 자산 격차
+✔️ 부동산 편중 구조 속 실수령 현금 확인 필요
 
-💬 메타아재 한마디: 자산 70%가 집이라 통장은 그대로네
-🗞️ 출처: 파이낸셜뉴스 · 2026-12-04
+💬 메타아재 한마디: 집 한 채 빼면 당장 쓸 돈 없는 현실
+🗞️ 출처: 파이낸셜뉴스 · 2026.12.05
 ※ 투자 권유가 아닌 정보 제공 목적입니다
 📷 사진: Mostly1 / Public domain / Wikimedia Commons
-📷 사진: LucaLindholm / CC BY-SA 4.0 / Wikimedia Commons
+📷 사진: Raccoon Japanese / CC BY-SA 4.0 / Wikimedia Commons
+📷 사진: Tdorante10 / CC BY-SA 4.0 / Wikimedia Commons
 
 #메타아재 #경제 #카드뉴스 #뉴스정리 #국가데이터처 #한국은행
 ```
@@ -104,43 +103,88 @@
 
 ---
 
-## 3. [AI] 전 국민 무료 AI 15일 공개
+## 3. [AI] 인류 멸종 경고, AI 훈련 중단 촉구
 
-- 기사: [전 국민이 쓸 수 있는 무료 AI, 드디어 나온다…성능 따져봤더니](https://www.msn.com/ko-kr/news/other/전-국민이-쓸-수-있는-무료-ai-드디어-나온다-성능-따져봤더니/ar-AA2iJnPm) · 매일경제 on MSN
-- 작성 모델: `gemini-3.8-flash` · 기사 3건 / 본문 4725자
-- ⚠️ 확인 필요 4건: 2장 bullet '과기정통부, 2일 '모두의 AI' 브랜드 확정 및 출시 발표'이 33자로 길다. 28자  / 3장 bullet '2026 ▸ 해외 AI 의존 탈피 목표 국산 AI 개발 사업 진행'이 36자로 길다. 2 / 3장 bullet '2026 ▸ 12월 1일 국무회의서 해외 유료 대비 90% 성능 보고'이 38자로 길다.
+- 기사: [몇 년 안에 인류 멸종…잇단 AI 파국 경고](https://www.msn.com/ko-kr/news/other/몇-년-안에-인류-멸종-잇단-ai-파국-경고/ar-AA2iVBh9) · SBS 뉴스 on MSN
+- 작성 모델: `gemini-3.8-flash` · 기사 3건 / 본문 4887자
 
 <p>
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261205/draft03_01.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261205/draft03_02.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261205/draft03_03.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261205/draft03_04.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261205/draft03_05.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261206/draft03_01.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261206/draft03_02.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261206/draft03_03.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261206/draft03_04.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261206/draft03_05.png" width="150">
 </p>
 
 | 장 | 제목 |
 | --- | --- |
-| 1 | 전 국민 무료 AI 15일 공개 |
-| 2 | 국산 AI 서비스 15일 동시 개시 |
-| 3 | 해외 유료 AI 추격과 자립 추진 |
-| 4 | 3사 3색 특화 서비스 경쟁 |
-| 5 | 업무 대행 확대와 보안 리스크 |
+| 1 | 인류 멸종 경고, AI 훈련 중단 촉구 |
+| 2 | 정보기관 수장과 초기 투자자 파국 경고 |
+| 3 | 연구자 연쇄 사임부터 정보기관 경고까지 |
+| 4 | 훈련 멈춰라 vs 당장 드러난 위협부터 |
+| 5 | 암호체계 불안에 가상화폐 급락 파장 |
 
 <details><summary>인스타 캡션 보기</summary>
 
 ```
-📌 전 국민 무료 AI 15일 공개
-과기정통부와 통신·플랫폼 3사 '모두의 AI' 정식 출시
+📌 인류 멸종 경고, AI 훈련 중단 촉구
+빅테크 투자자와 영국 정보기관 수장의 동시 경고
 
-✔️ 국산 AI 서비스 15일 동시 개시
-✔️ 해외 유료 AI 추격과 자립 추진
-✔️ 3사 3색 특화 서비스 경쟁
-✔️ 업무 대행 확대와 보안 리스크
+✔️ 정보기관 수장과 초기 투자자 파국 경고
+✔️ 연구자 연쇄 사임부터 정보기관 경고까지
+✔️ 훈련 멈춰라 vs 당장 드러난 위협부터
+✔️ 암호체계 불안에 가상화폐 급락 파장
 
-💬 메타아재 한마디: 무료 혜택 뒤엔 상시 보안과 운영비 확보가 숙제다.
-🗞️ 출처: 매일경제 · 2026-12-02 / ㅍㅍㅅㅅ · 2026-12-02 / 뉴스톱 · 2026-12-02
+💬 메타아재 한마디: 기술 공포가 금융시장 가격 폭락으로 먼저 번졌다
+🗞️ 출처: SBS 뉴스 · 2026-12-05 / 매일경제 · 2026-12-06 / 동아사이언스 · 2026-09-23
+📷 사진: HaeB / CC BY-SA 4.0 / Wikimedia Commons
+📷 사진: Stimqdrmtmob / CC BY-SA 3.0 / Wikimedia Commons
+📷 사진: 작자 미상 / CC BY-SA 3.0 / Wikimedia Commons
+📷 사진: TechCrunch / CC BY 2.0 / Wikimedia Commons
+
+#메타아재 #국제 #카드뉴스 #뉴스정리
+```
+
+</details>
+
+---
+
+## 4. [AI] 국산 '모두의 AI' 15일 전면 출시
+
+- 기사: [전 국민이 쓸 수 있는 무료 AI, 드디어 나온다…성능 따져봤더니](https://www.msn.com/ko-kr/news/other/전-국민이-쓸-수-있는-무료-ai-드디어-나온다-성능-따져봤더니/ar-AA2iJnPm) · 매일경제 on MSN
+- 작성 모델: `gemini-3.8-flash` · 기사 3건 / 본문 5671자
+
+<p>
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261206/draft04_01.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261206/draft04_02.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261206/draft04_03.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261206/draft04_04.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261206/draft04_05.png" width="150">
+</p>
+
+| 장 | 제목 |
+| --- | --- |
+| 1 | 국산 '모두의 AI' 15일 전면 출시 |
+| 2 | 국산 모델 기반 대국민 AI 출격 |
+| 3 | 외산 의존 탈피와 공공 전환 추진 |
+| 4 | 전면 무료와 쿠폰 경쟁 모델 대비 |
+| 5 | 행정 비서 도입과 이용 방식 주목 |
+
+<details><summary>인스타 캡션 보기</summary>
+
+```
+📌 국산 '모두의 AI' 15일 전면 출시
+정부가 전 국민 대상 인공지능 서비스 무료 공개
+
+✔️ 국산 모델 기반 대국민 AI 출격
+✔️ 외산 의존 탈피와 공공 전환 추진
+✔️ 전면 무료와 쿠폰 경쟁 모델 대비
+✔️ 행정 비서 도입과 이용 방식 주목
+
+💬 메타아재 한마디: 공공 행정까지 챙기는 국산 비서의 첫 시험대.
+🗞️ 출처: 아이티데일리 · 2026-12-01 / 매일경제 · 2026-12-02
 📷 사진: Christophe95 / CC BY-SA 4.0 / Wikimedia Commons
-📷 사진: Republic of Korea / CC BY-SA 2.0 / Wikimedia Commons
+📷 사진: *Youngjin / CC BY-SA 3.0 / Wikimedia Commons
 
 #메타아재 #IT정책 #카드뉴스 #뉴스정리 #과학기술정보통신부
 ```
@@ -149,225 +193,178 @@
 
 ---
 
-## 4. [AI] AI 암호 해독 경고에 코인 11% 급락
-
-- 기사: [AI가 만약 코인 암호 풀면?…비트코인 11% 급락한 5만2000달러로](https://www.hankyung.com/article/202612038472i) · 한국경제
-- 작성 모델: `gemini-3.8-flash` · 기사 2건 / 본문 5862자
-
-<p>
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261205/draft04_01.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261205/draft04_02.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261205/draft04_03.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261205/draft04_04.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261205/draft04_05.png" width="150">
-</p>
-
-| 장 | 제목 |
-| --- | --- |
-| 1 | AI 암호 해독 경고에 코인 11% 급락 |
-| 2 | 비트코인 5만달러 선 위협받았다 |
-| 3 | AI 모델이 암호 체계 빈틈 찾아냈다 |
-| 4 | 코인주 추락하고 보안 양자주 폭등 |
-| 5 | 암호 체계 전환 계획 확인 필요하다 |
-
-<details><summary>인스타 캡션 보기</summary>
-
-```
-📌 AI 암호 해독 경고에 코인 11% 급락
-비트코인 폭락과 사이버보안주 급등 사태
-
-✔️ 비트코인 5만달러 선 위협받았다
-✔️ AI 모델이 암호 체계 빈틈 찾아냈다
-✔️ 코인주 추락하고 보안 양자주 폭등
-✔️ 암호 체계 전환 계획 확인 필요하다
-
-💬 메타아재 한마디: 기술 격변기엔 자산의 보안 기초체력이 곧 가치다
-🗞️ 출처: 한국경제 · 2026-12-03 / 매일경제 · 2026-12-04
-※ 투자 권유가 아닌 정보 제공 목적입니다
-📷 사진: Matti Blume / CC BY-SA 4.0 / Wikimedia Commons
-📷 사진: Steve Jurvetson from Los Altos, USA / CC BY 2.0 / Wikimedia Commons
-
-#메타아재 #증권 #카드뉴스 #뉴스정리 #미국국가안보국NSA #앤트로픽
-```
-
-</details>
-
----
-
-## 5. [수도권 청약] 청약통장 사들여 419억 챙긴 일당
+## 5. [수도권 청약] 청약통장 불법 매매 일당 118명 경찰 검거
 
 - 기사: [수도권 아파트 39세대 당첨된 청약통장 불법 거래…118명 검거](https://www.asiae.co.kr/article/2026120111322371530) · 아시아경제
-- 작성 모델: `gemini-3.5-flash-lite` · 기사 3건 / 본문 5467자
-- ⚠️ 확인 필요 2건: 기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요. / '39세'이(가) 4장과 5장에 반복된다. 한 장에만 쓰고 다른 장은 새 정보로 바꾼다.
+- 작성 모델: `gemini-3.8-flash` · 기사 3건 / 본문 5467자
 
 <p>
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261205/draft05_01.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261205/draft05_02.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261205/draft05_03.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261205/draft05_04.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261205/draft05_05.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261206/draft05_01.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261206/draft05_02.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261206/draft05_03.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261206/draft05_04.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261206/draft05_05.png" width="150">
 </p>
 
 | 장 | 제목 |
 | --- | --- |
-| 1 | 청약통장 사들여 419억 챙긴 일당 |
-| 2 | 청약통장 불법 거래로 118명 무더기 검거 |
-| 3 | SNS 미끼 광고부터 군인 대상 전단까지 |
-| 4 | 불법 청약으로 챙긴 막대한 규모의 수치 |
-| 5 | 부정 당첨 아파트 계약 취소 및 과세 조치 |
+| 1 | 청약통장 불법 매매 일당 118명 경찰 검거 |
+| 2 | 특별공급 통장 사들인 브로커 조직 적발 |
+| 3 | SNS 미끼 대출과 군인아파트 전단 살포 |
+| 4 | 419억 당첨액 뒤에 숨은 불법 청약 수치 |
+| 5 | 부정 당첨 39세대 취소 통보와 전매 추적 |
 
 <details><summary>인스타 캡션 보기</summary>
 
 ```
-📌 청약통장 사들여 419억 챙긴 일당
-수도권 아파트 39세대 부정 당첨 브로커 등 118명 검거
+📌 청약통장 불법 매매 일당 118명 경찰 검거
+다자녀·군인 자격 사들여 39세대 부정 당첨
 
-✔️ 청약통장 불법 거래로 118명 무더기 검거
-✔️ SNS 미끼 광고부터 군인 대상 전단까지
-✔️ 불법 청약으로 챙긴 막대한 규모의 수치
-✔️ 부정 당첨 아파트 계약 취소 및 과세 조치
+✔️ 특별공급 통장 사들인 브로커 조직 적발
+✔️ SNS 미끼 대출과 군인아파트 전단 살포
+✔️ 419억 당첨액 뒤에 숨은 불법 청약 수치
+✔️ 부정 당첨 39세대 취소 통보와 전매 추적
 
-💬 메타아재 한마디: 금품 받고 통장 넘기면 주택법 위반이다
+💬 메타아재 한마디: 불법 청약 39채 계약 취소되고 형사처벌 받는다
 🗞️ 출처: 아시아경제 · 2026-12-01 / 세계일보 · 2026-12-01 / 파이낸셜뉴스 · 2026-12-01
 ※ 투자 권유가 아닌 정보 제공 목적입니다
 📷 사진: hyolee2 / CC BY-SA 3.0 / Wikimedia Commons
-📷 사진: Daniel Schwen / CC BY-SA 2.5 / Wikimedia Commons
-📷 사진: Tdorante10 / CC BY-SA 4.0 / Wikimedia Commons
-📷 사진: Hatas / CC BY-SA 4.0 / Wikimedia Commons
+📷 사진: Minseong Kim / CC BY-SA 4.0 / Wikimedia Commons
+📷 사진: Mark Zastrow / CC BY 2.0 / Wikimedia Commons
+📷 사진: 안우석 / CC BY-SA 3.0 / Wikimedia Commons
 
-#메타아재 #사회 #카드뉴스 #뉴스정리 #청약브로커
+#메타아재 #사회 #카드뉴스 #뉴스정리 #청약브로커일당26명
 ```
 
 </details>
 
 ---
 
-## 6. [수도권 청약] 불법청약 일당 118명 검거
+## 6. [수도권 청약] 국토부 수도권 5만6000가구 공급 발표
+
+- 기사: [인천·시흥 등 수도권 공공택지 청약 미달…높아진 분양가 발목](https://www.msn.com/ko-kr/news/news/인천-시흥-등-수도권-공공택지-청약-미달-높아진-분양가-발목/ar-AA2iGITh) · 한겨레 on MSN
+- 작성 모델: `gemini-3.8-flash` · 기사 3건 / 본문 7239자
+
+<p>
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261206/draft06_01.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261206/draft06_02.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261206/draft06_03.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261206/draft06_04.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261206/draft06_05.png" width="150">
+</p>
+
+| 장 | 제목 |
+| --- | --- |
+| 1 | 국토부 수도권 5만6000가구 공급 발표 |
+| 2 | 5년 평균 2배 수준 청약 물량 쏟아진다 |
+| 3 | 집값 둔화 흐름 속 대규모 조기 공급 추진 |
+| 4 | 청약 시기와 매입 조건으로 본 핵심 수치 |
+| 5 | 조기 청약 본격화와 미분양 리스크 완화 기대 |
+
+<details><summary>인스타 캡션 보기</summary>
+
+```
+📌 국토부 수도권 5만6000가구 공급 발표
+최근 5년 평균의 2배 물량을 내년 청약 시장에 푼다
+
+✔️ 5년 평균 2배 수준 청약 물량 쏟아진다
+✔️ 집값 둔화 흐름 속 대규모 조기 공급 추진
+✔️ 청약 시기와 매입 조건으로 본 핵심 수치
+✔️ 조기 청약 본격화와 미분양 리스크 완화 기대
+
+💬 메타아재 한마디: 5만6000가구 청약, 분양가 부담 완화가 관건
+🗞️ 출처: 아시아경제 · 2026-11-26 / 한겨레 · 2026-12-01
+※ 투자 권유가 아닌 정보 제공 목적입니다
+📷 사진: Republic of Korea / CC BY-SA 2.0 / Wikimedia Commons
+📷 사진: Unknown author Unknown author / Public domain / Wikimedia Commons
+
+#메타아재 #부동산 #카드뉴스 #뉴스정리 #국토교통부 #김이탁국토교통부제1차관
+```
+
+</details>
+
+---
+
+## 7. [수도권 청약] 군인·다자녀 특공 가로챈 청약 일당 검거
 
 - 기사: ["3억 챙기세요"…군인·다자녀 특공 노린 불법청약 일당 무더기 검거](https://www.yna.co.kr/view/MYH20261201021600038) · 연합뉴스
-- 작성 모델: `gemini-3.5-flash-lite` · 기사 1건 / 본문 1052자
-- ⚠️ 확인 필요 1건: 기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요.
+- 작성 모델: `gemini-3.8-flash` · 기사 1건 / 본문 1052자
 
 <p>
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261205/draft06_01.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261205/draft06_02.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261205/draft06_03.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261205/draft06_04.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261205/draft06_05.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261206/draft07_01.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261206/draft07_02.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261206/draft07_03.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261206/draft07_04.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261206/draft07_05.png" width="150">
 </p>
 
 | 장 | 제목 |
 | --- | --- |
-| 1 | 불법청약 일당 118명 검거 |
-| 2 | 청약통장 사들여 분양권 39채 가로채 |
-| 3 | 2021년부터 이어진 불법 청약 범죄 전말 |
-| 4 | SNS 미끼 광고와 군인 아파트 전단 접근 |
-| 5 | 부정 청약 아파트 계약 취소 및 과세 조치 |
+| 1 | 군인·다자녀 특공 가로챈 청약 일당 검거 |
+| 2 | 수도권 아파트 39채 가로챈 118명 송치 |
+| 3 | 2021년부터 이어진 조직적 불법 청약 |
+| 4 | 숫자로 보는 419억원대 불법청약 실태 |
+| 5 | 39가구 계약 취소와 범죄수익 환수 착수 |
 
 <details><summary>인스타 캡션 보기</summary>
 
 ```
-📌 불법청약 일당 118명 검거
-419억 원 상당 수도권 아파트 39채 부정 당첨
+📌 군인·다자녀 특공 가로챈 청약 일당 검거
+통장 사들여 419억원대 아파트 부정당첨
 
-✔️ 청약통장 사들여 분양권 39채 가로채
-✔️ 2021년부터 이어진 불법 청약 범죄 전말
-✔️ SNS 미끼 광고와 군인 아파트 전단 접근
-✔️ 부정 청약 아파트 계약 취소 및 과세 조치
+✔️ 수도권 아파트 39채 가로챈 118명 송치
+✔️ 2021년부터 이어진 조직적 불법 청약
+✔️ 숫자로 보는 419억원대 불법청약 실태
+✔️ 39가구 계약 취소와 범죄수익 환수 착수
 
-💬 메타아재 한마디: 청약통장 거래는 엄격한 범죄 행위다.
+💬 메타아재 한마디: 불법 청약 당첨은 계약 취소와 세무 조치로 직결
 🗞️ 출처: 연합뉴스 · 2026-12-01
-
-#메타아재 #사회 #카드뉴스 #뉴스정리 #서울경찰청광역범죄수사대 #브로커
-```
-
-</details>
-
----
-
-## 7. [수도권 청약] 서울 쏠리고 경기는 미달, 청약 양극화 심화
-
-- 기사: [“서울은 청약 흥행, 경기는 미달되거나 쏠림”…11월 분양시장 ‘온도차’](https://www.mk.co.kr/news/realestate/12223621) · 매일경제
-- 작성 모델: `gemini-3.8-flash` · 기사 3건 / 본문 11096자
-
-<p>
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261205/draft07_01.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261205/draft07_02.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261205/draft07_03.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261205/draft07_04.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261205/draft07_05.png" width="150">
-</p>
-
-| 장 | 제목 |
-| --- | --- |
-| 1 | 서울 쏠리고 경기는 미달, 청약 양극화 심화 |
-| 2 | 서울 완판 이어지는데 경기 외곽 미달 속출 |
-| 3 | 분양가 차익 기대감과 자족 기능 격차가 원인 |
-| 4 | 숫자로 확인하는 11월 수도권 청약 온도차 |
-| 5 | 연말 분상제 공급 일정과 공공분양 방식 확인 |
-
-<details><summary>인스타 캡션 보기</summary>
-
-```
-📌 서울 쏠리고 경기는 미달, 청약 양극화 심화
-수도권 분양시장 입지별 양극화 속출
-
-✔️ 서울 완판 이어지는데 경기 외곽 미달 속출
-✔️ 분양가 차익 기대감과 자족 기능 격차가 원인
-✔️ 숫자로 확인하는 11월 수도권 청약 온도차
-✔️ 연말 분상제 공급 일정과 공공분양 방식 확인
-
-💬 메타아재 한마디: 평균에 속지 말고 생활권과 분양가를 직접 따져볼 때
-🗞️ 출처: 매일경제 · 2026.12.02 / 아시아타임즈 · 2026.11.23
 ※ 투자 권유가 아닌 정보 제공 목적입니다
-📷 사진: Eunmi Park / CC BY-SA 4.0 / Wikimedia Commons
-📷 사진: User:Imtotallykorean / CC BY-SA 4.0 / Wikimedia Commons
+📷 사진: hyolee2 / CC BY-SA 3.0 / Wikimedia Commons
+📷 사진: Mark Zastrow / CC BY 2.0 / Wikimedia Commons
 
-#메타아재 #부동산 #카드뉴스 #뉴스정리 #내집마련연구소홈두부 #부동산R114
+#메타아재 #부동산 #카드뉴스 #뉴스정리 #서울경찰청광역범죄수사대
 ```
 
 </details>
 
 ---
 
-## 8. [부동산 분양] 다음 주 전국 9,666가구 청약 접수 시작
+## 8. [부동산 분양] 12월 전국 9666가구 분양 개시
 
 - 기사: [[부동산캘린더] 내주 세종스마트시티 엘 수자인 등 9천666가구 분양](https://www.msn.com/ko-kr/money/일반/부동산캘린더-내주-세종스마트시티-엘-수자인-등-9천666가구-분양/ar-AA2iSMG7) · 연합뉴스 on MSN
-- 작성 모델: `gemini-3.1-flash-lite` · 기사 3건 / 본문 3002자
-- ⚠️ 확인 필요 1건: 기본 모델이 붐벼서 gemini-3.1-flash-lite(으)로 대신 작성했어요.
+- 작성 모델: `gemini-3.8-flash` · 기사 3건 / 본문 3009자
 
 <p>
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261205/draft08_01.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261205/draft08_02.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261205/draft08_03.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261205/draft08_04.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261205/draft08_05.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261206/draft08_01.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261206/draft08_02.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261206/draft08_03.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261206/draft08_04.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261206/draft08_05.png" width="150">
 </p>
 
 | 장 | 제목 |
 | --- | --- |
-| 1 | 다음 주 전국 9,666가구 청약 접수 시작 |
-| 2 | 전국 12개 단지에서 청약 접수 진행 |
-| 3 | 스마트시티 선도지구 첫 분양 시작 |
-| 4 | 주요 단지별 공급 규모 한눈에 보기 |
-| 5 | 분양가상한제 적용 단지 청약 주의 |
+| 1 | 12월 전국 9666가구 분양 개시 |
+| 2 | 세종과 수도권 등 12개 단지 청약 |
+| 3 | 2018년 지정 후 첫 시범도시 공급 |
+| 4 | 4개 블록과 1년 전매제한 규제 |
+| 5 | 당첨자 발표일 달라 중복 신청 가능 |
 
 <details><summary>인스타 캡션 보기</summary>
 
 ```
-📌 다음 주 전국 9,666가구 청약 접수 시작
-12월 둘째 주 전국 12개 단지 분양 일정
+📌 12월 전국 9666가구 분양 개시
+세종 등 전국 12개 단지 청약 접수가 진행된다
 
-✔️ 전국 12개 단지에서 청약 접수 진행
-✔️ 스마트시티 선도지구 첫 분양 시작
-✔️ 주요 단지별 공급 규모 한눈에 보기
-✔️ 분양가상한제 적용 단지 청약 주의
+✔️ 세종과 수도권 등 12개 단지 청약
+✔️ 2018년 지정 후 첫 시범도시 공급
+✔️ 4개 블록과 1년 전매제한 규제
+✔️ 당첨자 발표일 달라 중복 신청 가능
 
-💬 메타아재 한마디: 분양가상한제 단지는 청약 자격을 꼭 확인해.
-🗞️ 출처: 연합뉴스 · 2026-12-04
+💬 메타아재 한마디: 세종 첫 스마트시티에 전매제한 1년 조건이 붙었다
+🗞️ 출처: 리얼투데이 · 2026-12-05 / 뉴스티앤티 · 2026-11-30
 ※ 투자 권유가 아닌 정보 제공 목적입니다
-📷 사진: TheSanFranRacer / CC BY-SA 4.0 / Wikimedia Commons
-📷 사진: Whiteghost.ink / CC BY-SA 4.0 / Wikimedia Commons
 📷 사진: Minseong Kim / CC BY-SA 4.0 / Wikimedia Commons
 
 #메타아재 #부동산 #카드뉴스 #뉴스정리 #리얼투데이 #BS한양
@@ -377,89 +374,89 @@
 
 ---
 
-## 9. [부동산 분양] 12월 전국 아파트 2만3223가구 분양
+## 9. [부동산 분양] 12월 전국 아파트 2만3223가구 쏟아진다
 
 - 기사: [12월 전국 아파트 2만3223가구 분양 예정…전년 동월比 49%↑](https://www.msn.com/ko-kr/news/other/12월-전국-아파트-2만3223가구-분양-예정-전년-동월比-49/ar-AA2iuWEs) · 조선비즈 on MSN
-- 작성 모델: `gemini-3.5-flash-lite` · 기사 3건 / 본문 7532자
-- ⚠️ 확인 필요 1건: 기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요.
+- 작성 모델: `gemini-3.8-flash` · 기사 3건 / 본문 11179자
 
 <p>
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261205/draft09_01.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261205/draft09_02.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261205/draft09_03.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261205/draft09_04.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261205/draft09_05.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261206/draft09_01.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261206/draft09_02.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261206/draft09_03.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261206/draft09_04.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261206/draft09_05.png" width="150">
 </p>
 
 | 장 | 제목 |
 | --- | --- |
-| 1 | 12월 전국 아파트 2만3223가구 분양 |
-| 2 | 30개 단지 대규모 물량 쏟아진다 |
-| 3 | 지난달 미룬 물량이 연말에 몰렸다 |
-| 4 | 수도권 집중과 지방의 분산 공급 |
-| 5 | 분양가 경쟁력이 청약 성패 가른다 |
+| 1 | 12월 전국 아파트 2만3223가구 쏟아진다 |
+| 2 | 연말 분양 시장에 2만3000여 가구 출격 |
+| 3 | 수도권 대형 정비사업이 전체 물량 견인 |
+| 4 | 12월 청약 시장 핵심 수치 세 가지 |
+| 5 | 실제 분양 이행률과 대출이자 부담 확인 |
 
 <details><summary>인스타 캡션 보기</summary>
 
 ```
-📌 12월 전국 아파트 2만3223가구 분양
-전년 동월 대비 49% 증가한 물량 공급 예정
+📌 12월 전국 아파트 2만3223가구 쏟아진다
+작년보다 49% 급증하며 수도권 집중
 
-✔️ 30개 단지 대규모 물량 쏟아진다
-✔️ 지난달 미룬 물량이 연말에 몰렸다
-✔️ 수도권 집중과 지방의 분산 공급
-✔️ 분양가 경쟁력이 청약 성패 가른다
+✔️ 연말 분양 시장에 2만3000여 가구 출격
+✔️ 수도권 대형 정비사업이 전체 물량 견인
+✔️ 12월 청약 시장 핵심 수치 세 가지
+✔️ 실제 분양 이행률과 대출이자 부담 확인
 
-💬 메타아재 한마디: 연말 분양시장, 자금 조건 꼼꼼히 봐야겠네
-🗞️ 출처: 조선비즈 on MSN · 2026-11-29 / ETODAY · 2026-11-30 / 매일경제 · 2026-11-30
+💬 메타아재 한마디: 계획 물량의 절반만 열릴 수도 있어
+🗞️ 출처: ETODAY · 2026-11-30 / 아시아타임즈 · 2026-11-30
 ※ 투자 권유가 아닌 정보 제공 목적입니다
-📷 사진: Brian242 / Public domain / Wikimedia Commons
+📷 사진: TheSanFranRacer / CC BY-SA 4.0 / Wikimedia Commons
+📷 사진: 안우석 / CC BY-SA 3.0 / Wikimedia Commons
+📷 사진: Mobius6 / CC BY-SA 4.0 / Wikimedia Commons
 
-#메타아재 #부동산 #카드뉴스 #뉴스정리 #직방 #서초구디에이치반포124
+#메타아재 #부동산 #카드뉴스 #뉴스정리 #직방 #건설사
 ```
 
 </details>
 
 ---
 
-## 10. [KBO] 2026 KBO 골든글러브 시상식
+## 10. [KBO] 원태인 4년 195억 삼성 잔류 확정
 
-- 기사: [누가 황금장갑의 주인공이 될까... 8일 2026 KBO 골든글러브 시상식](https://www.msn.com/ko-kr/sports/other/누가-황금장갑의-주인공이-될까-8일-2026-kbo-골든글러브-시상식/ar-AA2iSRRZ) · 세계일보 on MSN
-- 작성 모델: `gemini-3.5-flash-lite` · 기사 3건 / 본문 2661자
-- ⚠️ 확인 필요 1건: 기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요.
+- 기사: [[오피셜] 원태인 4년 196억! 삼성과 초대형 FA 계약 체결 '공식발표'…KBO리그 투수 역대 최고액 경신 "삼성 말고 다른팀 생각 한번도 ...](https://www.msn.com/ko-kr/news/other/오피셜-원태인-4년-196억-삼성과-초대형-fa-계약-체결-공식발표-kbo리그-투수-역대-최고액-경신-삼성-말고-다른팀-생각-한번도-없었다/ar-AA2iWATT) · 엑스포츠뉴스 on MSN
+- 작성 모델: `gemini-3.8-flash` · 기사 3건 / 본문 3714자
+- ⚠️ 확인 필요 13건: 2장 bullet '삼성, 6일 원태인과 4년 최대 195억원에 계약 공식 발표'이 33자로 길다. 28자  / 2장 bullet '계약금 100억원에 연봉 총액 80억원, 인센티브 15억원 조건'이 35자로 길다. 28 / 2장 bullet '2024년 류현진의 8년 170억원을 넘어선 투수 역대 1위 기록'이 36자로 길다. 2
 
 <p>
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261205/draft10_01.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261205/draft10_02.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261205/draft10_03.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261205/draft10_04.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261205/draft10_05.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261206/draft10_01.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261206/draft10_02.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261206/draft10_03.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261206/draft10_04.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261206/draft10_05.png" width="150">
 </p>
 
 | 장 | 제목 |
 | --- | --- |
-| 1 | 2026 KBO 골든글러브 시상식 |
-| 2 | 79명 후보 중 단 10명 영광 |
-| 3 | 정규시즌 활약만 정확히 평가 |
-| 4 | 치열했던 포지션별 후보 경쟁 |
-| 5 | 감독상과 풍성한 부상 시상 |
+| 1 | 원태인 4년 195억 삼성 잔류 확정 |
+| 2 | 역대 최고액으로 고향 팀 잔류 선택 |
+| 3 | 타 구단 거액 제안 뿌리친 푸른 피 |
+| 4 | 기록으로 증명한 에이스의 가치 |
+| 5 | 전력 유출 위기 막고 왕조 수성 시동 |
 
 <details><summary>인스타 캡션 보기</summary>
 
 ```
-📌 2026 KBO 골든글러브 시상식
-8일 롯데호텔서 10명의 주인공 공개
+📌 원태인 4년 195억 삼성 잔류 확정
+투수 역대 최고 대우로 고향 팀과 재계약
 
-✔️ 79명 후보 중 단 10명 영광
-✔️ 정규시즌 활약만 정확히 평가
-✔️ 치열했던 포지션별 후보 경쟁
-✔️ 감독상과 풍성한 부상 시상
+✔️ 역대 최고액으로 고향 팀 잔류 선택
+✔️ 타 구단 거액 제안 뿌리친 푸른 피
+✔️ 기록으로 증명한 에이스의 가치
+✔️ 전력 유출 위기 막고 왕조 수성 시동
 
-💬 메타아재 한마디: 올해 프로야구의 마지막 대미를 장식할 시간
-🗞️ 출처: 세계일보 · 2026-12-04 / 연합뉴스 · 2026-12-03
-📷 사진: Trainholic / CC BY-SA 3.0 / Wikimedia Commons
+💬 메타아재 한마디: 돈보다 로열티를 택한 낭만 잔류의 정석
+🗞️ 출처: 한겨레 · 2026-12-06 / 스포츠경향 · 2026-12-06
 
-#메타아재 #스포츠 #카드뉴스 #뉴스정리 #KBO #LG트윈스
+#메타아재 #스포츠 #카드뉴스 #뉴스정리 #원태인 #삼성라이온즈
 ```
 
 </details>

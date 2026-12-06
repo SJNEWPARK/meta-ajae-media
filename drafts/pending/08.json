@@ -4,41 +4,39 @@
   "title": "[부동산캘린더] 내주 세종스마트시티 엘 수자인 등 9천666가구 분양",
   "source": "연합뉴스 on MSN",
   "link": "https://www.msn.com/ko-kr/money/일반/부동산캘린더-내주-세종스마트시티-엘-수자인-등-9천666가구-분양/ar-AA2iSMG7",
-  "series_title": "다음 주 전국 9,666가구 청약 접수 시작",
-  "used_model": "gemini-3.1-flash-lite",
+  "series_title": "12월 전국 9666가구 분양 개시",
+  "used_model": "gemini-3.8-flash",
   "article_count": 3,
-  "article_chars": 3002,
-  "warnings": [
-    "기본 모델이 붐벼서 gemini-3.1-flash-lite(으)로 대신 작성했어요."
-  ],
+  "article_chars": 3009,
+  "warnings": [],
   "card_titles": [
-    "다음 주 전국 9,666가구 청약 접수 시작",
-    "전국 12개 단지에서 청약 접수 진행",
-    "스마트시티 선도지구 첫 분양 시작",
-    "주요 단지별 공급 규모 한눈에 보기",
-    "분양가상한제 적용 단지 청약 주의"
+    "12월 전국 9666가구 분양 개시",
+    "세종과 수도권 등 12개 단지 청약",
+    "2018년 지정 후 첫 시범도시 공급",
+    "4개 블록과 1년 전매제한 규제",
+    "당첨자 발표일 달라 중복 신청 가능"
   ],
-  "caption": "📌 다음 주 전국 9,666가구 청약 접수 시작\n12월 둘째 주 전국 12개 단지 분양 일정\n\n✔️ 전국 12개 단지에서 청약 접수 진행\n✔️ 스마트시티 선도지구 첫 분양 시작\n✔️ 주요 단지별 공급 규모 한눈에 보기\n✔️ 분양가상한제 적용 단지 청약 주의\n\n💬 메타아재 한마디: 분양가상한제 단지는 청약 자격을 꼭 확인해.\n🗞️ 출처: 연합뉴스 · 2026-12-04\n※ 투자 권유가 아닌 정보 제공 목적입니다\n📷 사진: TheSanFranRacer / CC BY-SA 4.0 / Wikimedia Commons\n📷 사진: Whiteghost.ink / CC BY-SA 4.0 / Wikimedia Commons\n📷 사진: Minseong Kim / CC BY-SA 4.0 / Wikimedia Commons\n\n#메타아재 #부동산 #카드뉴스 #뉴스정리 #리얼투데이 #BS한양",
+  "caption": "📌 12월 전국 9666가구 분양 개시\n세종 등 전국 12개 단지 청약 접수가 진행된다\n\n✔️ 세종과 수도권 등 12개 단지 청약\n✔️ 2018년 지정 후 첫 시범도시 공급\n✔️ 4개 블록과 1년 전매제한 규제\n✔️ 당첨자 발표일 달라 중복 신청 가능\n\n💬 메타아재 한마디: 세종 첫 스마트시티에 전매제한 1년 조건이 붙었다\n🗞️ 출처: 리얼투데이 · 2026-12-05 / 뉴스티앤티 · 2026-11-30\n※ 투자 권유가 아닌 정보 제공 목적입니다\n📷 사진: Minseong Kim / CC BY-SA 4.0 / Wikimedia Commons\n\n#메타아재 #부동산 #카드뉴스 #뉴스정리 #리얼투데이 #BS한양",
   "alt_texts": [
-    "다음 주 전국 9,666가구 청약 접수 시작.",
-    "전국 12개 단지에서 청약 접수 진행. 12월 둘째 주 전국에서 총 9,666가구 분양 / 세종스마트시티 엘 수자인 등 대단지 포함 / 오피스텔과 공공분양주택 등 주택 공급",
-    "스마트시티 선도지구 첫 분양 시작. 2018년 1월 세종 5-1생활권 국가시범도시 선정 / 합강동 일원 스마트도시 서비스 구축 사업 추진 / 스마트리빙존 내 첫 공동주택 공급 본격화",
-    "주요 단지별 공급 규모 한눈에 보기. 세종스마트시티 엘 수자인 아파트 2,191가구 / 일광 THE S 총 1,968가구 대단지 공급 / 용인 동일하이빌 파크밸리 2단지 661가구",
-    "분양가상한제 적용 단지 청약 주의. 용인 반도체클러스터 등 분양가상한제 적용 / 세종 단지는 전매제한 1년 및 거주의무 없음 / 당첨자 발표일 다른 단지 간 중복 청약 가능"
+    "12월 전국 9666가구 분양 개시.",
+    "세종과 수도권 등 12개 단지 청약. 리얼투데이, 전국 12개 단지 9666가구 접수 발표 / 세종 스마트시티 첫 공동주택 2191가구 공급 착수 / 용인 반도체클러스터 661가구 등 1순위 청약 개시",
+    "2018년 지정 후 첫 시범도시 공급. 2018년 ▸ 세종 5-1생활권 국가시범도시 선정 / 2026년 11월 ▸ 합강동 견본주택 열고 선도지구 분양 / 12월 7일 ▸ 아파트 특별공급 시작으로 순위별 청약 돌입",
+    "4개 블록과 1년 전매제한 규제. 274만4000㎡ ▸ 합강동 스마트시티 전체 사업 면적 / 4개 블록 ▸ 합강동 84㎡ 아파트 나눠 공급하는 단지 수 / 1년 전매제한 ▸ 분양가상한제 적용에 실거주 의무는 없음",
+    "당첨자 발표일 달라 중복 신청 가능. 발표일 분리된 세종 26·28단지는 각각 중복 신청 허용 / 2025년 11월 이전 세종 거주자에게 해당지역 청약 부여 / 단지별 2029년 5월부터 2030년 1월까지 순차 입주"
   ],
   "image_paths": [
-    "cards/20261205/draft08_01.png",
-    "cards/20261205/draft08_02.png",
-    "cards/20261205/draft08_03.png",
-    "cards/20261205/draft08_04.png",
-    "cards/20261205/draft08_05.png"
+    "cards/20261206/draft08_01.png",
+    "cards/20261206/draft08_02.png",
+    "cards/20261206/draft08_03.png",
+    "cards/20261206/draft08_04.png",
+    "cards/20261206/draft08_05.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261205/draft08_01.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261205/draft08_02.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261205/draft08_03.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261205/draft08_04.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261205/draft08_05.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261206/draft08_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261206/draft08_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261206/draft08_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261206/draft08_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261206/draft08_05.png"
   ],
-  "created_at": "2026-12-05T12:21:24+09:00"
+  "created_at": "2026-12-06T12:05:39+09:00"
 }

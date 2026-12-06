@@ -113,7 +113,7 @@ def main() -> None:
             script = _fallback_from_draft(draft)
             draft["reels"] = script
         if not script.get("backgrounds"):
-            # 카드에 쓴 사진이 없으면 카드 이미지를 흐리게 깔아 브랜드 배경으로 쓴다
+            # 카드에 쓴 사진이 없으면 카드 이미지를 배경으로 쓴다 (카드는 화면 가운데에 선명하게, 뒤에만 흐리게)
             script["backgrounds"] = [p for p in (draft.get("image_paths") or [])[:3] if p]
             script.setdefault("background_blur", 26)
         if args.script_only:

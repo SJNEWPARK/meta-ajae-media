@@ -20,71 +20,9 @@
 
 ---
 
-## 오늘의 카드뉴스 (2026-12-06 22:23 기준)
+## 오늘의 카드뉴스 (2026-12-06 22:27 기준)
 
-**초안 10개**가 올리기를 기다리고 있습니다. 올린 초안은 이 목록에서 사라지고, 올리지 않은 초안은 다음 초안이 만들어질 때 바뀝니다.
-
-### 1. [경제] 스마트폰 없는 AI 비서 전쟁
-
-- 기사: [오픈AI·메타도 'AI 비서' 출격…디지털 경제 주도권 누가 쥐나](https://www.msn.com/ko-kr/news/other/오픈ai-메타도-ai-비서-출격-디지털-경제-주도권-누가-쥐나/ar-AA2iQPHd) · 한국경제 on MSN
-- 작성 모델: `gemini-3.8-flash` · 기사 3건 / 본문 5568자
-
-<p>
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261206/draft01_01.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261206/draft01_02.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261206/draft01_03.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261206/draft01_04.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261206/draft01_05.png" width="150">
-</p>
-
-▶ [릴스 32초 영상 보기](https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261206/draft01.mp4) <img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261206/draft01_cover.jpg" width="110">
-
-<details><summary>장별 제목 보기</summary>
-
-| 장 | 제목 |
-| --- | --- |
-| 1 | 스마트폰 없는 AI 비서 전쟁 |
-| 2 | 빅테크 AI 비서 하드웨어 격돌 |
-| 3 | 소프트웨어에서 기기로 번진 패권 |
-| 4 | 수치로 입증된 비서 시장의 폭발력 |
-| 5 | 모바일 생태계 흔들 전용 기기 경쟁 |
-
-</details>
-
-<details><summary>🎬 릴스 대본 보기</summary>
-
-- 헤드라인: 스마트폰 없는 AI 비서 전쟁 / 경제 뉴스 · 5장 요약
-- 1. 스마트폰 없는 AI 비서 전쟁. 소식입니다.  _(자막: 스마트폰 없는 AI 비서 전쟁. · 표정: `surprised`)_
-- 2. 빅테크 AI 비서 하드웨어 격돌. 메타, 299달러 휴대용 기기 뮤즈 참 판매.  _(자막: 빅테크 AI 비서 하드웨어 격돌 / 메타, 299달러 휴대용 기기 · 표정: `thinking`)_
-- 3. 소프트웨어에서 기기로 번진 패권. 2026년 9월 ▸ 메타 뮤즈 출시로 점유율 확대.  _(자막: 소프트웨어에서 기기로 번진 패권 / 2026년 9월 ▸ 메타 뮤즈 · 표정: `serious`)_
-- 4. 수치로 입증된 비서 시장의 폭발력. 메타 뮤즈, 출시 40일 만에 1020만건 다운로드.  _(자막: 수치로 입증된 비서 시장의 폭발력 / 메타 뮤즈, 출시 40일 만에 · 표정: `angry`)_
-- 5. 모바일 생태계 흔들 전용 기기 경쟁. 국내 플랫폼, 외부 AI 접근 제한 조치 단행.  _(자막: 모바일 생태계 흔들 전용 기기 / 국내 플랫폼, 외부 AI 접근 · 표정: `worried`)_
-
-</details>
-
-<details><summary>인스타 글(캡션) 보기</summary>
-
-```
-📌 스마트폰 없는 AI 비서 전쟁
-메타와 오픈AI가 전용 기기로 맞붙는다
-
-✔️ 빅테크 AI 비서 하드웨어 격돌
-✔️ 소프트웨어에서 기기로 번진 패권
-✔️ 수치로 입증된 비서 시장의 폭발력
-✔️ 모바일 생태계 흔들 전용 기기 경쟁
-
-💬 메타아재 한마디: 화면 없는 비서가 폰 생태계를 뒤흔든다
-🗞️ 출처: 이데일리 · 2026-09-30 / 매일경제 · 2026-12-02
-📷 사진: InvadingInvader / CC BY-SA 4.0 / Wikimedia Commons
-📷 사진: HaeB / CC BY-SA 4.0 / Wikimedia Commons
-📷 사진: TechCrunch / CC BY 2.0 / Wikimedia Commons
-
-#메타아재 #IT테크 #카드뉴스 #뉴스정리 #메타 #오픈AI
-```
-
-</details>
-
----
+**초안 9개**가 올리기를 기다리고 있습니다. 올린 초안은 이 목록에서 사라지고, 올리지 않은 초안은 다음 초안이 만들어질 때 바뀝니다.
 
 ### 2. [경제] 평균 자산 6억 육박에도 한가운데는 제자리
 

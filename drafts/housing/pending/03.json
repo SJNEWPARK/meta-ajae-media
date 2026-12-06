@@ -8,7 +8,7 @@
   "source": "SH",
   "link": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=313843",
   "schedule_text": "접수 12.14(월)~12.16(수)",
-  "dday": "접수 D-9",
+  "dday": "접수 D-8",
   "facts": [
     "서울시 무주택시민 · 도시근로자 월평균소득 100~180% 이하·부동산 2.15억·자동차 4,542만원"
   ],
@@ -40,7 +40,7 @@
     "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/housing/sh-313843/3.png",
     "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/housing/sh-313843/4.png"
   ],
-  "created_at": "2026-12-05T12:49:03+09:00",
+  "created_at": "2026-12-06T12:30:05+09:00",
   "used_model": "gemini-3.5-flash-lite",
   "number": 3
 }

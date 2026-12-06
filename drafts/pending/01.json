@@ -38,5 +38,71 @@
     "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261206/draft01_04.png",
     "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261206/draft01_05.png"
   ],
-  "created_at": "2026-12-06T11:52:20+09:00"
+  "created_at": "2026-12-06T11:52:20+09:00",
+  "reels": {
+    "headline": [
+      "스마트폰 없는 AI 비서 전쟁",
+      "경제 뉴스 · 5장 요약"
+    ],
+    "sentences": [
+      {
+        "text": "스마트폰 없는 AI 비서 전쟁. 소식입니다.",
+        "caption": [
+          "스마트폰 없는 AI 비서 전쟁."
+        ],
+        "emotion": "surprised",
+        "badge": "스마트폰 없는 AI 비서"
+      },
+      {
+        "text": "빅테크 AI 비서 하드웨어 격돌. 메타, 299달러 휴대용 기기 뮤즈 참 판매.",
+        "caption": [
+          "빅테크 AI 비서 하드웨어 격돌",
+          "메타, 299달러 휴대용 기기"
+        ],
+        "emotion": "thinking",
+        "badge": "빅테크 AI 비서"
+      },
+      {
+        "text": "소프트웨어에서 기기로 번진 패권. 2026년 9월 ▸ 메타 뮤즈 출시로 점유율 확대.",
+        "caption": [
+          "소프트웨어에서 기기로 번진 패권",
+          "2026년 9월 ▸ 메타 뮤즈"
+        ],
+        "emotion": "serious",
+        "badge": "소프트웨어에서 기기로"
+      },
+      {
+        "text": "수치로 입증된 비서 시장의 폭발력. 메타 뮤즈, 출시 40일 만에 1020만건 다운로드.",
+        "caption": [
+          "수치로 입증된 비서 시장의 폭발력",
+          "메타 뮤즈, 출시 40일 만에"
+        ],
+        "emotion": "angry",
+        "badge": "수치로 입증된 비서"
+      },
+      {
+        "text": "모바일 생태계 흔들 전용 기기 경쟁. 국내 플랫폼, 외부 AI 접근 제한 조치 단행.",
+        "caption": [
+          "모바일 생태계 흔들 전용 기기",
+          "국내 플랫폼, 외부 AI 접근"
+        ],
+        "emotion": "worried",
+        "badge": "모바일 생태계 흔들 전용"
+      }
+    ],
+    "source": "fallback",
+    "warning": "대본이 없어 카드 내용으로 임시 대본을 만들었습니다. 문장을 확인해 주세요.",
+    "backgrounds": [
+      "cards/20261206/draft01_01.png",
+      "cards/20261206/draft01_02.png",
+      "cards/20261206/draft01_03.png"
+    ],
+    "background_blur": 26,
+    "video_path": "reels/20261206/draft01.mp4",
+    "video_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261206/draft01.mp4",
+    "cover_path": "reels/20261206/draft01_cover.jpg",
+    "cover_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261206/draft01_cover.jpg",
+    "duration": 31.8,
+    "rendered_at": "2026-12-06T22:23:34+09:00"
+  }
 }

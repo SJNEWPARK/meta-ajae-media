@@ -5,3 +5,6 @@ studio/output_cards/
 studio/public_media/
 __pycache__/
 *.pyc
+
+# 릴스 렌더링 임시 파일
+studio/output_reels/

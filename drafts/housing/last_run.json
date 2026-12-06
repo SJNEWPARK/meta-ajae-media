@@ -1,0 +1,15 @@
+{
+ "status": {
+  "청약홈": "건너뜀: DATA_GO_KR_KEY 없음",
+  "마이홈": "건너뜀: DATA_GO_KR_KEY 없음",
+  "LH": "건너뜀: DATA_GO_KR_KEY 없음",
+  "서울 SH": "OK 6건",
+  "실거래가": "건너뜀: 키 없음",
+  "공고문 읽기(Gemini)": "켜짐",
+  "입지": "OpenStreetMap (카카오 키 없음)"
+ },
+ "active": 6,
+ "made": 6,
+ "skipped_published": 0,
+ "list_only": []
+}

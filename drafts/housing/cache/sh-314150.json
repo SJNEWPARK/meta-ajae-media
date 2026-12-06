@@ -1,0 +1,48 @@
+{
+  "address": "서울특별시 강남구, 강동구, 마포구, 서초구, 관악구, 광진구 일원",
+  "total_households": null,
+  "supply_count": 25,
+  "payment": {
+    "contract_pct": null,
+    "middle_pct": null,
+    "balance_pct": null,
+    "middle_count": null
+  },
+  "middle_loan": {
+    "group_loan": null,
+    "interest": null,
+    "note": null
+  },
+  "resale_limit": "없음",
+  "residence_duty": "없음",
+  "rewin_limit": null,
+  "residence_requirement": "서울시 거주 자립준비청년",
+  "who": "자립준비청년(보호종료아동·청소년복지시설 퇴소자)",
+  "income_asset": "무주택자(본인)",
+  "layout": {
+    "bay": null,
+    "type": "혼합",
+    "note": null
+  },
+  "rents": [],
+  "lease_term": "최장 20년",
+  "conversion": "임대료의 최대 60~80% 보증금 전환 가능",
+  "schedule": {
+    "announce": "2026-11-30",
+    "receipt_start": "2026-12-14",
+    "receipt_end": "2026-12-18",
+    "docs": "2026-12-21",
+    "winner": "2027-02-19",
+    "contract_start": "2027-03-02",
+    "contract_end": "2027-03-05",
+    "move_in": "2027-03"
+  },
+  "highlights": [
+    "시중 시세 30% 수준 임대",
+    "임대보증금 100만원 정액",
+    "최장 20년 거주 가능"
+  ],
+  "_model": "gemini-3.5-flash-lite",
+  "_source_url": "https://www.i-sh.co.kr/main/com/file/innoFD.do?brdId=GS0401&seq=314150&fileSeq=1&fileTp=A",
+  "_hash": "4a17880f6e27"
+}

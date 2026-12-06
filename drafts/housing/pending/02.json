@@ -1,0 +1,45 @@
+{
+  "notice_key": "sh-313610",
+  "keyword": "청약",
+  "badge": "영구임대주택",
+  "region_text": "서울",
+  "series_title": "2026년 영구임대주택 예비입주자 모집",
+  "title": "2026년 영구임대주택 예비입주자모집 공고",
+  "source": "SH",
+  "link": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=313610",
+  "schedule_text": "접수 11.30(월)~12.4(금)",
+  "dday": "",
+  "facts": [
+    "보증금 170만~ · 월 4만~",
+    "영구임대주택 입주자 자격에 해당하며 소득 및 자산 기준을 충족하는 사람 · 월평균소득 70% 이하(가구원수별 차등), 총자산 24,500만원·자동차 4,542만원 이하"
+  ],
+  "warnings": [],
+  "card_titles": [
+    "돈: 보증금·월세",
+    "자격·규제",
+    "입지·상품성",
+    "일정"
+  ],
+  "caption": "[영구임대주택] 서울 2026년 영구임대주택 예비입주자 모집\n\n📅 접수 11.30(월)~12.4(금) · 발표 3.25(목)\n💰 보증금 170만~ · 월 4만~\n✅ 영구임대주택 입주자 자격에 해당하며 소득 및 자산 기준을 충족하는 사람 · 월평균소득 70% 이하(가구원수별 차등), 총자산 24,500만원·자동차 4,542만원 이하\n※ 대출·규제는 2026-12-03 기준 규정으로 추정한 값이며 개인 소득·주택 수에 따라 다릅니다.\n※ 정보 제공용이며 청약 권유가 아닙니다. 반드시 입주자모집공고문을 확인하세요.\n\n출처: SH\n\n#청약 #메타아재 #내집마련 #공공임대 #임대주택 #서울청약",
+  "alt_texts": [
+    "2026년 영구임대주택 예비입주자 모집 자금 계획",
+    "2026년 영구임대주택 예비입주자 모집 청약 자격과 규제",
+    "2026년 영구임대주택 예비입주자 모집 입지와 단지 정보",
+    "2026년 영구임대주택 예비입주자 모집 청약 일정"
+  ],
+  "image_paths": [
+    "cards/housing/sh-313610/1.png",
+    "cards/housing/sh-313610/2.png",
+    "cards/housing/sh-313610/3.png",
+    "cards/housing/sh-313610/4.png"
+  ],
+  "image_urls": [
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/housing/sh-313610/1.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/housing/sh-313610/2.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/housing/sh-313610/3.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/housing/sh-313610/4.png"
+  ],
+  "created_at": "2026-12-06T12:27:48+09:00",
+  "used_model": "gemini-3.5-flash-lite",
+  "number": 2
+}

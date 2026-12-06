@@ -1,0 +1,42 @@
+{
+  "number": 3,
+  "keyword": "AI",
+  "title": "몇 년 안에 인류 멸종…잇단 AI 파국 경고",
+  "source": "SBS 뉴스 on MSN",
+  "link": "https://www.msn.com/ko-kr/news/other/몇-년-안에-인류-멸종-잇단-ai-파국-경고/ar-AA2iVBh9",
+  "series_title": "인류 멸종 경고, AI 훈련 중단 촉구",
+  "used_model": "gemini-3.8-flash",
+  "article_count": 3,
+  "article_chars": 4887,
+  "warnings": [],
+  "card_titles": [
+    "인류 멸종 경고, AI 훈련 중단 촉구",
+    "정보기관 수장과 초기 투자자 파국 경고",
+    "연구자 연쇄 사임부터 정보기관 경고까지",
+    "훈련 멈춰라 vs 당장 드러난 위협부터",
+    "암호체계 불안에 가상화폐 급락 파장"
+  ],
+  "caption": "📌 인류 멸종 경고, AI 훈련 중단 촉구\n빅테크 투자자와 영국 정보기관 수장의 동시 경고\n\n✔️ 정보기관 수장과 초기 투자자 파국 경고\n✔️ 연구자 연쇄 사임부터 정보기관 경고까지\n✔️ 훈련 멈춰라 vs 당장 드러난 위협부터\n✔️ 암호체계 불안에 가상화폐 급락 파장\n\n💬 메타아재 한마디: 기술 공포가 금융시장 가격 폭락으로 먼저 번졌다\n🗞️ 출처: SBS 뉴스 · 2026-12-05 / 매일경제 · 2026-12-06 / 동아사이언스 · 2026-09-23\n📷 사진: HaeB / CC BY-SA 4.0 / Wikimedia Commons\n📷 사진: Stimqdrmtmob / CC BY-SA 3.0 / Wikimedia Commons\n📷 사진: 작자 미상 / CC BY-SA 3.0 / Wikimedia Commons\n📷 사진: TechCrunch / CC BY 2.0 / Wikimedia Commons\n\n#메타아재 #국제 #카드뉴스 #뉴스정리",
+  "alt_texts": [
+    "인류 멸종 경고, AI 훈련 중단 촉구.",
+    "정보기관 수장과 초기 투자자 파국 경고. 얀 탈린 5일(현지시간) AI 훈련 중단 촉구 / 영국 MI6 국장 AI의 무기 악용 위험 지적 / 런던 도심서 규제 촉구하는 AI 반대 시위",
+    "연구자 연쇄 사임부터 정보기관 경고까지. 2026년 9월 ▸ 앤트로픽 연구원 통제불능 사임 / 2026년 9월 ▸ 10년 내 멸종 위험 10% 제시 / 2026년 12월 ▸ 英 정보기관 도하서 위험 공식화",
+    "훈련 멈춰라 vs 당장 드러난 위협부터. 얀 탈린 ▸ 새 데이터 학습 멈추고 위험 파악 / 다리오 아모데이 ▸ 훈련 전면 중단 아닌 속도 조절 / 일부 과학자 ▸ 허위정보와 사이버 공격 먼저 대응",
+    "암호체계 불안에 가상화폐 급락 파장. 비트코인 5일 한때 4만800달러대로 폭락 / 보안 우려로 고점 대비 절반 가까이 가격 하락 / 독립적 외부 평가자 도입 여부 지켜볼 시점"
+  ],
+  "image_paths": [
+    "cards/20261206/draft03_01.png",
+    "cards/20261206/draft03_02.png",
+    "cards/20261206/draft03_03.png",
+    "cards/20261206/draft03_04.png",
+    "cards/20261206/draft03_05.png"
+  ],
+  "image_urls": [
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261206/draft03_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261206/draft03_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261206/draft03_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261206/draft03_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261206/draft03_05.png"
+  ],
+  "created_at": "2026-12-06T11:55:33+09:00"
+}

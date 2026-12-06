@@ -1,0 +1,48 @@
+{
+  "address": "서울특별시",
+  "total_households": 7000,
+  "supply_count": 7000,
+  "payment": {
+    "contract_pct": null,
+    "middle_pct": null,
+    "balance_pct": null,
+    "middle_count": null
+  },
+  "middle_loan": {
+    "group_loan": null,
+    "interest": null,
+    "note": null
+  },
+  "resale_limit": null,
+  "residence_duty": null,
+  "rewin_limit": null,
+  "residence_requirement": "입주자모집공고일 현재 서울특별시에 주민등록이 등재된 무주택세대구성원",
+  "who": "서울시 무주택시민",
+  "income_asset": "도시근로자 월평균소득 100~180% 이하·부동산 2.15억·자동차 4,542만원",
+  "layout": {
+    "bay": null,
+    "type": null,
+    "note": null
+  },
+  "rents": [],
+  "lease_term": "최장 10년",
+  "conversion": "가능 (전세전환율 5%)",
+  "schedule": {
+    "announce": "2026-11-25",
+    "receipt_start": "2026-12-14",
+    "receipt_end": "2026-12-16",
+    "docs": null,
+    "winner": "2027-03-18",
+    "contract_start": null,
+    "contract_end": "2028-03-17",
+    "move_in": null
+  },
+  "highlights": [
+    "보증금 40% 무이자 지원(최대 7천만원)",
+    "임대인 중개보수 전액 지원",
+    "신혼부부 미리내집 연계형 지원"
+  ],
+  "_model": "gemini-3.5-flash-lite",
+  "_source_url": "https://www.i-sh.co.kr/main/com/file/innoFD.do?brdId=GS0401&seq=313843&fileSeq=1&fileTp=A",
+  "_hash": "17141c8b9307"
+}

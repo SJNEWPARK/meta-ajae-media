@@ -1,44 +1,42 @@
 {
   "number": 7,
   "keyword": "수도권 청약",
-  "title": "수도권 아파트 39세대 당첨된 청약통장 불법 거래…118명 검거",
-  "source": "아시아경제",
-  "link": "https://www.asiae.co.kr/article/2026120111322371530",
-  "series_title": "청약통장 불법 거래 118명 검거",
-  "used_model": "gemini-3.5-flash-lite",
-  "article_count": 3,
-  "article_chars": 5464,
-  "warnings": [
-    "기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요."
-  ],
+  "title": "\"3억 챙기세요\"…군인·다자녀 특공 노린 불법청약 일당 무더기 검거",
+  "source": "연합뉴스",
+  "link": "https://www.yna.co.kr/view/MYH20261201021600038",
+  "series_title": "군인·다자녀 특공 가로챈 청약 일당 검거",
+  "used_model": "gemini-3.8-flash",
+  "article_count": 1,
+  "article_chars": 1052,
+  "warnings": [],
   "card_titles": [
-    "청약통장 불법 거래 118명 검거",
-    "39세대 분양권 노린 조직적 불법 청약",
-    "5년 동안 이어진 수도권 불법 거래 실태",
-    "군인 통장까지 노린 브로커와 경찰 수사",
-    "부정 당첨 아파트 계약 취소와 추가 수사"
+    "군인·다자녀 특공 가로챈 청약 일당 검거",
+    "수도권 아파트 39채 가로챈 118명 송치",
+    "2021년부터 이어진 조직적 불법 청약",
+    "숫자로 보는 419억원대 불법청약 실태",
+    "39가구 계약 취소와 범죄수익 환수 착수"
   ],
-  "caption": "📌 청약통장 불법 거래 118명 검거\n수도권 아파트 39세대가 무더기로 부정 당첨됐다\n\n✔️ 39세대 분양권 노린 조직적 불법 청약\n✔️ 5년 동안 이어진 수도권 불법 거래 실태\n✔️ 군인 통장까지 노린 브로커와 경찰 수사\n✔️ 부정 당첨 아파트 계약 취소와 추가 수사\n\n💬 메타아재 한마디: 청약통장 매매는 주택법 위반으로 엄중히 처벌된다\n🗞️ 출처: 아시아경제 · 세계일보 · 파이낸셜뉴스 · 2026-12-01\n📷 사진: hyolee2 / CC BY-SA 3.0 / Wikimedia Commons\n📷 사진: TheSanFranRacer / CC BY-SA 4.0 / Wikimedia Commons\n📷 사진: Minseong Kim / CC BY-SA 4.0 / Wikimedia Commons\n\n#메타아재 #사회 #카드뉴스 #뉴스정리 #청약브로커",
+  "caption": "📌 군인·다자녀 특공 가로챈 청약 일당 검거\n통장 사들여 419억원대 아파트 부정당첨\n\n✔️ 수도권 아파트 39채 가로챈 118명 송치\n✔️ 2021년부터 이어진 조직적 불법 청약\n✔️ 숫자로 보는 419억원대 불법청약 실태\n✔️ 39가구 계약 취소와 범죄수익 환수 착수\n\n💬 메타아재 한마디: 불법 청약 당첨은 계약 취소와 세무 조치로 직결\n🗞️ 출처: 연합뉴스 · 2026-12-01\n※ 투자 권유가 아닌 정보 제공 목적입니다\n📷 사진: hyolee2 / CC BY-SA 3.0 / Wikimedia Commons\n📷 사진: Mark Zastrow / CC BY 2.0 / Wikimedia Commons\n\n#메타아재 #부동산 #카드뉴스 #뉴스정리 #서울경찰청광역범죄수사대",
   "alt_texts": [
-    "청약통장 불법 거래 118명 검거.",
-    "39세대 분양권 노린 조직적 불법 청약. 서울경찰청이 주택법 위반 혐의로 총 118명을 검거 / 모집책들이 SNS 미끼 광고로 청약통장 보유자를 유인 / 명의자들은 300만~2000만원의 금품을 받고 서류 양도",
-    "5년 동안 이어진 수도권 불법 거래 실태. 2021년 8월부터 수도권 분양시장에서 조직적 범행 시작 / 2023년 9월부터 SNS 미끼 광고로 가담자 대거 모집 / 경찰이 압수물 분석을 통해 419억원 상당 범행 전모 확인",
-    "군인 통장까지 노린 브로커와 경찰 수사. 브로커들은 군인아파트 전단으로 장기복무 군인 포섭 / 군인 11명 통장으로 서초구 반포동 아파트 2건 당첨 / 경찰은 국토교통부에 계약 취소 및 과세 조치 통보",
-    "부정 당첨 아파트 계약 취소와 추가 수사. 부정한 방법으로 당첨된 39세대 공급계약 취소 추진 / 국세청에 통보되어 소득세 등 과세 조치 이뤄질 예정 / 경찰은 브로커들의 여죄와 범죄 수익금 전수 조사 방침"
+    "군인·다자녀 특공 가로챈 청약 일당 검거.",
+    "수도권 아파트 39채 가로챈 118명 송치. 서울경찰청, 브로커 등 118명 검거해 송치 / 군인·다자녀 특별공급 통장 매입해 불법 청약 / 강남 2건 포함해 서울 12가구와 경기·인천 당첨",
+    "2021년부터 이어진 조직적 불법 청약. 2021년 ▸ 최대 2천만 원 미끼로 통장 매입 시작 / 올해 ▸ SNS 대출 광고로 다자녀 가구 추가 유인 / 10월 ▸ 통장 14건 부정 청약한 50대 브로커 구속",
+    "숫자로 보는 419억원대 불법청약 실태. 부정 당첨 아파트 39채 시세 ▸ 총 419억 원 / 사들인 통장으로 시도한 아파트 청약 ▸ 총 62건 / 군인 아파트 전단에 적힌 보상액 ▸ 3억 원 이상",
+    "39가구 계약 취소와 범죄수익 환수 착수. 부정 당첨된 39세대 아파트 분양 계약 취소 통보 / 명의 대여자 과세 조치와 청약 자격 제한 추진 / 경찰의 범죄수익 전수 조사 및 양도자 추가 추적"
   ],
   "image_paths": [
-    "cards/20261203/draft07_01.png",
-    "cards/20261203/draft07_02.png",
-    "cards/20261203/draft07_03.png",
-    "cards/20261203/draft07_04.png",
-    "cards/20261203/draft07_05.png"
+    "cards/20261206/draft07_01.png",
+    "cards/20261206/draft07_02.png",
+    "cards/20261206/draft07_03.png",
+    "cards/20261206/draft07_04.png",
+    "cards/20261206/draft07_05.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261203/draft07_01.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261203/draft07_02.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261203/draft07_03.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261203/draft07_04.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261203/draft07_05.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261206/draft07_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261206/draft07_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261206/draft07_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261206/draft07_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261206/draft07_05.png"
   ],
-  "created_at": "2026-12-03T16:46:36+09:00"
+  "created_at": "2026-12-06T12:04:30+09:00"
 }

@@ -1,44 +1,42 @@
 {
   "number": 8,
   "keyword": "부동산 분양",
-  "title": "12월 전국 아파트 2만3223가구 분양 예정…전년 동월比 49%↑",
-  "source": "조선비즈 on MSN",
-  "link": "https://www.msn.com/ko-kr/news/other/12월-전국-아파트-2만3223가구-분양-예정-전년-동월比-49/ar-AA2iuWEs",
-  "series_title": "코스피 5500선 탈환",
-  "used_model": "gemini-3.5-flash-lite",
+  "title": "[부동산캘린더] 내주 세종스마트시티 엘 수자인 등 9천666가구 분양",
+  "source": "연합뉴스 on MSN",
+  "link": "https://www.msn.com/ko-kr/money/일반/부동산캘린더-내주-세종스마트시티-엘-수자인-등-9천666가구-분양/ar-AA2iSMG7",
+  "series_title": "12월 전국 9666가구 분양 개시",
+  "used_model": "gemini-3.8-flash",
   "article_count": 3,
-  "article_chars": 7666,
-  "warnings": [
-    "기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요."
-  ],
+  "article_chars": 3009,
+  "warnings": [],
   "card_titles": [
-    "코스피 5500선 탈환",
-    "코스피 5518.27로 마감",
-    "외국인·기관의 순매수 유입",
-    "지표로 보는 증시 수급",
-    "단기 급등 이후의 증시 흐름"
+    "12월 전국 9666가구 분양 개시",
+    "세종과 수도권 등 12개 단지 청약",
+    "2018년 지정 후 첫 시범도시 공급",
+    "4개 블록과 1년 전매제한 규제",
+    "당첨자 발표일 달라 중복 신청 가능"
   ],
-  "caption": "📌 코스피 5500선 탈환\n외국인 1.1조 순매수에 21거래일 만에 반등\n\n✔️ 코스피 5518.27로 마감\n✔️ 외국인·기관의 순매수 유입\n✔️ 지표로 보는 증시 수급\n✔️ 단기 급등 이후의 증시 흐름\n\n💬 메타아재 한마디: 외국인 순매수로 코스피 5500선 탈환\n🗞️ 출처: 한국거래소 · 2026-12-03\n※ 투자 권유가 아닌 정보 제공 목적입니다\n\n#메타아재 #증권 #카드뉴스 #뉴스정리 #한국거래소 #코스피",
+  "caption": "📌 12월 전국 9666가구 분양 개시\n세종 등 전국 12개 단지 청약 접수가 진행된다\n\n✔️ 세종과 수도권 등 12개 단지 청약\n✔️ 2018년 지정 후 첫 시범도시 공급\n✔️ 4개 블록과 1년 전매제한 규제\n✔️ 당첨자 발표일 달라 중복 신청 가능\n\n💬 메타아재 한마디: 세종 첫 스마트시티에 전매제한 1년 조건이 붙었다\n🗞️ 출처: 리얼투데이 · 2026-12-05 / 뉴스티앤티 · 2026-11-30\n※ 투자 권유가 아닌 정보 제공 목적입니다\n📷 사진: Minseong Kim / CC BY-SA 4.0 / Wikimedia Commons\n\n#메타아재 #부동산 #카드뉴스 #뉴스정리 #리얼투데이 #BS한양",
   "alt_texts": [
-    "코스피 5500선 탈환.",
-    "코스피 5518.27로 마감. 3일 코스피 지수의 5518.27 거래 마감 / 전 거래일 대비 169.41포인트 급등 기록 / 3.17%의 상승률로 강세 시현",
-    "외국인·기관의 순매수 유입. 외국인과 금융투자 및 연기금의 순매수 유입 / 밸류에이션 정상화에 따른 반등세 지속 / 코스피의 6거래일 연속 상승세 기록",
-    "지표로 보는 증시 수급. 21거래일 만의 코스피 5500선 고지 탈환 / 개인 투자자의 코스피 시장 2.8조원 순매도 / 외국인 투자자의 코스피 시장 1.1조원 순매수",
-    "단기 급등 이후의 증시 흐름. 코스피의 21거래일 만에 5500선 탈환 / 개인과 외국인의 엇갈린 수급 방향성 주목 / 밸류에이션 정상화에 따른 추가 반등세 점검"
+    "12월 전국 9666가구 분양 개시.",
+    "세종과 수도권 등 12개 단지 청약. 리얼투데이, 전국 12개 단지 9666가구 접수 발표 / 세종 스마트시티 첫 공동주택 2191가구 공급 착수 / 용인 반도체클러스터 661가구 등 1순위 청약 개시",
+    "2018년 지정 후 첫 시범도시 공급. 2018년 ▸ 세종 5-1생활권 국가시범도시 선정 / 2026년 11월 ▸ 합강동 견본주택 열고 선도지구 분양 / 12월 7일 ▸ 아파트 특별공급 시작으로 순위별 청약 돌입",
+    "4개 블록과 1년 전매제한 규제. 274만4000㎡ ▸ 합강동 스마트시티 전체 사업 면적 / 4개 블록 ▸ 합강동 84㎡ 아파트 나눠 공급하는 단지 수 / 1년 전매제한 ▸ 분양가상한제 적용에 실거주 의무는 없음",
+    "당첨자 발표일 달라 중복 신청 가능. 발표일 분리된 세종 26·28단지는 각각 중복 신청 허용 / 2025년 11월 이전 세종 거주자에게 해당지역 청약 부여 / 단지별 2029년 5월부터 2030년 1월까지 순차 입주"
   ],
   "image_paths": [
-    "cards/20261203/draft08_01.png",
-    "cards/20261203/draft08_02.png",
-    "cards/20261203/draft08_03.png",
-    "cards/20261203/draft08_04.png",
-    "cards/20261203/draft08_05.png"
+    "cards/20261206/draft08_01.png",
+    "cards/20261206/draft08_02.png",
+    "cards/20261206/draft08_03.png",
+    "cards/20261206/draft08_04.png",
+    "cards/20261206/draft08_05.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261203/draft08_01.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261203/draft08_02.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261203/draft08_03.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261203/draft08_04.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261203/draft08_05.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261206/draft08_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261206/draft08_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261206/draft08_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261206/draft08_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261206/draft08_05.png"
   ],
-  "created_at": "2026-12-03T16:47:17+09:00"
+  "created_at": "2026-12-06T12:05:39+09:00"
 }

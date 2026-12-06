@@ -178,6 +178,10 @@ C. {TYPE_LABELS["C"]}
 3. 본문(2~{n}장): bullet 정확히 3개. 각 bullet은 15~28자.
 4. bullet 하나 = 완결된 정보 하나. "주어 + 무엇을/어떻게" 형태로 쓴다.
    단어만 단독으로 쓰지 않는다. (예: "96세" ✗ → "향년 96세, 사인은 비공개" ✓)
+4-1. 카드 2~{n}장은 "무슨 일 → 왜(배경·원인) → 그래서(결과·영향)" 흐름이 이어지게 쓴다.
+   앞 카드에서 꺼낸 말을 다음 카드가 받아 이어 쓰면 맥락이 살아난다.
+   가능하면 bullet 안에 원인·결과가 드러나게 쓴다. (예: "금리 인하로 예금 이탈 가속" ✓ / "예금 이탈" ✗)
+4-2. 제목도 결론만 던지지 말고, 무슨 일 때문에 생긴 일인지 한 조각 담는다. (예: "전세난에 월세로" ✓)
 5. 문체: 명사형 종결(~발표, ~예정, ~로). "~습니다", "~했다" 금지.
 6. 같은 숫자·같은 사실은 {n}장 전체에서 한 번만 쓴다.
    예외: 표지에 쓴 숫자는 뒤 카드 한 곳에서만 자세히 풀어쓸 수 있다.
@@ -1039,3 +1043,208 @@ def generate_panel_image_base64(
                 return f"data:image/png;base64,{b64}"
 
     return None
+
+
+# ---------------------------------------------------------------------------
+# 6. 릴스(9:16 숏폼) 대본
+# ---------------------------------------------------------------------------
+
+REELS_EMOTIONS = ("surprised", "thinking", "serious", "angry", "worried", "happy", "smile", "sad")
+
+
+def build_reels_system_prompt() -> str:
+    """카드 원고를 20~30초 릴스 대본(2줄 헤드라인 + 4~5문장 나레이션)으로 바꾸는 프롬프트."""
+    return f"""# 역할
+너는 인스타그램 릴스(9:16 숏폼) 뉴스 해설 대본 작가다. 계정은 @metamon.zip, 진행자 캐릭터는 '메타아재'다.
+아래 <카드 원고>는 기사에서 뽑은 사실만으로 만든 카드뉴스다. 이걸 20~30초짜리 릴스 대본으로 다시 쓴다.
+보는 사람은 영상을 1~2초만 보고 넘길 수도 있다. 첫 문장과 첫 화면(헤드라인)만으로 "무슨 일인지" 잡혀야 한다.
+
+# 작성 규칙
+1. headline: 2줄. 1줄은 16자 이내, 2줄은 20자 이내. 숫자·고유명사를 넣어 0.5초 만에 사건이 보이게 쓴다.
+   (예: "군인·다자녀 노린 '3억 전단지'" / "419억 불법청약 118명 검거")
+2. sentences: 정확히 4~5문장. 순서는 ① 훅(무슨 일) → ② 왜/어떻게(배경·수법) → ③ 규모·숫자 → ④ 결과 → ⑤ 의미·주의.
+   앞 문장과 뒤 문장이 '그래서 / 그런데 / 이 때문에 / 결국' 같은 말로 이어지게 쓴다. 문장을 떼어 놓아도 말이 되게.
+3. 말투: 사람이 읽어 주는 구어체. "~습니다/~입니다"와 "~해요"를 섞고, 한 문장은 25~45자.
+   명사만 나열하지 않는다. ("청약통장 매입" ✗ → "브로커들이 청약통장을 최대 2천만 원에 사들였습니다" ✓)
+4. 숫자·날짜·인용은 <카드 원고>에 있는 것만, 표기 그대로 쓴다. 새 사실·추측·평가를 더하지 않는다.
+5. caption: 문장마다 자막 1~2줄. 한 줄 18자 이내. 그 문장의 핵심 숫자나 말이 들어가게. 나레이션을 그대로 베끼지 말고 줄여 쓴다.
+6. emotion: {", ".join(REELS_EMOTIONS)} 중 하나. 문장 분위기에 맞춘다
+   (놀람→surprised, 분석·배경→thinking, 규제·제재→serious, 부당·분노→angry, 걱정·주의→worried, 호재→happy, 밝은 마무리→smile, 슬픔→sad).
+   같은 표정이 3문장 넘게 이어지지 않게 한다.
+7. badge: 문장마다 자막 위에 붙는 짧은 라벨. 12자 이내, 핵심 숫자·키워드. (예: "39채 · 419억")
+8. credit: 사진·자료 출처 한 줄 (카드 원고의 출처를 짧게). 없으면 빈칸.
+
+# 사실 규칙 (가장 중요)
+- <카드 원고>에 없는 숫자·날짜·인물·사건은 절대 만들지 않는다.
+- 숫자는 표기 그대로. ("419억 원"을 "4조"로 바꾸지 않는다)
+- 카드에 없는 전망·권유·교훈을 넣지 않는다. 별세·사고 뉴스에는 농담을 넣지 않는다.
+
+# 출력 형식
+JSON 하나만 출력한다. 설명·인사말·코드블록 표시를 붙이지 않는다.
+{{
+  "headline": ["1줄", "2줄"],
+  "sentences": [
+    {{"text": "나레이션 문장", "caption": ["자막 1줄", "자막 2줄"], "emotion": "surprised", "badge": "핵심 숫자"}}
+  ],
+  "credit": ""
+}}
+"""
+
+
+def _reels_source_text(storyboard: list[dict[str, Any]], facts: dict[str, Any] | None, extra: str = "") -> str:
+    """대본 검증에 쓸 '원문에 있던 숫자' 모음."""
+    parts: list[str] = [extra]
+    for p in storyboard:
+        parts += [str(p.get("title") or p.get("headline") or ""), str(p.get("subtitle") or "")]
+        parts += [str(b) for b in (p.get("points") or p.get("bullets") or [])]
+        parts += [str(p.get("ajae_line") or ""), str(p.get("comment") or "")]
+    if facts:
+        parts.append(json.dumps(facts, ensure_ascii=False))
+    return "\n".join(x for x in parts if x)
+
+
+def _digits(text: str) -> str:
+    return re.sub(r"[^\d]", "", text or "")
+
+
+def _clip(text: str, n: int) -> str:
+    """숫자·단어 중간을 자르지 않는 자막 길이 제한."""
+    text = re.sub(r"\s+", " ", str(text or "")).strip()
+    if len(text) <= n:
+        return text
+    cut = text[:n]
+    m = re.search(r"\d[\d,.]*\s*[%억조만천원달러명채건세대]*$", cut)
+    if m and m.start() > 3:
+        cut = cut[: m.start()]
+    if " " in cut[n // 2:]:
+        cut = cut[: cut.rfind(" ")]
+    return cut.rstrip(" ,·-~…") or text[:n]
+
+
+def validate_reels_script(data: dict[str, Any], source_text: str) -> dict[str, Any]:
+    """AI가 쓴 대본에서 형식과 '없는 숫자'를 검사해 다듬는다. 숫자가 원문에 없으면 ValueError."""
+    headline = data.get("headline") or []
+    if isinstance(headline, str):
+        headline = [headline]
+    headline = [re.sub(r"\s+", " ", str(x)).strip() for x in headline if str(x).strip()][:2]
+    sentences_in = data.get("sentences") or []
+    sentences: list[dict[str, Any]] = []
+    for i, s in enumerate(sentences_in, start=1):
+        if not isinstance(s, dict):
+            continue
+        text = re.sub(r"\s+", " ", str(s.get("text") or "")).strip()
+        if not text:
+            continue
+        emotion = str(s.get("emotion") or "").strip().lower()
+        if emotion not in REELS_EMOTIONS:
+            emotion = REELS_EMOTIONS[(i - 1) % len(REELS_EMOTIONS)]
+        caption = s.get("caption") or ""
+        if isinstance(caption, str):
+            caption = [caption]
+        caption = [re.sub(r"\s+", " ", str(c)).strip()[:20] for c in caption if str(c).strip()][:2]
+        sentences.append({"text": text, "caption": [_clip(c, 20) for c in caption], "emotion": emotion,
+                          "badge": _clip(str(s.get("badge") or "").strip(), 14)})
+
+    if not headline or not (3 <= len(sentences) <= 6):
+        raise ValueError(f"대본 형식이 맞지 않습니다 (헤드라인 {len(headline)}줄, 문장 {len(sentences)}개)")
+
+    source_digits = _digits(source_text)
+    for s in sentences:
+        for token in re.findall(r"\d[\d,.]*", s["text"] + " " + " ".join(s["caption"])):
+            core = _digits(token)
+            if len(core) >= 2 and core not in source_digits:
+                raise ValueError(f"카드에 없는 숫자: {token}")
+
+    return {
+        "headline": headline,
+        "sentences": sentences[:5],
+        "credit": str(data.get("credit") or "").strip(),
+        "source": "ai",
+    }
+
+
+def build_fallback_reels_script(
+    news_title: str,
+    storyboard: list[dict[str, Any]],
+    facts: dict[str, Any] | None = None,
+) -> dict[str, Any]:
+    """AI 없이 카드 원고만으로 만드는 임시 대본 (렌더링 점검·키 없을 때). 품질 경고를 붙인다."""
+    cover = storyboard[0] if storyboard else {}
+    title = str(cover.get("title") or cover.get("headline") or news_title or "오늘의 소식")
+    subtitle = str(cover.get("subtitle") or "").strip()
+    headline = [title[:18]]
+    if subtitle:
+        headline.append(subtitle[:20])
+    elif len(storyboard) > 1:
+        headline.append(f"{len(storyboard)}장으로 보는 {str(cover.get('category') or '오늘의 이슈')}"[:20])
+
+    sentences: list[dict[str, Any]] = []
+    for i, p in enumerate(storyboard[:5]):
+        ptitle = str(p.get("title") or p.get("headline") or "").strip()
+        bullets = [str(b).strip() for b in (p.get("points") or p.get("bullets") or []) if str(b).strip()]
+        if i == 0:
+            text = f"{ptitle}. 카드뉴스로 자세히 보겠습니다."
+        elif bullets:
+            first = bullets[0].rstrip(". ")
+            text = f"{ptitle} 소식입니다. {first}."
+            if len(bullets) > 1 and len(text) < 40:
+                text = f"{ptitle} 소식입니다. {first}. {bullets[1].rstrip('. ')}."
+        else:
+            continue
+        if len(text) > 60:
+            text = text[:58].rstrip() + "…"
+        sentences.append({
+            "text": text,
+            "caption": [ptitle[:18]] + ([bullets[0][:18]] if bullets else []),
+            "emotion": ["surprised", "thinking", "serious", "angry", "worried"][min(i, 4)],
+            "badge": ptitle[:14],
+        })
+    if len(sentences) < 2:
+        sentences = [{"text": f"{news_title}. 자세한 내용은 카드뉴스에서 확인하세요.",
+                      "caption": [news_title[:18]], "emotion": "serious", "badge": ""}]
+    return {
+        "headline": headline,
+        "sentences": sentences,
+        "credit": "",
+        "source": "fallback",
+        "warning": "AI 대본 없이 카드 내용을 그대로 읽는 임시 대본입니다. 문장을 확인해 주세요.",
+    }
+
+
+def generate_reels_script(
+    news_title: str,
+    storyboard: list[dict[str, Any]],
+    facts: dict[str, Any] | None = None,
+    api_key: str | None = None,
+    log=print,
+) -> dict[str, Any]:
+    """카드 원고 → 릴스 대본. AI가 실패하면 카드만으로 만든 임시 대본을 돌려준다."""
+    system_prompt = build_reels_system_prompt()
+    payload = {
+        "series_title": news_title,
+        "cards": [
+            {
+                "title": p.get("title") or p.get("headline") or "",
+                "subtitle": p.get("subtitle") or "",
+                "bullets": p.get("points") or p.get("bullets") or [],
+            }
+            for p in storyboard
+        ],
+        "facts": facts or {},
+    }
+    user_input = "<카드 원고>\n" + json.dumps(payload, ensure_ascii=False) + "\n</카드 원고>"
+    source_text = _reels_source_text(storyboard, facts, news_title)
+
+    for mode, label, call in _available_callers(api_key):
+        try:
+            data = call(system_prompt, user_input)
+            script = validate_reels_script(data, source_text)
+            script["used_model"] = label
+            return script
+        except Exception as exc:
+            log(f"[릴스] {label} 대본 실패: {str(exc)[:90]} → 다음 모델")
+
+    script = build_fallback_reels_script(news_title, storyboard, facts)
+    script["used_model"] = "fallback"
+    log("[릴스] AI 대본을 못 만들어 카드 내용으로 임시 대본을 썼습니다")
+    return script

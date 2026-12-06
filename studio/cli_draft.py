@@ -10,13 +10,16 @@ cli_publish.py 로 원하는 번호만 골라 발행한다.
 from __future__ import annotations
 
 import argparse
+import base64
 import os
 import sys
 import traceback
+from io import BytesIO
 from pathlib import Path
 from typing import Any
 
 from dotenv import load_dotenv
+from PIL import Image
 
 from services.card_renderer import render_panel_png
 from services.draft_store import (
@@ -26,7 +29,12 @@ from services.draft_store import (
     save_draft,
     write_drafts_md,
 )
-from services.gemini_studio import InsufficientFactsError, generate_panel_image_base64, generate_storyboard
+from services.gemini_studio import (
+    InsufficientFactsError,
+    generate_panel_image_base64,
+    generate_reels_script,
+    generate_storyboard,
+)
 from services.news_collector import collect_article_bundle, fetch_google_news
 from services.photo_finder import attach_images
 
@@ -114,6 +122,38 @@ def make_one_draft(
             caption = caption + "\n" + "\n".join(f"📷 {c}" for c in credits)
         caption = f"{caption}\n\n{hashtags}".strip()
 
+        # 릴스 배경: 카드에 쓴 실제 사진(있으면)을 9:16 배경으로 같이 저장한다
+        reels_bg: list[str] = []
+        for idx, panel in enumerate(panels[:3], start=1):
+            data_url = panel.get("image_data_url") or ""
+            if "base64," not in data_url:
+                continue
+            try:
+                raw = base64.b64decode(data_url.split("base64,", 1)[1])
+                rel_bg = f"cards/{date_dir}/draft{number:02d}_bg{idx}.jpg"
+                Image.open(BytesIO(raw)).convert("RGB").save(root / rel_bg, quality=88)
+                reels_bg.append(rel_bg)
+            except Exception:
+                continue
+
+        # 릴스 대본 (2줄 헤드라인 + 4~5문장 나레이션·자막·표정). 실패해도 초안은 만든다
+        reels = None
+        if os.getenv("REELS_SCRIPT", "1").strip().lower() not in ("0", "false", "no"):
+            try:
+                reels = generate_reels_script(
+                    item["title"], panels, data.get("facts"), log=lambda m: print("      " + m, flush=True)
+                )
+            except Exception as exc:
+                print(f"      릴스 대본 실패: {str(exc)[:80]}", flush=True)
+        if reels:
+            reels["backgrounds"] = reels_bg
+            # 출처는 AI가 지어내지 않게 기사 출처로 고정한다
+            reels["credit"] = f"자료: {item.get('source', '')}".strip()[:40]
+
+        warnings = list(data.get("quality_warnings", []))
+        if reels and reels.get("warning"):
+            warnings.append(reels["warning"])
+
         from services.draft_store import raw_url
 
         return {
@@ -126,9 +166,10 @@ def make_one_draft(
             "used_model": data.get("used_model", ""),
             "article_count": data.get("article_count", len(bundle["articles"])),
             "article_chars": bundle["total_chars"],
-            "warnings": data.get("quality_warnings", []),
+            "warnings": warnings,
             "card_titles": [p.get("headline", "") for p in panels],
             "caption": caption,
+            "reels": reels,
             "alt_texts": [
                 f"{p.get('headline', '')}. {' / '.join(p.get('points') or [])}".strip() for p in panels
             ],

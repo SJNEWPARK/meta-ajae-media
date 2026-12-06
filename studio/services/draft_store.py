@@ -110,7 +110,11 @@ def write_drafts_md(root: Path) -> Path:
         "",
         f"1. 위쪽 **[Actions]({actions_url})** → 왼쪽 **카드뉴스 발행**",
         "2. 오른쪽 **Run workflow** → 올릴 **번호** 입력 (예: `1` 또는 `1,3` — 한 번에 2개까지, 하루 2~3개 권장)",
-        "3. 초록색 **Run workflow** 클릭",
+        "3. **올릴 형식**에서 `카드뉴스(여러 장)` 또는 `릴스(9:16 영상)` 선택",
+        "4. 초록색 **Run workflow** 클릭",
+        "",
+        f"> 릴스 영상은 **[Actions]({actions_url})** → **릴스 만들기** 로 먼저 만듭니다 (초안마다 20~30초).",
+        "> Actions 목록에 **릴스 만들기**가 안 보이면 `studio/workflows/README.md` 를 보고 워크플로를 설치하세요.",
         "",
         "> 인스타가 막지 않도록 한 번에 2개까지만, 5분 간격으로 올립니다. 최근 24시간 동안 청약 카드를 포함해 5개를 올렸으면 멈춥니다.",
         "> 번호 대신 `확인` 을 넣으면 아무것도 올리지 않고 토큰 상태와 최근 올린 개수만 보여 줍니다.",
@@ -151,10 +155,29 @@ def write_drafts_md(root: Path) -> Path:
             lines.append(f'<img src="{url}" width="150">')
         lines += ["</p>", ""]
 
+        reels = d.get("reels") or {}
+        if reels.get("video_url"):
+            length = f"{reels['duration']:.0f}초" if isinstance(reels.get("duration"), (int, float)) else ""
+            cover_url = reels.get("cover_url") or ""
+            cover = '<img src="%s" width="110">' % cover_url if cover_url else ""
+            lines += [f"▶ [릴스 {length} 영상 보기]({reels['video_url']}) {cover}", ""]
+        elif reels:
+            lines += ["▶ 릴스 대본 준비됨 (영상은 아직 안 만듦 — Actions → **릴스 만들기**)", ""]
+
         titles = d.get("card_titles") or []
         if titles:
             lines += ["<details><summary>장별 제목 보기</summary>", "", "| 장 | 제목 |", "| --- | --- |"]
             lines += [f"| {i + 1} | {t} |" for i, t in enumerate(titles)]
+            lines += ["", "</details>", ""]
+
+        if reels.get("sentences"):
+            lines += [
+                "<details><summary>🎬 릴스 대본 보기</summary>",
+                "",
+                f"- 헤드라인: {' / '.join(reels.get('headline') or []) or '-'}",
+            ]
+            for i, sen in enumerate(reels.get("sentences") or [], start=1):
+                lines.append(f"- {i}. {sen.get('text', '')}  _(자막: {' / '.join(sen.get('caption') or [])} · 표정: `{sen.get('emotion', '')}`)_")
             lines += ["", "</details>", ""]
 
         lines += [

@@ -184,6 +184,28 @@ class InstagramPublisher:
             "username": self.username,
         }
 
+    def list_accounts(self) -> list[dict[str, Any]]:
+        """이 토큰으로 올릴 수 있는 인스타 계정 목록 (Facebook 토큰일 때만 여러 개일 수 있음)."""
+        self._validate_credentials()
+        if self.token_type != "facebook":
+            return [{"id": self.ig_user_id, "username": self.username, "page": ""}]
+        data = self._get("me/accounts", {"fields": "name,instagram_business_account{id,username}"})
+        out = []
+        for page in data.get("data", []):
+            acc = page.get("instagram_business_account")
+            if acc:
+                out.append({"id": acc.get("id", ""), "username": acc.get("username", ""), "page": page.get("name", "")})
+        return out
+
+    def recent_media(self, limit: int = 6) -> list[dict[str, Any]]:
+        """이 계정에 최근 올라간 게시물 목록 (어디로 발행됐는지 확인용)."""
+        self._validate_credentials()
+        data = self._get(
+            f"{self.ig_user_id}/media",
+            {"fields": "id,media_type,permalink,caption,timestamp", "limit": limit},
+        )
+        return data.get("data", [])
+
     def check_publishing_limit(self) -> dict[str, Any]:
         """24시간 내 현재 API 게시 횟수 한도를 조회한다."""
         self._validate_credentials()

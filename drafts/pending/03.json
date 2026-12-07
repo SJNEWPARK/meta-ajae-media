@@ -1,42 +1,105 @@
 {
   "number": 3,
   "keyword": "AI",
-  "title": "몇 년 안에 인류 멸종…잇단 AI 파국 경고",
-  "source": "SBS 뉴스 on MSN",
-  "link": "https://www.msn.com/ko-kr/news/other/몇-년-안에-인류-멸종-잇단-ai-파국-경고/ar-AA2iVBh9",
-  "series_title": "인류 멸종 경고, AI 훈련 중단 촉구",
-  "used_model": "gemini-3.8-flash",
-  "article_count": 3,
-  "article_chars": 4887,
-  "warnings": [],
-  "card_titles": [
-    "인류 멸종 경고, AI 훈련 중단 촉구",
-    "정보기관 수장과 초기 투자자 파국 경고",
-    "연구자 연쇄 사임부터 정보기관 경고까지",
-    "훈련 멈춰라 vs 당장 드러난 위협부터",
-    "암호체계 불안에 가상화폐 급락 파장"
+  "title": "고객 검색부터 사내 업무까지 AI로...SK브로드밴드의 AX 전환",
+  "source": "인사이트 on MSN",
+  "link": "https://www.msn.com/ko-kr/news/other/고객-검색부터-사내-업무까지-ai로-sk브로드밴드의-ax-전환/ar-AA2iZp2a",
+  "series_title": "SK브로드밴드, 전 과정 AI로 재설계",
+  "used_model": "gemini-3.5-flash-lite",
+  "article_count": 2,
+  "article_chars": 1581,
+  "warnings": [
+    "기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요."
   ],
-  "caption": "📌 인류 멸종 경고, AI 훈련 중단 촉구\n빅테크 투자자와 영국 정보기관 수장의 동시 경고\n\n✔️ 정보기관 수장과 초기 투자자 파국 경고\n✔️ 연구자 연쇄 사임부터 정보기관 경고까지\n✔️ 훈련 멈춰라 vs 당장 드러난 위협부터\n✔️ 암호체계 불안에 가상화폐 급락 파장\n\n💬 메타아재 한마디: 기술 공포가 금융시장 가격 폭락으로 먼저 번졌다\n🗞️ 출처: SBS 뉴스 · 2026-12-05 / 매일경제 · 2026-12-06 / 동아사이언스 · 2026-09-23\n📷 사진: HaeB / CC BY-SA 4.0 / Wikimedia Commons\n📷 사진: Stimqdrmtmob / CC BY-SA 3.0 / Wikimedia Commons\n📷 사진: 작자 미상 / CC BY-SA 3.0 / Wikimedia Commons\n📷 사진: TechCrunch / CC BY 2.0 / Wikimedia Commons\n\n#메타아재 #국제 #카드뉴스 #뉴스정리",
+  "card_titles": [
+    "SK브로드밴드, 전 과정 AI로 재설계",
+    "SK브로드밴드, 2027년 AX추진실 신설",
+    "고객 접점 혁신 위한 AI 적용 확대",
+    "네트워크 품질 관리와 사내 업무 혁신",
+    "CEO 직속 AI 보드로 조직 전환 가속"
+  ],
+  "caption": "📌 SK브로드밴드, 전 과정 AI로 재설계\n상품부터 조직까지 AI 네이티브 전환 선언\n\n✔️ SK브로드밴드, 2027년 AX추진실 신설\n✔️ 고객 접점 혁신 위한 AI 적용 확대\n✔️ 네트워크 품질 관리와 사내 업무 혁신\n✔️ CEO 직속 AI 보드로 조직 전환 가속\n\n💬 메타아재 한마디: 상품 추가를 넘어 조직 전반을 AI로 재설계하는 중\n🗞️ 출처: 인사이트 on MSN · 2026-12-06 / 서울신문 · 2026-08-13\n📷 사진: SK Broadband / Public domain / Wikimedia Commons\n📷 사진: JPxG / Public domain / Wikimedia Commons\n📷 사진: Alan Levine from United States / CC BY 2.0 / Wikimedia Commons\n\n#메타아재 #산업기업 #카드뉴스 #뉴스정리 #SK브로드밴드 #SK브로드밴드AI보드",
+  "reels": {
+    "headline": [
+      "SK브로드밴드 전사 AI 전환",
+      "상품부터 조직까지 AX 추진"
+    ],
+    "sentences": [
+      {
+        "text": "SK브로드밴드가 상품부터 조직까지 전 과정을 인공지능 중심으로 바꾸는 AX 전환에 나섭니다.",
+        "caption": [
+          "SK브로드밴드",
+          "전사 AI 전환"
+        ],
+        "emotion": "smile",
+        "badge": "AX 전환"
+      },
+      {
+        "text": "이에 따라 2027년에는 AX추진실을 신설하고 온라인 고객 서비스에 AI 검색을 도입하기로 했어요.",
+        "caption": [
+          "2027년 AX추진실 신설",
+          "AI 검색 도입"
+        ],
+        "emotion": "thinking",
+        "badge": "2027년"
+      },
+      {
+        "text": "실제로 AI 챗봇이 전체 문의의 약 93%를 직접 처리하고, B tv 에이닷 누적 이용은 1억 4000만 건을 돌파했습니다.",
+        "caption": [
+          "AI 챗봇 93% 처리",
+          "에이닷 1억 4천만 건"
+        ],
+        "emotion": "surprised",
+        "badge": "93%·1.4억건"
+      },
+      {
+        "text": "또한 AQUA 시스템이 매일 22억 건의 데이터를 분석하며 네트워크 품질을 관리하고 있어요.",
+        "caption": [
+          "AQUA 시스템",
+          "매일 22억건 분석"
+        ],
+        "emotion": "serious",
+        "badge": "22억건"
+      },
+      {
+        "text": "결국 CEO 직속 AI 보드와 함께 50여 개의 AI 에이전트를 실제 업무에 적극 활용하게 됩니다.",
+        "caption": [
+          "CEO 직속 AI 보드",
+          "AI 에이전트 50여개"
+        ],
+        "emotion": "happy",
+        "badge": "AI 에이전트"
+      }
+    ],
+    "credit": "자료: 인사이트 on MSN",
+    "source": "ai",
+    "used_model": "gemini-3.5-flash-lite",
+    "backgrounds": [
+      "cards/20261207/draft03_bg1.jpg",
+      "cards/20261207/draft03_bg2.jpg",
+      "cards/20261207/draft03_bg3.jpg"
+    ]
+  },
   "alt_texts": [
-    "인류 멸종 경고, AI 훈련 중단 촉구.",
-    "정보기관 수장과 초기 투자자 파국 경고. 얀 탈린 5일(현지시간) AI 훈련 중단 촉구 / 영국 MI6 국장 AI의 무기 악용 위험 지적 / 런던 도심서 규제 촉구하는 AI 반대 시위",
-    "연구자 연쇄 사임부터 정보기관 경고까지. 2026년 9월 ▸ 앤트로픽 연구원 통제불능 사임 / 2026년 9월 ▸ 10년 내 멸종 위험 10% 제시 / 2026년 12월 ▸ 英 정보기관 도하서 위험 공식화",
-    "훈련 멈춰라 vs 당장 드러난 위협부터. 얀 탈린 ▸ 새 데이터 학습 멈추고 위험 파악 / 다리오 아모데이 ▸ 훈련 전면 중단 아닌 속도 조절 / 일부 과학자 ▸ 허위정보와 사이버 공격 먼저 대응",
-    "암호체계 불안에 가상화폐 급락 파장. 비트코인 5일 한때 4만800달러대로 폭락 / 보안 우려로 고점 대비 절반 가까이 가격 하락 / 독립적 외부 평가자 도입 여부 지켜볼 시점"
+    "SK브로드밴드, 전 과정 AI로 재설계.",
+    "SK브로드밴드, 2027년 AX추진실 신설. 2027년 조직개편으로 AX추진실을 신설 / 온라인 고객 서비스 B world에 AI 검색 도입 / 상품·서비스·조직 전반의 AX 전환 추진",
+    "고객 접점 혁신 위한 AI 적용 확대. 2026-08-12, 전사 AI 전환 공식 발표 / AI 챗봇 상담으로 전체 문의 93% 직접 처리 / B tv 에이닷 누적 이용 1억 4000만 건 돌파",
+    "네트워크 품질 관리와 사내 업무 혁신. AI 관제 에이전트 C-one으로 이상 징후 포착 / AQUA 시스템이 매일 22억건 데이터 분석 / 사내 플랫폼에서 AI 앱 1100여개 개발 운영",
+    "CEO 직속 AI 보드로 조직 전환 가속. CEO 직속 AI 보드가 현업의 AX 지원 / 사내 커뮤니티 단비·AI 프론티어 운영 / AI 에이전트 50여개를 실제 업무에 활용"
   ],
   "image_paths": [
-    "cards/20261206/draft03_01.png",
-    "cards/20261206/draft03_02.png",
-    "cards/20261206/draft03_03.png",
-    "cards/20261206/draft03_04.png",
-    "cards/20261206/draft03_05.png"
+    "cards/20261207/draft03_01.png",
+    "cards/20261207/draft03_02.png",
+    "cards/20261207/draft03_03.png",
+    "cards/20261207/draft03_04.png",
+    "cards/20261207/draft03_05.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261206/draft03_01.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261206/draft03_02.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261206/draft03_03.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261206/draft03_04.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261206/draft03_05.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261207/draft03_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261207/draft03_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261207/draft03_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261207/draft03_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261207/draft03_05.png"
   ],
-  "created_at": "2026-12-06T11:55:33+09:00"
+  "created_at": "2026-12-07T12:04:38+09:00"
 }

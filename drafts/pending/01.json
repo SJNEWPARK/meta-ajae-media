@@ -1,0 +1,105 @@
+{
+  "number": 1,
+  "keyword": "경제",
+  "title": "한경연 \"내년 韓 경제성장률 3.9% 전망…반도체 빼면 1.6%\"",
+  "source": "뉴스1",
+  "link": "https://www.news1.kr/industry/general-industry/6377468",
+  "series_title": "내년 경제 3.9% 성장 전망",
+  "used_model": "gemini-3.5-flash-lite",
+  "article_count": 3,
+  "article_chars": 6865,
+  "warnings": [
+    "기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요."
+  ],
+  "card_titles": [
+    "내년 경제 3.9% 성장 전망",
+    "16년 만에 2년 연속 3.5% 성장 도전",
+    "반도체 슈퍼사이클이 만든 착시와 쏠림",
+    "한경연이 발표한 내년 경제 지표 핵심 3가지",
+    "반도체 쏠림 속에서 지켜봐야 할 리스크"
+  ],
+  "caption": "📌 내년 경제 3.9% 성장 전망\n반도체 빼면 체감경기는 1.6%로 뚝\n\n✔️ 16년 만에 2년 연속 3.5% 성장 도전\n✔️ 반도체 슈퍼사이클이 만든 착시와 쏠림\n✔️ 한경연이 발표한 내년 경제 지표 핵심 3가지\n✔️ 반도체 쏠림 속에서 지켜봐야 할 리스크\n\n💬 메타아재 한마디: 성장의 높이를 넓이로 바꾸는 투자가 시급하다\n🗞️ 출처: 뉴스1 · 2026-12-06 / 뉴시스 · 2026-12-07 / 머니투데이 · 2026-12-07\n※ 투자 권유가 아닌 정보 제공 목적입니다\n📷 사진: kallerna / CC BY-SA 4.0 / Wikimedia Commons\n📷 사진: Andrus Uuetalu / CC BY-SA 3.0 ee / Wikimedia Commons\n📷 사진: STMicroelectronics (original work) Una t / CC BY 3.0 / Wikimedia Commons\n\n#메타아재 #경제전망 #카드뉴스 #뉴스정리 #한국경제연구원 #정철",
+  "reels": {
+    "headline": [
+      "내년 경제 3.9% 성장",
+      "반도체 빼면 1.6%로 뚝"
+    ],
+    "sentences": [
+      {
+        "text": "내년 한국 경제성장률이 3.9%까지 오른다는 깜짝 전망이 나왔습니다.",
+        "caption": [
+          "내년 성장률 3.9% 전망",
+          "16년 만의 대기록"
+        ],
+        "emotion": "surprised",
+        "badge": "성장률 3.9%"
+      },
+      {
+        "text": "반도체 슈퍼사이클 덕분에 수출은 7%, 설비투자는 7.1%나 늘어난 덕분인데요.",
+        "caption": [
+          "반도체 호황 덕분",
+          "수출 7%·투자 7.1% 증가"
+        ],
+        "emotion": "thinking",
+        "badge": "수출·투자 급증"
+      },
+      {
+        "text": "그런데 반도체를 쏙 빼고 보면 내년 성장률은 1.6%로 뚝 떨어집니다.",
+        "caption": [
+          "반도체 빼면 1.6%로 뚝",
+          "체감경기는 제자리걸음"
+        ],
+        "emotion": "worried",
+        "badge": "빼면 1.6%"
+      },
+      {
+        "text": "결국 반도체와 다른 업종 사이의 성장률 격차가 2.3%포인트까지 벌어지는 셈이죠.",
+        "caption": [
+          "반도체 쏠림 심화",
+          "성장률 격차 2.3%p"
+        ],
+        "emotion": "serious",
+        "badge": "2.3%p 격차"
+      },
+      {
+        "text": "반도체 가격이 급락하면 제조업 전체가 흔들릴 수 있어 철저한 대비가 필요합니다.",
+        "caption": [
+          "반도체 가격 급락하면",
+          "제조업 타격 우려"
+        ],
+        "emotion": "worried",
+        "badge": "가격 급락 주의"
+      }
+    ],
+    "credit": "자료: 뉴스1",
+    "source": "ai",
+    "used_model": "gemini-3.8-flash",
+    "backgrounds": [
+      "cards/20261207/draft01_bg1.jpg",
+      "cards/20261207/draft01_bg2.jpg",
+      "cards/20261207/draft01_bg3.jpg"
+    ]
+  },
+  "alt_texts": [
+    "내년 경제 3.9% 성장 전망.",
+    "16년 만에 2년 연속 3.5% 성장 도전. 한경연, 7일 내년 경제성장률 3.9%로 발표 / 수출과 설비투자가 반도체 호황 속에서 성장을 견인 / 민간소비 증가율은 올해보다 높아진 2.2%로 예상",
+    "반도체 슈퍼사이클이 만든 착시와 쏠림. 반도체 제외한 제조업은 1년 넘게 제자리걸음 기록 / 반도체 제외 성장률은 내년에 1.6%로 둔화 / 전체 성장률과의 격차가 2.3%포인트까지 확대될 전망",
+    "한경연이 발표한 내년 경제 지표 핵심 3가지. 고부가가치 메모리 수요로 수출은 7.0% 증가 예상 / AI 전력설비 투자 등에 힘입어 설비투자 7.1% 증가 / 대규모 수출 호조로 경상수지 흑자는 5840억달러 전망",
+    "반도체 쏠림 속에서 지켜봐야 할 리스크. 반도체 가격이 급락하면 제조업 생산 증가율이 크게 추락 / 대규모 무역흑자가 주요 교역국과의 통상 마찰을 심화 우려 / 청년 고용 회복이 더뎌 소부장과 인프라로 투자 확대 필요"
+  ],
+  "image_paths": [
+    "cards/20261207/draft01_01.png",
+    "cards/20261207/draft01_02.png",
+    "cards/20261207/draft01_03.png",
+    "cards/20261207/draft01_04.png",
+    "cards/20261207/draft01_05.png"
+  ],
+  "image_urls": [
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261207/draft01_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261207/draft01_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261207/draft01_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261207/draft01_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261207/draft01_05.png"
+  ],
+  "created_at": "2026-12-07T11:58:46+09:00"
+}

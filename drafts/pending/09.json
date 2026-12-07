@@ -1,42 +1,96 @@
 {
   "number": 9,
   "keyword": "부동산 분양",
-  "title": "12월 전국 아파트 2만3223가구 분양 예정…전년 동월比 49%↑",
-  "source": "조선비즈 on MSN",
-  "link": "https://www.msn.com/ko-kr/news/other/12월-전국-아파트-2만3223가구-분양-예정-전년-동월比-49/ar-AA2iuWEs",
-  "series_title": "12월 전국 아파트 2만3223가구 쏟아진다",
-  "used_model": "gemini-3.8-flash",
-  "article_count": 3,
-  "article_chars": 11179,
-  "warnings": [],
-  "card_titles": [
-    "12월 전국 아파트 2만3223가구 쏟아진다",
-    "연말 분양 시장에 2만3000여 가구 출격",
-    "수도권 대형 정비사업이 전체 물량 견인",
-    "12월 청약 시장 핵심 수치 세 가지",
-    "실제 분양 이행률과 대출이자 부담 확인"
+  "title": "[부동산캘린더] 내주 세종스마트시티 엘 수자인 등 9천666가구 분양",
+  "source": "연합뉴스 on MSN",
+  "link": "https://www.msn.com/ko-kr/money/일반/부동산캘린더-내주-세종스마트시티-엘-수자인-등-9천666가구-분양/ar-AA2iSMG7",
+  "series_title": "전국 9666가구 청약 시작",
+  "used_model": "gemini-3.5-flash-lite",
+  "article_count": 2,
+  "article_chars": 1220,
+  "warnings": [
+    "기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요."
   ],
-  "caption": "📌 12월 전국 아파트 2만3223가구 쏟아진다\n작년보다 49% 급증하며 수도권 집중\n\n✔️ 연말 분양 시장에 2만3000여 가구 출격\n✔️ 수도권 대형 정비사업이 전체 물량 견인\n✔️ 12월 청약 시장 핵심 수치 세 가지\n✔️ 실제 분양 이행률과 대출이자 부담 확인\n\n💬 메타아재 한마디: 계획 물량의 절반만 열릴 수도 있어\n🗞️ 출처: ETODAY · 2026-11-30 / 아시아타임즈 · 2026-11-30\n※ 투자 권유가 아닌 정보 제공 목적입니다\n📷 사진: TheSanFranRacer / CC BY-SA 4.0 / Wikimedia Commons\n📷 사진: 안우석 / CC BY-SA 3.0 / Wikimedia Commons\n📷 사진: Mobius6 / CC BY-SA 4.0 / Wikimedia Commons\n\n#메타아재 #부동산 #카드뉴스 #뉴스정리 #직방 #건설사",
+  "card_titles": [
+    "전국 9666가구 청약 시작",
+    "12월 둘째 주 9666가구 공급",
+    "지방 대단지와 수도권 오피스텔 집중",
+    "주요 단지별 청약 물량과 일정",
+    "스마트시티와 분양가상한제 단지"
+  ],
+  "caption": "📌 전국 9666가구 청약 시작\n세종스마트시티 등 12개 단지 분양 일정 공개\n\n✔️ 12월 둘째 주 9666가구 공급\n✔️ 지방 대단지와 수도권 오피스텔 집중\n✔️ 주요 단지별 청약 물량과 일정\n✔️ 스마트시티와 분양가상한제 단지\n\n💬 메타아재 한마디: 첨단 서비스와 분양가상한제 적용 단지 눈여겨보자\n🗞️ 출처: 연합뉴스 · 2026-12-04 / 중앙신문 · 2026-12-05\n※ 투자 권유가 아닌 정보 제공 목적입니다\n📷 사진: TheSanFranRacer / CC BY-SA 4.0 / Wikimedia Commons\n📷 사진: Unknown author Unknown author / Public domain / Wikimedia Commons\n📷 사진: Minseong Kim / CC BY-SA 4.0 / Wikimedia Commons\n\n#메타아재 #부동산 #카드뉴스 #뉴스정리 #리얼투데이 #BS한양",
+  "reels": {
+    "headline": [
+      "전국 12개 단지 9666가구",
+      "다음 주 대규모 청약 시작"
+    ],
+    "sentences": [
+      {
+        "text": "12월 둘째 주에 전국에서 총 9666가구의 청약이 진행됩니다.",
+        "caption": [
+          "12월 둘째 주 전국 청약",
+          "총 9666가구 분양 시작"
+        ],
+        "emotion": "happy",
+        "badge": "9666가구 분양"
+      },
+      {
+        "text": "이번 주에는 세종과 지방 대단지, 그리고 수도권 오피스텔 공급이 집중돼 있어요.",
+        "caption": [
+          "지방 대단지와 수도권",
+          "오피스텔 공급 집중"
+        ],
+        "emotion": "thinking",
+        "badge": "12개 단지"
+      },
+      {
+        "text": "특히 8일에는 2191가구 규모의 세종스마트시티 엘 수자인 1순위 청약이 시작됩니다.",
+        "caption": [
+          "8일 세종 엘 수자인",
+          "1순위 청약 접수 개시"
+        ],
+        "emotion": "smile",
+        "badge": "세종 엘 수자인"
+      },
+      {
+        "text": "9일에는 용인 동일하이빌 2단지 청약이 있고, 11일에는 남한산성입구역 한신더휴 견본주택이 열립니다.",
+        "caption": [
+          "9일 용인 동일하이빌",
+          "11일 한신더휴 견본주택"
+        ],
+        "emotion": "smile",
+        "badge": "주요 청약 일정"
+      }
+    ],
+    "credit": "자료: 연합뉴스 on MSN",
+    "source": "ai",
+    "used_model": "gemini-3.5-flash-lite",
+    "backgrounds": [
+      "cards/20261207/draft09_bg1.jpg",
+      "cards/20261207/draft09_bg2.jpg",
+      "cards/20261207/draft09_bg3.jpg"
+    ]
+  },
   "alt_texts": [
-    "12월 전국 아파트 2만3223가구 쏟아진다.",
-    "연말 분양 시장에 2만3000여 가구 출격. 직방, 12월 아파트 30개 단지 공급 계획 발표 / 지난해 1만5625가구 실적 대비 48.6% 급증 / 조합원 제외 일반분양은 1만4422가구로 집계",
-    "수도권 대형 정비사업이 전체 물량 견인. 서초구 디에이치반포124 등 재건축 단지 분양 개시 / 전체 물량의 약 3분의 2인 67.4%가 수도권 쏠림 / 평택 고덕과 고양 창릉 택지지구 신규 공급 영향",
-    "12월 청약 시장 핵심 수치 세 가지. 7573가구 ▸ 지방 아파트 분양 예정 물량 / 1801가구 ▸ 디에이치반포124의 일반분양 가구수 / 16.4% ▸ 전국 일반분양 물량의 전년 대비 증가율",
-    "실제 분양 이행률과 대출이자 부담 확인. 11월 공급 계획 대비 실제 분양 이행률은 56% 기록 / 사업장 일정 연기 여부에 따른 공급 변동성 점검 필요 / 중도금 대출 금리와 주변 시세 대비 분양가 확인 필수"
+    "전국 9666가구 청약 시작.",
+    "12월 둘째 주 9666가구 공급. 리얼투데이가 12월 둘째 주 분양 일정 집계 / 전국 12개 단지에서 총 9666가구 청약 진행 / 오피스텔과 공공분양 및 민간임대 물량 포함",
+    "지방 대단지와 수도권 오피스텔 집중. 세종스마트시티 엘 수자인 2191가구 분양 시작 / 일광 THE S와 경북도청 푸르지오 공급 예정 / 인천 청라와 하남 위례 오피스텔 청약 접수",
+    "주요 단지별 청약 물량과 일정. 8일, 세종 엘 수자인 1순위 청약 접수 개시 / 9일, 용인 동일하이빌 2단지 661가구 청약 / 11일, 남한산성입구역 한신더휴 견본주택 개관",
+    "스마트시티와 분양가상한제 단지. 세종 엘 수자인에 배송과 순찰 로봇 첨단 도입 / 용인 동일하이빌 파크밸리에 분양가상한제 적용 / 1250가구 규모 브랜드타운 형성 전망 주목"
   ],
   "image_paths": [
-    "cards/20261206/draft09_01.png",
-    "cards/20261206/draft09_02.png",
-    "cards/20261206/draft09_03.png",
-    "cards/20261206/draft09_04.png",
-    "cards/20261206/draft09_05.png"
+    "cards/20261207/draft09_01.png",
+    "cards/20261207/draft09_02.png",
+    "cards/20261207/draft09_03.png",
+    "cards/20261207/draft09_04.png",
+    "cards/20261207/draft09_05.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261206/draft09_01.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261206/draft09_02.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261206/draft09_03.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261206/draft09_04.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261206/draft09_05.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261207/draft09_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261207/draft09_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261207/draft09_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261207/draft09_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261207/draft09_05.png"
   ],
-  "created_at": "2026-12-06T12:06:26+09:00"
+  "created_at": "2026-12-07T12:24:15+09:00"
 }

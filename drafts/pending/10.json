@@ -1,56 +1,96 @@
 {
   "number": 10,
   "keyword": "KBO",
-  "title": "[오피셜] 원태인 4년 196억! 삼성과 초대형 FA 계약 체결 '공식발표'…KBO리그 투수 역대 최고액 경신 \"삼성 말고 다른팀 생각 한번도 ...",
-  "source": "엑스포츠뉴스 on MSN",
-  "link": "https://www.msn.com/ko-kr/news/other/오피셜-원태인-4년-196억-삼성과-초대형-fa-계약-체결-공식발표-kbo리그-투수-역대-최고액-경신-삼성-말고-다른팀-생각-한번도-없었다/ar-AA2iWATT",
-  "series_title": "원태인 4년 195억 삼성 잔류 확정",
-  "used_model": "gemini-3.8-flash",
+  "title": "KBO 박근찬 사무총장, 일구상 리더십상",
+  "source": "OSEN on MSN",
+  "link": "https://www.msn.com/ko-kr/sports/일반/kbo-박근찬-사무총장-일구상-리더십상/ar-AA2iZWQN",
+  "series_title": "2026 일구상 수상자 발표",
+  "used_model": "gemini-3.5-flash-lite",
   "article_count": 3,
-  "article_chars": 3714,
+  "article_chars": 957,
   "warnings": [
-    "2장 bullet '삼성, 6일 원태인과 4년 최대 195억원에 계약 공식 발표'이 33자로 길다. 28자 이내로 줄인다.",
-    "2장 bullet '계약금 100억원에 연봉 총액 80억원, 인센티브 15억원 조건'이 35자로 길다. 28자 이내로 줄인다.",
-    "2장 bullet '2024년 류현진의 8년 170억원을 넘어선 투수 역대 1위 기록'이 36자로 길다. 28자 이내로 줄인다.",
-    "3장 bullet 'NC 등 타 구단이 제시한 195억 웃도는 조건 거절하고 잔류'이 34자로 길다. 28자 이내로 줄인다.",
-    "'195억'이(가) 2장과 3장에 반복된다. 한 장에만 쓰고 다른 장은 새 정보로 바꾼다.",
-    "3장 bullet '원태인, 어릴 적부터 삼성 선수 외에 다른 팀 생각 없었다고 밝혀'이 36자로 길다. 28자 이내로 줄인다.",
-    "3장 bullet '팬들의 잔류 요청 메시지와 조카의 응원이 결정에 큰 영향 미쳐'이 34자로 길다. 28자 이내로 줄인다.",
-    "4장 bullet '연평균 48억7500만원으로 KBO 투타 역대 1위 기록 수립'이 34자로 길다. 28자 이내로 줄인다.",
-    "4장 bullet '입단 후 8시즌 동안 통산 213경기 등판해 75승 59패 달성'이 35자로 길다. 28자 이내로 줄인다.",
-    "4장 bullet '2026년 한국시리즈 5차전 선발 5이닝 1실점으로 팀 우승 견인'이 36자로 길다. 28자 이내로 줄인다.",
-    "5장 bullet '구자욱과 페덱 이탈 속 토종 에이스 사수해 전력 누수 최소화'이 33자로 길다. 28자 이내로 줄인다.",
-    "5장 bullet '2021년부터 6년 연속 규정이닝 채운 선발 투수의 연속성 확보'이 35자로 길다. 28자 이내로 줄인다.",
-    "5장 bullet '원태인은 내년 시즌 한국시리즈 2연패 도전을 향한 각오 밝혀'이 33자로 길다. 28자 이내로 줄인다."
+    "기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요."
   ],
   "card_titles": [
-    "원태인 4년 195억 삼성 잔류 확정",
-    "역대 최고액으로 고향 팀 잔류 선택",
-    "타 구단 거액 제안 뿌리친 푸른 피",
-    "기록으로 증명한 에이스의 가치",
-    "전력 유출 위기 막고 왕조 수성 시동"
+    "2026 일구상 수상자 발표",
+    "서울 리베라호텔서 일구상 열려",
+    "김도영·구자욱 등 부문별 수상",
+    "신인상부터 고교 MVP까지",
+    "박근찬 사무총장 리더십상 수상"
   ],
-  "caption": "📌 원태인 4년 195억 삼성 잔류 확정\n투수 역대 최고 대우로 고향 팀과 재계약\n\n✔️ 역대 최고액으로 고향 팀 잔류 선택\n✔️ 타 구단 거액 제안 뿌리친 푸른 피\n✔️ 기록으로 증명한 에이스의 가치\n✔️ 전력 유출 위기 막고 왕조 수성 시동\n\n💬 메타아재 한마디: 돈보다 로열티를 택한 낭만 잔류의 정석\n🗞️ 출처: 한겨레 · 2026-12-06 / 스포츠경향 · 2026-12-06\n\n#메타아재 #스포츠 #카드뉴스 #뉴스정리 #원태인 #삼성라이온즈",
+  "caption": "📌 2026 일구상 수상자 발표\nKIA 김도영부터 KBO 박근찬까지 영예의 주인공\n\n✔️ 서울 리베라호텔서 일구상 열려\n✔️ 김도영·구자욱 등 부문별 수상\n✔️ 신인상부터 고교 MVP까지\n✔️ 박근찬 사무총장 리더십상 수상\n\n💬 메타아재 한마디: 한 해 동안 야구계를 위해 애쓴 이들의 축제\n🗞️ 출처: OSEN · 2026-12-07 / 조선비즈 · 2026-12-07\n\n#메타아재 #스포츠야구 #카드뉴스 #뉴스정리 #일구회 #KBO",
+  "reels": {
+    "headline": [
+      "2026 일구상 수상자 발표",
+      "박근찬 사무총장 리더십상"
+    ],
+    "sentences": [
+      {
+        "text": "7일 서울 청담동 리베라호텔에서 2026년 뉴트리디데이 일구상 시상식이 열렸습니다.",
+        "caption": [
+          "리베라호텔서 열린",
+          "2026 일구상 시상식"
+        ],
+        "emotion": "happy",
+        "badge": "2026년 12월 7일"
+      },
+      {
+        "text": "한국 프로야구를 빛낸 주역들이 한자리에 모여 부문별 수상의 기쁨을 누렸는데요.",
+        "caption": [
+          "야구 빛낸 주역들이",
+          "한자리에 모였습니다"
+        ],
+        "emotion": "smile",
+        "badge": "부문별 수상"
+      },
+      {
+        "text": "일구대상에는 KIA 타이거즈 김도영 선수가 선정되는 영예를 안았습니다.",
+        "caption": [
+          "일구대상 영예의 주인공",
+          "KIA 타이거즈 김도영"
+        ],
+        "emotion": "happy",
+        "badge": "일구대상 김도영"
+      },
+      {
+        "text": "그리고 KBO 박근찬 사무총장이 한 해 동안 한국 야구 발전에 이바지한 공로로 리더십상을 받았습니다.",
+        "caption": [
+          "야구 발전 이바지한 공로",
+          "박근찬 사무총장 리더십상"
+        ],
+        "emotion": "smile",
+        "badge": "리더십상 박근찬"
+      }
+    ],
+    "credit": "자료: OSEN on MSN",
+    "source": "ai",
+    "used_model": "gemini-3.5-flash-lite",
+    "backgrounds": [
+      "cards/20261207/draft10_bg1.jpg",
+      "cards/20261207/draft10_bg2.jpg",
+      "cards/20261207/draft10_bg3.jpg"
+    ]
+  },
   "alt_texts": [
-    "원태인 4년 195억 삼성 잔류 확정.",
-    "역대 최고액으로 고향 팀 잔류 선택. 삼성, 6일 원태인과 4년 최대 195억원에 계약 공식 발표 / 계약금 100억원에 연봉 총액 80억원, 인센티브 15억원 조건 / 2024년 류현진의 8년 170억원을 넘어선 투수 역대 1위 기록",
-    "타 구단 거액 제안 뿌리친 푸른 피. NC 등 타 구단이 제시한 195억 웃도는 조건 거절하고 잔류 / 원태인, 어릴 적부터 삼성 선수 외에 다른 팀 생각 없었다고 밝혀 / 팬들의 잔류 요청 메시지와 조카의 응원이 결정에 큰 영향 미쳐",
-    "기록으로 증명한 에이스의 가치. 연평균 48억7500만원으로 KBO 투타 역대 1위 기록 수립 / 입단 후 8시즌 동안 통산 213경기 등판해 75승 59패 달성 / 2026년 한국시리즈 5차전 선발 5이닝 1실점으로 팀 우승 견인",
-    "전력 유출 위기 막고 왕조 수성 시동. 구자욱과 페덱 이탈 속 토종 에이스 사수해 전력 누수 최소화 / 2021년부터 6년 연속 규정이닝 채운 선발 투수의 연속성 확보 / 원태인은 내년 시즌 한국시리즈 2연패 도전을 향한 각오 밝혀"
+    "2026 일구상 수상자 발표.",
+    "서울 리베라호텔서 일구상 열려. 7일 서울 청담동 리베라호텔에서 시상식 개최 / 2026년 뉴트리디데이 일구상 수상자 명단 발표 / 한국 프로야구 빛낸 주역들이 한자리에 모임",
+    "김도영·구자욱 등 부문별 수상. 일구대상에 KIA 타이거즈 김도영 선정이 영예 / 최고타자상 삼성 라이온즈 구자욱 트로피 품에 / 최고투수상 두산 베어스 곽빈 이름 올려",
+    "신인상부터 고교 MVP까지. 신인상 부문 한화 이글스 허인서 수상의 기쁨 / 의지노력상 수상자로 NC 다이노스 구창모 선정 / 고교야구 MVP상 부산고등학교 하현승 차지",
+    "박근찬 사무총장 리더십상 수상. KBO 박근찬 사무총장이 리더십상 수상의 영예 / 일구회 김광수 회장에게 트로피를 직접 건네받음 / 한 해 동안 한국 야구 발전에 이바지한 공로"
   ],
   "image_paths": [
-    "cards/20261206/draft10_01.png",
-    "cards/20261206/draft10_02.png",
-    "cards/20261206/draft10_03.png",
-    "cards/20261206/draft10_04.png",
-    "cards/20261206/draft10_05.png"
+    "cards/20261207/draft10_01.png",
+    "cards/20261207/draft10_02.png",
+    "cards/20261207/draft10_03.png",
+    "cards/20261207/draft10_04.png",
+    "cards/20261207/draft10_05.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261206/draft10_01.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261206/draft10_02.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261206/draft10_03.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261206/draft10_04.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261206/draft10_05.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261207/draft10_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261207/draft10_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261207/draft10_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261207/draft10_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261207/draft10_05.png"
   ],
-  "created_at": "2026-12-06T12:07:00+09:00"
+  "created_at": "2026-12-07T12:24:44+09:00"
 }

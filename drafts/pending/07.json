@@ -1,42 +1,96 @@
 {
   "number": 7,
   "keyword": "수도권 청약",
-  "title": "\"3억 챙기세요\"…군인·다자녀 특공 노린 불법청약 일당 무더기 검거",
-  "source": "연합뉴스",
-  "link": "https://www.yna.co.kr/view/MYH20261201021600038",
-  "series_title": "군인·다자녀 특공 가로챈 청약 일당 검거",
-  "used_model": "gemini-3.8-flash",
-  "article_count": 1,
-  "article_chars": 1052,
-  "warnings": [],
-  "card_titles": [
-    "군인·다자녀 특공 가로챈 청약 일당 검거",
-    "수도권 아파트 39채 가로챈 118명 송치",
-    "2021년부터 이어진 조직적 불법 청약",
-    "숫자로 보는 419억원대 불법청약 실태",
-    "39가구 계약 취소와 범죄수익 환수 착수"
+  "title": "다자녀·군인 특공 노린 청약 브로커…수도권아파트 39가구 부정 당첨",
+  "source": "머니투데이 on MSN",
+  "link": "https://www.msn.com/ko-kr/news/national/다자녀-군인-특공-노린-청약-브로커-수도권아파트-39가구-부정-당첨/ar-AA2iALjx",
+  "series_title": "청약 브로커 일당 118명 검거",
+  "used_model": "gemini-3.5-flash-lite",
+  "article_count": 3,
+  "article_chars": 3147,
+  "warnings": [
+    "기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요."
   ],
-  "caption": "📌 군인·다자녀 특공 가로챈 청약 일당 검거\n통장 사들여 419억원대 아파트 부정당첨\n\n✔️ 수도권 아파트 39채 가로챈 118명 송치\n✔️ 2021년부터 이어진 조직적 불법 청약\n✔️ 숫자로 보는 419억원대 불법청약 실태\n✔️ 39가구 계약 취소와 범죄수익 환수 착수\n\n💬 메타아재 한마디: 불법 청약 당첨은 계약 취소와 세무 조치로 직결\n🗞️ 출처: 연합뉴스 · 2026-12-01\n※ 투자 권유가 아닌 정보 제공 목적입니다\n📷 사진: hyolee2 / CC BY-SA 3.0 / Wikimedia Commons\n📷 사진: Mark Zastrow / CC BY 2.0 / Wikimedia Commons\n\n#메타아재 #부동산 #카드뉴스 #뉴스정리 #서울경찰청광역범죄수사대",
+  "card_titles": [
+    "청약 브로커 일당 118명 검거",
+    "수도권 아파트 39가구 부정 당첨",
+    "군인·다자녀 특공 노린 수법",
+    "부정청약 피해와 일당 규모",
+    "계약 취소와 추가 수사 진행"
+  ],
+  "caption": "📌 청약 브로커 일당 118명 검거\n수도권 아파트 39가구 부정 당첨, 분양가 419억원\n\n✔️ 수도권 아파트 39가구 부정 당첨\n✔️ 군인·다자녀 특공 노린 수법\n✔️ 부정청약 피해와 일당 규모\n✔️ 계약 취소와 추가 수사 진행\n\n💬 메타아재 한마디: 청약 자격을 거래한 범죄는 반드시 엄단해야 합니다.\n🗞️ 출처: 머니투데이 on MSN · 2026-11-30 / 연합뉴스 · 2026-12-01 / 서울신문 · 2026-12-01\n📷 사진: hyolee2 / CC BY-SA 3.0 / Wikimedia Commons\n📷 사진: TheSanFranRacer / CC BY-SA 4.0 / Wikimedia Commons\n📷 사진: Instagram / Wikimedia Foundation / Public domain / Wikimedia Commons\n\n#메타아재 #사회 #카드뉴스 #뉴스정리 #서울경찰청광역범죄수사대 #청약브로커26명",
+  "reels": {
+    "headline": [
+      "청약 브로커 118명 검거",
+      "수도권 아파트 39가구 부정당첨"
+    ],
+    "sentences": [
+      {
+        "text": "군인과 다자녀 가구의 청약통장을 불법으로 사들인 브로커 일당이 경찰에 붙잡혔습니다.",
+        "caption": [
+          "청약통장 불법 매입",
+          "브로커 일당 검거"
+        ],
+        "emotion": "serious",
+        "badge": "118명 검거"
+      },
+      {
+        "text": "이들은 SNS 광고와 군인아파트 전단으로 명의자를 유인해 수도권 아파트 39가구를 가로챘습니다.",
+        "caption": [
+          "SNS 광고와 전단으로",
+          "수도권 39가구 확보"
+        ],
+        "emotion": "thinking",
+        "badge": "39가구"
+      },
+      {
+        "text": "부정 당첨된 아파트의 총 분양가는 419억 원에 달하는 것으로 드러났습니다.",
+        "caption": [
+          "총 분양가 무려",
+          "419억 원 달해"
+        ],
+        "emotion": "surprised",
+        "badge": "419억 원"
+      },
+      {
+        "text": "결국 브로커와 명의자 등 총 118명이 검거됐고 주택 공급 계약 취소 조치가 통보됐습니다.",
+        "caption": [
+          "총 118명 검거",
+          "계약 취소 조치 통보"
+        ],
+        "emotion": "angry",
+        "badge": "계약 취소"
+      }
+    ],
+    "credit": "자료: 머니투데이 on MSN",
+    "source": "ai",
+    "used_model": "gemini-3.5-flash-lite",
+    "backgrounds": [
+      "cards/20261207/draft07_bg1.jpg",
+      "cards/20261207/draft07_bg2.jpg",
+      "cards/20261207/draft07_bg3.jpg"
+    ]
+  },
   "alt_texts": [
-    "군인·다자녀 특공 가로챈 청약 일당 검거.",
-    "수도권 아파트 39채 가로챈 118명 송치. 서울경찰청, 브로커 등 118명 검거해 송치 / 군인·다자녀 특별공급 통장 매입해 불법 청약 / 강남 2건 포함해 서울 12가구와 경기·인천 당첨",
-    "2021년부터 이어진 조직적 불법 청약. 2021년 ▸ 최대 2천만 원 미끼로 통장 매입 시작 / 올해 ▸ SNS 대출 광고로 다자녀 가구 추가 유인 / 10월 ▸ 통장 14건 부정 청약한 50대 브로커 구속",
-    "숫자로 보는 419억원대 불법청약 실태. 부정 당첨 아파트 39채 시세 ▸ 총 419억 원 / 사들인 통장으로 시도한 아파트 청약 ▸ 총 62건 / 군인 아파트 전단에 적힌 보상액 ▸ 3억 원 이상",
-    "39가구 계약 취소와 범죄수익 환수 착수. 부정 당첨된 39세대 아파트 분양 계약 취소 통보 / 명의 대여자 과세 조치와 청약 자격 제한 추진 / 경찰의 범죄수익 전수 조사 및 양도자 추가 추적"
+    "청약 브로커 일당 118명 검거.",
+    "수도권 아파트 39가구 부정 당첨. 브로커 일당이 청약통장 사들여 수도권 아파트 39가구 확보 / 부정 당첨된 아파트의 총 분양가는 419억원에 달함 / 경찰이 브로커와 명의자 등 총 118명을 검거해 송치함",
+    "군인·다자녀 특공 노린 수법. 2021년 8월부터 브로커들이 청약통장 불법 매입 시작함 / 군인아파트 전단과 SNS 광고로 다자녀 가구 등을 유인함 / 명의자 직접 청약 방식으로 IP 추적과 주택법 규제를 피함",
+    "부정청약 피해와 일당 규모. 명의자에게 300만~2000만원 주고 통장 사들임 / 경찰이 주택 공급 계약 취소와 과세 조치를 통보함 / 검거된 브로커 26명 중 절반이 주택법 위반 전과를 가짐",
+    "계약 취소와 추가 수사 진행. 국토부·국세청이 부정 당첨 아파트 계약 취소 검토함 / 경찰이 실제 매수자와 범죄 수익금 전수 조사함 / 청약통장 양도자들에 대한 추가 수사가 계속 이뤄질 예정임"
   ],
   "image_paths": [
-    "cards/20261206/draft07_01.png",
-    "cards/20261206/draft07_02.png",
-    "cards/20261206/draft07_03.png",
-    "cards/20261206/draft07_04.png",
-    "cards/20261206/draft07_05.png"
+    "cards/20261207/draft07_01.png",
+    "cards/20261207/draft07_02.png",
+    "cards/20261207/draft07_03.png",
+    "cards/20261207/draft07_04.png",
+    "cards/20261207/draft07_05.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261206/draft07_01.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261206/draft07_02.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261206/draft07_03.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261206/draft07_04.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261206/draft07_05.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261207/draft07_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261207/draft07_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261207/draft07_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261207/draft07_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261207/draft07_05.png"
   ],
-  "created_at": "2026-12-06T12:04:30+09:00"
+  "created_at": "2026-12-07T12:23:15+09:00"
 }

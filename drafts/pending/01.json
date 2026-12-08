@@ -79,7 +79,13 @@
       "cards/20261208/draft01_bg1.jpg",
       "cards/20261208/draft01_bg2.jpg",
       "cards/20261208/draft01_bg3.jpg"
-    ]
+    ],
+    "video_path": "reels/20261208/draft01.mp4",
+    "video_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261208/draft01.mp4",
+    "cover_path": "reels/20261208/draft01_cover.jpg",
+    "cover_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261208/draft01_cover.jpg",
+    "duration": 21.33,
+    "rendered_at": "2026-12-08T17:32:19+09:00"
   },
   "alt_texts": [
     "테슬라 스페이스X 합병 무산.",

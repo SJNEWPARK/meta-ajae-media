@@ -69,7 +69,13 @@
       "cards/20261208/draft02_bg1.jpg",
       "cards/20261208/draft02_bg2.jpg",
       "cards/20261208/draft02_bg3.jpg"
-    ]
+    ],
+    "video_path": "reels/20261208/draft02.mp4",
+    "video_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261208/draft02.mp4",
+    "cover_path": "reels/20261208/draft02_cover.jpg",
+    "cover_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261208/draft02_cover.jpg",
+    "duration": 22.34,
+    "rendered_at": "2026-12-08T17:33:31+09:00"
   },
   "alt_texts": [
     "한국 경제·혁신 17위서 공동 7위로.",

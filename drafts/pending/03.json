@@ -78,7 +78,13 @@
       "cards/20261208/draft03_bg1.jpg",
       "cards/20261208/draft03_bg2.jpg",
       "cards/20261208/draft03_bg3.jpg"
-    ]
+    ],
+    "video_path": "reels/20261208/draft03.mp4",
+    "video_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261208/draft03.mp4",
+    "cover_path": "reels/20261208/draft03_cover.jpg",
+    "cover_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261208/draft03_cover.jpg",
+    "duration": 31.77,
+    "rendered_at": "2026-12-08T17:35:11+09:00"
   },
   "alt_texts": [
     "AI 에이전트 표준화에 관련주 상한가.",

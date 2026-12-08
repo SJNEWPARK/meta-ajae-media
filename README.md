@@ -20,7 +20,7 @@
 
 ---
 
-## 오늘의 카드뉴스 (2026-12-08 16:54 기준)
+## 오늘의 카드뉴스 (2026-12-08 17:35 기준)
 
 **초안 10개**가 올리기를 기다리고 있습니다. 올린 초안은 이 목록에서 사라지고, 올리지 않은 초안은 다음 초안이 만들어질 때 바뀝니다.
 
@@ -38,7 +38,7 @@
 <img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261208/draft01_05.png" width="150">
 </p>
 
-▶ 릴스 대본 준비됨 (영상은 아직 안 만듦 — Actions → **릴스 만들기**)
+▶ [릴스 21초 영상 보기](https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261208/draft01.mp4) <img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261208/draft01_cover.jpg" width="110">
 
 <details><summary>장별 제목 보기</summary>
 
@@ -102,7 +102,7 @@
 <img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261208/draft02_05.png" width="150">
 </p>
 
-▶ 릴스 대본 준비됨 (영상은 아직 안 만듦 — Actions → **릴스 만들기**)
+▶ [릴스 22초 영상 보기](https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261208/draft02.mp4) <img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261208/draft02_cover.jpg" width="110">
 
 <details><summary>장별 제목 보기</summary>
 
@@ -164,7 +164,7 @@ OECD 가입 30년 만의 최대 상승
 <img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261208/draft03_05.png" width="150">
 </p>
 
-▶ 릴스 대본 준비됨 (영상은 아직 안 만듦 — Actions → **릴스 만들기**)
+▶ [릴스 32초 영상 보기](https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261208/draft03.mp4) <img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261208/draft03_cover.jpg" width="110">
 
 <details><summary>장별 제목 보기</summary>
 

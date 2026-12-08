@@ -4,72 +4,73 @@
   "title": "수도권 아파트 39세대 당첨된 청약통장 불법 거래…118명 검거",
   "source": "아시아경제",
   "link": "https://www.asiae.co.kr/article/2026120111322371530",
-  "series_title": "청약통장 불법 거래로 39채 부정 당첨",
-  "used_model": "gemini-3.5-flash-lite",
+  "series_title": "청약통장 팔아 419억 챙긴 브로커 118명 검거",
+  "used_model": "gemini-3.1-flash-lite",
   "article_count": 3,
-  "article_chars": 5525,
+  "article_chars": 5380,
   "warnings": [
-    "기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요.",
-    "4장 role이 '양측 입장'인데 입장 대비(A ▸ / B ▸)가 없다. 대비할 당사자가 없으면 role을 '숫자로 보기'로 바꾼다.",
-    "5장 ajae_line이 17자로 길다. 14자 이내로 줄인다."
+    "기본 모델이 붐벼서 gemini-3.1-flash-lite(으)로 대신 작성했어요.",
+    "1장(표지) 제목이 27자로 길다. 22자 이내로 줄인다.",
+    "'118명'이(가) 2장과 4장에 반복된다. 한 장에만 쓰고 다른 장은 새 정보로 바꾼다.",
+    "'419억'이(가) 2장과 4장에 반복된다. 한 장에만 쓰고 다른 장은 새 정보로 바꾼다."
   ],
   "card_titles": [
+    "청약통장 팔아 419억 챙긴 브로커 118명 검거",
     "청약통장 불법 거래로 39채 부정 당첨",
-    "419억 상당 아파트 노린 불법 청약",
-    "SNS 미끼 광고와 군인 노린 브로커",
-    "대가 받고 통장 넘긴 명의자와 브로커",
-    "공급계약 취소와 추가 전매 수사 예정"
+    "SNS 미끼 광고로 명의자 모집한 수법",
+    "부정 청약으로 적발된 핵심 수치",
+    "청약 자격 양도는 엄연한 범죄 행위"
   ],
-  "caption": "📌 청약통장 불법 거래로 39채 부정 당첨\n브로커와 명의자 등 118명 경찰 검거\n\n✔️ 419억 상당 아파트 노린 불법 청약\n✔️ SNS 미끼 광고와 군인 노린 브로커\n✔️ 대가 받고 통장 넘긴 명의자와 브로커\n✔️ 공급계약 취소와 추가 전매 수사 예정\n\n💬 메타아재 한마디: 청약 자격 매매는 주택법 위반으로 엄중히 처벌돼\n🗞️ 출처: 아시아경제 · 2026-12-01 / 세계일보 · 2026-12-01\n📷 사진: hyolee2 / CC BY-SA 3.0 / Wikimedia Commons\n📷 사진: TheSanFranRacer / CC BY-SA 4.0 / Wikimedia Commons\n📷 사진: Captainmorlypogi1959 / CC BY-SA 4.0 / Wikimedia Commons\n\n#메타아재 #사회 #카드뉴스 #뉴스정리 #청약브로커",
+  "caption": "📌 청약통장 팔아 419억 챙긴 브로커 118명 검거\n수도권 아파트 39세대 부정 당첨시킨 조직적 범죄\n\n✔️ 청약통장 불법 거래로 39채 부정 당첨\n✔️ SNS 미끼 광고로 명의자 모집한 수법\n✔️ 부정 청약으로 적발된 핵심 수치\n✔️ 청약 자격 양도는 엄연한 범죄 행위\n\n💬 메타아재 한마디: 청약통장은 본인 자산입니다. 절대 넘기지 마세요.\n🗞️ 출처: 아시아경제 · 2026-12-01\n※ 투자 권유가 아닌 정보 제공 목적입니다\n📷 사진: hyolee2 / CC BY-SA 3.0 / Wikimedia Commons\n📷 사진: TheSanFranRacer / CC BY-SA 4.0 / Wikimedia Commons\n📷 사진: Captainmorlypogi1959 / CC BY-SA 4.0 / Wikimedia Commons\n\n#메타아재 #사회경제 #카드뉴스 #뉴스정리 #서울경찰청광역수사단 #청약브로커",
   "reels": {
     "headline": [
-      "수도권 아파트 39채 부정 당첨",
-      "청약통장 불법 거래 118명 검거"
+      "청약통장 팔아 419억 챙긴",
+      "브로커 등 118명 검거"
     ],
     "sentences": [
       {
-        "text": "수도권 아파트 39세대를 노린 청약통장 불법 거래 일당이 경찰에 붙잡혔습니다.",
+        "text": "청약통장을 불법으로 거래해 수도권 아파트 39세대를 당첨받은 브로커 일당이 경찰에 붙잡혔습니다.",
         "caption": [
-          "청약통장 불법 거래",
-          "일당 118명 검거"
+          "수도권 아파트 39세대",
+          "불법 청약 브로커 118명 검거"
         ],
-        "emotion": "surprised",
+        "emotion": "serious",
         "badge": "118명 검거"
       },
       {
-        "text": "브로커들은 SNS 광고와 군인아파트 전단지를 통해 다자녀와 군인 명의를 끌어모았어요.",
+        "text": "이들은 2021년부터 SNS에 정부 지원금 광고를 올려 300만 원에서 2000만 원을 주고 통장을 사들였습니다.",
         "caption": [
-          "SNS 광고와 전단지로",
-          "다자녀·군인 명의 모집"
-        ],
-        "emotion": "thinking",
-        "badge": "명의 모집"
-      },
-      {
-        "text": "명의자들은 300만 원에서 2000만 원을 받고 통장을 넘겼고, 이들이 부정 당첨받은 아파트는 419억 원 상당입니다.",
-        "caption": [
-          "통장 팔고 받은 돈",
-          "300만~2000만 원"
+          "SNS 미끼 광고로 모집",
+          "통장당 300만~2000만원"
         ],
         "emotion": "angry",
+        "badge": "300만~2000만원"
+      },
+      {
+        "text": "특히 군인들을 노린 전단지까지 돌려 특별공급 자격까지 가로챈 것으로 드러났습니다.",
+        "caption": [
+          "군인 대상 전단지까지",
+          "특별공급 자격도 노려"
+        ],
+        "emotion": "thinking",
+        "badge": "군인 11명 가담"
+      },
+      {
+        "text": "이렇게 부정 당첨된 아파트의 분양가만 무려 419억 원에 달합니다.",
+        "caption": [
+          "부정 당첨 아파트 39채",
+          "분양가 합계 419억 원"
+        ],
+        "emotion": "surprised",
         "badge": "419억 원"
       },
       {
-        "text": "결국 브로커와 명의자 등 총 118명이 주택법 위반 혐의로 검거됐습니다.",
+        "text": "결국 당첨된 39세대는 공급계약이 취소되고 국토부와 국세청에 처분이 요청됐습니다.",
         "caption": [
-          "주택법 위반 혐의로",
-          "총 118명 검거"
+          "39세대 공급계약 취소",
+          "청약 제한 및 과세 요청"
         ],
         "emotion": "serious",
-        "badge": "주택법 위반"
-      },
-      {
-        "text": "정부는 아파트 공급계약을 취소하고 청약 제한 및 과세 조치에 나설 예정입니다.",
-        "caption": [
-          "공급계약 취소 및",
-          "청약 제한 조치"
-        ],
-        "emotion": "worried",
         "badge": "계약 취소"
       }
     ],
@@ -77,31 +78,31 @@
     "source": "ai",
     "used_model": "gemini-3.5-flash-lite",
     "backgrounds": [
-      "cards/20261207/draft06_bg1.jpg",
-      "cards/20261207/draft06_bg2.jpg",
-      "cards/20261207/draft06_bg3.jpg"
+      "cards/20261208/draft06_bg1.jpg",
+      "cards/20261208/draft06_bg2.jpg",
+      "cards/20261208/draft06_bg3.jpg"
     ]
   },
   "alt_texts": [
-    "청약통장 불법 거래로 39채 부정 당첨.",
-    "419억 상당 아파트 노린 불법 청약. 서울경찰청, 주택법 위반 혐의로 118명 검거 / 수도권 분양 아파트 39세대의 분양권 확보 / 부정 당첨된 아파트 분양가 총 419억원 상당",
-    "SNS 미끼 광고와 군인 노린 브로커. 2021년 8월부터 수도권 분양시장 무대로 범행 / SNS 미끼 광고로 다자녀 청약통장 보유자 모집 / 군인아파트 전단 살포해 장기복무 군인 포섭",
-    "대가 받고 통장 넘긴 명의자와 브로커. 명의자들은 300만~2000만원 받고 통장 양도 / 브로커들은 권리 서류 받아 직접 청약 신청 / 일부 당첨 분양권은 웃돈 받고 제3자에 판매",
-    "공급계약 취소와 추가 전매 수사 예정. 국토부에 통보해 아파트 공급계약 취소 추진 / 청약 제한 및 소득세 등 과세 조치 예정 / 경찰, 당첨된 아파트의 실제 전매 여부 조사"
+    "청약통장 팔아 419억 챙긴 브로커 118명 검거.",
+    "청약통장 불법 거래로 39채 부정 당첨. 서울경찰청이 청약 브로커 등 118명을 검거 / 분양가 기준 419억원 상당 아파트 39채 확보 / 주택법 위반 및 업무방해 혐의로 수사 진행",
+    "SNS 미끼 광고로 명의자 모집한 수법. 2021년부터 SNS에 정부 지원금 광고 게시 / 300만~2000만원 주고 통장과 인증서 매입 / 군인 대상 전단지로 특별공급 자격까지 노려",
+    "부정 청약으로 적발된 핵심 수치. 검거된 인원은 청약 브로커 등 총 118명 / 부정 당첨된 아파트 분양가는 419억원 / 명의자 89명이 범죄에 가담한 것으로 확인",
+    "청약 자격 양도는 엄연한 범죄 행위. 부정 당첨 39세대에 공급계약 취소 통보 / 국토부와 국세청에 청약 제한 및 과세 요청 / 경찰, 브로커 여죄 및 추가 명의자 수사 확대"
   ],
   "image_paths": [
-    "cards/20261207/draft06_01.png",
-    "cards/20261207/draft06_02.png",
-    "cards/20261207/draft06_03.png",
-    "cards/20261207/draft06_04.png",
-    "cards/20261207/draft06_05.png"
+    "cards/20261208/draft06_01.png",
+    "cards/20261208/draft06_02.png",
+    "cards/20261208/draft06_03.png",
+    "cards/20261208/draft06_04.png",
+    "cards/20261208/draft06_05.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261207/draft06_01.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261207/draft06_02.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261207/draft06_03.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261207/draft06_04.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261207/draft06_05.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261208/draft06_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261208/draft06_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261208/draft06_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261208/draft06_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261208/draft06_05.png"
   ],
-  "created_at": "2026-12-07T12:18:50+09:00"
+  "created_at": "2026-12-08T16:46:11+09:00"
 }

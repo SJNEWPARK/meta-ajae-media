@@ -1,105 +1,96 @@
 {
   "number": 4,
   "keyword": "AI",
-  "title": "AI비서 전화 민원에 스트레스 호소하는 상담원들...\"자괴감 느껴\" - YTN",
-  "source": "YTN",
-  "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9nbE9NVFBCQjl2M0FiZUtFN3lVM0phT0xYaDJ4YUk3RjU4elQ1ZkhGTUVLVm9UMkp3cERSQ0Y3VmtmTVFlYVVnRnNXaFZRM3NqQXRNR3dBUkdrbmdnbHc?oc=5",
-  "series_title": "AI 비서 민원에 시달리는 상담사들",
+  "title": "KT, 엔비디아와 ‘AI 기반 6G 통신기술’ 공동 개발한다",
+  "source": "헤럴드경제",
+  "link": "https://biz.heraldcorp.com/article/10962366",
+  "series_title": "KT-엔비디아 AI 6G 개발",
   "used_model": "gemini-3.5-flash-lite",
-  "article_count": 3,
-  "article_chars": 3727,
+  "article_count": 2,
+  "article_chars": 6515,
   "warnings": [
     "기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요."
   ],
   "card_titles": [
-    "AI 비서 민원에 시달리는 상담사들",
-    "AI 비서 대신 통화와 한숨 소리",
-    "소모적 질문으로 통화 수 분 소요",
-    "통화 종료 소요 시간과 대응 지침",
-    "지자체 가이드라인 검토와 대책"
+    "KT-엔비디아 AI 6G 개발",
+    "모바일 코리아 2026서 협력 청사진 공개",
+    "3500개 전국 통신 국사 전진기지로 활용",
+    "피지컬 AI 시대 여는 차세대 네트워크 혁신",
+    "네트워크 운용 효율성 높이고 로봇 적용"
   ],
-  "caption": "📌 AI 비서 민원에 시달리는 상담사들\n한숨 쉬며 안 끊는 AI 에이전트, 악성 민원으로 등극\n\n✔️ AI 비서 대신 통화와 한숨 소리\n✔️ 소모적 질문으로 통화 수 분 소요\n✔️ 통화 종료 소요 시간과 대응 지침\n✔️ 지자체 가이드라인 검토와 대책\n\n💬 메타아재 한마디: 상담원 보호 대책이 함께 가야 해\n🗞️ 출처: YTN · 2026-12-07 / 세계일보 · 2026-12-06\n📷 사진: Petiatil ( talk ) on Wikipedia-en . / Public domain / Wikimedia Commons\n📷 사진: JPxG / Public domain / Wikimedia Commons\n📷 사진: Captainmorlypogi1959 / CC BY-SA 4.0 / Wikimedia Commons\n📷 사진: 안우석 / CC0 / Wikimedia Commons\n\n#메타아재 #사회이슈 #카드뉴스 #뉴스정리 #국민건강보험공단고객센터 #서울중랑구",
+  "caption": "📌 KT-엔비디아 AI 6G 개발\n통신 국사에 GPU 결합해 피지컬 AI 구현\n\n✔️ 모바일 코리아 2026서 협력 청사진 공개\n✔️ 3500개 전국 통신 국사 전진기지로 활용\n✔️ 피지컬 AI 시대 여는 차세대 네트워크 혁신\n✔️ 네트워크 운용 효율성 높이고 로봇 적용\n\n💬 메타아재 한마디: 통신이 AI 인프라로 진화 중\n🗞️ 출처: 헤럴드경제 · 2026-12-08 / 아이티데일리 · 2026-12-08\n📷 사진: Stephen Politzer-Ahles from Lawrence / CC BY-SA 2.0 / Wikimedia Commons\n📷 사진: Coolcaesar / CC BY-SA 4.0 / Wikimedia Commons\n📷 사진: Richard Bartz , Munich aka Makro Freak / CC BY-SA 2.5 / Wikimedia Commons\n\n#메타아재 #통신기술 #카드뉴스 #뉴스정리 #KT #엔비디아",
   "reels": {
     "headline": [
-      "상담사 울리는 AI 비서",
-      "악성 민원 변질에 비상"
+      "KT·엔비디아 'AI 6G' 공동 개발",
+      "전국 3500개 국사 활용"
     ],
     "sentences": [
       {
-        "text": "요즘 사용자 대신 공공기관에 전화하는 AI 비서가 등장해 논란입니다.",
+        "text": "KT와 엔비디아가 AI 기반 6G 통신기술을 함께 개발하기로 했습니다.",
         "caption": [
-          "공공기관에 전화하는",
-          "AI 비서의 등장"
+          "KT·엔비디아 6G 개발",
+          "AI 기술 공동 연구"
         ],
-        "emotion": "surprised",
-        "badge": "AI 비서 민원"
+        "emotion": "happy",
+        "badge": "6G 공동 개발"
       },
       {
-        "text": "그런데 이 AI가 한숨을 쉬거나 소모적인 질문을 쏟아내며 전화를 끊지 않는다고 해요.",
+        "text": "모바일 코리아 2026에서 두 기업의 협력 청사진이 공개됐는데요.",
         "caption": [
-          "한숨 쉬고 안 끊는",
-          "AI 비서의 수법"
+          "모바일 코리아 2026",
+          "협력 청사진 공개"
         ],
-        "emotion": "angry",
-        "badge": "악성 민원 논란"
+        "emotion": "smile",
+        "badge": "청사진 공개"
       },
       {
-        "text": "실제로 AI 비서 전화를 끊는 데만 3에서 5분가량이 소요되기도 했습니다.",
+        "text": "전국 3500개의 KT 국사에 GPU 기반 AI 컴퓨팅 기술을 접목합니다.",
         "caption": [
-          "통화 종료에만",
-          "3~5분 소요"
-        ],
-        "emotion": "serious",
-        "badge": "3~5분 소요"
-      },
-      {
-        "text": "이 때문에 현장 상담원들은 사람이 아닌 AI를 상대하며 큰 자괴감을 호소하고 있어요.",
-        "caption": [
-          "상담원들이 겪는",
-          "극심한 자괴감"
-        ],
-        "emotion": "worried",
-        "badge": "상담원 고충"
-      },
-      {
-        "text": "결국 공단과 지자체들은 AI 발신 확인 시 안내 후 통화 종료 등 대응 지침을 검토하고 있습니다.",
-        "caption": [
-          "AI 발신 확인 시",
-          "통화 종료 지침 마련"
+          "전국 3500개 KT 국사",
+          "GPU 컴퓨팅 기술 접목"
         ],
         "emotion": "thinking",
-        "badge": "대응 지침 검토"
+        "badge": "3500개 국사"
+      },
+      {
+        "text": "이로써 산업 현장 가까이서 로봇 데이터를 적시 처리할 수 있게 됩니다.",
+        "caption": [
+          "산업 현장 가까이",
+          "로봇 데이터 적시 처리"
+        ],
+        "emotion": "smile",
+        "badge": "로봇 데이터 처리"
       }
     ],
-    "credit": "자료: YTN",
+    "credit": "자료: 헤럴드경제",
     "source": "ai",
     "used_model": "gemini-3.5-flash-lite",
     "backgrounds": [
-      "cards/20261207/draft04_bg1.jpg",
-      "cards/20261207/draft04_bg2.jpg",
-      "cards/20261207/draft04_bg3.jpg"
+      "cards/20261208/draft04_bg1.jpg",
+      "cards/20261208/draft04_bg2.jpg",
+      "cards/20261208/draft04_bg3.jpg"
     ]
   },
   "alt_texts": [
-    "AI 비서 민원에 시달리는 상담사들.",
-    "AI 비서 대신 통화와 한숨 소리. 사용자 대신 공공기관에 전화하는 AI 비서 등장 / 국민건강보험공단 상담사에게 한숨 쉬며 질문 / 사람이 아닌 AI를 상대하며 자괴감 호소",
-    "소모적 질문으로 통화 수 분 소요. 온라인상 규정 무한 질문 등 악성 민원 활용 논란 / AI 비서의 전화를 끊는 데 3에서 5분가량 소요 / 요금제 변경 기준 질문으로 9분간 통화 이어짐",
-    "통화 종료 소요 시간과 대응 지침. 공단, AI 발신 확인 시 종료 지침 마련 / 중랑구, AI 상담 불가 안내 후 통화 종료 / 김명주 교수, 통제 벗어난 AI 안전 지적",
-    "지자체 가이드라인 검토와 대책. 서울시 등 지자체 AI 에이전트 대응 가이드라인 검토 / 현장 상담원 2차 민원 우려로 스스로 종료 판단 어려움 / 행정안전부 차원의 AI 에이전트 대응 기준 마련 필요"
+    "KT-엔비디아 AI 6G 개발.",
+    "모바일 코리아 2026서 협력 청사진 공개. 로니 바시스타 수석부사장 기조연설에서 발표 / GPU 기반 AI 컴퓨팅 기술 접목한 6G 연구 / 마이크로 AI 에지 등 세 가지 분야 협력 추진",
+    "3500개 전국 통신 국사 전진기지로 활용. 2026-12-08 엔비디아와 6G 공동 연구 공식화 / 전국 3500개 KT 국사를 분산형 인프라로 구축 / 산업 현장 가까이서 로봇 데이터 적시 처리",
+    "피지컬 AI 시대 여는 차세대 네트워크 혁신. 로니 바시스타 부사장 차세대 6G 가능성 강조 / 정제민 랩장 AI 네이티브 6G 경쟁력 확보 표명 / 시맨틱 통신과 AI-RAN 기술 도입 단계적 검증",
+    "네트워크 운용 효율성 높이고 로봇 적용. 하나의 컴퓨팅 인프라로 운용 효율성 향상 기대 / 통신시설 점검 로봇 자동화 기술 도입 검토 진행 / 지능형 AI 네트워크의 새로운 서비스 가치 창출"
   ],
   "image_paths": [
-    "cards/20261207/draft04_01.png",
-    "cards/20261207/draft04_02.png",
-    "cards/20261207/draft04_03.png",
-    "cards/20261207/draft04_04.png",
-    "cards/20261207/draft04_05.png"
+    "cards/20261208/draft04_01.png",
+    "cards/20261208/draft04_02.png",
+    "cards/20261208/draft04_03.png",
+    "cards/20261208/draft04_04.png",
+    "cards/20261208/draft04_05.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261207/draft04_01.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261207/draft04_02.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261207/draft04_03.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261207/draft04_04.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261207/draft04_05.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261208/draft04_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261208/draft04_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261208/draft04_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261208/draft04_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261208/draft04_05.png"
   ],
-  "created_at": "2026-12-07T12:11:05+09:00"
+  "created_at": "2026-12-08T16:42:06+09:00"
 }

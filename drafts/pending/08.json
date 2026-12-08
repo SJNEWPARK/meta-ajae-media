@@ -1,105 +1,105 @@
 {
   "number": 8,
   "keyword": "부동산 분양",
-  "title": "12월 전국 아파트 2만3223가구 분양 예정…전년 동월比 49%↑",
-  "source": "조선비즈 on MSN",
-  "link": "https://www.msn.com/ko-kr/news/other/12월-전국-아파트-2만3223가구-분양-예정-전년-동월比-49/ar-AA2iuWEs",
-  "series_title": "12월 아파트 분양 2만3223가구 쏟아진다",
+  "title": "부동산마케팅협회·프롭테크포럼 맞손… 분양 현장 AI 활용 확대",
+  "source": "아주경제 on MSN",
+  "link": "https://www.msn.com/ko-kr/money/부동산/부동산마케팅협회-프롭테크포럼-맞손-분양-현장-ai-활용-확대/ar-AA2j4P2a",
+  "series_title": "부동산 마케팅도 AI로",
   "used_model": "gemini-3.5-flash-lite",
   "article_count": 3,
-  "article_chars": 6138,
+  "article_chars": 2218,
   "warnings": [
     "기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요."
   ],
   "card_titles": [
-    "12월 아파트 분양 2만3223가구 쏟아진다",
-    "전국 30개 단지 분양…수도권에 집중",
-    "대규모 정비사업이 분양 물량 견인",
-    "서울 일반분양 3분의 2 차지한 단지",
-    "실제 공급과 분양가 경쟁력이 변수"
+    "부동산 마케팅도 AI로",
+    "분양 현장 AI 도입 맞손",
+    "이어져온 프롭테크 협력",
+    "현장 경쟁력 높이는 AI",
+    "청년 인재 양성과 교육"
   ],
-  "caption": "📌 12월 아파트 분양 2만3223가구 쏟아진다\n전년 동월 대비 49% 증가한 물량 공급 예정\n\n✔️ 전국 30개 단지 분양…수도권에 집중\n✔️ 대규모 정비사업이 분양 물량 견인\n✔️ 서울 일반분양 3분의 2 차지한 단지\n✔️ 실제 공급과 분양가 경쟁력이 변수\n\n💬 메타아재 한마디: 실제 공급 여부를 잘 살펴야 한다\n🗞️ 출처: 조선비즈 on MSN · 2026-11-29 / 스포탈코리아 · 2026-11-30 / ETODAY · 2026-11-30\n※ 투자 권유가 아닌 정보 제공 목적입니다\n\n#메타아재 #부동산 #카드뉴스 #뉴스정리 #직방 #서울서초구디에이치반포124",
+  "caption": "📌 부동산 마케팅도 AI로\n두 단체가 맺은 디지털 협약\n\n✔️ 분양 현장 AI 도입 맞손\n✔️ 이어져온 프롭테크 협력\n✔️ 현장 경쟁력 높이는 AI\n✔️ 청년 인재 양성과 교육\n\n💬 메타아재 한마디: 부동산 실무 교육까지 AI로 확장되는 중\n🗞️ 출처: 아주경제 · 2026-12-08 / 파이낸셜뉴스 · 2026-12-08\n※ 투자 권유가 아닌 정보 제공 목적입니다\n📷 사진: myself ( User:Piotrus ) / CC BY-SA 3.0 / Wikimedia Commons\n📷 사진: Gnom / CC BY-SA 4.0 / Wikimedia Commons\n\n#메타아재 #부동산AI #카드뉴스 #뉴스정리 #한국부동산마케팅협회 #한국프롭테크포럼",
   "reels": {
     "headline": [
-      "12월 아파트 분양",
-      "2만3223가구 쏟아진다"
+      "분양 마케팅 현장에",
+      "AI 기술 본격 도입"
     ],
     "sentences": [
       {
-        "text": "12월 전국 아파트 분양 예정 물량이 2만3223가구로 집계됐습니다.",
+        "text": "한국부동산마케팅협회와 한국프롭테크포럼이 AI 활용 확대를 위해 손을 잡았습니다.",
         "caption": [
-          "12월 전국 아파트 분양",
-          "2만3223가구 공급 예정"
-        ],
-        "emotion": "surprised",
-        "badge": "2만3223가구"
-      },
-      {
-        "text": "이는 전년 동월 대비 49%나 증가한 물량입니다.",
-        "caption": [
-          "전년 동월 대비",
-          "49% 증가"
-        ],
-        "emotion": "thinking",
-        "badge": "49% 증가"
-      },
-      {
-        "text": "전국 30개 단지 중 수도권에 약 3분의 2가 집중됐습니다.",
-        "caption": [
-          "전국 30개 단지 중",
-          "수도권 물량 집중"
-        ],
-        "emotion": "serious",
-        "badge": "수도권 집중"
-      },
-      {
-        "text": "대규모 정비사업이 분양을 견인하면서 디에이치 반포 124도 분양을 준비 중입니다.",
-        "caption": [
-          "대규모 정비사업 견인",
-          "디에이치 반포 124 준비"
+          "부동산마케팅협회·프롭테크포럼",
+          "AI 도입 위해 손잡다"
         ],
         "emotion": "smile",
-        "badge": "정비사업 견인"
+        "badge": "업무협약 체결"
       },
       {
-        "text": "다만 11월 실제 공급은 56%에 그쳐 분양가 경쟁력과 대출이자 부담이 변수가 될 전망입니다.",
+        "text": "지난 8일 서울 강남구 건설회관에서 열린 협약식에서 두 단체가 힘을 모으기로 했는데요.",
         "caption": [
-          "분양가와 대출이자가",
-          "청약 성적의 변수"
+          "서울 강남구 건설회관",
+          "지난 8일 협약식 진행"
         ],
-        "emotion": "worried",
-        "badge": "변수 점검"
+        "emotion": "thinking",
+        "badge": "12월 8일"
+      },
+      {
+        "text": "343개 회원을 둔 프롭테크포럼과 240개 회원을 보유한 마케팅협회가 함께 나섭니다.",
+        "caption": [
+          "프롭테크포럼 343개사",
+          "마케팅협회 240개사"
+        ],
+        "emotion": "surprised",
+        "badge": "583개 회원사"
+      },
+      {
+        "text": "이 때문에 생성형 AI 공동 교육부터 인턴십과 채용까지 전폭적인 연계가 이루어집니다.",
+        "caption": [
+          "생성형 AI 공동 교육",
+          "인턴십 및 채용 연계"
+        ],
+        "emotion": "happy",
+        "badge": "인재 양성"
+      },
+      {
+        "text": "결국 반기 1회 이상 정기 협의회를 열고 데이터 경쟁력을 확실히 높여갈 예정입니다.",
+        "caption": [
+          "반기 1회 이상 협의회",
+          "현장 경쟁력 강화"
+        ],
+        "emotion": "smile",
+        "badge": "정기 협의회"
       }
     ],
-    "credit": "자료: 조선비즈 on MSN",
+    "credit": "자료: 아주경제 on MSN",
     "source": "ai",
     "used_model": "gemini-3.5-flash-lite",
     "backgrounds": [
-      "cards/20261207/draft08_bg1.jpg",
-      "cards/20261207/draft08_bg2.jpg",
-      "cards/20261207/draft08_bg3.jpg"
+      "cards/20261208/draft08_bg1.jpg",
+      "cards/20261208/draft08_bg2.jpg",
+      "cards/20261208/draft08_bg3.jpg"
     ]
   },
   "alt_texts": [
-    "12월 아파트 분양 2만3223가구 쏟아진다.",
-    "전국 30개 단지 분양…수도권에 집중. 12월 전국 분양은 30개 단지임 / 작년 12월 대비 49% 늘어남 / 물량의 약 3분의 2가 수도권임",
-    "대규모 정비사업이 분양 물량 견인. 일반분양은 전년비 16% 늘어남 / 전체 증가의 주원인은 정비사업임 / 디에이치 반포 124 분양 준비",
-    "서울 일반분양 3분의 2 차지한 단지. 서울 일반물량 중 66.1% 차지함 / 총 5007가구 규모의 한강변 단지 / 일반분양은 전용 59~130㎡임",
-    "실제 공급과 분양가 경쟁력이 변수. 11월 실제 공급은 56%에 그침 / 분양가 경쟁력이 청약 성적 가름 / 대출이자 부담이 청약에 영향 줌"
+    "부동산 마케팅도 AI로.",
+    "분양 현장 AI 도입 맞손. 한국부동산마케팅협회와 포럼이 협약 체결 / 8일 서울 강남구 건설회관에서 협약식 진행 / 부동산 산업 디지털 전환과 인력 양성 추진",
+    "이어져온 프롭테크 협력. 2018년 출범한 프롭테크포럼 343개사 참여 / 240개사 보유한 부동산마케팅협회와 손잡음 / 명지대 컨소시엄 재직자 AI 캠프 공동 진행",
+    "현장 경쟁력 높이는 AI. 안성우 대표는 회원사 간 협력 확대 다짐 / 장영호 회장은 데이터 경쟁력 강화 강조 / 반기 1회 이상 실무 정기 협의회 개최 예정",
+    "청년 인재 양성과 교육. 생성형 AI 기술 활용 공동 교육 프로그램 운영 / 청년 인재 양성부터 인턴십과 채용까지 연계 / AI 기반 프롭테크 정책 연구와 제도 개선 협력"
   ],
   "image_paths": [
-    "cards/20261207/draft08_01.png",
-    "cards/20261207/draft08_02.png",
-    "cards/20261207/draft08_03.png",
-    "cards/20261207/draft08_04.png",
-    "cards/20261207/draft08_05.png"
+    "cards/20261208/draft08_01.png",
+    "cards/20261208/draft08_02.png",
+    "cards/20261208/draft08_03.png",
+    "cards/20261208/draft08_04.png",
+    "cards/20261208/draft08_05.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261207/draft08_01.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261207/draft08_02.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261207/draft08_03.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261207/draft08_04.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261207/draft08_05.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261208/draft08_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261208/draft08_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261208/draft08_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261208/draft08_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261208/draft08_05.png"
   ],
-  "created_at": "2026-12-07T12:23:49+09:00"
+  "created_at": "2026-12-08T16:53:06+09:00"
 }

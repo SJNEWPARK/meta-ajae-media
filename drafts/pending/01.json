@@ -1,111 +1,106 @@
 {
   "number": 1,
   "keyword": "경제",
-  "title": "한경연 \"내년 韓 경제성장률 3.9% 전망…반도체 빼면 1.6%\"",
-  "source": "뉴스1",
-  "link": "https://www.news1.kr/industry/general-industry/6377468",
-  "series_title": "내년 경제 3.9% 성장 전망",
-  "used_model": "gemini-3.5-flash-lite",
+  "title": "[경제읽기] 테슬라·스페이스X 합병무산…'머스크 제국' 제동",
+  "source": "연합뉴스",
+  "link": "https://www.yna.co.kr/view/MYH20261208010900038",
+  "series_title": "테슬라 스페이스X 합병 무산",
+  "used_model": "gemini-3.8-flash",
   "article_count": 3,
-  "article_chars": 6865,
+  "article_chars": 6798,
   "warnings": [
-    "기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요."
+    "'20%'이(가) 3장과 4장에 반복된다. 한 장에만 쓰고 다른 장은 새 정보로 바꾼다.",
+    "5장 bullet '미 중간선거 후 민주당의 머스크 기업 감시 예고로 부담 가중'이 33자로 길다. 28자 이내로 줄인다."
   ],
   "card_titles": [
-    "내년 경제 3.9% 성장 전망",
-    "16년 만에 2년 연속 3.5% 성장 도전",
-    "반도체 슈퍼사이클이 만든 착시와 쏠림",
-    "한경연이 발표한 내년 경제 지표 핵심 3가지",
-    "반도체 쏠림 속에서 지켜봐야 할 리스크"
+    "테슬라 스페이스X 합병 무산",
+    "기업가치 평가 이견에 협상 종료",
+    "지배구조 차이와 급등한 주가가 발목",
+    "숫자로 확인하는 세기의 합병 무산",
+    "지분 결합 무산에도 테라팹 협력 지속"
   ],
-  "caption": "📌 내년 경제 3.9% 성장 전망\n반도체 빼면 체감경기는 1.6%로 뚝\n\n✔️ 16년 만에 2년 연속 3.5% 성장 도전\n✔️ 반도체 슈퍼사이클이 만든 착시와 쏠림\n✔️ 한경연이 발표한 내년 경제 지표 핵심 3가지\n✔️ 반도체 쏠림 속에서 지켜봐야 할 리스크\n\n💬 메타아재 한마디: 성장의 높이를 넓이로 바꾸는 투자가 시급하다\n🗞️ 출처: 뉴스1 · 2026-12-06 / 뉴시스 · 2026-12-07 / 머니투데이 · 2026-12-07\n※ 투자 권유가 아닌 정보 제공 목적입니다\n📷 사진: kallerna / CC BY-SA 4.0 / Wikimedia Commons\n📷 사진: Andrus Uuetalu / CC BY-SA 3.0 ee / Wikimedia Commons\n📷 사진: STMicroelectronics (original work) Una t / CC BY 3.0 / Wikimedia Commons\n\n#메타아재 #경제전망 #카드뉴스 #뉴스정리 #한국경제연구원 #정철",
+  "caption": "📌 테슬라 스페이스X 합병 무산\n머스크의 4600조 제국 구상 협상 종료\n\n✔️ 기업가치 평가 이견에 협상 종료\n✔️ 지배구조 차이와 급등한 주가가 발목\n✔️ 숫자로 확인하는 세기의 합병 무산\n✔️ 지분 결합 무산에도 테라팹 협력 지속\n\n💬 메타아재 한마디: 지분 합병은 멈췄지만 AI 우주 동맹은 계속된다\n🗞️ 출처: 한국일보 · 2026-12-08 / 연합뉴스 · 2026-12-08\n※ 투자 권유가 아닌 정보 제공 목적입니다\n📷 사진: Justin Pacheco / Public domain / Wikimedia Commons\n📷 사진: Alexander Migl / CC BY-SA 4.0 / Wikimedia Commons\n📷 사진: Official SpaceX Photos / CC0 / Wikimedia Commons\n\n#메타아재 #증권 #카드뉴스 #뉴스정리 #테슬라 #스페이스X",
   "reels": {
     "headline": [
-      "내년 경제 3.9% 성장",
-      "반도체 빼면 1.6%로 뚝"
+      "테슬라·스페이스X 합병 무산",
+      "4600조 제국 구상 멈춰"
     ],
     "sentences": [
       {
-        "text": "내년 한국 경제성장률이 3.9%까지 오른다는 깜짝 전망이 나왔습니다.",
+        "text": "테슬라와 스페이스X의 대형 합병이 결국 무산됐습니다.",
         "caption": [
-          "내년 성장률 3.9% 전망",
-          "16년 만의 대기록"
+          "테슬라·스페이스X",
+          "합병 협상 종료 공시"
         ],
         "emotion": "surprised",
-        "badge": "성장률 3.9%"
+        "badge": "합병 무산"
       },
       {
-        "text": "반도체 슈퍼사이클 덕분에 수출은 7%, 설비투자는 7.1%나 늘어난 덕분인데요.",
+        "text": "기업가치 평가에 대한 이견과 지배구조 차이가 발목을 잡았는데요.",
         "caption": [
-          "반도체 호황 덕분",
-          "수출 7%·투자 7.1% 증가"
+          "의결권 차이와",
+          "기업가치 평가 이견"
         ],
         "emotion": "thinking",
-        "badge": "수출·투자 급증"
+        "badge": "의결권 차이"
       },
       {
-        "text": "그런데 반도체를 쏙 빼고 보면 내년 성장률은 1.6%로 뚝 떨어집니다.",
+        "text": "합병 기대감에 테슬라 주가가 급등하면서 인수 비용 부담이 커졌습니다.",
         "caption": [
-          "반도체 빼면 1.6%로 뚝",
-          "체감경기는 제자리걸음"
-        ],
-        "emotion": "worried",
-        "badge": "빼면 1.6%"
-      },
-      {
-        "text": "결국 반도체와 다른 업종 사이의 성장률 격차가 2.3%포인트까지 벌어지는 셈이죠.",
-        "caption": [
-          "반도체 쏠림 심화",
-          "성장률 격차 2.3%p"
+          "주가 급등으로",
+          "인수 비용 부담 가중"
         ],
         "emotion": "serious",
-        "badge": "2.3%p 격차"
+        "badge": "주가 19% 급등"
       },
       {
-        "text": "반도체 가격이 급락하면 제조업 전체가 흔들릴 수 있어 철저한 대비가 필요합니다.",
+        "text": "결국 협상 결렬 당일 테슬라 주가는 10.4% 급락했습니다.",
         "caption": [
-          "반도체 가격 급락하면",
-          "제조업 타격 우려"
+          "협상 결렬 여파로",
+          "테슬라 주가 10.4% 급락"
         ],
         "emotion": "worried",
-        "badge": "가격 급락 주의"
+        "badge": "10.4% 하락"
+      },
+      {
+        "text": "다만 양사는 텍사스 테라팹 프로젝트 등 AI 반도체 협력은 계속 이어갑니다.",
+        "caption": [
+          "테라팹 프로젝트",
+          "AI 반도체 협력 지속"
+        ],
+        "emotion": "smile",
+        "badge": "테라팹 협력"
       }
     ],
-    "credit": "자료: 뉴스1",
+    "credit": "자료: 연합뉴스",
     "source": "ai",
-    "used_model": "gemini-3.8-flash",
+    "used_model": "gemini-3.5-flash-lite",
     "backgrounds": [
-      "cards/20261207/draft01_bg1.jpg",
-      "cards/20261207/draft01_bg2.jpg",
-      "cards/20261207/draft01_bg3.jpg"
-    ],
-    "video_path": "reels/20261207/draft01.mp4",
-    "video_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261207/draft01.mp4",
-    "cover_path": "reels/20261207/draft01_cover.jpg",
-    "cover_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261207/draft01_cover.jpg",
-    "duration": 27.49,
-    "rendered_at": "2026-12-07T13:31:58+09:00"
+      "cards/20261208/draft01_bg1.jpg",
+      "cards/20261208/draft01_bg2.jpg",
+      "cards/20261208/draft01_bg3.jpg"
+    ]
   },
   "alt_texts": [
-    "내년 경제 3.9% 성장 전망.",
-    "16년 만에 2년 연속 3.5% 성장 도전. 한경연, 7일 내년 경제성장률 3.9%로 발표 / 수출과 설비투자가 반도체 호황 속에서 성장을 견인 / 민간소비 증가율은 올해보다 높아진 2.2%로 예상",
-    "반도체 슈퍼사이클이 만든 착시와 쏠림. 반도체 제외한 제조업은 1년 넘게 제자리걸음 기록 / 반도체 제외 성장률은 내년에 1.6%로 둔화 / 전체 성장률과의 격차가 2.3%포인트까지 확대될 전망",
-    "한경연이 발표한 내년 경제 지표 핵심 3가지. 고부가가치 메모리 수요로 수출은 7.0% 증가 예상 / AI 전력설비 투자 등에 힘입어 설비투자 7.1% 증가 / 대규모 수출 호조로 경상수지 흑자는 5840억달러 전망",
-    "반도체 쏠림 속에서 지켜봐야 할 리스크. 반도체 가격이 급락하면 제조업 생산 증가율이 크게 추락 / 대규모 무역흑자가 주요 교역국과의 통상 마찰을 심화 우려 / 청년 고용 회복이 더뎌 소부장과 인프라로 투자 확대 필요"
+    "테슬라 스페이스X 합병 무산.",
+    "기업가치 평가 이견에 협상 종료. 7일 현지시간 미 증권위에 공식 합병 종료 공시 제출 / 테슬라 주가 당일 10.4% 급락해 368달러 마감 / 스페이스X 주가도 당일 2.9% 내린 128달러 기록",
+    "지배구조 차이와 급등한 주가가 발목. 머스크 스페이스X 의결권은 80% 이상 테슬라는 약 20% / 합병 기대감으로 직전 2주간 테슬라 주가 약 19% 급등 / 높아진 주식 교환 비율에 인수 비용 부담 커져 협상 결렬",
+    "숫자로 확인하는 세기의 합병 무산. 합병 성공 시 예상됐던 통합 시총 최소 3조5000억 달러 / 테슬라 주주 설득에 필요했던 주가 프리미엄 20% 이상 / 합병 논의 결렬 여파로 나스닥지수 1.49% 하락 기록",
+    "지분 결합 무산에도 테라팹 협력 지속. AI 반도체 생산을 위한 텍사스 테라팹 프로젝트 공동 유지 / 미 중간선거 후 민주당의 머스크 기업 감시 예고로 부담 가중 / 주가 열기 식은 뒤 재협상이나 JV 우회로 여부 지켜볼 점"
   ],
   "image_paths": [
-    "cards/20261207/draft01_01.png",
-    "cards/20261207/draft01_02.png",
-    "cards/20261207/draft01_03.png",
-    "cards/20261207/draft01_04.png",
-    "cards/20261207/draft01_05.png"
+    "cards/20261208/draft01_01.png",
+    "cards/20261208/draft01_02.png",
+    "cards/20261208/draft01_03.png",
+    "cards/20261208/draft01_04.png",
+    "cards/20261208/draft01_05.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261207/draft01_01.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261207/draft01_02.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261207/draft01_03.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261207/draft01_04.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261207/draft01_05.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261208/draft01_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261208/draft01_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261208/draft01_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261208/draft01_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261208/draft01_05.png"
   ],
-  "created_at": "2026-12-07T11:58:46+09:00"
+  "created_at": "2026-12-08T16:28:31+09:00"
 }

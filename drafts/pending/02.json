@@ -1,109 +1,96 @@
 {
   "number": 2,
   "keyword": "경제",
-  "title": "\"10년째 못 팔고 있다\"...김치로 3100억 번 홍진경 \"주식은 -97%\" 충격 고백",
-  "source": "파이낸셜뉴스",
-  "link": "https://www.fnnews.com/section/002008000",
-  "series_title": "수중드론 띄워 뱃속까지 뒤진다",
-  "used_model": "gemini-3.8-flash",
-  "article_count": 1,
-  "article_chars": 6000,
-  "warnings": [],
-  "card_titles": [
-    "수중드론 띄워 뱃속까지 뒤진다",
-    "외항선 바닥까지 수색 나선 해경",
-    "톤 단위로 커진 은밀한 바다 밀수",
-    "통계로 드러난 해상 마약 실태",
-    "바닷길 틀어막아 유입 원천 봉쇄"
+  "title": "OECD 가입 30년, 韓 경제 17위서 7위로…노동생산성은 25위",
+  "source": "서울경제 on MSN",
+  "link": "https://www.msn.com/ko-kr/news/other/oecd-가입-30년-韓-경제-17위서-7위로-노동생산성은-25위/ar-AA2j3ZQ9",
+  "series_title": "한국 경제·혁신 17위서 공동 7위로",
+  "used_model": "gemini-3.5-flash-lite",
+  "article_count": 3,
+  "article_chars": 3293,
+  "warnings": [
+    "기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요."
   ],
-  "caption": "📌 수중드론 띄워 뱃속까지 뒤진다\n해경, 대형화된 해상 마약 밀수와 전면전 선포\n\n✔️ 외항선 바닥까지 수색 나선 해경\n✔️ 톤 단위로 커진 은밀한 바다 밀수\n✔️ 통계로 드러난 해상 마약 실태\n✔️ 바닷길 틀어막아 유입 원천 봉쇄\n\n💬 메타아재 한마디: 바다를 통한 대규모 마약 밀수, 확실히 뿌리뽑길\n🗞️ 출처: 파이낸셜뉴스 · 2026-12-07\n📷 사진: Narubaru7 / CC BY 4.0 / Wikimedia Commons\n📷 사진: U.S. Navy photo by Chief Photographer's  / Public domain / Wikimedia Commons\n📷 사진: Bergmann from jawp / CC BY-SA 3.0 / Wikimedia Commons\n\n#메타아재 #사회 #카드뉴스 #뉴스정리 #해양경찰청 #하만식해양경찰청장",
+  "card_titles": [
+    "한국 경제·혁신 17위서 공동 7위로",
+    "경제 규모와 글로벌 역량 비약적 성장",
+    "제조업과 기술 혁신이 위상 끌어올려",
+    "생산성과 규제 경쟁력은 여전히 중하위권",
+    "다음 30년 과제는 생산성과 규제"
+  ],
+  "caption": "📌 한국 경제·혁신 17위서 공동 7위로\nOECD 가입 30년 만의 최대 상승\n\n✔️ 경제 규모와 글로벌 역량 비약적 성장\n✔️ 제조업과 기술 혁신이 위상 끌어올려\n✔️ 생산성과 규제 경쟁력은 여전히 중하위권\n✔️ 다음 30년 과제는 생산성과 규제\n\n💬 메타아재 한마디: 제조업 성과를 생산성으로 잇는 법\n🗞️ 출처: 서울경제 · 2026-12-08 / 아주경제 · 2026-12-08\n※ 투자 권유가 아닌 정보 제공 목적입니다\n📷 사진: MySociety / CC BY 2.0 / Wikimedia Commons\n📷 사진: FKI Arkiv / CC BY-SA 4.0 / Wikimedia Commons\n\n#메타아재 #경제 #카드뉴스 #뉴스정리 #한국경제인협회한경협 #경제협력개발기구OECD",
   "reels": {
     "headline": [
-      "수중드론 띄워 뱃속 뒤진다",
-      "1.7톤 코카인 밀수에 해경 전면전"
+      "OECD 가입 30년",
+      "경제·혁신 17위에서 7위"
     ],
     "sentences": [
       {
-        "text": "해경이 수중드론과 잠수대원을 투입해 외항선 바닥까지 뒤지기로 했습니다.",
+        "text": "한국 경제와 혁신 역량이 38개국 중 17위에서 공동 7위로 껑충 뛰어올랐습니다.",
         "caption": [
-          "수중드론·잠수대원 투입",
-          "외항선 바닥 불시 검색"
+          "한국 경제·혁신 역량",
+          "17위에서 공동 7위로!"
         ],
-        "emotion": "surprised",
-        "badge": "외항선 불시 수색"
+        "emotion": "happy",
+        "badge": "공동 7위 도약"
       },
       {
-        "text": "배 밑바닥 해수 유입구에 마약을 숨겨 들여오는 수법이 늘었기 때문인데요.",
+        "text": "실질 GDP가 2.9배 늘고, 취업자 1000명당 연구자 수는 회원국 1위를 기록했는데요.",
         "caption": [
-          "선박 바닥 해수 유입구에",
-          "은밀히 마약 숨겨 밀수"
+          "실질 GDP 2.9배 증가",
+          "연구자 수 회원국 1위"
+        ],
+        "emotion": "smile",
+        "badge": "연구자 1위"
+      },
+      {
+        "text": "하지만 시간당 노동생산성은 25위에 그쳤고 규제의 질은 24위에 머물렀습니다.",
+        "caption": [
+          "시간당 노동생산성 25위",
+          "규제의 질 24위"
         ],
         "emotion": "thinking",
-        "badge": "은닉 수법 단속"
+        "badge": "노동생산성 25위"
       },
       {
-        "text": "코카인 적발량은 부산항 35kg에서 지난해 강릉 옥계항 1.7t까지 폭증했습니다.",
+        "text": "결국 제조 성과를 경제 전반의 생산성으로 연결하는 것이 다음 30년의 과제입니다.",
         "caption": [
-          "35kg서 1.7t으로",
-          "톤 단위로 커진 밀수"
-        ],
-        "emotion": "worried",
-        "badge": "코카인 1.7t 적발"
-      },
-      {
-        "text": "결국 단속이 710건으로 급증하자 내년 1분기 전담 마약수사과도 신설합니다.",
-        "caption": [
-          "단속 173건서 710건으로",
-          "전담 마약수사과 신설"
+          "경제 전반 생산성 향상",
+          "다음 30년의 과제"
         ],
         "emotion": "serious",
-        "badge": "단속 4배 급증"
-      },
-      {
-        "text": "하만식 청장은 바다를 통한 마약 유입을 원천 봉쇄하겠다고 밝혔습니다.",
-        "caption": [
-          "해상 마약 유입 원천 봉쇄",
-          "바닷길 밀수 전면전 선포"
-        ],
-        "emotion": "serious",
-        "badge": "해상 마약 전면전"
+        "badge": "다음 30년 과제"
       }
     ],
-    "credit": "자료: 파이낸셜뉴스",
+    "credit": "자료: 서울경제 on MSN",
     "source": "ai",
-    "used_model": "gemini-3.8-flash",
+    "used_model": "gemini-3.5-flash-lite",
     "backgrounds": [
-      "cards/20261207/draft02_bg1.jpg",
-      "cards/20261207/draft02_bg2.jpg",
-      "cards/20261207/draft02_bg3.jpg"
-    ],
-    "video_path": "reels/20261207/draft02.mp4",
-    "video_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261207/draft02.mp4",
-    "cover_path": "reels/20261207/draft02_cover.jpg",
-    "cover_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261207/draft02_cover.jpg",
-    "duration": 24.26,
-    "rendered_at": "2026-12-07T13:33:39+09:00"
+      "cards/20261208/draft02_bg1.jpg",
+      "cards/20261208/draft02_bg2.jpg",
+      "cards/20261208/draft02_bg3.jpg"
+    ]
   },
   "alt_texts": [
-    "수중드론 띄워 뱃속까지 뒤진다.",
-    "외항선 바닥까지 수색 나선 해경. 하만식 청장 주재로 7일 마약수사 회의 개최 / 잠수대원과 수중드론 투입해 불시 검색 확대 / 내년 1분기 총경급 전담 마약수사과 신설 추진",
-    "톤 단위로 커진 은밀한 바다 밀수. 2021년 ▸ 부산항서 코카인 35kg 적발 / 2024년 ▸ 부산항 적발량 612kg으로 급증 / 지난해 ▸ 강릉 옥계항 코카인 1.7t 압수",
-    "통계로 드러난 해상 마약 실태. 단속 건수는 2019년 173건서 710건으로 / 외국인 해양종사자는 지난해 3만3171명 집계 / 공조 체계 구축한 글로벌 협약국은 27개국",
-    "바닷길 틀어막아 유입 원천 봉쇄. 선박 해수 유입구 이용한 은닉 수법 집중 단속 / 어선원 거주 집단 숙소 현장 점검 체계 구축 / 주요 사범 검거 경찰관에 특진 인센티브 부여"
+    "한국 경제·혁신 17위서 공동 7위로.",
+    "경제 규모와 글로벌 역량 비약적 성장. 한경협, OECD 38개국 지표 비교 발표 / 종합 순위 17위에서 공동 7위로 상승 / 실질 GDP 2.9배 늘어 2조 8771억 달러",
+    "제조업과 기술 혁신이 위상 끌어올려. 취업자 1000명당 연구자 수 회원국 1위 / 경제복잡성지수 2위로 산업구조 고도화 / 삼극특허 4914건 기록하며 3위에 올라선 기술력",
+    "생산성과 규제 경쟁력은 여전히 중하위권. 시간당 노동생산성 53.4달러로 25위에 그쳐 / 노동·자본 활용도 보여주는 총요소생산성 30위 / 정부의 규제 역량 평가하는 규제의 질 24위",
+    "다음 30년 과제는 생산성과 규제. 첨단기술 산업 전반 확산으로 성장 기반 구축 / 규제 합리화로 기업 신사업 진출과 투자 촉진 / 제조 성과를 경제 전반 생산성으로 연결"
   ],
   "image_paths": [
-    "cards/20261207/draft02_01.png",
-    "cards/20261207/draft02_02.png",
-    "cards/20261207/draft02_03.png",
-    "cards/20261207/draft02_04.png",
-    "cards/20261207/draft02_05.png"
+    "cards/20261208/draft02_01.png",
+    "cards/20261208/draft02_02.png",
+    "cards/20261208/draft02_03.png",
+    "cards/20261208/draft02_04.png",
+    "cards/20261208/draft02_05.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261207/draft02_01.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261207/draft02_02.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261207/draft02_03.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261207/draft02_04.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261207/draft02_05.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261208/draft02_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261208/draft02_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261208/draft02_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261208/draft02_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261208/draft02_05.png"
   ],
-  "created_at": "2026-12-07T12:00:04+09:00"
+  "created_at": "2026-12-08T16:35:05+09:00"
 }

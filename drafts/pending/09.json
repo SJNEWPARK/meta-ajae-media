@@ -1,96 +1,106 @@
 {
   "number": 9,
   "keyword": "부동산 분양",
-  "title": "[부동산캘린더] 내주 세종스마트시티 엘 수자인 등 9천666가구 분양",
-  "source": "연합뉴스 on MSN",
-  "link": "https://www.msn.com/ko-kr/money/일반/부동산캘린더-내주-세종스마트시티-엘-수자인-등-9천666가구-분양/ar-AA2iSMG7",
-  "series_title": "전국 9666가구 청약 시작",
-  "used_model": "gemini-3.5-flash-lite",
-  "article_count": 2,
-  "article_chars": 1220,
+  "title": "주담대 5% 육박에 분양시장 ‘급랭’…건설사 분양물량 줄이나",
+  "source": "메트로신문",
+  "link": "https://www.metroseoul.co.kr/article/20261208500405",
+  "series_title": "삼성전자 신용 한도, 열흘 만에 10억 복구",
+  "used_model": "gemini-3.1-flash-lite",
+  "article_count": 1,
+  "article_chars": 6000,
   "warnings": [
-    "기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요."
+    "기본 모델이 붐벼서 gemini-3.1-flash-lite(으)로 대신 작성했어요.",
+    "5장 comment가 36자로 길다. 25자 이내로 줄인다."
   ],
   "card_titles": [
-    "전국 9666가구 청약 시작",
-    "12월 둘째 주 9666가구 공급",
-    "지방 대단지와 수도권 오피스텔 집중",
-    "주요 단지별 청약 물량과 일정",
-    "스마트시티와 분양가상한제 단지"
+    "삼성전자 신용 한도, 열흘 만에 10억 복구",
+    "대신증권, 삼성전자 신용 한도 다시 높였다",
+    "왜 다시 한도를 늘렸을까?",
+    "빚투 자금, 여전히 반도체에 쏠려 있다",
+    "10일, 증시 변동성 키울 대형 이벤트 대기"
   ],
-  "caption": "📌 전국 9666가구 청약 시작\n세종스마트시티 등 12개 단지 분양 일정 공개\n\n✔️ 12월 둘째 주 9666가구 공급\n✔️ 지방 대단지와 수도권 오피스텔 집중\n✔️ 주요 단지별 청약 물량과 일정\n✔️ 스마트시티와 분양가상한제 단지\n\n💬 메타아재 한마디: 첨단 서비스와 분양가상한제 적용 단지 눈여겨보자\n🗞️ 출처: 연합뉴스 · 2026-12-04 / 중앙신문 · 2026-12-05\n※ 투자 권유가 아닌 정보 제공 목적입니다\n📷 사진: TheSanFranRacer / CC BY-SA 4.0 / Wikimedia Commons\n📷 사진: Unknown author Unknown author / Public domain / Wikimedia Commons\n📷 사진: Minseong Kim / CC BY-SA 4.0 / Wikimedia Commons\n\n#메타아재 #부동산 #카드뉴스 #뉴스정리 #리얼투데이 #BS한양",
+  "caption": "📌 삼성전자 신용 한도, 열흘 만에 10억 복구\n엔비디아 실적 발표 앞두고 증권사 빚투 문턱 낮춰\n\n✔️ 대신증권, 삼성전자 신용 한도 다시 높였다\n✔️ 왜 다시 한도를 늘렸을까?\n✔️ 빚투 자금, 여전히 반도체에 쏠려 있다\n✔️ 10일, 증시 변동성 키울 대형 이벤트 대기\n\n💬 메타아재 한마디: 10일 엔비디아 보고서와 FOMC 결과가 빚투 향방을 가를 변수.\n🗞️ 출처: 메트로신문 · 2026-12-08\n※ 투자 권유가 아닌 정보 제공 목적입니다\n📷 사진: Oskar Alexanderson / CC BY-SA 2.0 / Wikimedia Commons\n📷 사진: Whiteyan02 / CC BY-SA 4.0 / Wikimedia Commons\n📷 사진: The original uploader was Snow storm in  / CC BY 3.0 / Wikimedia Commons\n\n#메타아재 #증권 #카드뉴스 #뉴스정리 #대신증권 #삼성전자",
   "reels": {
     "headline": [
-      "전국 12개 단지 9666가구",
-      "다음 주 대규모 청약 시작"
+      "삼성전자 신용한도",
+      "열흘 만에 10억 복구"
     ],
     "sentences": [
       {
-        "text": "12월 둘째 주에 전국에서 총 9666가구의 청약이 진행됩니다.",
+        "text": "대신증권이 삼성전자 신용융자 한도를 10억 원으로 다시 높였습니다.",
         "caption": [
-          "12월 둘째 주 전국 청약",
-          "총 9666가구 분양 시작"
+          "삼성전자 신용융자 한도",
+          "10억 원으로 상향 복구"
         ],
-        "emotion": "happy",
-        "badge": "9666가구 분양"
+        "emotion": "surprised",
+        "badge": "10억 원 복구"
       },
       {
-        "text": "이번 주에는 세종과 지방 대단지, 그리고 수도권 오피스텔 공급이 집중돼 있어요.",
+        "text": "지난달 24일에는 1억 원으로 줄였지만 열흘 만에 원상복구한 건데요.",
         "caption": [
-          "지방 대단지와 수도권",
-          "오피스텔 공급 집중"
+          "1억 원으로 줄였다가",
+          "열흘 만에 복구"
         ],
         "emotion": "thinking",
-        "badge": "12개 단지"
+        "badge": "열흘 만의 변화"
       },
       {
-        "text": "특히 8일에는 2191가구 규모의 세종스마트시티 엘 수자인 1순위 청약이 시작됩니다.",
+        "text": "삼성전자 종목 비중이 자율관리 기준인 15% 안으로 들어왔기 때문입니다.",
         "caption": [
-          "8일 세종 엘 수자인",
-          "1순위 청약 접수 개시"
+          "삼성전자 종목 비중",
+          "자율관리 기준 15% 이내"
         ],
-        "emotion": "smile",
-        "badge": "세종 엘 수자인"
+        "emotion": "serious",
+        "badge": "비중 15% 이내"
       },
       {
-        "text": "9일에는 용인 동일하이빌 2단지 청약이 있고, 11일에는 남한산성입구역 한신더휴 견본주택이 열립니다.",
+        "text": "하지만 두 종목의 신용융자 잔고는 6.1조 원 규모로 여전히 집중되어 있어요.",
         "caption": [
-          "9일 용인 동일하이빌",
-          "11일 한신더휴 견본주택"
+          "삼성전자·SK하이닉스",
+          "신용융자 잔고 6.1조 원"
         ],
-        "emotion": "smile",
-        "badge": "주요 청약 일정"
+        "emotion": "worried",
+        "badge": "잔고 6.1조 원"
+      },
+      {
+        "text": "오는 10일 대형 이벤트들을 앞두고 변동성에 주의가 필요합니다.",
+        "caption": [
+          "10일 대형 이벤트 앞두고",
+          "증시 변동성 주의"
+        ],
+        "emotion": "serious",
+        "badge": "10일 대형 이벤트"
       }
     ],
-    "credit": "자료: 연합뉴스 on MSN",
+    "credit": "자료: 메트로신문",
     "source": "ai",
     "used_model": "gemini-3.5-flash-lite",
     "backgrounds": [
-      "cards/20261207/draft09_bg1.jpg",
-      "cards/20261207/draft09_bg2.jpg",
-      "cards/20261207/draft09_bg3.jpg"
+      "cards/20261208/draft09_bg1.jpg",
+      "cards/20261208/draft09_bg2.jpg",
+      "cards/20261208/draft09_bg3.jpg"
     ]
   },
   "alt_texts": [
-    "전국 9666가구 청약 시작.",
-    "12월 둘째 주 9666가구 공급. 리얼투데이가 12월 둘째 주 분양 일정 집계 / 전국 12개 단지에서 총 9666가구 청약 진행 / 오피스텔과 공공분양 및 민간임대 물량 포함",
-    "지방 대단지와 수도권 오피스텔 집중. 세종스마트시티 엘 수자인 2191가구 분양 시작 / 일광 THE S와 경북도청 푸르지오 공급 예정 / 인천 청라와 하남 위례 오피스텔 청약 접수",
-    "주요 단지별 청약 물량과 일정. 8일, 세종 엘 수자인 1순위 청약 접수 개시 / 9일, 용인 동일하이빌 2단지 661가구 청약 / 11일, 남한산성입구역 한신더휴 견본주택 개관",
-    "스마트시티와 분양가상한제 단지. 세종 엘 수자인에 배송과 순찰 로봇 첨단 도입 / 용인 동일하이빌 파크밸리에 분양가상한제 적용 / 1250가구 규모 브랜드타운 형성 전망 주목"
+    "삼성전자 신용 한도, 열흘 만에 10억 복구.",
+    "대신증권, 삼성전자 신용 한도 다시 높였다. 대신증권이 삼성전자 신용융자 한도를 10억원으로 상향 / 지난달 24일 1억원으로 줄였던 한도를 열흘 만에 복구 / 반대매매 기준 완화 조치도 기한 없이 연장하기로 결정",
+    "왜 다시 한도를 늘렸을까?. 삼성전자 종목 비중이 자율관리 기준인 15% 안으로 진입 / 특정 종목 신용잔고가 전체의 15%를 넘지 않도록 관리 / 유동적인 운영으로 투자자들의 신용 거래 문턱을 조정",
+    "빚투 자금, 여전히 반도체에 쏠려 있다. 삼성전자와 SK하이닉스 신용융자 잔고는 6.1조원 규모 / 전체 신용거래융자 잔고의 25.4%가 두 종목에 집중 / 최근 빚투 자금이 다른 종목으로 이동하는 흐름도 포착",
+    "10일, 증시 변동성 키울 대형 이벤트 대기. 엔비디아 분기보고서 제출과 FOMC 금리 결정에 주목 / 미국 소비자물가지수와 국내 선물·옵션 만기일 겹침 / 반대매매 유예 기간 종료 시 손실 확대 가능성 주의"
   ],
   "image_paths": [
-    "cards/20261207/draft09_01.png",
-    "cards/20261207/draft09_02.png",
-    "cards/20261207/draft09_03.png",
-    "cards/20261207/draft09_04.png",
-    "cards/20261207/draft09_05.png"
+    "cards/20261208/draft09_01.png",
+    "cards/20261208/draft09_02.png",
+    "cards/20261208/draft09_03.png",
+    "cards/20261208/draft09_04.png",
+    "cards/20261208/draft09_05.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261207/draft09_01.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261207/draft09_02.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261207/draft09_03.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261207/draft09_04.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261207/draft09_05.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261208/draft09_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261208/draft09_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261208/draft09_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261208/draft09_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261208/draft09_05.png"
   ],
-  "created_at": "2026-12-07T12:24:15+09:00"
+  "created_at": "2026-12-08T16:54:01+09:00"
 }

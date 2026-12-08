@@ -1,96 +1,105 @@
 {
   "number": 10,
   "keyword": "KBO",
-  "title": "KBO 박근찬 사무총장, 일구상 리더십상",
-  "source": "OSEN on MSN",
-  "link": "https://www.msn.com/ko-kr/sports/일반/kbo-박근찬-사무총장-일구상-리더십상/ar-AA2iZWQN",
-  "series_title": "2026 일구상 수상자 발표",
+  "title": "KBO서 완전히 다른 투수 됐다… 역수출 신화 도전하는 라일리",
+  "source": "스포츠동아 on MSN",
+  "link": "https://www.msn.com/ko-kr/sports/baseball/kbo서-완전히-다른-투수-됐다-역수출-신화-도전하는-라일리/ar-AA2j4VxT",
+  "series_title": "NC 라일리 톰슨, 뉴욕 메츠와 92억 계약",
   "used_model": "gemini-3.5-flash-lite",
-  "article_count": 3,
-  "article_chars": 957,
+  "article_count": 2,
+  "article_chars": 3191,
   "warnings": [
     "기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요."
   ],
   "card_titles": [
-    "2026 일구상 수상자 발표",
-    "서울 리베라호텔서 일구상 열려",
-    "김도영·구자욱 등 부문별 수상",
-    "신인상부터 고교 MVP까지",
-    "박근찬 사무총장 리더십상 수상"
+    "NC 라일리 톰슨, 뉴욕 메츠와 92억 계약",
+    "NC 2년 활약한 라일리, 메츠와 계약",
+    "마이너리그에서 KBO로 건너간 배경",
+    "NC 다이노스에서 남긴 눈부신 기록",
+    "완전히 달라진 투구로 메츠 선발 경쟁"
   ],
-  "caption": "📌 2026 일구상 수상자 발표\nKIA 김도영부터 KBO 박근찬까지 영예의 주인공\n\n✔️ 서울 리베라호텔서 일구상 열려\n✔️ 김도영·구자욱 등 부문별 수상\n✔️ 신인상부터 고교 MVP까지\n✔️ 박근찬 사무총장 리더십상 수상\n\n💬 메타아재 한마디: 한 해 동안 야구계를 위해 애쓴 이들의 축제\n🗞️ 출처: OSEN · 2026-12-07 / 조선비즈 · 2026-12-07\n\n#메타아재 #스포츠야구 #카드뉴스 #뉴스정리 #일구회 #KBO",
+  "caption": "📌 NC 라일리 톰슨, 뉴욕 메츠와 92억 계약\nKBO 역수출 신화 쓰며 메이저리그 진출\n\n✔️ NC 2년 활약한 라일리, 메츠와 계약\n✔️ 마이너리그에서 KBO로 건너간 배경\n✔️ NC 다이노스에서 남긴 눈부신 기록\n✔️ 완전히 달라진 투구로 메츠 선발 경쟁\n\n💬 메타아재 한마디: KBO 거쳐서 메이저리그로 가는 역수출!\n🗞️ 출처: 스포츠동아 · 2026-12-07 / 미주중앙일보 · 2026-12-08\n📷 사진: Riley, James Whitcomb, 1849-1916 / Public domain / Wikimedia Commons\n📷 사진: Rienzi / CC BY-SA 4.0 / Wikimedia Commons\n📷 사진: Minda Haas Kuhlmann / CC BY 2.0 / Wikimedia Commons\n\n#메타아재 #스포츠 #카드뉴스 #뉴스정리 #라일리톰슨 #NC다이노스",
   "reels": {
     "headline": [
-      "2026 일구상 수상자 발표",
-      "박근찬 사무총장 리더십상"
+      "NC 라일리 92억 계약",
+      "메이저리그 뉴욕 메츠행"
     ],
     "sentences": [
       {
-        "text": "7일 서울 청담동 리베라호텔에서 2026년 뉴트리디데이 일구상 시상식이 열렸습니다.",
+        "text": "NC 다이노스에서 활약했던 라일리 톰슨이 뉴욕 메츠와 계약을 체결했습니다.",
         "caption": [
-          "리베라호텔서 열린",
-          "2026 일구상 시상식"
+          "NC 다이노스 라일리",
+          "뉴욕 메츠와 계약 체결"
         ],
         "emotion": "happy",
-        "badge": "2026년 12월 7일"
+        "badge": "뉴욕 메츠 계약"
       },
       {
-        "text": "한국 프로야구를 빛낸 주역들이 한자리에 모여 부문별 수상의 기쁨을 누렸는데요.",
+        "text": "계약 조건은 2년 총액 700만 달러로, 한국 돈으로 약 92억 원 수준입니다.",
         "caption": [
-          "야구 빛낸 주역들이",
-          "한자리에 모였습니다"
+          "2년 총액 700만 달러",
+          "약 92억 원 규모 계약"
+        ],
+        "emotion": "surprised",
+        "badge": "92억 원"
+      },
+      {
+        "text": "라일리는 KBO에서 52경기에 등판해 25승 8패의 성적을 거뒀습니다.",
+        "caption": [
+          "KBO 52경기 등판",
+          "25승 8패 성적 기록"
+        ],
+        "emotion": "thinking",
+        "badge": "25승 8패"
+      },
+      {
+        "text": "특히 2025년에는 216탈삼진으로 NC 구단 단일 시즌 최다 기록을 경신했는데요.",
+        "caption": [
+          "216탈삼진 기록",
+          "구단 최다 탈삼진 경신"
         ],
         "emotion": "smile",
-        "badge": "부문별 수상"
+        "badge": "216탈삼진"
       },
       {
-        "text": "일구대상에는 KIA 타이거즈 김도영 선수가 선정되는 영예를 안았습니다.",
+        "text": "한국에서 완전히 다른 투수로 성장하며 역수출 신화에 도전하게 됐습니다.",
         "caption": [
-          "일구대상 영예의 주인공",
-          "KIA 타이거즈 김도영"
+          "완전히 달라진 투수",
+          "역수출 신화 도전"
         ],
         "emotion": "happy",
-        "badge": "일구대상 김도영"
-      },
-      {
-        "text": "그리고 KBO 박근찬 사무총장이 한 해 동안 한국 야구 발전에 이바지한 공로로 리더십상을 받았습니다.",
-        "caption": [
-          "야구 발전 이바지한 공로",
-          "박근찬 사무총장 리더십상"
-        ],
-        "emotion": "smile",
-        "badge": "리더십상 박근찬"
+        "badge": "역수출 신화"
       }
     ],
-    "credit": "자료: OSEN on MSN",
+    "credit": "자료: 스포츠동아 on MSN",
     "source": "ai",
     "used_model": "gemini-3.5-flash-lite",
     "backgrounds": [
-      "cards/20261207/draft10_bg1.jpg",
-      "cards/20261207/draft10_bg2.jpg",
-      "cards/20261207/draft10_bg3.jpg"
+      "cards/20261208/draft10_bg1.jpg",
+      "cards/20261208/draft10_bg2.jpg",
+      "cards/20261208/draft10_bg3.jpg"
     ]
   },
   "alt_texts": [
-    "2026 일구상 수상자 발표.",
-    "서울 리베라호텔서 일구상 열려. 7일 서울 청담동 리베라호텔에서 시상식 개최 / 2026년 뉴트리디데이 일구상 수상자 명단 발표 / 한국 프로야구 빛낸 주역들이 한자리에 모임",
-    "김도영·구자욱 등 부문별 수상. 일구대상에 KIA 타이거즈 김도영 선정이 영예 / 최고타자상 삼성 라이온즈 구자욱 트로피 품에 / 최고투수상 두산 베어스 곽빈 이름 올려",
-    "신인상부터 고교 MVP까지. 신인상 부문 한화 이글스 허인서 수상의 기쁨 / 의지노력상 수상자로 NC 다이노스 구창모 선정 / 고교야구 MVP상 부산고등학교 하현승 차지",
-    "박근찬 사무총장 리더십상 수상. KBO 박근찬 사무총장이 리더십상 수상의 영예 / 일구회 김광수 회장에게 트로피를 직접 건네받음 / 한 해 동안 한국 야구 발전에 이바지한 공로"
+    "NC 라일리 톰슨, 뉴욕 메츠와 92억 계약.",
+    "NC 2년 활약한 라일리, 메츠와 계약. 라일리 톰슨이 뉴욕 메츠와 계약 체결 / 계약 조건은 2년 총액 700만 달러 규모 / 한국 돈으로 환산하면 약 92억 원 수준",
+    "마이너리그에서 KBO로 건너간 배경. 2018년 컵스 지명 후 빅리그 승격 실패 / 2025년 NC 다이노스 입단으로 반전 모색 / 두산 출신 제러드 영의 조언으로 한국행",
+    "NC 다이노스에서 남긴 눈부신 기록. 52경기 등판해 25승 8패의 성적 기록 / 2025년 216탈삼진으로 구단 최다 경신 / 부상 딛고 2년 차 22경기 8승 1패 마감",
+    "완전히 달라진 투구로 메츠 선발 경쟁. 스플리터와 슬라이더 장착해 투구 발전 / 타순 세 번째 상대하는 운영 능력 습득 / 직장폐쇄 가능성 속에도 메이저리그 복귀"
   ],
   "image_paths": [
-    "cards/20261207/draft10_01.png",
-    "cards/20261207/draft10_02.png",
-    "cards/20261207/draft10_03.png",
-    "cards/20261207/draft10_04.png",
-    "cards/20261207/draft10_05.png"
+    "cards/20261208/draft10_01.png",
+    "cards/20261208/draft10_02.png",
+    "cards/20261208/draft10_03.png",
+    "cards/20261208/draft10_04.png",
+    "cards/20261208/draft10_05.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261207/draft10_01.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261207/draft10_02.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261207/draft10_03.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261207/draft10_04.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261207/draft10_05.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261208/draft10_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261208/draft10_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261208/draft10_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261208/draft10_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261208/draft10_05.png"
   ],
-  "created_at": "2026-12-07T12:24:44+09:00"
+  "created_at": "2026-12-08T16:54:24+09:00"
 }

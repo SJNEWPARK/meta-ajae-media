@@ -1,111 +1,105 @@
 {
   "number": 3,
   "keyword": "AI",
-  "title": "고객 검색부터 사내 업무까지 AI로...SK브로드밴드의 AX 전환",
-  "source": "인사이트 on MSN",
-  "link": "https://www.msn.com/ko-kr/news/other/고객-검색부터-사내-업무까지-ai로-sk브로드밴드의-ax-전환/ar-AA2iZp2a",
-  "series_title": "SK브로드밴드, 전 과정 AI로 재설계",
+  "title": "AI 에이전트 표준 논의에…관련주 무더기 상한가",
+  "source": "한국경제",
+  "link": "https://www.hankyung.com/article/2026120857416",
+  "series_title": "AI 에이전트 표준화에 관련주 상한가",
   "used_model": "gemini-3.5-flash-lite",
-  "article_count": 2,
-  "article_chars": 1581,
+  "article_count": 3,
+  "article_chars": 4058,
   "warnings": [
     "기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요."
   ],
   "card_titles": [
-    "SK브로드밴드, 전 과정 AI로 재설계",
-    "SK브로드밴드, 2027년 AX추진실 신설",
-    "고객 접점 혁신 위한 AI 적용 확대",
-    "네트워크 품질 관리와 사내 업무 혁신",
-    "CEO 직속 AI 보드로 조직 전환 가속"
+    "AI 에이전트 표준화에 관련주 상한가",
+    "국내 AI 소프트웨어주 장 초반 동반 급등",
+    "글로벌 빅테크 4개사 공통 표준 추진",
+    "솔트룩스와 폴라리스AI 등 일제히 강세",
+    "생태계 확대 기대감과 피지컬 AI 주목"
   ],
-  "caption": "📌 SK브로드밴드, 전 과정 AI로 재설계\n상품부터 조직까지 AI 네이티브 전환 선언\n\n✔️ SK브로드밴드, 2027년 AX추진실 신설\n✔️ 고객 접점 혁신 위한 AI 적용 확대\n✔️ 네트워크 품질 관리와 사내 업무 혁신\n✔️ CEO 직속 AI 보드로 조직 전환 가속\n\n💬 메타아재 한마디: 상품 추가를 넘어 조직 전반을 AI로 재설계하는 중\n🗞️ 출처: 인사이트 on MSN · 2026-12-06 / 서울신문 · 2026-08-13\n📷 사진: SK Broadband / Public domain / Wikimedia Commons\n📷 사진: JPxG / Public domain / Wikimedia Commons\n📷 사진: Alan Levine from United States / CC BY 2.0 / Wikimedia Commons\n\n#메타아재 #산업기업 #카드뉴스 #뉴스정리 #SK브로드밴드 #SK브로드밴드AI보드",
+  "caption": "📌 AI 에이전트 표준화에 관련주 상한가\n글로벌 빅테크 공동 이니셔티브 발표 영향\n\n✔️ 국내 AI 소프트웨어주 장 초반 동반 급등\n✔️ 글로벌 빅테크 4개사 공통 표준 추진\n✔️ 솔트룩스와 폴라리스AI 등 일제히 강세\n✔️ 생태계 확대 기대감과 피지컬 AI 주목\n\n💬 메타아재 한마디: 에이전트 표준화로 생태계가 넓어지는 중\n🗞️ 출처: 한국경제 · 2026-12-08 / 이데일리 · 2026-12-08 / 조선비즈 · 2026-12-08\n※ 투자 권유가 아닌 정보 제공 목적입니다\n📷 사진: HaeB / CC BY-SA 4.0 / Wikimedia Commons\n📷 사진: hyolee2 / CC BY-SA 3.0 / Wikimedia Commons\n📷 사진: Coolcaesar / CC BY-SA 4.0 / Wikimedia Commons\n\n#메타아재 #증권 #카드뉴스 #뉴스정리 #오픈AI #엔비디아",
   "reels": {
     "headline": [
-      "SK브로드밴드 전사 AI 전환",
-      "상품부터 조직까지 AX 추진"
+      "AI 에이전트 표준화에",
+      "국내 관련주 무더기 상한가"
     ],
     "sentences": [
       {
-        "text": "SK브로드밴드가 상품부터 조직까지 전 과정을 인공지능 중심으로 바꾸는 AX 전환에 나섭니다.",
+        "text": "글로벌 빅테크의 AI 에이전트 표준화 발표에 국내 관련주가 장 초반 동반 급등했습니다.",
         "caption": [
-          "SK브로드밴드",
-          "전사 AI 전환"
-        ],
-        "emotion": "smile",
-        "badge": "AX 전환"
-      },
-      {
-        "text": "이에 따라 2027년에는 AX추진실을 신설하고 온라인 고객 서비스에 AI 검색을 도입하기로 했어요.",
-        "caption": [
-          "2027년 AX추진실 신설",
-          "AI 검색 도입"
-        ],
-        "emotion": "thinking",
-        "badge": "2027년"
-      },
-      {
-        "text": "실제로 AI 챗봇이 전체 문의의 약 93%를 직접 처리하고, B tv 에이닷 누적 이용은 1억 4000만 건을 돌파했습니다.",
-        "caption": [
-          "AI 챗봇 93% 처리",
-          "에이닷 1억 4천만 건"
+          "AI 표준화 발표에",
+          "관련주 동반 급등"
         ],
         "emotion": "surprised",
-        "badge": "93%·1.4억건"
+        "badge": "AI 에이전트 표준화"
       },
       {
-        "text": "또한 AQUA 시스템이 매일 22억 건의 데이터를 분석하며 네트워크 품질을 관리하고 있어요.",
+        "text": "지난 7일 오픈AI와 엔비디아 등 4개사가 데이터 연결을 위한 공통 표준을 추진한다고 밝혔기 때문입니다.",
         "caption": [
-          "AQUA 시스템",
-          "매일 22억건 분석"
+          "오픈AI·엔비디아 등",
+          "공통 표준 추진"
         ],
-        "emotion": "serious",
-        "badge": "22억건"
+        "emotion": "thinking",
+        "badge": "공동 이니셔티브"
       },
       {
-        "text": "결국 CEO 직속 AI 보드와 함께 50여 개의 AI 에이전트를 실제 업무에 적극 활용하게 됩니다.",
+        "text": "이 때문에 코난테크놀로지가 29.96% 오른 1만5010원을 기록했고, 인스피언도 29.95% 치솟아 상한가를 기록했습니다.",
         "caption": [
-          "CEO 직속 AI 보드",
-          "AI 에이전트 50여개"
+          "코난테크놀로지 29.96% 상한가",
+          "인스피언 가격제한폭 도달"
         ],
         "emotion": "happy",
-        "badge": "AI 에이전트"
+        "badge": "코난테크놀로지 상한가"
+      },
+      {
+        "text": "셀바스AI 역시 15.71% 오르며 거래량이 1100만 주에 육박했습니다.",
+        "caption": [
+          "셀바스AI 주가 15.71% 상승",
+          "거래량 1100만 주 육박"
+        ],
+        "emotion": "smile",
+        "badge": "셀바스AI 1100만주"
+      },
+      {
+        "text": "결국 이번 표준화로 기업용 AI 사업 추진과 소프트웨어 기업 생태계 확장이 주목받고 있습니다.",
+        "caption": [
+          "생태계 확장 기대감",
+          "관련주 일제히 강세"
+        ],
+        "emotion": "thinking",
+        "badge": "생태계 확장 기대"
       }
     ],
-    "credit": "자료: 인사이트 on MSN",
+    "credit": "자료: 한국경제",
     "source": "ai",
     "used_model": "gemini-3.5-flash-lite",
     "backgrounds": [
-      "cards/20261207/draft03_bg1.jpg",
-      "cards/20261207/draft03_bg2.jpg",
-      "cards/20261207/draft03_bg3.jpg"
-    ],
-    "video_path": "reels/20261207/draft03.mp4",
-    "video_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261207/draft03.mp4",
-    "cover_path": "reels/20261207/draft03_cover.jpg",
-    "cover_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261207/draft03_cover.jpg",
-    "duration": 31.61,
-    "rendered_at": "2026-12-07T13:35:46+09:00"
+      "cards/20261208/draft03_bg1.jpg",
+      "cards/20261208/draft03_bg2.jpg",
+      "cards/20261208/draft03_bg3.jpg"
+    ]
   },
   "alt_texts": [
-    "SK브로드밴드, 전 과정 AI로 재설계.",
-    "SK브로드밴드, 2027년 AX추진실 신설. 2027년 조직개편으로 AX추진실을 신설 / 온라인 고객 서비스 B world에 AI 검색 도입 / 상품·서비스·조직 전반의 AX 전환 추진",
-    "고객 접점 혁신 위한 AI 적용 확대. 2026-08-12, 전사 AI 전환 공식 발표 / AI 챗봇 상담으로 전체 문의 93% 직접 처리 / B tv 에이닷 누적 이용 1억 4000만 건 돌파",
-    "네트워크 품질 관리와 사내 업무 혁신. AI 관제 에이전트 C-one으로 이상 징후 포착 / AQUA 시스템이 매일 22억건 데이터 분석 / 사내 플랫폼에서 AI 앱 1100여개 개발 운영",
-    "CEO 직속 AI 보드로 조직 전환 가속. CEO 직속 AI 보드가 현업의 AX 지원 / 사내 커뮤니티 단비·AI 프론티어 운영 / AI 에이전트 50여개를 실제 업무에 활용"
+    "AI 에이전트 표준화에 관련주 상한가.",
+    "국내 AI 소프트웨어주 장 초반 동반 급등. 코난테크놀로지 29.96% 오른 1만5010원 기록 / 인스피언 29.95% 치솟아 가격제한폭 도달 / 셀바스AI 주가 15.71% 올라 거래량 1100만주 육박",
+    "글로벌 빅테크 4개사 공통 표준 추진. 7일 오픈AI와 엔비디아 등 4개사 공동 이니셔티브 발표 / 인터오퍼러블 컨텍스트 통해 데이터 연결 공통 표준 마련 / 지식 저장소와 플러그인을 다른 에이전트에서 활용 용이",
+    "솔트룩스와 폴라리스AI 등 일제히 강세. 솔트룩스 주가 18.83% 상승하며 매수세 집중 / 폴라리스AI 주가 13.95% 오른 채 거래 진행 / 인스피언 거래 가격 6270원으로 가격제한폭 도달",
+    "생태계 확대 기대감과 피지컬 AI 주목. 기업용 에이전틱 AI와 산업별 AX 사업 추진 가속화 / 국방 AI 및 무인체계 적용되는 피지컬 AI 사업 주목 / 표준화에 따른 관련 소프트웨어 기업 생태계 확장 기대"
   ],
   "image_paths": [
-    "cards/20261207/draft03_01.png",
-    "cards/20261207/draft03_02.png",
-    "cards/20261207/draft03_03.png",
-    "cards/20261207/draft03_04.png",
-    "cards/20261207/draft03_05.png"
+    "cards/20261208/draft03_01.png",
+    "cards/20261208/draft03_02.png",
+    "cards/20261208/draft03_03.png",
+    "cards/20261208/draft03_04.png",
+    "cards/20261208/draft03_05.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261207/draft03_01.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261207/draft03_02.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261207/draft03_03.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261207/draft03_04.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261207/draft03_05.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261208/draft03_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261208/draft03_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261208/draft03_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261208/draft03_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261208/draft03_05.png"
   ],
-  "created_at": "2026-12-07T12:04:38+09:00"
+  "created_at": "2026-12-08T16:39:35+09:00"
 }

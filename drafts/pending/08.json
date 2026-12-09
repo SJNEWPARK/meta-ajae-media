@@ -4,102 +4,102 @@
   "title": "부동산마케팅협회·프롭테크포럼 맞손… 분양 현장 AI 활용 확대",
   "source": "아주경제 on MSN",
   "link": "https://www.msn.com/ko-kr/money/부동산/부동산마케팅협회-프롭테크포럼-맞손-분양-현장-ai-활용-확대/ar-AA2j4P2a",
-  "series_title": "부동산 마케팅도 AI로",
+  "series_title": "청문회 앞둔 한준호 장관 후보자",
   "used_model": "gemini-3.5-flash-lite",
   "article_count": 3,
-  "article_chars": 2218,
+  "article_chars": 7239,
   "warnings": [
     "기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요."
   ],
   "card_titles": [
-    "부동산 마케팅도 AI로",
-    "분양 현장 AI 도입 맞손",
-    "이어져온 프롭테크 협력",
-    "현장 경쟁력 높이는 AI",
-    "청년 인재 양성과 교육"
+    "청문회 앞둔 한준호 장관 후보자",
+    "학력 누락에서 수사 기관 고발까지",
+    "잇따른 착오 해명과 과거 발언 사과",
+    "숫자로 살펴본 한준호 후보자 논란",
+    "장관 후보자 자격과 수사 독립성 쟁점"
   ],
-  "caption": "📌 부동산 마케팅도 AI로\n두 단체가 맺은 디지털 협약\n\n✔️ 분양 현장 AI 도입 맞손\n✔️ 이어져온 프롭테크 협력\n✔️ 현장 경쟁력 높이는 AI\n✔️ 청년 인재 양성과 교육\n\n💬 메타아재 한마디: 부동산 실무 교육까지 AI로 확장되는 중\n🗞️ 출처: 아주경제 · 2026-12-08 / 파이낸셜뉴스 · 2026-12-08\n※ 투자 권유가 아닌 정보 제공 목적입니다\n📷 사진: myself ( User:Piotrus ) / CC BY-SA 3.0 / Wikimedia Commons\n📷 사진: Gnom / CC BY-SA 4.0 / Wikimedia Commons\n\n#메타아재 #부동산AI #카드뉴스 #뉴스정리 #한국부동산마케팅협회 #한국프롭테크포럼",
+  "caption": "📌 청문회 앞둔 한준호 장관 후보자\n학력 누락부터 수사 기관 고발까지 30여개 의혹 논란\n\n✔️ 학력 누락에서 수사 기관 고발까지\n✔️ 잇따른 착오 해명과 과거 발언 사과\n✔️ 숫자로 살펴본 한준호 후보자 논란\n✔️ 장관 후보자 자격과 수사 독립성 쟁점\n\n💬 메타아재 한마디: 인사청문회를 앞둔 후보자의 철저한 소명이 필요하다\n🗞️ 출처: 뉴스핌 · 2026-12-09\n📷 사진: Dick Thomas Johnson from Tokyo, Japan / CC BY 2.0 / Wikimedia Commons\n📷 사진: hyolee2 / CC BY-SA 3.0 / Wikimedia Commons\n📷 사진: *Youngjin / CC BY-SA 4.0 / Wikimedia Commons\n📷 사진: Чемберс, Владимир Яковлевич (1877 или 18 / Public domain / Wikimedia Commons\n\n#메타아재 #사회인물 #카드뉴스 #뉴스정리 #한준호 #서울지방중수청",
   "reels": {
     "headline": [
-      "분양 마케팅 현장에",
-      "AI 기술 본격 도입"
+      "청문회 앞둔 한준호",
+      "30여개 의혹 논란 휩싸여"
     ],
     "sentences": [
       {
-        "text": "한국부동산마케팅협회와 한국프롭테크포럼이 AI 활용 확대를 위해 손을 잡았습니다.",
+        "text": "청문회를 앞둔 한준호 행정안전부 장관 후보자가 30여개의 각종 의혹으로 논란의 중심에 섰습니다.",
         "caption": [
-          "부동산마케팅협회·프롭테크포럼",
-          "AI 도입 위해 손잡다"
+          "장관 후보자 청문회 앞두고",
+          "30여개 의혹 논란 확산"
         ],
-        "emotion": "smile",
-        "badge": "업무협약 체결"
+        "emotion": "serious",
+        "badge": "30여개 의혹"
       },
       {
-        "text": "지난 8일 서울 강남구 건설회관에서 열린 협약식에서 두 단체가 힘을 모으기로 했는데요.",
+        "text": "원광보건대 졸업 이력 누락과 연세대 입학연도 오기 등 학력 관련 문제부터 수사 기관 고발까지 이어졌어요.",
         "caption": [
-          "서울 강남구 건설회관",
-          "지난 8일 협약식 진행"
+          "학력 누락과 오기 등",
+          "수사 기관 고발로 확산"
         ],
         "emotion": "thinking",
-        "badge": "12월 8일"
+        "badge": "학력 누락 논란"
       },
       {
-        "text": "343개 회원을 둔 프롭테크포럼과 240개 회원을 보유한 마케팅협회가 함께 나섭니다.",
+        "text": "후보자 측은 학번 혼동과 실무자 착오였다고 해명했으며 과거 인종차별 발언 등에 대해서도 사과했습니다.",
         "caption": [
-          "프롭테크포럼 343개사",
-          "마케팅협회 240개사"
+          "실무자 착오였다고 해명",
+          "과거 발언도 공개 사과"
         ],
-        "emotion": "surprised",
-        "badge": "583개 회원사"
+        "emotion": "worried",
+        "badge": "착오 해명·사과"
       },
       {
-        "text": "이 때문에 생성형 AI 공동 교육부터 인턴십과 채용까지 전폭적인 연계가 이루어집니다.",
+        "text": "또한 2021년 4월부터 적발된 교통법규 위반만 14건에 달하며 과태료 총 53만 원이 부과되기도 했습니다.",
         "caption": [
-          "생성형 AI 공동 교육",
-          "인턴십 및 채용 연계"
+          "교통법규 위반 14건",
+          "과태료 총 53만 원"
         ],
-        "emotion": "happy",
-        "badge": "인재 양성"
+        "emotion": "serious",
+        "badge": "교통위반 14건"
       },
       {
-        "text": "결국 반기 1회 이상 정기 협의회를 열고 데이터 경쟁력을 확실히 높여갈 예정입니다.",
+        "text": "결국 행안부 산하 수사 기관에 고발 사건이 배당되면서 철저한 소명과 도덕성 검증이 쟁점으로 떠올랐습니다.",
         "caption": [
-          "반기 1회 이상 협의회",
-          "현장 경쟁력 강화"
+          "수사 기관 고발 배당",
+          "철저한 소명 쟁점"
         ],
-        "emotion": "smile",
-        "badge": "정기 협의회"
+        "emotion": "serious",
+        "badge": "고발 사건 배당"
       }
     ],
     "credit": "자료: 아주경제 on MSN",
     "source": "ai",
     "used_model": "gemini-3.5-flash-lite",
     "backgrounds": [
-      "cards/20261208/draft08_bg1.jpg",
-      "cards/20261208/draft08_bg2.jpg",
-      "cards/20261208/draft08_bg3.jpg"
+      "cards/20261209/draft08_bg1.jpg",
+      "cards/20261209/draft08_bg2.jpg",
+      "cards/20261209/draft08_bg3.jpg"
     ]
   },
   "alt_texts": [
-    "부동산 마케팅도 AI로.",
-    "분양 현장 AI 도입 맞손. 한국부동산마케팅협회와 포럼이 협약 체결 / 8일 서울 강남구 건설회관에서 협약식 진행 / 부동산 산업 디지털 전환과 인력 양성 추진",
-    "이어져온 프롭테크 협력. 2018년 출범한 프롭테크포럼 343개사 참여 / 240개사 보유한 부동산마케팅협회와 손잡음 / 명지대 컨소시엄 재직자 AI 캠프 공동 진행",
-    "현장 경쟁력 높이는 AI. 안성우 대표는 회원사 간 협력 확대 다짐 / 장영호 회장은 데이터 경쟁력 강화 강조 / 반기 1회 이상 실무 정기 협의회 개최 예정",
-    "청년 인재 양성과 교육. 생성형 AI 기술 활용 공동 교육 프로그램 운영 / 청년 인재 양성부터 인턴십과 채용까지 연계 / AI 기반 프롭테크 정책 연구와 제도 개선 협력"
+    "청문회 앞둔 한준호 장관 후보자.",
+    "학력 누락에서 수사 기관 고발까지. 원광보건대 졸업 이력 누락과 연세대 입학연도 오기 / 고액 후원자 자녀 채용과 법인카드 사적 유용 의혹 / 각종 논란이 경찰과 중수청 고발 사건으로 확산",
+    "잇따른 착오 해명과 과거 발언 사과. 후보자 측은 학번 혼동과 실무자 착오라고 해명 / 육아휴직 중 싱가포르 유학 사실 인정하고 사과 / 과거 아나운서 시절 인종차별 발언에 대해 공개 사과",
+    "숫자로 살펴본 한준호 후보자 논란. 공직 후보자 검증 대상에 오른 30여개의 각종 의혹 / 2021년 4월부터 적발된 14건의 교통법규 위반 / 교통법규 위반으로 부과된 과태료 총 53만원",
+    "장관 후보자 자격과 수사 독립성 쟁점. 행안부 산하 수사 기관에 고발되어 공정성 우려 / 청문회를 앞두고 고위공직자 도덕성 검증 집중 / 제기된 의혹에 대한 철저한 소명이 필요한 상황"
   ],
   "image_paths": [
-    "cards/20261208/draft08_01.png",
-    "cards/20261208/draft08_02.png",
-    "cards/20261208/draft08_03.png",
-    "cards/20261208/draft08_04.png",
-    "cards/20261208/draft08_05.png"
+    "cards/20261209/draft08_01.png",
+    "cards/20261209/draft08_02.png",
+    "cards/20261209/draft08_03.png",
+    "cards/20261209/draft08_04.png",
+    "cards/20261209/draft08_05.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261208/draft08_01.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261208/draft08_02.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261208/draft08_03.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261208/draft08_04.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261208/draft08_05.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261209/draft08_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261209/draft08_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261209/draft08_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261209/draft08_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261209/draft08_05.png"
   ],
-  "created_at": "2026-12-08T16:53:06+09:00"
+  "created_at": "2026-12-09T15:46:18+09:00"
 }

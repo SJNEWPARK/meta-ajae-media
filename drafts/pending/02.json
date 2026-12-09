@@ -1,102 +1,103 @@
 {
   "number": 2,
   "keyword": "경제",
-  "title": "OECD 가입 30년, 韓 경제 17위서 7위로…노동생산성은 25위",
-  "source": "서울경제 on MSN",
-  "link": "https://www.msn.com/ko-kr/news/other/oecd-가입-30년-韓-경제-17위서-7위로-노동생산성은-25위/ar-AA2j3ZQ9",
-  "series_title": "한국 경제·혁신 17위서 공동 7위로",
-  "used_model": "gemini-3.5-flash-lite",
+  "title": "금리 인상에 자금 부담…아파트 분양전망 악화",
+  "source": "서울신문 on MSN",
+  "link": "https://www.msn.com/ko-kr/money/topstories/금리-인상에-자금-부담-아파트-분양전망-악화/ar-AA2j4PvJ",
+  "series_title": "금리 부담에 분양시장 꽁꽁",
+  "used_model": "gemini-3.8-flash",
   "article_count": 3,
-  "article_chars": 3293,
-  "warnings": [
-    "기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요."
-  ],
+  "article_chars": 6995,
+  "warnings": [],
   "card_titles": [
-    "한국 경제·혁신 17위서 공동 7위로",
-    "경제 규모와 글로벌 역량 비약적 성장",
-    "제조업과 기술 혁신이 위상 끌어올려",
-    "생산성과 규제 경쟁력은 여전히 중하위권",
-    "다음 30년 과제는 생산성과 규제"
+    "금리 부담에 분양시장 꽁꽁",
+    "전국 분양전망 72.9로 급락",
+    "금리 인상과 거래 침체 여파",
+    "수도권 급락과 미분양 수치",
+    "대출금리와 정책 추이 점검"
   ],
-  "caption": "📌 한국 경제·혁신 17위서 공동 7위로\nOECD 가입 30년 만의 최대 상승\n\n✔️ 경제 규모와 글로벌 역량 비약적 성장\n✔️ 제조업과 기술 혁신이 위상 끌어올려\n✔️ 생산성과 규제 경쟁력은 여전히 중하위권\n✔️ 다음 30년 과제는 생산성과 규제\n\n💬 메타아재 한마디: 제조업 성과를 생산성으로 잇는 법\n🗞️ 출처: 서울경제 · 2026-12-08 / 아주경제 · 2026-12-08\n※ 투자 권유가 아닌 정보 제공 목적입니다\n📷 사진: MySociety / CC BY 2.0 / Wikimedia Commons\n📷 사진: FKI Arkiv / CC BY-SA 4.0 / Wikimedia Commons\n\n#메타아재 #경제 #카드뉴스 #뉴스정리 #한국경제인협회한경협 #경제협력개발기구OECD",
+  "caption": "📌 금리 부담에 분양시장 꽁꽁\n전국 아파트 분양전망 4개월 연속 하락세\n\n✔️ 전국 분양전망 72.9로 급락\n✔️ 금리 인상과 거래 침체 여파\n✔️ 수도권 급락과 미분양 수치\n✔️ 대출금리와 정책 추이 점검\n\n💬 메타아재 한마디: 대출이자 부담에 밀려 분양 공급도 멈칫하는 흐름\n🗞️ 출처: 매일경제 · 2026-12-08 / 조세금융신문 · 2026-11-26\n※ 투자 권유가 아닌 정보 제공 목적입니다\n📷 사진: Tdorante10 / CC BY-SA 4.0 / Wikimedia Commons\n📷 사진: Rickinasia / CC BY-SA 4.0 / Wikimedia Commons\n📷 사진: Mostly1 / Public domain / Wikimedia Commons\n📷 사진: Jaehyuk Lee / CC BY-SA 2.0 / Wikimedia Commons\n\n#메타아재 #부동산 #카드뉴스 #뉴스정리 #주택산업연구원 #한국은행금융통화위원회",
   "reels": {
     "headline": [
-      "OECD 가입 30년",
-      "경제·혁신 17위에서 7위"
+      "금리 3.25% 직격탄",
+      "분양전망 72.9 급락 4개월째 추락"
     ],
     "sentences": [
       {
-        "text": "한국 경제와 혁신 역량이 38개국 중 17위에서 공동 7위로 껑충 뛰어올랐습니다.",
+        "text": "전국 아파트 분양전망지수가 72.9로 떨어지며 4개월 연속 하락했습니다.",
         "caption": [
-          "한국 경제·혁신 역량",
-          "17위에서 공동 7위로!"
+          "전국 분양전망 72.9",
+          "4개월 연속 하락세"
         ],
-        "emotion": "happy",
-        "badge": "공동 7위 도약"
+        "emotion": "surprised",
+        "badge": "전국 지수 72.9"
       },
       {
-        "text": "실질 GDP가 2.9배 늘고, 취업자 1000명당 연구자 수는 회원국 1위를 기록했는데요.",
+        "text": "한국은행이 기준금리를 3.25%로 올리면서 자금 부담이 커졌기 때문입니다.",
         "caption": [
-          "실질 GDP 2.9배 증가",
-          "연구자 수 회원국 1위"
-        ],
-        "emotion": "smile",
-        "badge": "연구자 1위"
-      },
-      {
-        "text": "하지만 시간당 노동생산성은 25위에 그쳤고 규제의 질은 24위에 머물렀습니다.",
-        "caption": [
-          "시간당 노동생산성 25위",
-          "규제의 질 24위"
+          "기준금리 3.25% 인상",
+          "커진 자금 조달 부담"
         ],
         "emotion": "thinking",
-        "badge": "노동생산성 25위"
+        "badge": "기준금리 3.25%"
       },
       {
-        "text": "결국 제조 성과를 경제 전반의 생산성으로 연결하는 것이 다음 30년의 과제입니다.",
+        "text": "이 때문에 수도권 지수는 18.9포인트 급락하며 68.1까지 내려앉았습니다.",
         "caption": [
-          "경제 전반 생산성 향상",
-          "다음 30년의 과제"
+          "수도권 18.9p 급락",
+          "전망지수 68.1 추락"
+        ],
+        "emotion": "worried",
+        "badge": "수도권 68.1"
+      },
+      {
+        "text": "결국 청약 수요가 얼어붙자 12월 분양물량 전망지수도 77.9에 그쳤습니다.",
+        "caption": [
+          "청약 수요 위축",
+          "물량 전망지수 77.9"
         ],
         "emotion": "serious",
-        "badge": "다음 30년 과제"
+        "badge": "물량지수 77.9"
+      },
+      {
+        "text": "주산연은 대출금리 추이와 국회 세제개편안 처리가 분양 시장을 가를 것으로 봤습니다.",
+        "caption": [
+          "실제 대출금리 추이와",
+          "세제개편안 처리 주목"
+        ],
+        "emotion": "thinking",
+        "badge": "향후 정책 점검"
       }
     ],
-    "credit": "자료: 서울경제 on MSN",
+    "credit": "자료: 서울신문 on MSN",
     "source": "ai",
-    "used_model": "gemini-3.5-flash-lite",
+    "used_model": "gemini-3.8-flash",
     "backgrounds": [
-      "cards/20261208/draft02_bg1.jpg",
-      "cards/20261208/draft02_bg2.jpg",
-      "cards/20261208/draft02_bg3.jpg"
-    ],
-    "video_path": "reels/20261208/draft02.mp4",
-    "video_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261208/draft02.mp4",
-    "cover_path": "reels/20261208/draft02_cover.jpg",
-    "cover_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261208/draft02_cover.jpg",
-    "duration": 22.34,
-    "rendered_at": "2026-12-08T17:33:31+09:00"
+      "cards/20261209/draft02_bg1.jpg",
+      "cards/20261209/draft02_bg2.jpg",
+      "cards/20261209/draft02_bg3.jpg"
+    ]
   },
   "alt_texts": [
-    "한국 경제·혁신 17위서 공동 7위로.",
-    "경제 규모와 글로벌 역량 비약적 성장. 한경협, OECD 38개국 지표 비교 발표 / 종합 순위 17위에서 공동 7위로 상승 / 실질 GDP 2.9배 늘어 2조 8771억 달러",
-    "제조업과 기술 혁신이 위상 끌어올려. 취업자 1000명당 연구자 수 회원국 1위 / 경제복잡성지수 2위로 산업구조 고도화 / 삼극특허 4914건 기록하며 3위에 올라선 기술력",
-    "생산성과 규제 경쟁력은 여전히 중하위권. 시간당 노동생산성 53.4달러로 25위에 그쳐 / 노동·자본 활용도 보여주는 총요소생산성 30위 / 정부의 규제 역량 평가하는 규제의 질 24위",
-    "다음 30년 과제는 생산성과 규제. 첨단기술 산업 전반 확산으로 성장 기반 구축 / 규제 합리화로 기업 신사업 진출과 투자 촉진 / 제조 성과를 경제 전반 생산성으로 연결"
+    "금리 부담에 분양시장 꽁꽁.",
+    "전국 분양전망 72.9로 급락. 주산연 12월 분양전망 72.9 발표 / 전국 지수 전월 대비 8.4포인트 하락 / 전국 모든 지역 기준선 100 하회 기록",
+    "금리 인상과 거래 침체 여파. 기준금리 3.25% 인상으로 자금 부담 가중 / 서울 주요 지역 매매 가격의 하락세 전환 / 청약 수요 위축 우려로 사업자 물량 조절",
+    "수도권 급락과 미분양 수치. 수도권 지수 18.9포인트 하락해 68.1 / 비수도권 10월 미분양 주택 5만222가구 / 12월 전국 분양물량 전망지수 77.9 기록",
+    "대출금리와 정책 추이 점검. 향후 실제 대출금리 상승 추이 점검 필요 / 국회 세제개편안 처리 결과에 따른 영향 / 내년 수도권 공공분양 확대 계획 확인"
   ],
   "image_paths": [
-    "cards/20261208/draft02_01.png",
-    "cards/20261208/draft02_02.png",
-    "cards/20261208/draft02_03.png",
-    "cards/20261208/draft02_04.png",
-    "cards/20261208/draft02_05.png"
+    "cards/20261209/draft02_01.png",
+    "cards/20261209/draft02_02.png",
+    "cards/20261209/draft02_03.png",
+    "cards/20261209/draft02_04.png",
+    "cards/20261209/draft02_05.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261208/draft02_01.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261208/draft02_02.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261208/draft02_03.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261208/draft02_04.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261208/draft02_05.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261209/draft02_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261209/draft02_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261209/draft02_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261209/draft02_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261209/draft02_05.png"
   ],
-  "created_at": "2026-12-08T16:35:05+09:00"
+  "created_at": "2026-12-09T15:22:11+09:00"
 }

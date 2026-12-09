@@ -1,96 +1,103 @@
 {
   "number": 5,
   "keyword": "수도권 청약",
-  "title": "광명시흥 3기 신도시 보상 절차 본격화… 인근 ‘천왕역 모아엘가 트레뷰’ 무순위 청약 진행",
-  "source": "디지털타임스 on MSN",
-  "link": "https://www.msn.com/ko-kr/news/other/광명시흥-3기-신도시-보상-절차-본격화-인근-천왕역-모아엘가-트레뷰-무순위-청약-진행/ar-AA2j446J",
-  "series_title": "LH, 3기 신도시 2조 추가 투입",
+  "title": "수도권 아파트 39세대 당첨된 청약통장 불법 거래…118명 검거",
+  "source": "아시아경제",
+  "link": "https://www.asiae.co.kr/article/2026120111322371530",
+  "series_title": "다자녀·군인 통장 사들여",
   "used_model": "gemini-3.8-flash",
   "article_count": 3,
-  "article_chars": 5705,
-  "warnings": [
-    "'7천'이(가) 2장과 4장에 반복된다. 한 장에만 쓰고 다른 장은 새 정보로 바꾼다."
-  ],
+  "article_chars": 5582,
+  "warnings": [],
   "card_titles": [
-    "LH, 3기 신도시 2조 추가 투입",
-    "보상 속도 높이려 2조 원 추가",
-    "토지 보상 지연 막으려 제도 정비",
-    "수치로 확인하는 초대형 공급 계획",
-    "공급 병목 해소와 산단 착공 목표"
+    "다자녀·군인 통장 사들여",
+    "수도권 419억대 부정 청약",
+    "SNS 미끼로 서류 빼돌려",
+    "조직 거래로 드러난 숫자",
+    "공급계약 취소와 과세 통보"
   ],
-  "caption": "📌 LH, 3기 신도시 2조 추가 투입\n광명시흥과 용인 산단 보상 속도 높여 공급 앞당긴다\n\n✔️ 보상 속도 높이려 2조 원 추가\n✔️ 토지 보상 지연 막으려 제도 정비\n✔️ 수치로 확인하는 초대형 공급 계획\n✔️ 공급 병목 해소와 산단 착공 목표\n\n💬 메타아재 한마디: 돈을 풀어도 땅주인 설득이 사업 성패의 열쇠다\n🗞️ 출처: 연합뉴스 · 2026-11-12 / ETODAY · 2026-10-29\n※ 투자 권유가 아닌 정보 제공 목적입니다\n📷 사진: Narubaru7 / CC BY-SA 4.0 / Wikimedia Commons\n📷 사진: Narubaru7 / CC BY 4.0 / Wikimedia Commons\n📷 사진: HappyMidnight / CC BY-SA 3.0 / Wikimedia Commons\n\n#메타아재 #부동산 #카드뉴스 #뉴스정리 #한국토지주택공사LH #이성훈LH사장",
+  "caption": "📌 다자녀·군인 통장 사들여\n수도권 39채 불법 당첨 브로커 일당 118명 검거\n\n✔️ 수도권 419억대 부정 청약\n✔️ SNS 미끼로 서류 빼돌려\n✔️ 조직 거래로 드러난 숫자\n✔️ 공급계약 취소와 과세 통보\n\n💬 메타아재 한마디: 통장 팔았다간 당첨 취소에 형사 처벌까지 받습니다\n🗞️ 출처: 아시아경제 · 2026-12-01 / 세계일보 · 2026-12-01 / 파이낸셜뉴스 · 2026-12-01\n※ 투자 권유가 아닌 정보 제공 목적입니다\n📷 사진: hyolee2 / CC BY-SA 3.0 / Wikimedia Commons\n📷 사진: Tdorante10 / CC BY-SA 4.0 / Wikimedia Commons\n📷 사진: Captainmorlypogi1959 / CC BY-SA 4.0 / Wikimedia Commons\n📷 사진: Archives New Zealand from New Zealand / CC BY-SA 2.0 / Wikimedia Commons\n\n#메타아재 #부동산 #카드뉴스 #뉴스정리 #청약브로커26명",
   "reels": {
     "headline": [
-      "LH, 3기 신도시 2조 추가 투입",
-      "광명시흥·용인 산단 보상 속도"
+      "수도권 39채 불법 당첨",
+      "브로커 등 118명 검거"
     ],
     "sentences": [
       {
-        "text": "LH가 수도권 주택공급 속도를 높이기 위해서 보상 예산 2조 원을 추가로 투입합니다.",
+        "text": "다자녀와 군인 통장을 노린 불법 청약 거래 일당이 경찰에 붙잡혔습니다.",
         "caption": [
-          "LH, 보상 예산 2조 원 추가",
-          "수도권 주택공급 속도 높인다"
-        ],
-        "emotion": "surprised",
-        "badge": "2조 원 추가"
-      },
-      {
-        "text": "이 때문에 광명시흥 지구에는 1조 3천억 원이, 용인 산단에는 7천억 원이 각각 배정됐어요.",
-        "caption": [
-          "광명시흥 1조 3천억 원",
-          "용인 산단 7천억 원 배정"
-        ],
-        "emotion": "thinking",
-        "badge": "광명시흥 1조 3천억"
-      },
-      {
-        "text": "특히 광명시흥은 3기 신도시 중 최대 규모인 1천271만㎡ 면적에 6만 7천 가구가 공급될 예정입니다.",
-        "caption": [
-          "3기 신도시 최대 광명시흥",
-          "6만 7천 가구 공급 예정"
-        ],
-        "emotion": "smile",
-        "badge": "6만 7천 가구"
-      },
-      {
-        "text": "결국 보상 협의와 수용재결 업무를 병행해서 전체적인 공급 지연을 막겠다는 계획이에요.",
-        "caption": [
-          "보상 협의와 수용재결 병행",
-          "공급 지연 차단에 총력"
+          "다자녀·군인 노린",
+          "불법 청약 일당 검거"
         ],
         "emotion": "serious",
-        "badge": "기간 단축"
+        "badge": "118명 검거"
+      },
+      {
+        "text": "이들은 SNS 광고나 전단지로 명의자들을 모은 뒤 서류를 빼돌렸습니다.",
+        "caption": [
+          "SNS 미끼 광고와",
+          "전단지로 서류 수집"
+        ],
+        "emotion": "thinking",
+        "badge": "서류 불법 취득"
+      },
+      {
+        "text": "그렇게 확보한 수도권 아파트 분양권만 무려 39세대, 총 419억 원어치입니다.",
+        "caption": [
+          "수도권 아파트 39세대",
+          "분양가 419억 원"
+        ],
+        "emotion": "surprised",
+        "badge": "39세대·419억"
+      },
+      {
+        "text": "결국 브로커와 명의자 등 118명이 검거되고 계약 취소 조치까지 통보됐습니다.",
+        "caption": [
+          "브로커 등 118명 검거",
+          "계약 취소 및 과세 통보"
+        ],
+        "emotion": "angry",
+        "badge": "계약 취소 통보"
+      },
+      {
+        "text": "통장을 넘긴 사람도 주택법 위반으로 처벌과 청약 자격 제한을 받게 됩니다.",
+        "caption": [
+          "명의 빌려준 사람도",
+          "주택법 위반 처벌"
+        ],
+        "emotion": "worried",
+        "badge": "자격 제한"
       }
     ],
-    "credit": "자료: 디지털타임스 on MSN",
+    "credit": "자료: 아시아경제",
     "source": "ai",
     "used_model": "gemini-3.5-flash-lite",
     "backgrounds": [
-      "cards/20261208/draft05_bg1.jpg",
-      "cards/20261208/draft05_bg2.jpg",
-      "cards/20261208/draft05_bg3.jpg"
+      "cards/20261209/draft05_bg1.jpg",
+      "cards/20261209/draft05_bg2.jpg",
+      "cards/20261209/draft05_bg3.jpg"
     ]
   },
   "alt_texts": [
-    "LH, 3기 신도시 2조 추가 투입.",
-    "보상 속도 높이려 2조 원 추가. LH가 보상 속도를 위해 사업비 2조원을 추가 투입 / 광명시흥에 1조3천억원, 용인 산단에 7천억원 배정 / 보상 협의와 수용재결 업무를 병행해 기간 단축",
-    "토지 보상 지연 막으려 제도 정비. 2026년 6월 ▸ 토지 소유자 협조장려금 제도 공포 / 2026년 7월 ▸ 3기 신도시 최대 광명시흥 협의 착수 / 2026년 10월 ▸ 사전 감정평가 허용 특별법 발의",
-    "수치로 확인하는 초대형 공급 계획. 6만7천가구 - 광명시흥 지구에 공급될 총 주택 수 / 1천271만㎡ - 3기 신도시 중 최대인 광명시흥 면적 / 41조원 - 추가 증액 거친 LH 올해 전체 사업비 규모",
-    "공급 병목 해소와 산단 착공 목표. 광명시흥의 보상 기간 줄여 수도권 주택공급 속도 제고 / 용인 산단 보상 연내 끝내고 2028년 첫 팹 착공 지원 / 수용재결 이후 이주 거부 대응과 전문기관 위탁 과제"
+    "다자녀·군인 통장 사들여.",
+    "수도권 419억대 부정 청약. 서울경찰청, 불법 청약 거래 일당 118명 검거 발표 / 다자녀·군인 특공 노려 수도권 62건 청약 신청 진행 / 분양가 419억원 상당 아파트 39세대 분양권 불법 확보",
+    "SNS 미끼로 서류 빼돌려. 2021년 ▸ 수도권서 조직적 불법 청약 거래 착수 / 2023년 ▸ SNS 미끼 광고로 다자녀 명의자 알선 / 2026년 ▸ 군인 포섭해 서울 반포 아파트 2건 당첨",
+    "조직 거래로 드러난 숫자. 14건 - 구속 송치된 브로커 A씨가 사들인 청약통장 수 / 89명 - 돈 받고 청약통장과 공인인증서 넘긴 명의자 수 / 11명 - 브로커가 포섭한 장기복무 군인 통장 명의자 수",
+    "공급계약 취소와 과세 통보. 경찰, 국토부와 국세청에 계약 취소·과세 조치 통보 완료 / 명의 빌려준 사람도 주택법 위반 처벌과 청약 자격 제한 / 당첨 아파트의 전매 여부와 실제 범죄 수익금 전수 조사"
   ],
   "image_paths": [
-    "cards/20261208/draft05_01.png",
-    "cards/20261208/draft05_02.png",
-    "cards/20261208/draft05_03.png",
-    "cards/20261208/draft05_04.png",
-    "cards/20261208/draft05_05.png"
+    "cards/20261209/draft05_01.png",
+    "cards/20261209/draft05_02.png",
+    "cards/20261209/draft05_03.png",
+    "cards/20261209/draft05_04.png",
+    "cards/20261209/draft05_05.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261208/draft05_01.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261208/draft05_02.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261208/draft05_03.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261208/draft05_04.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261208/draft05_05.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261209/draft05_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261209/draft05_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261209/draft05_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261209/draft05_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261209/draft05_05.png"
   ],
-  "created_at": "2026-12-08T16:43:08+09:00"
+  "created_at": "2026-12-09T15:39:58+09:00"
 }

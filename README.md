@@ -20,212 +20,21 @@
 
 ---
 
-## 오늘의 카드뉴스 (2026-12-08 17:35 기준)
+## 오늘의 카드뉴스 (2026-12-09 15:47 기준)
 
 **초안 10개**가 올리기를 기다리고 있습니다. 올린 초안은 이 목록에서 사라지고, 올리지 않은 초안은 다음 초안이 만들어질 때 바뀝니다.
 
-### 1. [경제] 테슬라 스페이스X 합병 무산
+### 1. [경제] ADB의 한국 경제 눈높이 대폭 상향
 
-- 기사: [[경제읽기] 테슬라·스페이스X 합병무산…'머스크 제국' 제동](https://www.yna.co.kr/view/MYH20261208010900038) · 연합뉴스
-- 작성 모델: `gemini-3.8-flash` · 기사 3건 / 본문 6798자
-- ⚠️ 확인 필요 2건: '20%'이(가) 3장과 4장에 반복된다. 한 장에만 쓰고 다른 장은 새 정보로 바꾼다. / 5장 bullet '미 중간선거 후 민주당의 머스크 기업 감시 예고로 부담 가중'이 33자로 길다. 28자 
-
-<p>
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261208/draft01_01.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261208/draft01_02.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261208/draft01_03.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261208/draft01_04.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261208/draft01_05.png" width="150">
-</p>
-
-▶ [릴스 21초 영상 보기](https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261208/draft01.mp4) <img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261208/draft01_cover.jpg" width="110">
-
-<details><summary>장별 제목 보기</summary>
-
-| 장 | 제목 |
-| --- | --- |
-| 1 | 테슬라 스페이스X 합병 무산 |
-| 2 | 기업가치 평가 이견에 협상 종료 |
-| 3 | 지배구조 차이와 급등한 주가가 발목 |
-| 4 | 숫자로 확인하는 세기의 합병 무산 |
-| 5 | 지분 결합 무산에도 테라팹 협력 지속 |
-
-</details>
-
-<details><summary>🎬 릴스 대본 보기</summary>
-
-- 헤드라인: 테슬라·스페이스X 합병 무산 / 4600조 제국 구상 멈춰
-- 1. 테슬라와 스페이스X의 대형 합병이 결국 무산됐습니다.  _(자막: 테슬라·스페이스X / 합병 협상 종료 공시 · 표정: `surprised`)_
-- 2. 기업가치 평가에 대한 이견과 지배구조 차이가 발목을 잡았는데요.  _(자막: 의결권 차이와 / 기업가치 평가 이견 · 표정: `thinking`)_
-- 3. 합병 기대감에 테슬라 주가가 급등하면서 인수 비용 부담이 커졌습니다.  _(자막: 주가 급등으로 / 인수 비용 부담 가중 · 표정: `serious`)_
-- 4. 결국 협상 결렬 당일 테슬라 주가는 10.4% 급락했습니다.  _(자막: 협상 결렬 여파로 / 테슬라 주가 10.4% 급락 · 표정: `worried`)_
-- 5. 다만 양사는 텍사스 테라팹 프로젝트 등 AI 반도체 협력은 계속 이어갑니다.  _(자막: 테라팹 프로젝트 / AI 반도체 협력 지속 · 표정: `smile`)_
-
-</details>
-
-<details><summary>인스타 글(캡션) 보기</summary>
-
-```
-📌 테슬라 스페이스X 합병 무산
-머스크의 4600조 제국 구상 협상 종료
-
-✔️ 기업가치 평가 이견에 협상 종료
-✔️ 지배구조 차이와 급등한 주가가 발목
-✔️ 숫자로 확인하는 세기의 합병 무산
-✔️ 지분 결합 무산에도 테라팹 협력 지속
-
-💬 메타아재 한마디: 지분 합병은 멈췄지만 AI 우주 동맹은 계속된다
-🗞️ 출처: 한국일보 · 2026-12-08 / 연합뉴스 · 2026-12-08
-※ 투자 권유가 아닌 정보 제공 목적입니다
-📷 사진: Justin Pacheco / Public domain / Wikimedia Commons
-📷 사진: Alexander Migl / CC BY-SA 4.0 / Wikimedia Commons
-📷 사진: Official SpaceX Photos / CC0 / Wikimedia Commons
-
-#메타아재 #증권 #카드뉴스 #뉴스정리 #테슬라 #스페이스X
-```
-
-</details>
-
----
-
-### 2. [경제] 한국 경제·혁신 17위서 공동 7위로
-
-- 기사: [OECD 가입 30년, 韓 경제 17위서 7위로…노동생산성은 25위](https://www.msn.com/ko-kr/news/other/oecd-가입-30년-韓-경제-17위서-7위로-노동생산성은-25위/ar-AA2j3ZQ9) · 서울경제 on MSN
-- 작성 모델: `gemini-3.5-flash-lite` · 기사 3건 / 본문 3293자
-- ⚠️ 확인 필요 1건: 기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요.
+- 기사: [ADB, 올해 한국 성장률 3.2% → 3.8% 상향…내년은 3.2% 전망](https://www.msn.com/ko-kr/money/topstories/adb-올해-한국-성장률-32-38-상향-내년은-32-전망/ar-AA2j9tY6) · 서울신문 on MSN
+- 작성 모델: `gemini-3.8-flash` · 기사 3건 / 본문 7463자
 
 <p>
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261208/draft02_01.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261208/draft02_02.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261208/draft02_03.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261208/draft02_04.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261208/draft02_05.png" width="150">
-</p>
-
-▶ [릴스 22초 영상 보기](https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261208/draft02.mp4) <img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261208/draft02_cover.jpg" width="110">
-
-<details><summary>장별 제목 보기</summary>
-
-| 장 | 제목 |
-| --- | --- |
-| 1 | 한국 경제·혁신 17위서 공동 7위로 |
-| 2 | 경제 규모와 글로벌 역량 비약적 성장 |
-| 3 | 제조업과 기술 혁신이 위상 끌어올려 |
-| 4 | 생산성과 규제 경쟁력은 여전히 중하위권 |
-| 5 | 다음 30년 과제는 생산성과 규제 |
-
-</details>
-
-<details><summary>🎬 릴스 대본 보기</summary>
-
-- 헤드라인: OECD 가입 30년 / 경제·혁신 17위에서 7위
-- 1. 한국 경제와 혁신 역량이 38개국 중 17위에서 공동 7위로 껑충 뛰어올랐습니다.  _(자막: 한국 경제·혁신 역량 / 17위에서 공동 7위로! · 표정: `happy`)_
-- 2. 실질 GDP가 2.9배 늘고, 취업자 1000명당 연구자 수는 회원국 1위를 기록했는데요.  _(자막: 실질 GDP 2.9배 증가 / 연구자 수 회원국 1위 · 표정: `smile`)_
-- 3. 하지만 시간당 노동생산성은 25위에 그쳤고 규제의 질은 24위에 머물렀습니다.  _(자막: 시간당 노동생산성 25위 / 규제의 질 24위 · 표정: `thinking`)_
-- 4. 결국 제조 성과를 경제 전반의 생산성으로 연결하는 것이 다음 30년의 과제입니다.  _(자막: 경제 전반 생산성 향상 / 다음 30년의 과제 · 표정: `serious`)_
-
-</details>
-
-<details><summary>인스타 글(캡션) 보기</summary>
-
-```
-📌 한국 경제·혁신 17위서 공동 7위로
-OECD 가입 30년 만의 최대 상승
-
-✔️ 경제 규모와 글로벌 역량 비약적 성장
-✔️ 제조업과 기술 혁신이 위상 끌어올려
-✔️ 생산성과 규제 경쟁력은 여전히 중하위권
-✔️ 다음 30년 과제는 생산성과 규제
-
-💬 메타아재 한마디: 제조업 성과를 생산성으로 잇는 법
-🗞️ 출처: 서울경제 · 2026-12-08 / 아주경제 · 2026-12-08
-※ 투자 권유가 아닌 정보 제공 목적입니다
-📷 사진: MySociety / CC BY 2.0 / Wikimedia Commons
-📷 사진: FKI Arkiv / CC BY-SA 4.0 / Wikimedia Commons
-
-#메타아재 #경제 #카드뉴스 #뉴스정리 #한국경제인협회한경협 #경제협력개발기구OECD
-```
-
-</details>
-
----
-
-### 3. [AI] AI 에이전트 표준화에 관련주 상한가
-
-- 기사: [AI 에이전트 표준 논의에…관련주 무더기 상한가](https://www.hankyung.com/article/2026120857416) · 한국경제
-- 작성 모델: `gemini-3.5-flash-lite` · 기사 3건 / 본문 4058자
-- ⚠️ 확인 필요 1건: 기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요.
-
-<p>
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261208/draft03_01.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261208/draft03_02.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261208/draft03_03.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261208/draft03_04.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261208/draft03_05.png" width="150">
-</p>
-
-▶ [릴스 32초 영상 보기](https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261208/draft03.mp4) <img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261208/draft03_cover.jpg" width="110">
-
-<details><summary>장별 제목 보기</summary>
-
-| 장 | 제목 |
-| --- | --- |
-| 1 | AI 에이전트 표준화에 관련주 상한가 |
-| 2 | 국내 AI 소프트웨어주 장 초반 동반 급등 |
-| 3 | 글로벌 빅테크 4개사 공통 표준 추진 |
-| 4 | 솔트룩스와 폴라리스AI 등 일제히 강세 |
-| 5 | 생태계 확대 기대감과 피지컬 AI 주목 |
-
-</details>
-
-<details><summary>🎬 릴스 대본 보기</summary>
-
-- 헤드라인: AI 에이전트 표준화에 / 국내 관련주 무더기 상한가
-- 1. 글로벌 빅테크의 AI 에이전트 표준화 발표에 국내 관련주가 장 초반 동반 급등했습니다.  _(자막: AI 표준화 발표에 / 관련주 동반 급등 · 표정: `surprised`)_
-- 2. 지난 7일 오픈AI와 엔비디아 등 4개사가 데이터 연결을 위한 공통 표준을 추진한다고 밝혔기 때문입니다.  _(자막: 오픈AI·엔비디아 등 / 공통 표준 추진 · 표정: `thinking`)_
-- 3. 이 때문에 코난테크놀로지가 29.96% 오른 1만5010원을 기록했고, 인스피언도 29.95% 치솟아 상한가를 기록했습니다.  _(자막: 코난테크놀로지 29.96% 상한가 / 인스피언 가격제한폭 도달 · 표정: `happy`)_
-- 4. 셀바스AI 역시 15.71% 오르며 거래량이 1100만 주에 육박했습니다.  _(자막: 셀바스AI 주가 15.71% 상승 / 거래량 1100만 주 육박 · 표정: `smile`)_
-- 5. 결국 이번 표준화로 기업용 AI 사업 추진과 소프트웨어 기업 생태계 확장이 주목받고 있습니다.  _(자막: 생태계 확장 기대감 / 관련주 일제히 강세 · 표정: `thinking`)_
-
-</details>
-
-<details><summary>인스타 글(캡션) 보기</summary>
-
-```
-📌 AI 에이전트 표준화에 관련주 상한가
-글로벌 빅테크 공동 이니셔티브 발표 영향
-
-✔️ 국내 AI 소프트웨어주 장 초반 동반 급등
-✔️ 글로벌 빅테크 4개사 공통 표준 추진
-✔️ 솔트룩스와 폴라리스AI 등 일제히 강세
-✔️ 생태계 확대 기대감과 피지컬 AI 주목
-
-💬 메타아재 한마디: 에이전트 표준화로 생태계가 넓어지는 중
-🗞️ 출처: 한국경제 · 2026-12-08 / 이데일리 · 2026-12-08 / 조선비즈 · 2026-12-08
-※ 투자 권유가 아닌 정보 제공 목적입니다
-📷 사진: HaeB / CC BY-SA 4.0 / Wikimedia Commons
-📷 사진: hyolee2 / CC BY-SA 3.0 / Wikimedia Commons
-📷 사진: Coolcaesar / CC BY-SA 4.0 / Wikimedia Commons
-
-#메타아재 #증권 #카드뉴스 #뉴스정리 #오픈AI #엔비디아
-```
-
-</details>
-
----
-
-### 4. [AI] KT-엔비디아 AI 6G 개발
-
-- 기사: [KT, 엔비디아와 ‘AI 기반 6G 통신기술’ 공동 개발한다](https://biz.heraldcorp.com/article/10962366) · 헤럴드경제
-- 작성 모델: `gemini-3.5-flash-lite` · 기사 2건 / 본문 6515자
-- ⚠️ 확인 필요 1건: 기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요.
-
-<p>
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261208/draft04_01.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261208/draft04_02.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261208/draft04_03.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261208/draft04_04.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261208/draft04_05.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261209/draft01_01.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261209/draft01_02.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261209/draft01_03.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261209/draft01_04.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261209/draft01_05.png" width="150">
 </p>
 
 ▶ 릴스 대본 준비됨 (영상은 아직 안 만듦 — Actions → **릴스 만들기**)
@@ -234,60 +43,60 @@ OECD 가입 30년 만의 최대 상승
 
 | 장 | 제목 |
 | --- | --- |
-| 1 | KT-엔비디아 AI 6G 개발 |
-| 2 | 모바일 코리아 2026서 협력 청사진 공개 |
-| 3 | 3500개 전국 통신 국사 전진기지로 활용 |
-| 4 | 피지컬 AI 시대 여는 차세대 네트워크 혁신 |
-| 5 | 네트워크 운용 효율성 높이고 로봇 적용 |
+| 1 | ADB의 한국 경제 눈높이 대폭 상향 |
+| 2 | 한국 올해 성장률 3.8%로 올려 |
+| 3 | 반도체 수출 호조와 투자 확대 |
+| 4 | 수치로 보는 한국 경제 성장세 |
+| 5 | AI 투자 둔화 위험성과 물가 변수 |
 
 </details>
 
 <details><summary>🎬 릴스 대본 보기</summary>
 
-- 헤드라인: KT·엔비디아 'AI 6G' 공동 개발 / 전국 3500개 국사 활용
-- 1. KT와 엔비디아가 AI 기반 6G 통신기술을 함께 개발하기로 했습니다.  _(자막: KT·엔비디아 6G 개발 / AI 기술 공동 연구 · 표정: `happy`)_
-- 2. 모바일 코리아 2026에서 두 기업의 협력 청사진이 공개됐는데요.  _(자막: 모바일 코리아 2026 / 협력 청사진 공개 · 표정: `smile`)_
-- 3. 전국 3500개의 KT 국사에 GPU 기반 AI 컴퓨팅 기술을 접목합니다.  _(자막: 전국 3500개 KT 국사 / GPU 컴퓨팅 기술 접목 · 표정: `thinking`)_
-- 4. 이로써 산업 현장 가까이서 로봇 데이터를 적시 처리할 수 있게 됩니다.  _(자막: 산업 현장 가까이 / 로봇 데이터 적시 처리 · 표정: `smile`)_
+- 헤드라인: 한국 성장률 3.8%로 껑충 / ADB, 올해 3.8%·내년 3.2%로 상향
+- 1. 아시아개발은행이 한국의 올해 경제성장률을 3.8%로 대폭 올려 잡았습니다.  _(자막: 한국 올해 성장률 3.8% / ADB 눈높이 대폭 상향 · 표정: `surprised`)_
+- 2. 지난 9월 전망치인 3.2%에서 석 달 만에 0.6%포인트나 더 끌어올린 건데요.  _(자막: 9월 3.2%에서 3.8%로 / 0.6%p 추가 상향 · 표정: `thinking`)_
+- 3. 글로벌 AI 수요 확대로 반도체 수출이 급증하고 생산시설 투자가 늘어난 영향입니다.  _(자막: AI 수요 확대에 / 반도체 수출·투자 급증 · 표정: `happy`)_
+- 4. 그래서 1~3분기 누적 성장률 3.6%를 기록했고, 내년 전망치도 3.2%로 올렸습니다.  _(자막: 1~3분기 누적 3.6% / 내년 성장률 3.2% 제시 · 표정: `smile`)_
+- 5. 다만 AI 투자 사이클 둔화와 에너지·식료품 물가 불안은 하방 위험으로 꼽힙니다.  _(자막: AI 투자 사이클 둔화와 / 물가 변수가 하방 위험 · 표정: `worried`)_
 
 </details>
 
 <details><summary>인스타 글(캡션) 보기</summary>
 
 ```
-📌 KT-엔비디아 AI 6G 개발
-통신 국사에 GPU 결합해 피지컬 AI 구현
+📌 ADB의 한국 경제 눈높이 대폭 상향
+ADB, 올해 성장률 3.8% 전망
 
-✔️ 모바일 코리아 2026서 협력 청사진 공개
-✔️ 3500개 전국 통신 국사 전진기지로 활용
-✔️ 피지컬 AI 시대 여는 차세대 네트워크 혁신
-✔️ 네트워크 운용 효율성 높이고 로봇 적용
+✔️ 한국 올해 성장률 3.8%로 올려
+✔️ 반도체 수출 호조와 투자 확대
+✔️ 수치로 보는 한국 경제 성장세
+✔️ AI 투자 둔화 위험성과 물가 변수
 
-💬 메타아재 한마디: 통신이 AI 인프라로 진화 중
-🗞️ 출처: 헤럴드경제 · 2026-12-08 / 아이티데일리 · 2026-12-08
-📷 사진: Stephen Politzer-Ahles from Lawrence / CC BY-SA 2.0 / Wikimedia Commons
-📷 사진: Coolcaesar / CC BY-SA 4.0 / Wikimedia Commons
-📷 사진: Richard Bartz , Munich aka Makro Freak / CC BY-SA 2.5 / Wikimedia Commons
+💬 메타아재 한마디: AI 반도체 질주 뒤 물가 변수도 확인 필요
+🗞️ 출처: 뉴스핌 · 2026-12-09 / 뉴스케이프 · 2026-12-09
+※ 투자 권유가 아닌 정보 제공 목적입니다
+📷 사진: Minseong Kim / CC BY-SA 4.0 / Wikimedia Commons
+📷 사진: Nimal udayanga 12 / CC BY-SA 4.0 / Wikimedia Commons
 
-#메타아재 #통신기술 #카드뉴스 #뉴스정리 #KT #엔비디아
+#메타아재 #경제 #카드뉴스 #뉴스정리 #아시아개발은행ADB #재정경제부
 ```
 
 </details>
 
 ---
 
-### 5. [수도권 청약] LH, 3기 신도시 2조 추가 투입
+### 2. [경제] 금리 부담에 분양시장 꽁꽁
 
-- 기사: [광명시흥 3기 신도시 보상 절차 본격화… 인근 ‘천왕역 모아엘가 트레뷰’ 무순위 청약 진행](https://www.msn.com/ko-kr/news/other/광명시흥-3기-신도시-보상-절차-본격화-인근-천왕역-모아엘가-트레뷰-무순위-청약-진행/ar-AA2j446J) · 디지털타임스 on MSN
-- 작성 모델: `gemini-3.8-flash` · 기사 3건 / 본문 5705자
-- ⚠️ 확인 필요 1건: '7천'이(가) 2장과 4장에 반복된다. 한 장에만 쓰고 다른 장은 새 정보로 바꾼다.
+- 기사: [금리 인상에 자금 부담…아파트 분양전망 악화](https://www.msn.com/ko-kr/money/topstories/금리-인상에-자금-부담-아파트-분양전망-악화/ar-AA2j4PvJ) · 서울신문 on MSN
+- 작성 모델: `gemini-3.8-flash` · 기사 3건 / 본문 6995자
 
 <p>
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261208/draft05_01.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261208/draft05_02.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261208/draft05_03.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261208/draft05_04.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261208/draft05_05.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261209/draft02_01.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261209/draft02_02.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261209/draft02_03.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261209/draft02_04.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261209/draft02_05.png" width="150">
 </p>
 
 ▶ 릴스 대본 준비됨 (영상은 아직 안 만듦 — Actions → **릴스 만들기**)
@@ -296,61 +105,186 @@ OECD 가입 30년 만의 최대 상승
 
 | 장 | 제목 |
 | --- | --- |
-| 1 | LH, 3기 신도시 2조 추가 투입 |
-| 2 | 보상 속도 높이려 2조 원 추가 |
-| 3 | 토지 보상 지연 막으려 제도 정비 |
-| 4 | 수치로 확인하는 초대형 공급 계획 |
-| 5 | 공급 병목 해소와 산단 착공 목표 |
+| 1 | 금리 부담에 분양시장 꽁꽁 |
+| 2 | 전국 분양전망 72.9로 급락 |
+| 3 | 금리 인상과 거래 침체 여파 |
+| 4 | 수도권 급락과 미분양 수치 |
+| 5 | 대출금리와 정책 추이 점검 |
 
 </details>
 
 <details><summary>🎬 릴스 대본 보기</summary>
 
-- 헤드라인: LH, 3기 신도시 2조 추가 투입 / 광명시흥·용인 산단 보상 속도
-- 1. LH가 수도권 주택공급 속도를 높이기 위해서 보상 예산 2조 원을 추가로 투입합니다.  _(자막: LH, 보상 예산 2조 원 추가 / 수도권 주택공급 속도 높인다 · 표정: `surprised`)_
-- 2. 이 때문에 광명시흥 지구에는 1조 3천억 원이, 용인 산단에는 7천억 원이 각각 배정됐어요.  _(자막: 광명시흥 1조 3천억 원 / 용인 산단 7천억 원 배정 · 표정: `thinking`)_
-- 3. 특히 광명시흥은 3기 신도시 중 최대 규모인 1천271만㎡ 면적에 6만 7천 가구가 공급될 예정입니다.  _(자막: 3기 신도시 최대 광명시흥 / 6만 7천 가구 공급 예정 · 표정: `smile`)_
-- 4. 결국 보상 협의와 수용재결 업무를 병행해서 전체적인 공급 지연을 막겠다는 계획이에요.  _(자막: 보상 협의와 수용재결 병행 / 공급 지연 차단에 총력 · 표정: `serious`)_
+- 헤드라인: 금리 3.25% 직격탄 / 분양전망 72.9 급락 4개월째 추락
+- 1. 전국 아파트 분양전망지수가 72.9로 떨어지며 4개월 연속 하락했습니다.  _(자막: 전국 분양전망 72.9 / 4개월 연속 하락세 · 표정: `surprised`)_
+- 2. 한국은행이 기준금리를 3.25%로 올리면서 자금 부담이 커졌기 때문입니다.  _(자막: 기준금리 3.25% 인상 / 커진 자금 조달 부담 · 표정: `thinking`)_
+- 3. 이 때문에 수도권 지수는 18.9포인트 급락하며 68.1까지 내려앉았습니다.  _(자막: 수도권 18.9p 급락 / 전망지수 68.1 추락 · 표정: `worried`)_
+- 4. 결국 청약 수요가 얼어붙자 12월 분양물량 전망지수도 77.9에 그쳤습니다.  _(자막: 청약 수요 위축 / 물량 전망지수 77.9 · 표정: `serious`)_
+- 5. 주산연은 대출금리 추이와 국회 세제개편안 처리가 분양 시장을 가를 것으로 봤습니다.  _(자막: 실제 대출금리 추이와 / 세제개편안 처리 주목 · 표정: `thinking`)_
 
 </details>
 
 <details><summary>인스타 글(캡션) 보기</summary>
 
 ```
-📌 LH, 3기 신도시 2조 추가 투입
-광명시흥과 용인 산단 보상 속도 높여 공급 앞당긴다
+📌 금리 부담에 분양시장 꽁꽁
+전국 아파트 분양전망 4개월 연속 하락세
 
-✔️ 보상 속도 높이려 2조 원 추가
-✔️ 토지 보상 지연 막으려 제도 정비
-✔️ 수치로 확인하는 초대형 공급 계획
-✔️ 공급 병목 해소와 산단 착공 목표
+✔️ 전국 분양전망 72.9로 급락
+✔️ 금리 인상과 거래 침체 여파
+✔️ 수도권 급락과 미분양 수치
+✔️ 대출금리와 정책 추이 점검
 
-💬 메타아재 한마디: 돈을 풀어도 땅주인 설득이 사업 성패의 열쇠다
-🗞️ 출처: 연합뉴스 · 2026-11-12 / ETODAY · 2026-10-29
+💬 메타아재 한마디: 대출이자 부담에 밀려 분양 공급도 멈칫하는 흐름
+🗞️ 출처: 매일경제 · 2026-12-08 / 조세금융신문 · 2026-11-26
 ※ 투자 권유가 아닌 정보 제공 목적입니다
-📷 사진: Narubaru7 / CC BY-SA 4.0 / Wikimedia Commons
-📷 사진: Narubaru7 / CC BY 4.0 / Wikimedia Commons
-📷 사진: HappyMidnight / CC BY-SA 3.0 / Wikimedia Commons
+📷 사진: Tdorante10 / CC BY-SA 4.0 / Wikimedia Commons
+📷 사진: Rickinasia / CC BY-SA 4.0 / Wikimedia Commons
+📷 사진: Mostly1 / Public domain / Wikimedia Commons
+📷 사진: Jaehyuk Lee / CC BY-SA 2.0 / Wikimedia Commons
 
-#메타아재 #부동산 #카드뉴스 #뉴스정리 #한국토지주택공사LH #이성훈LH사장
+#메타아재 #부동산 #카드뉴스 #뉴스정리 #주택산업연구원 #한국은행금융통화위원회
 ```
 
 </details>
 
 ---
 
-### 6. [수도권 청약] 청약통장 팔아 419억 챙긴 브로커 118명 검거
+### 3. [AI] AI 시대 단순 암기 교육 끝낸다
+
+- 기사: [AI 시대 교육의 본질은…국내외 전문가들, 미래 교육개혁 방향 모색](https://www.seoul.co.kr/news/society/2026/12/09/20261209500121) · 서울신문
+- 작성 모델: `gemini-3.8-flash` · 기사 3건 / 본문 4197자
+- ⚠️ 확인 필요 1건: '4개'이(가) 3장과 4장에 반복된다. 한 장에만 쓰고 다른 장은 새 정보로 바꾼다.
+
+<p>
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261209/draft03_01.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261209/draft03_02.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261209/draft03_03.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261209/draft03_04.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261209/draft03_05.png" width="150">
+</p>
+
+▶ 릴스 대본 준비됨 (영상은 아직 안 만듦 — Actions → **릴스 만들기**)
+
+<details><summary>장별 제목 보기</summary>
+
+| 장 | 제목 |
+| --- | --- |
+| 1 | AI 시대 단순 암기 교육 끝낸다 |
+| 2 | 국교위와 KEDI 서울 세미나 개최 |
+| 3 | 인공지능 혁명에 교육 대전환 직면 |
+| 4 | 숫자로 정리한 미래 교육 논의 현장 |
+| 5 | 자율성과 문제해결력 중심 학교 개편 |
+
+</details>
+
+<details><summary>🎬 릴스 대본 보기</summary>
+
+- 헤드라인: AI 시대 '단순 암기' 끝 / 4개국 모여 교육개혁 논의
+- 1. AI 시대가 오면서 단순 암기 위주 교육을 전면 개편하는 논의가 시작됐습니다.  _(자막: AI 시대 교육 개편 / 단순 암기 교육 끝낸다 · 표정: `surprised`)_
+- 2. 염재호 총장은 AI로 지식을 쉽게 얻는 만큼 기존 암기 방식에서 벗어나야 한다고 했어요.  _(자막: AI로 지식 얻는 시대 / 주입식 교육 한계 지적 · 표정: `thinking`)_
+- 3. 그래서 한국과 싱가포르, 대만, 에스토니아 4개국 전문가들이 서울신라호텔에 모였습니다.  _(자막: 한국 등 4개국 집결 / 서울 국제세미나 개최 · 표정: `serious`)_
+- 4. 이들은 단순 암기 대신 문제해결력을 키우고 학교 자율성을 넓히는 방안을 모색했습니다.  _(자막: 문제해결력 중심 개편 / 학교 현장 자율성 확대 · 표정: `happy`)_
+- 5. 결국 학생 스스로 가능성을 찾고 성장할 수 있게 중장기 국가교육계획에 반영할 방침입니다.  _(자막: 학생 성장 기반 마련 / 국가교육계획 수립 추진 · 표정: `smile`)_
+
+</details>
+
+<details><summary>인스타 글(캡션) 보기</summary>
+
+```
+📌 AI 시대 단순 암기 교육 끝낸다
+교육 전문가들 서울서 미래 학교 개혁 모색
+
+✔️ 국교위와 KEDI 서울 세미나 개최
+✔️ 인공지능 혁명에 교육 대전환 직면
+✔️ 숫자로 정리한 미래 교육 논의 현장
+✔️ 자율성과 문제해결력 중심 학교 개편
+
+💬 메타아재 한마디: 암기보다 호기심과 문제해결력이 진짜 경쟁력이다
+🗞️ 출처: 서울신문 · 2026-12-09 / 파이낸셜뉴스 · 2026-12-08 / 에너지뉴스 · 2026-12-02
+📷 사진: Seoul Institute / CC BY 4.0 / Wikimedia Commons
+📷 사진: Marcello Bacciarelli / CC BY 3.0 / Wikimedia Commons
+
+#메타아재 #사회 #카드뉴스 #뉴스정리 #국가교육위원회 #한국교육개발원
+```
+
+</details>
+
+---
+
+### 4. [AI] 삼성전자, 19조원에 美 AI 냉각기업 인수
+
+- 기사: [삼성전자, 19조 쏟아붓는 'AI 냉각'…어떤 종목이 뜰까](https://www.msn.com/ko-kr/news/other/%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90-19%EC%A1%B0-%EC%8F%9F%EC%95%84%EB%B6%93%EB%8A%94-ai-%EB%83%89%EA%B0%81-%EC%96%B4%EB%96%A4-%EC%A2%85%EB%AA%A9%EC%9D%B4-%EB%9C%B0%EA%B9%8C/ar-AA2j9VGX?ocid=BingNewsVerp) · 한국경제 on MSN
+- 작성 모델: `gemini-3.8-flash` · 기사 3건 / 본문 6727자
+
+<p>
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261209/draft04_01.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261209/draft04_02.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261209/draft04_03.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261209/draft04_04.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261209/draft04_05.png" width="150">
+</p>
+
+▶ 릴스 대본 준비됨 (영상은 아직 안 만듦 — Actions → **릴스 만들기**)
+
+<details><summary>장별 제목 보기</summary>
+
+| 장 | 제목 |
+| --- | --- |
+| 1 | 삼성전자, 19조원에 美 AI 냉각기업 인수 |
+| 2 | 창사 이래 최대 19조 빅딜 단행 |
+| 3 | 완제품 정체 뚫을 AI 인프라 공략 |
+| 4 | 110년 역사와 연 94% 성장세 |
+| 5 | B2B 캐시카우 확보와 연쇄 수혜 |
+
+</details>
+
+<details><summary>🎬 릴스 대본 보기</summary>
+
+- 헤드라인: 삼성전자 역대 최대 빅딜 / 19조원에 美 AI 냉각기업 인수
+- 1. 삼성전자가 미국 AI 냉각 기업 모덱서스를 약 19조 원에 전격 인수했습니다.  _(자막: 삼성전자, 약 19조원에 / 美 AI 냉각기업 모덱서스 인수 · 표정: `surprised`)_
+- 2. 이 금액은 지난 2017년 하만 인수액의 1.8배로 창사 이래 최대 규모인데요.  _(자막: 하만 인수액의 1.8배 / 창사 이래 최대 빅딜 · 표정: `thinking`)_
+- 3. 110년 역사의 모덱서스는 데이터센터 부문 매출이 연평균 94%씩 급성장 중입니다.  _(자막: 110년 역사 공조 기업 / 연평균 94% 매출 급증 · 표정: `happy`)_
+- 4. 결국 삼성은 유럽 플랙트에 이어 북미 모덱서스까지 품으며 AI 공조망을 완성했습니다.  _(자막: 유럽 이어 북미까지 / 글로벌 AI 공조망 완성 · 표정: `smile`)_
+- 5. 이번 인수는 내년 3분기 각국 정부의 기업결합 심사를 거쳐 최종 마무리됩니다.  _(자막: 내년 3분기 승인 거쳐 / 최종 인수 절차 마무리 · 표정: `serious`)_
+
+</details>
+
+<details><summary>인스타 글(캡션) 보기</summary>
+
+```
+📌 삼성전자, 19조원에 美 AI 냉각기업 인수
+하만 넘은 창사 이래 최대 빅딜로 인프라 시장 정조준
+
+✔️ 창사 이래 최대 19조 빅딜 단행
+✔️ 완제품 정체 뚫을 AI 인프라 공략
+✔️ 110년 역사와 연 94% 성장세
+✔️ B2B 캐시카우 확보와 연쇄 수혜
+
+💬 메타아재 한마디: 19조원 베팅, AI 냉각 B2B로 돌파구 마련
+🗞️ 출처: 연합뉴스 · 2026-12-09 / 아시아경제 · 2026-12-09 / 한국경제 on MSN · 2026-12-08
+※ 투자 권유가 아닌 정보 제공 목적입니다
+📷 사진: Oskar Alexanderson / CC BY-SA 2.0 / Wikimedia Commons
+📷 사진: IMarcoHerrera / CC BY-SA 4.0 / Wikimedia Commons
+
+#메타아재 #경제 #카드뉴스 #뉴스정리 #삼성전자 #모덱서스솔루션스
+```
+
+</details>
+
+---
+
+### 5. [수도권 청약] 다자녀·군인 통장 사들여
 
 - 기사: [수도권 아파트 39세대 당첨된 청약통장 불법 거래…118명 검거](https://www.asiae.co.kr/article/2026120111322371530) · 아시아경제
-- 작성 모델: `gemini-3.1-flash-lite` · 기사 3건 / 본문 5380자
-- ⚠️ 확인 필요 4건: 기본 모델이 붐벼서 gemini-3.1-flash-lite(으)로 대신 작성했어요. / 1장(표지) 제목이 27자로 길다. 22자 이내로 줄인다. / '118명'이(가) 2장과 4장에 반복된다. 한 장에만 쓰고 다른 장은 새 정보로 바꾼다.
+- 작성 모델: `gemini-3.8-flash` · 기사 3건 / 본문 5582자
 
 <p>
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261208/draft06_01.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261208/draft06_02.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261208/draft06_03.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261208/draft06_04.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261208/draft06_05.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261209/draft05_01.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261209/draft05_02.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261209/draft05_03.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261209/draft05_04.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261209/draft05_05.png" width="150">
 </p>
 
 ▶ 릴스 대본 준비됨 (영상은 아직 안 만듦 — Actions → **릴스 만들기**)
@@ -359,62 +293,63 @@ OECD 가입 30년 만의 최대 상승
 
 | 장 | 제목 |
 | --- | --- |
-| 1 | 청약통장 팔아 419억 챙긴 브로커 118명 검거 |
-| 2 | 청약통장 불법 거래로 39채 부정 당첨 |
-| 3 | SNS 미끼 광고로 명의자 모집한 수법 |
-| 4 | 부정 청약으로 적발된 핵심 수치 |
-| 5 | 청약 자격 양도는 엄연한 범죄 행위 |
+| 1 | 다자녀·군인 통장 사들여 |
+| 2 | 수도권 419억대 부정 청약 |
+| 3 | SNS 미끼로 서류 빼돌려 |
+| 4 | 조직 거래로 드러난 숫자 |
+| 5 | 공급계약 취소와 과세 통보 |
 
 </details>
 
 <details><summary>🎬 릴스 대본 보기</summary>
 
-- 헤드라인: 청약통장 팔아 419억 챙긴 / 브로커 등 118명 검거
-- 1. 청약통장을 불법으로 거래해 수도권 아파트 39세대를 당첨받은 브로커 일당이 경찰에 붙잡혔습니다.  _(자막: 수도권 아파트 39세대 / 불법 청약 브로커 118명 검거 · 표정: `serious`)_
-- 2. 이들은 2021년부터 SNS에 정부 지원금 광고를 올려 300만 원에서 2000만 원을 주고 통장을 사들였습니다.  _(자막: SNS 미끼 광고로 모집 / 통장당 300만~2000만원 · 표정: `angry`)_
-- 3. 특히 군인들을 노린 전단지까지 돌려 특별공급 자격까지 가로챈 것으로 드러났습니다.  _(자막: 군인 대상 전단지까지 / 특별공급 자격도 노려 · 표정: `thinking`)_
-- 4. 이렇게 부정 당첨된 아파트의 분양가만 무려 419억 원에 달합니다.  _(자막: 부정 당첨 아파트 39채 / 분양가 합계 419억 원 · 표정: `surprised`)_
-- 5. 결국 당첨된 39세대는 공급계약이 취소되고 국토부와 국세청에 처분이 요청됐습니다.  _(자막: 39세대 공급계약 취소 / 청약 제한 및 과세 요청 · 표정: `serious`)_
+- 헤드라인: 수도권 39채 불법 당첨 / 브로커 등 118명 검거
+- 1. 다자녀와 군인 통장을 노린 불법 청약 거래 일당이 경찰에 붙잡혔습니다.  _(자막: 다자녀·군인 노린 / 불법 청약 일당 검거 · 표정: `serious`)_
+- 2. 이들은 SNS 광고나 전단지로 명의자들을 모은 뒤 서류를 빼돌렸습니다.  _(자막: SNS 미끼 광고와 / 전단지로 서류 수집 · 표정: `thinking`)_
+- 3. 그렇게 확보한 수도권 아파트 분양권만 무려 39세대, 총 419억 원어치입니다.  _(자막: 수도권 아파트 39세대 / 분양가 419억 원 · 표정: `surprised`)_
+- 4. 결국 브로커와 명의자 등 118명이 검거되고 계약 취소 조치까지 통보됐습니다.  _(자막: 브로커 등 118명 검거 / 계약 취소 및 과세 통보 · 표정: `angry`)_
+- 5. 통장을 넘긴 사람도 주택법 위반으로 처벌과 청약 자격 제한을 받게 됩니다.  _(자막: 명의 빌려준 사람도 / 주택법 위반 처벌 · 표정: `worried`)_
 
 </details>
 
 <details><summary>인스타 글(캡션) 보기</summary>
 
 ```
-📌 청약통장 팔아 419억 챙긴 브로커 118명 검거
-수도권 아파트 39세대 부정 당첨시킨 조직적 범죄
+📌 다자녀·군인 통장 사들여
+수도권 39채 불법 당첨 브로커 일당 118명 검거
 
-✔️ 청약통장 불법 거래로 39채 부정 당첨
-✔️ SNS 미끼 광고로 명의자 모집한 수법
-✔️ 부정 청약으로 적발된 핵심 수치
-✔️ 청약 자격 양도는 엄연한 범죄 행위
+✔️ 수도권 419억대 부정 청약
+✔️ SNS 미끼로 서류 빼돌려
+✔️ 조직 거래로 드러난 숫자
+✔️ 공급계약 취소와 과세 통보
 
-💬 메타아재 한마디: 청약통장은 본인 자산입니다. 절대 넘기지 마세요.
-🗞️ 출처: 아시아경제 · 2026-12-01
+💬 메타아재 한마디: 통장 팔았다간 당첨 취소에 형사 처벌까지 받습니다
+🗞️ 출처: 아시아경제 · 2026-12-01 / 세계일보 · 2026-12-01 / 파이낸셜뉴스 · 2026-12-01
 ※ 투자 권유가 아닌 정보 제공 목적입니다
 📷 사진: hyolee2 / CC BY-SA 3.0 / Wikimedia Commons
-📷 사진: TheSanFranRacer / CC BY-SA 4.0 / Wikimedia Commons
+📷 사진: Tdorante10 / CC BY-SA 4.0 / Wikimedia Commons
 📷 사진: Captainmorlypogi1959 / CC BY-SA 4.0 / Wikimedia Commons
+📷 사진: Archives New Zealand from New Zealand / CC BY-SA 2.0 / Wikimedia Commons
 
-#메타아재 #사회경제 #카드뉴스 #뉴스정리 #서울경찰청광역수사단 #청약브로커
+#메타아재 #부동산 #카드뉴스 #뉴스정리 #청약브로커26명
 ```
 
 </details>
 
 ---
 
-### 7. [수도권 청약] 수도권 공공주택 5.6만가구 청약
+### 6. [수도권 청약] 수도권 공공주택 5.6만가구 청약
 
-- 기사: [인천·시흥 등 수도권 공공택지 청약 미달…높아진 분양가 발목](https://www.msn.com/ko-kr/news/news/인천-시흥-등-수도권-공공택지-청약-미달-높아진-분양가-발목/ar-AA2iGITh) · 한겨레 on MSN
-- 작성 모델: `gemini-3.5-flash-lite` · 기사 3건 / 본문 6745자
-- ⚠️ 확인 필요 1건: 기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요.
+- 기사: [인천·시흥 등 수도권 공공택지 청약 미달…높아진 분양가 발목](https://www.msn.com/ko-kr/news/other/인천-시흥-등-수도권-공공택지-청약-미달-높아진-분양가-발목/ar-AA2iGITh) · 한겨레 on MSN
+- 작성 모델: `gemini-3.5-flash-lite` · 기사 2건 / 본문 4429자
+- ⚠️ 확인 필요 7건: 기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요. / 2장의 숫자 '56000'을(를) 기사 원문에서 그대로 찾을 수 없다. 기사 표기대로 고치거나 뺀다. / 2장의 숫자 '35000'을(를) 기사 원문에서 그대로 찾을 수 없다. 기사 표기대로 고치거나 뺀다.
 
 <p>
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261208/draft07_01.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261208/draft07_02.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261208/draft07_03.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261208/draft07_04.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261208/draft07_05.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261209/draft06_01.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261209/draft06_02.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261209/draft06_03.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261209/draft06_04.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261209/draft06_05.png" width="150">
 </p>
 
 ▶ 릴스 대본 준비됨 (영상은 아직 안 만듦 — Actions → **릴스 만들기**)
@@ -424,21 +359,21 @@ OECD 가입 30년 만의 최대 상승
 | 장 | 제목 |
 | --- | --- |
 | 1 | 수도권 공공주택 5.6만가구 청약 |
-| 2 | 수도권 공공주택 5.6만가구 청약 |
-| 3 | 공사비 상승과 청약 미달 대응 |
-| 4 | 민간택지 매입확약과 품질 개선 |
-| 5 | 2030년까지 49만7000호 착공 |
+| 2 | 수도권 공공주택 5.6만가구 공급 |
+| 3 | 공사비 상승 청약 미달과 공급 확대 |
+| 4 | 공급 확대와 서울시 의견 수용 |
+| 5 | 미분양 매입과 세입자 계획 지원 |
 
 </details>
 
 <details><summary>🎬 릴스 대본 보기</summary>
 
-- 헤드라인: 수도권 공공주택 5.6만가구 / 내년 입주자 모집합니다
-- 1. 내년 수도권 공공주택 5만6000가구의 입주자를 모집합니다.  _(자막: 수도권 공공주택 5.6만가구 / 내년 입주자 모집 · 표정: `smile`)_
-- 2. 최근 공사비 상승 여파로 수도권 공공택지에서 청약 미달이 발생했기 때문입니다.  _(자막: 공사비 상승 여파로 / 청약 미달 발생 · 표정: `thinking`)_
-- 3. 이에 정부는 규제지역 민간택지 미분양 매입확약을 처음으로 도입하기로 했습니다.  _(자막: 민간택지 미분양 / 매입확약 첫 도입 · 표정: `serious`)_
-- 4. LH가 미분양 발생 시 분양가의 최대 90%까지 매입할 예정입니다.  _(자막: LH가 분양가 최대 90% / 미분양 매입 · 표정: `surprised`)_
-- 5. 결국 2030년까지 수도권에 총 49만7000호를 착공해 공급을 이어갑니다.  _(자막: 2030년까지 수도권에 / 49만7000호 착공 · 표정: `smile`)_
+- 헤드라인: 수도권 5.6만 가구 푼다 / 내년 공공주택 청약 물량 2배
+- 1. 정부가 내년 수도권에 공공주택 5만 6000가구를 청약으로 쏟아냅니다.  _(자막: 수도권 공공주택 / 내년 5만 6000가구 공급 · 표정: `surprised`)_
+- 2. 최근 5년 평균의 2배 수준으로, 공공분양 3만 5000가구가 포함됩니다.  _(자막: 최근 5년 평균의 2배 / 공공분양만 3.5만 가구 · 표정: `thinking`)_
+- 3. 그런데 최근 높아진 분양가 탓에 수도권 공공택지조차 청약 미달이 나고 있죠.  _(자막: 높아진 공사비와 분양가 / 공공택지마저 청약 미달 · 표정: `worried`)_
+- 4. 이 때문에 정부는 미분양 시 LH가 분양가의 최대 90%를 사주기로 했습니다.  _(자막: 미분양 발생하면 / LH가 최대 90% 매입 · 표정: `serious`)_
+- 5. 결국 청약 시기를 대폭 앞당겨 세입자들의 주거 불확실성을 줄인다는 방침입니다.  _(자막: 청약 시기 조기 모집 / 주거 불확실성 해소 추진 · 표정: `smile`)_
 
 </details>
 
@@ -446,40 +381,104 @@ OECD 가입 30년 만의 최대 상승
 
 ```
 📌 수도권 공공주택 5.6만가구 청약
-민간택지 미분양 매입확약 첫 적용
+민간 미분양 매입확약 최초 적용
 
-✔️ 수도권 공공주택 5.6만가구 청약
-✔️ 공사비 상승과 청약 미달 대응
-✔️ 민간택지 매입확약과 품질 개선
-✔️ 2030년까지 49만7000호 착공
+✔️ 수도권 공공주택 5.6만가구 공급
+✔️ 공사비 상승 청약 미달과 공급 확대
+✔️ 공급 확대와 서울시 의견 수용
+✔️ 미분양 매입과 세입자 계획 지원
 
-💬 메타아재 한마디: 수도권 주택 공급이 시장 안정으로 이어질지 본다.
-🗞️ 출처: 한겨레 / 아시아경제 / 인천일보
+💬 메타아재 한마디: 내년 수도권 공공주택 청약 대폭 확대
+🗞️ 출처: 아시아경제 · 2026-11-26 / 한겨레 · 2026-12-02
 ※ 투자 권유가 아닌 정보 제공 목적입니다
 📷 사진: Republic of Korea / CC BY-SA 2.0 / Wikimedia Commons
 📷 사진: Minseong Kim / CC BY-SA 4.0 / Wikimedia Commons
-📷 사진: Republic of Korea/플리커 / 대한민국 청와대 / CC BY-SA 4.0 / Wikimedia Commons
-📷 사진: Narubaru7 / CC BY-SA 4.0 / Wikimedia Commons
+📷 사진: Retired electrician / CC0 / Wikimedia Commons
 
-#메타아재 #부동산정책 #카드뉴스 #뉴스정리 #국토교통부 #한국토지주택공사LH
+#메타아재 #부동산정책 #카드뉴스 #뉴스정리 #국토교통부 #김이탁국토교통부제1차관
 ```
 
 </details>
 
 ---
 
-### 8. [부동산 분양] 부동산 마케팅도 AI로
+### 7. [수도권 청약] 군인·다자녀 특공 노린 불법청약 일당 검거
+
+- 기사: ["3억 챙기세요"…군인·다자녀 특공 노린 불법청약 일당 무더기 검거](https://www.yna.co.kr/view/MYH20261201021600038) · 연합뉴스
+- 작성 모델: `gemini-3.5-flash-lite` · 기사 1건 / 본문 1052자
+- ⚠️ 확인 필요 1건: 기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요.
+
+<p>
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261209/draft07_01.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261209/draft07_02.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261209/draft07_03.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261209/draft07_04.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261209/draft07_05.png" width="150">
+</p>
+
+▶ 릴스 대본 준비됨 (영상은 아직 안 만듦 — Actions → **릴스 만들기**)
+
+<details><summary>장별 제목 보기</summary>
+
+| 장 | 제목 |
+| --- | --- |
+| 1 | 군인·다자녀 특공 노린 불법청약 일당 검거 |
+| 2 | 불법 청약으로 아파트 39채 가로채 |
+| 3 | 군인과 다자녀 가구 노려 통장 매입 |
+| 4 | 청약통장 62건으로 분양권 확보 |
+| 5 | 부정 청약 아파트 계약 취소 조치 |
+
+</details>
+
+<details><summary>🎬 릴스 대본 보기</summary>
+
+- 헤드라인: 군인·다자녀 특공 노린 / 419억 불법청약 118명 검거
+- 1. 군인·다자녀 특공을 노려 419억 원대 아파트를 챙긴 일당 118명이 적발됐습니다.  _(자막: 군인·다자녀 특공 노려 / 419억 아파트 가로채 · 표정: `surprised`)_
+- 2. 이들은 3억을 벌게 해준다며 명의자들에게 최대 2천만 원을 주고 청약통장을 사들였습니다.  _(자막: '3억 보상' 미끼로 / 통장당 최대 2천만 원 매입 · 표정: `angry`)_
+- 3. 이렇게 확보한 통장으로 서울 12가구와 인천·경기 27가구 등 총 39채를 당첨시켰습니다.  _(자막: 통장 62건 사들여 / 수도권 아파트 39채 당첨 · 표정: `thinking`)_
+- 4. 결국 브로커가 구속됐고 당첨된 아파트 39채는 모두 공급 계약 취소 조치가 내려졌습니다.  _(자막: 브로커 구속 송치 / 39세대 분양 계약 취소 · 표정: `serious`)_
+- 5. 경찰은 범죄수익을 전수 조사하고 청약통장을 넘긴 양도자도 계속 추적할 방침입니다.  _(자막: 범죄수익 전수 조사 / 통장 양도자 추가 수사 · 표정: `serious`)_
+
+</details>
+
+<details><summary>인스타 글(캡션) 보기</summary>
+
+```
+📌 군인·다자녀 특공 노린 불법청약 일당 검거
+419억 원 상당 아파트 39채 부정 당첨
+
+✔️ 불법 청약으로 아파트 39채 가로채
+✔️ 군인과 다자녀 가구 노려 통장 매입
+✔️ 청약통장 62건으로 분양권 확보
+✔️ 부정 청약 아파트 계약 취소 조치
+
+💬 메타아재 한마디: 청약 제도의 허점을 노린 범죄는 끝까지 추적된다
+🗞️ 출처: 연합뉴스 · 2026-12-01
+📷 사진: hyolee2 / CC BY-SA 3.0 / Wikimedia Commons
+📷 사진: Tdorante10 / CC BY-SA 4.0 / Wikimedia Commons
+📷 사진: Staff Sgt. James Pernol, National Guard, / CC0 / Wikimedia Commons
+📷 사진: Internet Archive Book Images / No restrictions / Wikimedia Commons
+📷 사진: Minseong Kim / CC BY-SA 4.0 / Wikimedia Commons
+
+#메타아재 #사회 #카드뉴스 #뉴스정리 #서울경찰청광역병력수사대 #브로커일당
+```
+
+</details>
+
+---
+
+### 8. [부동산 분양] 청문회 앞둔 한준호 장관 후보자
 
 - 기사: [부동산마케팅협회·프롭테크포럼 맞손… 분양 현장 AI 활용 확대](https://www.msn.com/ko-kr/money/부동산/부동산마케팅협회-프롭테크포럼-맞손-분양-현장-ai-활용-확대/ar-AA2j4P2a) · 아주경제 on MSN
-- 작성 모델: `gemini-3.5-flash-lite` · 기사 3건 / 본문 2218자
+- 작성 모델: `gemini-3.5-flash-lite` · 기사 3건 / 본문 7239자
 - ⚠️ 확인 필요 1건: 기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요.
 
 <p>
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261208/draft08_01.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261208/draft08_02.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261208/draft08_03.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261208/draft08_04.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261208/draft08_05.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261209/draft08_01.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261209/draft08_02.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261209/draft08_03.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261209/draft08_04.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261209/draft08_05.png" width="150">
 </p>
 
 ▶ 릴스 대본 준비됨 (영상은 아직 안 만듦 — Actions → **릴스 만들기**)
@@ -488,61 +487,62 @@ OECD 가입 30년 만의 최대 상승
 
 | 장 | 제목 |
 | --- | --- |
-| 1 | 부동산 마케팅도 AI로 |
-| 2 | 분양 현장 AI 도입 맞손 |
-| 3 | 이어져온 프롭테크 협력 |
-| 4 | 현장 경쟁력 높이는 AI |
-| 5 | 청년 인재 양성과 교육 |
+| 1 | 청문회 앞둔 한준호 장관 후보자 |
+| 2 | 학력 누락에서 수사 기관 고발까지 |
+| 3 | 잇따른 착오 해명과 과거 발언 사과 |
+| 4 | 숫자로 살펴본 한준호 후보자 논란 |
+| 5 | 장관 후보자 자격과 수사 독립성 쟁점 |
 
 </details>
 
 <details><summary>🎬 릴스 대본 보기</summary>
 
-- 헤드라인: 분양 마케팅 현장에 / AI 기술 본격 도입
-- 1. 한국부동산마케팅협회와 한국프롭테크포럼이 AI 활용 확대를 위해 손을 잡았습니다.  _(자막: 부동산마케팅협회·프롭테크포럼 / AI 도입 위해 손잡다 · 표정: `smile`)_
-- 2. 지난 8일 서울 강남구 건설회관에서 열린 협약식에서 두 단체가 힘을 모으기로 했는데요.  _(자막: 서울 강남구 건설회관 / 지난 8일 협약식 진행 · 표정: `thinking`)_
-- 3. 343개 회원을 둔 프롭테크포럼과 240개 회원을 보유한 마케팅협회가 함께 나섭니다.  _(자막: 프롭테크포럼 343개사 / 마케팅협회 240개사 · 표정: `surprised`)_
-- 4. 이 때문에 생성형 AI 공동 교육부터 인턴십과 채용까지 전폭적인 연계가 이루어집니다.  _(자막: 생성형 AI 공동 교육 / 인턴십 및 채용 연계 · 표정: `happy`)_
-- 5. 결국 반기 1회 이상 정기 협의회를 열고 데이터 경쟁력을 확실히 높여갈 예정입니다.  _(자막: 반기 1회 이상 협의회 / 현장 경쟁력 강화 · 표정: `smile`)_
+- 헤드라인: 청문회 앞둔 한준호 / 30여개 의혹 논란 휩싸여
+- 1. 청문회를 앞둔 한준호 행정안전부 장관 후보자가 30여개의 각종 의혹으로 논란의 중심에 섰습니다.  _(자막: 장관 후보자 청문회 앞두고 / 30여개 의혹 논란 확산 · 표정: `serious`)_
+- 2. 원광보건대 졸업 이력 누락과 연세대 입학연도 오기 등 학력 관련 문제부터 수사 기관 고발까지 이어졌어요.  _(자막: 학력 누락과 오기 등 / 수사 기관 고발로 확산 · 표정: `thinking`)_
+- 3. 후보자 측은 학번 혼동과 실무자 착오였다고 해명했으며 과거 인종차별 발언 등에 대해서도 사과했습니다.  _(자막: 실무자 착오였다고 해명 / 과거 발언도 공개 사과 · 표정: `worried`)_
+- 4. 또한 2021년 4월부터 적발된 교통법규 위반만 14건에 달하며 과태료 총 53만 원이 부과되기도 했습니다.  _(자막: 교통법규 위반 14건 / 과태료 총 53만 원 · 표정: `serious`)_
+- 5. 결국 행안부 산하 수사 기관에 고발 사건이 배당되면서 철저한 소명과 도덕성 검증이 쟁점으로 떠올랐습니다.  _(자막: 수사 기관 고발 배당 / 철저한 소명 쟁점 · 표정: `serious`)_
 
 </details>
 
 <details><summary>인스타 글(캡션) 보기</summary>
 
 ```
-📌 부동산 마케팅도 AI로
-두 단체가 맺은 디지털 협약
+📌 청문회 앞둔 한준호 장관 후보자
+학력 누락부터 수사 기관 고발까지 30여개 의혹 논란
 
-✔️ 분양 현장 AI 도입 맞손
-✔️ 이어져온 프롭테크 협력
-✔️ 현장 경쟁력 높이는 AI
-✔️ 청년 인재 양성과 교육
+✔️ 학력 누락에서 수사 기관 고발까지
+✔️ 잇따른 착오 해명과 과거 발언 사과
+✔️ 숫자로 살펴본 한준호 후보자 논란
+✔️ 장관 후보자 자격과 수사 독립성 쟁점
 
-💬 메타아재 한마디: 부동산 실무 교육까지 AI로 확장되는 중
-🗞️ 출처: 아주경제 · 2026-12-08 / 파이낸셜뉴스 · 2026-12-08
-※ 투자 권유가 아닌 정보 제공 목적입니다
-📷 사진: myself ( User:Piotrus ) / CC BY-SA 3.0 / Wikimedia Commons
-📷 사진: Gnom / CC BY-SA 4.0 / Wikimedia Commons
+💬 메타아재 한마디: 인사청문회를 앞둔 후보자의 철저한 소명이 필요하다
+🗞️ 출처: 뉴스핌 · 2026-12-09
+📷 사진: Dick Thomas Johnson from Tokyo, Japan / CC BY 2.0 / Wikimedia Commons
+📷 사진: hyolee2 / CC BY-SA 3.0 / Wikimedia Commons
+📷 사진: *Youngjin / CC BY-SA 4.0 / Wikimedia Commons
+📷 사진: Чемберс, Владимир Яковлевич (1877 или 18 / Public domain / Wikimedia Commons
 
-#메타아재 #부동산AI #카드뉴스 #뉴스정리 #한국부동산마케팅협회 #한국프롭테크포럼
+#메타아재 #사회인물 #카드뉴스 #뉴스정리 #한준호 #서울지방중수청
 ```
 
 </details>
 
 ---
 
-### 9. [부동산 분양] 삼성전자 신용 한도, 열흘 만에 10억 복구
+### 9. [부동산 분양] 알아보기만 해도 쌓이는 분양 앱 리워드
 
-- 기사: [주담대 5% 육박에 분양시장 ‘급랭’…건설사 분양물량 줄이나](https://www.metroseoul.co.kr/article/20261208500405) · 메트로신문
-- 작성 모델: `gemini-3.1-flash-lite` · 기사 1건 / 본문 6000자
-- ⚠️ 확인 필요 2건: 기본 모델이 붐벼서 gemini-3.1-flash-lite(으)로 대신 작성했어요. / 5장 comment가 36자로 길다. 25자 이내로 줄인다.
+- 기사: [“알아보기만 해도 쌓인다”… 미들맨2.0, 분양 앱에 리워드 도입](https://www.etnews.com/20261208000125) · 전자신문
+- 작성 모델: `gemini-3.5-flash-lite` · 기사 1건 / 본문 1050자
+- ⚠️ 확인 필요 1건: 기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요.
 
 <p>
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261208/draft09_01.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261208/draft09_02.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261208/draft09_03.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261208/draft09_04.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261208/draft09_05.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261209/draft09_01.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261209/draft09_02.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261209/draft09_03.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261209/draft09_04.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261209/draft09_05.png" width="150">
 </p>
 
 ▶ 릴스 대본 준비됨 (영상은 아직 안 만듦 — Actions → **릴스 만들기**)
@@ -551,62 +551,62 @@ OECD 가입 30년 만의 최대 상승
 
 | 장 | 제목 |
 | --- | --- |
-| 1 | 삼성전자 신용 한도, 열흘 만에 10억 복구 |
-| 2 | 대신증권, 삼성전자 신용 한도 다시 높였다 |
-| 3 | 왜 다시 한도를 늘렸을까? |
-| 4 | 빚투 자금, 여전히 반도체에 쏠려 있다 |
-| 5 | 10일, 증시 변동성 키울 대형 이벤트 대기 |
+| 1 | 알아보기만 해도 쌓이는 분양 앱 리워드 |
+| 2 | 분양 정보 탐색에 포인트 적립 기능 탑재 |
+| 3 | 전국 현장 순회하며 고객 부담 파악 |
+| 4 | 정보 탐색 과정이 실질적 혜택으로 |
+| 5 | 국토부 우수 사업자의 무료 서비스 |
 
 </details>
 
 <details><summary>🎬 릴스 대본 보기</summary>
 
-- 헤드라인: 삼성전자 신용한도 / 열흘 만에 10억 복구
-- 1. 대신증권이 삼성전자 신용융자 한도를 10억 원으로 다시 높였습니다.  _(자막: 삼성전자 신용융자 한도 / 10억 원으로 상향 복구 · 표정: `surprised`)_
-- 2. 지난달 24일에는 1억 원으로 줄였지만 열흘 만에 원상복구한 건데요.  _(자막: 1억 원으로 줄였다가 / 열흘 만에 복구 · 표정: `thinking`)_
-- 3. 삼성전자 종목 비중이 자율관리 기준인 15% 안으로 들어왔기 때문입니다.  _(자막: 삼성전자 종목 비중 / 자율관리 기준 15% 이내 · 표정: `serious`)_
-- 4. 하지만 두 종목의 신용융자 잔고는 6.1조 원 규모로 여전히 집중되어 있어요.  _(자막: 삼성전자·SK하이닉스 / 신용융자 잔고 6.1조 원 · 표정: `worried`)_
-- 5. 오는 10일 대형 이벤트들을 앞두고 변동성에 주의가 필요합니다.  _(자막: 10일 대형 이벤트 앞두고 / 증시 변동성 주의 · 표정: `serious`)_
+- 헤드라인: 알아보기만 해도 쌓이는 / 분양 앱 미들맨 2.0 출시
+- 1. 태성에이치에스가 12월에 신축 부동산 분양 플랫폼 미들맨 2.0을 출시합니다.  _(자막: 12월 미들맨 2.0 출시 / 신축 부동산 분양 플랫폼 · 표정: `smile`)_
+- 2. 분양 정보를 탐색하고 상담만 받아도 포인트가 쌓이는 리워드 시스템이 도입돼요.  _(자막: 분양 정보 탐색만 해도 / 포인트가 쌓이는 구조 · 표정: `thinking`)_
+- 3. 실제 계약 여부와 상관없이 초기 단계부터 혜택을 받을 수 있습니다.  _(자막: 실제 계약 여부와 관계없이 / 초기 단계부터 혜택 제공 · 표정: `happy`)_
+- 4. 1년간 전국 분양 현장을 돌며 고객 소통을 거쳐 진입장벽을 낮췄어요.  _(자막: 1년간 전국 현장 순회 / 고객 부담과 장벽 해소 · 표정: `serious`)_
+- 5. 국토교통부 우수 부동산서비스 인증을 받은 이 앱은 무료로 이용할 수 있습니다.  _(자막: 국토교통부 우수 사업자 인증 / 일반 고객 대상 무료 서비스 · 표정: `smile`)_
 
 </details>
 
 <details><summary>인스타 글(캡션) 보기</summary>
 
 ```
-📌 삼성전자 신용 한도, 열흘 만에 10억 복구
-엔비디아 실적 발표 앞두고 증권사 빚투 문턱 낮춰
+📌 알아보기만 해도 쌓이는 분양 앱 리워드
+태성에이치에스, 미들맨 2.0 출시
 
-✔️ 대신증권, 삼성전자 신용 한도 다시 높였다
-✔️ 왜 다시 한도를 늘렸을까?
-✔️ 빚투 자금, 여전히 반도체에 쏠려 있다
-✔️ 10일, 증시 변동성 키울 대형 이벤트 대기
+✔️ 분양 정보 탐색에 포인트 적립 기능 탑재
+✔️ 전국 현장 순회하며 고객 부담 파악
+✔️ 정보 탐색 과정이 실질적 혜택으로
+✔️ 국토부 우수 사업자의 무료 서비스
 
-💬 메타아재 한마디: 10일 엔비디아 보고서와 FOMC 결과가 빚투 향방을 가를 변수.
-🗞️ 출처: 메트로신문 · 2026-12-08
+💬 메타아재 한마디: 내 집 마련 탐색이 실질적 혜택으로 이어지는 구조
+🗞️ 출처: 전자신문 · 2026-12-08
 ※ 투자 권유가 아닌 정보 제공 목적입니다
-📷 사진: Oskar Alexanderson / CC BY-SA 2.0 / Wikimedia Commons
-📷 사진: Whiteyan02 / CC BY-SA 4.0 / Wikimedia Commons
-📷 사진: The original uploader was Snow storm in  / CC BY 3.0 / Wikimedia Commons
+📷 사진: Brian242 / Public domain / Wikimedia Commons
+📷 사진: Images Money / CC BY 2.0 / Wikimedia Commons
+📷 사진: Minseong Kim / CC BY-SA 4.0 / Wikimedia Commons
 
-#메타아재 #증권 #카드뉴스 #뉴스정리 #대신증권 #삼성전자
+#메타아재 #부동산플랫폼 #카드뉴스 #뉴스정리 #태성에이치에스 #이주희과장
 ```
 
 </details>
 
 ---
 
-### 10. [KBO] NC 라일리 톰슨, 뉴욕 메츠와 92억 계약
+### 10. [KBO] 티빙 KBO 중계 3년
 
-- 기사: [KBO서 완전히 다른 투수 됐다… 역수출 신화 도전하는 라일리](https://www.msn.com/ko-kr/sports/baseball/kbo서-완전히-다른-투수-됐다-역수출-신화-도전하는-라일리/ar-AA2j4VxT) · 스포츠동아 on MSN
-- 작성 모델: `gemini-3.5-flash-lite` · 기사 2건 / 본문 3191자
-- ⚠️ 확인 필요 1건: 기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요.
+- 기사: [- 티빙 KBO 중계 3년, 경기당 평균 이용자 42% 증가](https://www.yna.co.kr/view/AKR20261209054200007) · 연합뉴스
+- 작성 모델: `gemini-3.5-flash-lite` · 기사 2건 / 본문 1605자
+- ⚠️ 확인 필요 3건: 기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요. / 5장에 금지 표현 '다양한'이 있다. 이 뉴스의 구체적인 사실로 바꾼다. / 3장 ajae_line이 17자로 길다. 14자 이내로 줄인다.
 
 <p>
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261208/draft10_01.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261208/draft10_02.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261208/draft10_03.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261208/draft10_04.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261208/draft10_05.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261209/draft10_01.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261209/draft10_02.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261209/draft10_03.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261209/draft10_04.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261209/draft10_05.png" width="150">
 </p>
 
 ▶ 릴스 대본 준비됨 (영상은 아직 안 만듦 — Actions → **릴스 만들기**)
@@ -615,43 +615,40 @@ OECD 가입 30년 만의 최대 상승
 
 | 장 | 제목 |
 | --- | --- |
-| 1 | NC 라일리 톰슨, 뉴욕 메츠와 92억 계약 |
-| 2 | NC 2년 활약한 라일리, 메츠와 계약 |
-| 3 | 마이너리그에서 KBO로 건너간 배경 |
-| 4 | NC 다이노스에서 남긴 눈부신 기록 |
-| 5 | 완전히 달라진 투구로 메츠 선발 경쟁 |
+| 1 | 티빙 KBO 중계 3년 |
+| 2 | 티빙 KBO 중계 이용 지표 발표 |
+| 3 | 시청 편의 높인 맞춤형 기능 도입 |
+| 4 | 지표로 증명된 3년의 야구 중계 |
+| 5 | 초보부터 팬까지 맞춤 중계 지속 |
 
 </details>
 
 <details><summary>🎬 릴스 대본 보기</summary>
 
-- 헤드라인: NC 라일리 92억 계약 / 메이저리그 뉴욕 메츠행
-- 1. NC 다이노스에서 활약했던 라일리 톰슨이 뉴욕 메츠와 계약을 체결했습니다.  _(자막: NC 다이노스 라일리 / 뉴욕 메츠와 계약 체결 · 표정: `happy`)_
-- 2. 계약 조건은 2년 총액 700만 달러로, 한국 돈으로 약 92억 원 수준입니다.  _(자막: 2년 총액 700만 달러 / 약 92억 원 규모 계약 · 표정: `surprised`)_
-- 3. 라일리는 KBO에서 52경기에 등판해 25승 8패의 성적을 거뒀습니다.  _(자막: KBO 52경기 등판 / 25승 8패 성적 기록 · 표정: `thinking`)_
-- 4. 특히 2025년에는 216탈삼진으로 NC 구단 단일 시즌 최다 기록을 경신했는데요.  _(자막: 216탈삼진 기록 / 구단 최다 탈삼진 경신 · 표정: `smile`)_
-- 5. 한국에서 완전히 다른 투수로 성장하며 역수출 신화에 도전하게 됐습니다.  _(자막: 완전히 달라진 투수 / 역수출 신화 도전 · 표정: `happy`)_
+- 헤드라인: 티빙 KBO 중계 3년 / 평균 이용자 42% 증가
+- 1. 티빙이 KBO리그 중계 3년간의 이용 지표를 공개했습니다.  _(자막: 티빙 KBO 중계 3년 / 지표 공개 · 표정: `thinking`)_
+- 2. 경기당 평균 이용자가 42% 증가했다고 합니다.  _(자막: 경기당 평균 이용자 / 42% 증가 · 표정: `surprised`)_
+- 3. 이 때문에 총 이용 시간도 50% 동반 성장했습니다.  _(자막: 총 이용 시간도 / 50% 동반 성장 · 표정: `happy`)_
+- 4. 누적 이용자 수 역시 39% 늘어난 것으로 나타났습니다.  _(자막: 누적 이용자 수 / 39% 늘어남 · 표정: `smile`)_
+- 5. 앞으로도 다양한 방식으로 야구 콘텐츠를 전할 예정입니다.  _(자막: 맞춤형 중계 / 지속 제공 · 표정: `smile`)_
 
 </details>
 
 <details><summary>인스타 글(캡션) 보기</summary>
 
 ```
-📌 NC 라일리 톰슨, 뉴욕 메츠와 92억 계약
-KBO 역수출 신화 쓰며 메이저리그 진출
+📌 티빙 KBO 중계 3년
+경기당 평균 이용자 42% 증가
 
-✔️ NC 2년 활약한 라일리, 메츠와 계약
-✔️ 마이너리그에서 KBO로 건너간 배경
-✔️ NC 다이노스에서 남긴 눈부신 기록
-✔️ 완전히 달라진 투구로 메츠 선발 경쟁
+✔️ 티빙 KBO 중계 이용 지표 발표
+✔️ 시청 편의 높인 맞춤형 기능 도입
+✔️ 지표로 증명된 3년의 야구 중계
+✔️ 초보부터 팬까지 맞춤 중계 지속
 
-💬 메타아재 한마디: KBO 거쳐서 메이저리그로 가는 역수출!
-🗞️ 출처: 스포츠동아 · 2026-12-07 / 미주중앙일보 · 2026-12-08
-📷 사진: Riley, James Whitcomb, 1849-1916 / Public domain / Wikimedia Commons
-📷 사진: Rienzi / CC BY-SA 4.0 / Wikimedia Commons
-📷 사진: Minda Haas Kuhlmann / CC BY 2.0 / Wikimedia Commons
+💬 메타아재 한마디: 야구 팬 맞춤형 기능이 이용자 증가를 이끌었네
+🗞️ 출처: 연합뉴스 · 2026-12-09 / 중앙신문 · 2026-12-09
 
-#메타아재 #스포츠 #카드뉴스 #뉴스정리 #라일리톰슨 #NC다이노스
+#메타아재 #미디어스포츠 #카드뉴스 #뉴스정리 #티빙 #KBO
 ```
 
 </details>

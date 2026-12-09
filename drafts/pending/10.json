@@ -1,105 +1,107 @@
 {
   "number": 10,
   "keyword": "KBO",
-  "title": "KBO서 완전히 다른 투수 됐다… 역수출 신화 도전하는 라일리",
-  "source": "스포츠동아 on MSN",
-  "link": "https://www.msn.com/ko-kr/sports/baseball/kbo서-완전히-다른-투수-됐다-역수출-신화-도전하는-라일리/ar-AA2j4VxT",
-  "series_title": "NC 라일리 톰슨, 뉴욕 메츠와 92억 계약",
+  "title": "- 티빙 KBO 중계 3년, 경기당 평균 이용자 42% 증가",
+  "source": "연합뉴스",
+  "link": "https://www.yna.co.kr/view/AKR20261209054200007",
+  "series_title": "티빙 KBO 중계 3년",
   "used_model": "gemini-3.5-flash-lite",
   "article_count": 2,
-  "article_chars": 3191,
+  "article_chars": 1605,
   "warnings": [
-    "기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요."
+    "기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요.",
+    "5장에 금지 표현 '다양한'이 있다. 이 뉴스의 구체적인 사실로 바꾼다.",
+    "3장 ajae_line이 17자로 길다. 14자 이내로 줄인다."
   ],
   "card_titles": [
-    "NC 라일리 톰슨, 뉴욕 메츠와 92억 계약",
-    "NC 2년 활약한 라일리, 메츠와 계약",
-    "마이너리그에서 KBO로 건너간 배경",
-    "NC 다이노스에서 남긴 눈부신 기록",
-    "완전히 달라진 투구로 메츠 선발 경쟁"
+    "티빙 KBO 중계 3년",
+    "티빙 KBO 중계 이용 지표 발표",
+    "시청 편의 높인 맞춤형 기능 도입",
+    "지표로 증명된 3년의 야구 중계",
+    "초보부터 팬까지 맞춤 중계 지속"
   ],
-  "caption": "📌 NC 라일리 톰슨, 뉴욕 메츠와 92억 계약\nKBO 역수출 신화 쓰며 메이저리그 진출\n\n✔️ NC 2년 활약한 라일리, 메츠와 계약\n✔️ 마이너리그에서 KBO로 건너간 배경\n✔️ NC 다이노스에서 남긴 눈부신 기록\n✔️ 완전히 달라진 투구로 메츠 선발 경쟁\n\n💬 메타아재 한마디: KBO 거쳐서 메이저리그로 가는 역수출!\n🗞️ 출처: 스포츠동아 · 2026-12-07 / 미주중앙일보 · 2026-12-08\n📷 사진: Riley, James Whitcomb, 1849-1916 / Public domain / Wikimedia Commons\n📷 사진: Rienzi / CC BY-SA 4.0 / Wikimedia Commons\n📷 사진: Minda Haas Kuhlmann / CC BY 2.0 / Wikimedia Commons\n\n#메타아재 #스포츠 #카드뉴스 #뉴스정리 #라일리톰슨 #NC다이노스",
+  "caption": "📌 티빙 KBO 중계 3년\n경기당 평균 이용자 42% 증가\n\n✔️ 티빙 KBO 중계 이용 지표 발표\n✔️ 시청 편의 높인 맞춤형 기능 도입\n✔️ 지표로 증명된 3년의 야구 중계\n✔️ 초보부터 팬까지 맞춤 중계 지속\n\n💬 메타아재 한마디: 야구 팬 맞춤형 기능이 이용자 증가를 이끌었네\n🗞️ 출처: 연합뉴스 · 2026-12-09 / 중앙신문 · 2026-12-09\n\n#메타아재 #미디어스포츠 #카드뉴스 #뉴스정리 #티빙 #KBO",
   "reels": {
     "headline": [
-      "NC 라일리 92억 계약",
-      "메이저리그 뉴욕 메츠행"
+      "티빙 KBO 중계 3년",
+      "평균 이용자 42% 증가"
     ],
     "sentences": [
       {
-        "text": "NC 다이노스에서 활약했던 라일리 톰슨이 뉴욕 메츠와 계약을 체결했습니다.",
+        "text": "티빙이 KBO리그 중계 3년간의 이용 지표를 공개했습니다.",
         "caption": [
-          "NC 다이노스 라일리",
-          "뉴욕 메츠와 계약 체결"
-        ],
-        "emotion": "happy",
-        "badge": "뉴욕 메츠 계약"
-      },
-      {
-        "text": "계약 조건은 2년 총액 700만 달러로, 한국 돈으로 약 92억 원 수준입니다.",
-        "caption": [
-          "2년 총액 700만 달러",
-          "약 92억 원 규모 계약"
-        ],
-        "emotion": "surprised",
-        "badge": "92억 원"
-      },
-      {
-        "text": "라일리는 KBO에서 52경기에 등판해 25승 8패의 성적을 거뒀습니다.",
-        "caption": [
-          "KBO 52경기 등판",
-          "25승 8패 성적 기록"
+          "티빙 KBO 중계 3년",
+          "지표 공개"
         ],
         "emotion": "thinking",
-        "badge": "25승 8패"
+        "badge": "티빙 KBO"
       },
       {
-        "text": "특히 2025년에는 216탈삼진으로 NC 구단 단일 시즌 최다 기록을 경신했는데요.",
+        "text": "경기당 평균 이용자가 42% 증가했다고 합니다.",
         "caption": [
-          "216탈삼진 기록",
-          "구단 최다 탈삼진 경신"
+          "경기당 평균 이용자",
+          "42% 증가"
         ],
-        "emotion": "smile",
-        "badge": "216탈삼진"
+        "emotion": "surprised",
+        "badge": "42% 증가"
       },
       {
-        "text": "한국에서 완전히 다른 투수로 성장하며 역수출 신화에 도전하게 됐습니다.",
+        "text": "이 때문에 총 이용 시간도 50% 동반 성장했습니다.",
         "caption": [
-          "완전히 달라진 투수",
-          "역수출 신화 도전"
+          "총 이용 시간도",
+          "50% 동반 성장"
         ],
         "emotion": "happy",
-        "badge": "역수출 신화"
+        "badge": "50% 성장"
+      },
+      {
+        "text": "누적 이용자 수 역시 39% 늘어난 것으로 나타났습니다.",
+        "caption": [
+          "누적 이용자 수",
+          "39% 늘어남"
+        ],
+        "emotion": "smile",
+        "badge": "39% 증가"
+      },
+      {
+        "text": "앞으로도 다양한 방식으로 야구 콘텐츠를 전할 예정입니다.",
+        "caption": [
+          "맞춤형 중계",
+          "지속 제공"
+        ],
+        "emotion": "smile",
+        "badge": "맞춤 중계"
       }
     ],
-    "credit": "자료: 스포츠동아 on MSN",
+    "credit": "자료: 연합뉴스",
     "source": "ai",
     "used_model": "gemini-3.5-flash-lite",
     "backgrounds": [
-      "cards/20261208/draft10_bg1.jpg",
-      "cards/20261208/draft10_bg2.jpg",
-      "cards/20261208/draft10_bg3.jpg"
+      "cards/20261209/draft10_bg1.jpg",
+      "cards/20261209/draft10_bg2.jpg",
+      "cards/20261209/draft10_bg3.jpg"
     ]
   },
   "alt_texts": [
-    "NC 라일리 톰슨, 뉴욕 메츠와 92억 계약.",
-    "NC 2년 활약한 라일리, 메츠와 계약. 라일리 톰슨이 뉴욕 메츠와 계약 체결 / 계약 조건은 2년 총액 700만 달러 규모 / 한국 돈으로 환산하면 약 92억 원 수준",
-    "마이너리그에서 KBO로 건너간 배경. 2018년 컵스 지명 후 빅리그 승격 실패 / 2025년 NC 다이노스 입단으로 반전 모색 / 두산 출신 제러드 영의 조언으로 한국행",
-    "NC 다이노스에서 남긴 눈부신 기록. 52경기 등판해 25승 8패의 성적 기록 / 2025년 216탈삼진으로 구단 최다 경신 / 부상 딛고 2년 차 22경기 8승 1패 마감",
-    "완전히 달라진 투구로 메츠 선발 경쟁. 스플리터와 슬라이더 장착해 투구 발전 / 타순 세 번째 상대하는 운영 능력 습득 / 직장폐쇄 가능성 속에도 메이저리그 복귀"
+    "티빙 KBO 중계 3년.",
+    "티빙 KBO 중계 이용 지표 발표. 티빙이 KBO리그 중계 3년간의 지표 공개 / 티빙 KBO 경기당 평균 이용자 42% 증가 / 티빙 KBO 총 이용 시간 50% 동반 성장",
+    "시청 편의 높인 맞춤형 기능 도입. 2024년 오디오 모드와 멀티뷰 기능 도입 / 2025년 슈퍼매치 주 2회로 확대 편성 / 팬덤중계 편성을 올해 100여 건으로 확대",
+    "지표로 증명된 3년의 야구 중계. 티빙 KBO 누적 이용자 수 39% 늘어남 / 올해 포스트시즌 AI 하이라이트 선보임 / 피치 트래킹 리플레이 투구 궤적 확인",
+    "초보부터 팬까지 맞춤 중계 지속. 시청 경기 수 따라 KBO 배지 등급 부여 / 처음 접하는 팬부터 매일 보는 팬 공략 / 다양한 방식의 야구 콘텐츠 제공 예정"
   ],
   "image_paths": [
-    "cards/20261208/draft10_01.png",
-    "cards/20261208/draft10_02.png",
-    "cards/20261208/draft10_03.png",
-    "cards/20261208/draft10_04.png",
-    "cards/20261208/draft10_05.png"
+    "cards/20261209/draft10_01.png",
+    "cards/20261209/draft10_02.png",
+    "cards/20261209/draft10_03.png",
+    "cards/20261209/draft10_04.png",
+    "cards/20261209/draft10_05.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261208/draft10_01.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261208/draft10_02.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261208/draft10_03.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261208/draft10_04.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261208/draft10_05.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261209/draft10_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261209/draft10_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261209/draft10_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261209/draft10_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261209/draft10_05.png"
   ],
-  "created_at": "2026-12-08T16:54:24+09:00"
+  "created_at": "2026-12-09T15:47:58+09:00"
 }

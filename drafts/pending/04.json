@@ -1,96 +1,103 @@
 {
   "number": 4,
   "keyword": "AI",
-  "title": "KT, 엔비디아와 ‘AI 기반 6G 통신기술’ 공동 개발한다",
-  "source": "헤럴드경제",
-  "link": "https://biz.heraldcorp.com/article/10962366",
-  "series_title": "KT-엔비디아 AI 6G 개발",
-  "used_model": "gemini-3.5-flash-lite",
-  "article_count": 2,
-  "article_chars": 6515,
-  "warnings": [
-    "기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요."
-  ],
+  "title": "삼성전자, 19조 쏟아붓는 'AI 냉각'…어떤 종목이 뜰까",
+  "source": "한국경제 on MSN",
+  "link": "https://www.msn.com/ko-kr/news/other/%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90-19%EC%A1%B0-%EC%8F%9F%EC%95%84%EB%B6%93%EB%8A%94-ai-%EB%83%89%EA%B0%81-%EC%96%B4%EB%96%A4-%EC%A2%85%EB%AA%A9%EC%9D%B4-%EB%9C%B0%EA%B9%8C/ar-AA2j9VGX?ocid=BingNewsVerp",
+  "series_title": "삼성전자, 19조원에 美 AI 냉각기업 인수",
+  "used_model": "gemini-3.8-flash",
+  "article_count": 3,
+  "article_chars": 6727,
+  "warnings": [],
   "card_titles": [
-    "KT-엔비디아 AI 6G 개발",
-    "모바일 코리아 2026서 협력 청사진 공개",
-    "3500개 전국 통신 국사 전진기지로 활용",
-    "피지컬 AI 시대 여는 차세대 네트워크 혁신",
-    "네트워크 운용 효율성 높이고 로봇 적용"
+    "삼성전자, 19조원에 美 AI 냉각기업 인수",
+    "창사 이래 최대 19조 빅딜 단행",
+    "완제품 정체 뚫을 AI 인프라 공략",
+    "110년 역사와 연 94% 성장세",
+    "B2B 캐시카우 확보와 연쇄 수혜"
   ],
-  "caption": "📌 KT-엔비디아 AI 6G 개발\n통신 국사에 GPU 결합해 피지컬 AI 구현\n\n✔️ 모바일 코리아 2026서 협력 청사진 공개\n✔️ 3500개 전국 통신 국사 전진기지로 활용\n✔️ 피지컬 AI 시대 여는 차세대 네트워크 혁신\n✔️ 네트워크 운용 효율성 높이고 로봇 적용\n\n💬 메타아재 한마디: 통신이 AI 인프라로 진화 중\n🗞️ 출처: 헤럴드경제 · 2026-12-08 / 아이티데일리 · 2026-12-08\n📷 사진: Stephen Politzer-Ahles from Lawrence / CC BY-SA 2.0 / Wikimedia Commons\n📷 사진: Coolcaesar / CC BY-SA 4.0 / Wikimedia Commons\n📷 사진: Richard Bartz , Munich aka Makro Freak / CC BY-SA 2.5 / Wikimedia Commons\n\n#메타아재 #통신기술 #카드뉴스 #뉴스정리 #KT #엔비디아",
+  "caption": "📌 삼성전자, 19조원에 美 AI 냉각기업 인수\n하만 넘은 창사 이래 최대 빅딜로 인프라 시장 정조준\n\n✔️ 창사 이래 최대 19조 빅딜 단행\n✔️ 완제품 정체 뚫을 AI 인프라 공략\n✔️ 110년 역사와 연 94% 성장세\n✔️ B2B 캐시카우 확보와 연쇄 수혜\n\n💬 메타아재 한마디: 19조원 베팅, AI 냉각 B2B로 돌파구 마련\n🗞️ 출처: 연합뉴스 · 2026-12-09 / 아시아경제 · 2026-12-09 / 한국경제 on MSN · 2026-12-08\n※ 투자 권유가 아닌 정보 제공 목적입니다\n📷 사진: Oskar Alexanderson / CC BY-SA 2.0 / Wikimedia Commons\n📷 사진: IMarcoHerrera / CC BY-SA 4.0 / Wikimedia Commons\n\n#메타아재 #경제 #카드뉴스 #뉴스정리 #삼성전자 #모덱서스솔루션스",
   "reels": {
     "headline": [
-      "KT·엔비디아 'AI 6G' 공동 개발",
-      "전국 3500개 국사 활용"
+      "삼성전자 역대 최대 빅딜",
+      "19조원에 美 AI 냉각기업 인수"
     ],
     "sentences": [
       {
-        "text": "KT와 엔비디아가 AI 기반 6G 통신기술을 함께 개발하기로 했습니다.",
+        "text": "삼성전자가 미국 AI 냉각 기업 모덱서스를 약 19조 원에 전격 인수했습니다.",
         "caption": [
-          "KT·엔비디아 6G 개발",
-          "AI 기술 공동 연구"
+          "삼성전자, 약 19조원에",
+          "美 AI 냉각기업 모덱서스 인수"
         ],
-        "emotion": "happy",
-        "badge": "6G 공동 개발"
+        "emotion": "surprised",
+        "badge": "역대 최대 19조"
       },
       {
-        "text": "모바일 코리아 2026에서 두 기업의 협력 청사진이 공개됐는데요.",
+        "text": "이 금액은 지난 2017년 하만 인수액의 1.8배로 창사 이래 최대 규모인데요.",
         "caption": [
-          "모바일 코리아 2026",
-          "협력 청사진 공개"
-        ],
-        "emotion": "smile",
-        "badge": "청사진 공개"
-      },
-      {
-        "text": "전국 3500개의 KT 국사에 GPU 기반 AI 컴퓨팅 기술을 접목합니다.",
-        "caption": [
-          "전국 3500개 KT 국사",
-          "GPU 컴퓨팅 기술 접목"
+          "하만 인수액의 1.8배",
+          "창사 이래 최대 빅딜"
         ],
         "emotion": "thinking",
-        "badge": "3500개 국사"
+        "badge": "하만의 1.8배"
       },
       {
-        "text": "이로써 산업 현장 가까이서 로봇 데이터를 적시 처리할 수 있게 됩니다.",
+        "text": "110년 역사의 모덱서스는 데이터센터 부문 매출이 연평균 94%씩 급성장 중입니다.",
         "caption": [
-          "산업 현장 가까이",
-          "로봇 데이터 적시 처리"
+          "110년 역사 공조 기업",
+          "연평균 94% 매출 급증"
+        ],
+        "emotion": "happy",
+        "badge": "매출 연 94%↑"
+      },
+      {
+        "text": "결국 삼성은 유럽 플랙트에 이어 북미 모덱서스까지 품으며 AI 공조망을 완성했습니다.",
+        "caption": [
+          "유럽 이어 북미까지",
+          "글로벌 AI 공조망 완성"
         ],
         "emotion": "smile",
-        "badge": "로봇 데이터 처리"
+        "badge": "글로벌 공조망"
+      },
+      {
+        "text": "이번 인수는 내년 3분기 각국 정부의 기업결합 심사를 거쳐 최종 마무리됩니다.",
+        "caption": [
+          "내년 3분기 승인 거쳐",
+          "최종 인수 절차 마무리"
+        ],
+        "emotion": "serious",
+        "badge": "2027년 3분기"
       }
     ],
-    "credit": "자료: 헤럴드경제",
+    "credit": "자료: 한국경제 on MSN",
     "source": "ai",
-    "used_model": "gemini-3.5-flash-lite",
+    "used_model": "gemini-3.8-flash",
     "backgrounds": [
-      "cards/20261208/draft04_bg1.jpg",
-      "cards/20261208/draft04_bg2.jpg",
-      "cards/20261208/draft04_bg3.jpg"
+      "cards/20261209/draft04_bg1.jpg",
+      "cards/20261209/draft04_bg2.jpg",
+      "cards/20261209/draft04_bg3.jpg"
     ]
   },
   "alt_texts": [
-    "KT-엔비디아 AI 6G 개발.",
-    "모바일 코리아 2026서 협력 청사진 공개. 로니 바시스타 수석부사장 기조연설에서 발표 / GPU 기반 AI 컴퓨팅 기술 접목한 6G 연구 / 마이크로 AI 에지 등 세 가지 분야 협력 추진",
-    "3500개 전국 통신 국사 전진기지로 활용. 2026-12-08 엔비디아와 6G 공동 연구 공식화 / 전국 3500개 KT 국사를 분산형 인프라로 구축 / 산업 현장 가까이서 로봇 데이터 적시 처리",
-    "피지컬 AI 시대 여는 차세대 네트워크 혁신. 로니 바시스타 부사장 차세대 6G 가능성 강조 / 정제민 랩장 AI 네이티브 6G 경쟁력 확보 표명 / 시맨틱 통신과 AI-RAN 기술 도입 단계적 검증",
-    "네트워크 운용 효율성 높이고 로봇 적용. 하나의 컴퓨팅 인프라로 운용 효율성 향상 기대 / 통신시설 점검 로봇 자동화 기술 도입 검토 진행 / 지능형 AI 네트워크의 새로운 서비스 가치 창출"
+    "삼성전자, 19조원에 美 AI 냉각기업 인수.",
+    "창사 이래 최대 19조 빅딜 단행. 삼성전자, 미국 모덱서스 19조원에 지분 전량 인수 / 종전 최대였던 2017년 하만 인수액의 1.8배 규모 / 내년 3분기 중 각국 결합 심사 거쳐 인수 절차 마무리",
+    "완제품 정체 뚫을 AI 인프라 공략. 2024년 ▸ 미국 레녹스 합작사 설립으로 북미 진출 / 2025년 ▸ 독일 플랙트 인수해 중앙공조 시장 본격 진입 / 2026년 ▸ AI 데이터센터 급증에 냉각 기술 확보",
+    "110년 역사와 연 94% 성장세. 1916년 ▸ 美 설립 뒤 10개국에 29곳 거점 구축 / 94% ▸ 모덱서스 데이터센터 부문 2개년 매출 급증률 / 590억달러 ▸ 2030년 세계 데이터센터 공조 규모",
+    "B2B 캐시카우 확보와 연쇄 수혜. 유럽 플랙트와 북미 모덱서스 결합한 통합 공조망 구축 / 삼성SDS와 공조 설비 공급망 등 국내 관련주 기대감 확산 / 내년 3분기 각국 정부 기업결합 승인 여부 관건"
   ],
   "image_paths": [
-    "cards/20261208/draft04_01.png",
-    "cards/20261208/draft04_02.png",
-    "cards/20261208/draft04_03.png",
-    "cards/20261208/draft04_04.png",
-    "cards/20261208/draft04_05.png"
+    "cards/20261209/draft04_01.png",
+    "cards/20261209/draft04_02.png",
+    "cards/20261209/draft04_03.png",
+    "cards/20261209/draft04_04.png",
+    "cards/20261209/draft04_05.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261208/draft04_01.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261208/draft04_02.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261208/draft04_03.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261208/draft04_04.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261208/draft04_05.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261209/draft04_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261209/draft04_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261209/draft04_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261209/draft04_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261209/draft04_05.png"
   ],
-  "created_at": "2026-12-08T16:42:06+09:00"
+  "created_at": "2026-12-09T15:34:20+09:00"
 }

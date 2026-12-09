@@ -1,111 +1,105 @@
 {
   "number": 3,
   "keyword": "AI",
-  "title": "AI 에이전트 표준 논의에…관련주 무더기 상한가",
-  "source": "한국경제",
-  "link": "https://www.hankyung.com/article/2026120857416",
-  "series_title": "AI 에이전트 표준화에 관련주 상한가",
-  "used_model": "gemini-3.5-flash-lite",
+  "title": "AI 시대 교육의 본질은…국내외 전문가들, 미래 교육개혁 방향 모색",
+  "source": "서울신문",
+  "link": "https://www.seoul.co.kr/news/society/2026/12/09/20261209500121",
+  "series_title": "AI 시대 단순 암기 교육 끝낸다",
+  "used_model": "gemini-3.8-flash",
   "article_count": 3,
-  "article_chars": 4058,
+  "article_chars": 4197,
   "warnings": [
-    "기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요."
+    "'4개'이(가) 3장과 4장에 반복된다. 한 장에만 쓰고 다른 장은 새 정보로 바꾼다."
   ],
   "card_titles": [
-    "AI 에이전트 표준화에 관련주 상한가",
-    "국내 AI 소프트웨어주 장 초반 동반 급등",
-    "글로벌 빅테크 4개사 공통 표준 추진",
-    "솔트룩스와 폴라리스AI 등 일제히 강세",
-    "생태계 확대 기대감과 피지컬 AI 주목"
+    "AI 시대 단순 암기 교육 끝낸다",
+    "국교위와 KEDI 서울 세미나 개최",
+    "인공지능 혁명에 교육 대전환 직면",
+    "숫자로 정리한 미래 교육 논의 현장",
+    "자율성과 문제해결력 중심 학교 개편"
   ],
-  "caption": "📌 AI 에이전트 표준화에 관련주 상한가\n글로벌 빅테크 공동 이니셔티브 발표 영향\n\n✔️ 국내 AI 소프트웨어주 장 초반 동반 급등\n✔️ 글로벌 빅테크 4개사 공통 표준 추진\n✔️ 솔트룩스와 폴라리스AI 등 일제히 강세\n✔️ 생태계 확대 기대감과 피지컬 AI 주목\n\n💬 메타아재 한마디: 에이전트 표준화로 생태계가 넓어지는 중\n🗞️ 출처: 한국경제 · 2026-12-08 / 이데일리 · 2026-12-08 / 조선비즈 · 2026-12-08\n※ 투자 권유가 아닌 정보 제공 목적입니다\n📷 사진: HaeB / CC BY-SA 4.0 / Wikimedia Commons\n📷 사진: hyolee2 / CC BY-SA 3.0 / Wikimedia Commons\n📷 사진: Coolcaesar / CC BY-SA 4.0 / Wikimedia Commons\n\n#메타아재 #증권 #카드뉴스 #뉴스정리 #오픈AI #엔비디아",
+  "caption": "📌 AI 시대 단순 암기 교육 끝낸다\n교육 전문가들 서울서 미래 학교 개혁 모색\n\n✔️ 국교위와 KEDI 서울 세미나 개최\n✔️ 인공지능 혁명에 교육 대전환 직면\n✔️ 숫자로 정리한 미래 교육 논의 현장\n✔️ 자율성과 문제해결력 중심 학교 개편\n\n💬 메타아재 한마디: 암기보다 호기심과 문제해결력이 진짜 경쟁력이다\n🗞️ 출처: 서울신문 · 2026-12-09 / 파이낸셜뉴스 · 2026-12-08 / 에너지뉴스 · 2026-12-02\n📷 사진: Seoul Institute / CC BY 4.0 / Wikimedia Commons\n📷 사진: Marcello Bacciarelli / CC BY 3.0 / Wikimedia Commons\n\n#메타아재 #사회 #카드뉴스 #뉴스정리 #국가교육위원회 #한국교육개발원",
   "reels": {
     "headline": [
-      "AI 에이전트 표준화에",
-      "국내 관련주 무더기 상한가"
+      "AI 시대 '단순 암기' 끝",
+      "4개국 모여 교육개혁 논의"
     ],
     "sentences": [
       {
-        "text": "글로벌 빅테크의 AI 에이전트 표준화 발표에 국내 관련주가 장 초반 동반 급등했습니다.",
+        "text": "AI 시대가 오면서 단순 암기 위주 교육을 전면 개편하는 논의가 시작됐습니다.",
         "caption": [
-          "AI 표준화 발표에",
-          "관련주 동반 급등"
+          "AI 시대 교육 개편",
+          "단순 암기 교육 끝낸다"
         ],
         "emotion": "surprised",
-        "badge": "AI 에이전트 표준화"
+        "badge": "단순 암기 끝"
       },
       {
-        "text": "지난 7일 오픈AI와 엔비디아 등 4개사가 데이터 연결을 위한 공통 표준을 추진한다고 밝혔기 때문입니다.",
+        "text": "염재호 총장은 AI로 지식을 쉽게 얻는 만큼 기존 암기 방식에서 벗어나야 한다고 했어요.",
         "caption": [
-          "오픈AI·엔비디아 등",
-          "공통 표준 추진"
+          "AI로 지식 얻는 시대",
+          "주입식 교육 한계 지적"
         ],
         "emotion": "thinking",
-        "badge": "공동 이니셔티브"
+        "badge": "교육 대전환"
       },
       {
-        "text": "이 때문에 코난테크놀로지가 29.96% 오른 1만5010원을 기록했고, 인스피언도 29.95% 치솟아 상한가를 기록했습니다.",
+        "text": "그래서 한국과 싱가포르, 대만, 에스토니아 4개국 전문가들이 서울신라호텔에 모였습니다.",
         "caption": [
-          "코난테크놀로지 29.96% 상한가",
-          "인스피언 가격제한폭 도달"
+          "한국 등 4개국 집결",
+          "서울 국제세미나 개최"
+        ],
+        "emotion": "serious",
+        "badge": "4개국 전문가"
+      },
+      {
+        "text": "이들은 단순 암기 대신 문제해결력을 키우고 학교 자율성을 넓히는 방안을 모색했습니다.",
+        "caption": [
+          "문제해결력 중심 개편",
+          "학교 현장 자율성 확대"
         ],
         "emotion": "happy",
-        "badge": "코난테크놀로지 상한가"
+        "badge": "문제해결력"
       },
       {
-        "text": "셀바스AI 역시 15.71% 오르며 거래량이 1100만 주에 육박했습니다.",
+        "text": "결국 학생 스스로 가능성을 찾고 성장할 수 있게 중장기 국가교육계획에 반영할 방침입니다.",
         "caption": [
-          "셀바스AI 주가 15.71% 상승",
-          "거래량 1100만 주 육박"
+          "학생 성장 기반 마련",
+          "국가교육계획 수립 추진"
         ],
         "emotion": "smile",
-        "badge": "셀바스AI 1100만주"
-      },
-      {
-        "text": "결국 이번 표준화로 기업용 AI 사업 추진과 소프트웨어 기업 생태계 확장이 주목받고 있습니다.",
-        "caption": [
-          "생태계 확장 기대감",
-          "관련주 일제히 강세"
-        ],
-        "emotion": "thinking",
-        "badge": "생태계 확장 기대"
+        "badge": "국가교육계획"
       }
     ],
-    "credit": "자료: 한국경제",
+    "credit": "자료: 서울신문",
     "source": "ai",
-    "used_model": "gemini-3.5-flash-lite",
+    "used_model": "gemini-3.8-flash",
     "backgrounds": [
-      "cards/20261208/draft03_bg1.jpg",
-      "cards/20261208/draft03_bg2.jpg",
-      "cards/20261208/draft03_bg3.jpg"
-    ],
-    "video_path": "reels/20261208/draft03.mp4",
-    "video_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261208/draft03.mp4",
-    "cover_path": "reels/20261208/draft03_cover.jpg",
-    "cover_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261208/draft03_cover.jpg",
-    "duration": 31.77,
-    "rendered_at": "2026-12-08T17:35:11+09:00"
+      "cards/20261209/draft03_bg1.jpg",
+      "cards/20261209/draft03_bg2.jpg",
+      "cards/20261209/draft03_bg3.jpg"
+    ]
   },
   "alt_texts": [
-    "AI 에이전트 표준화에 관련주 상한가.",
-    "국내 AI 소프트웨어주 장 초반 동반 급등. 코난테크놀로지 29.96% 오른 1만5010원 기록 / 인스피언 29.95% 치솟아 가격제한폭 도달 / 셀바스AI 주가 15.71% 올라 거래량 1100만주 육박",
-    "글로벌 빅테크 4개사 공통 표준 추진. 7일 오픈AI와 엔비디아 등 4개사 공동 이니셔티브 발표 / 인터오퍼러블 컨텍스트 통해 데이터 연결 공통 표준 마련 / 지식 저장소와 플러그인을 다른 에이전트에서 활용 용이",
-    "솔트룩스와 폴라리스AI 등 일제히 강세. 솔트룩스 주가 18.83% 상승하며 매수세 집중 / 폴라리스AI 주가 13.95% 오른 채 거래 진행 / 인스피언 거래 가격 6270원으로 가격제한폭 도달",
-    "생태계 확대 기대감과 피지컬 AI 주목. 기업용 에이전틱 AI와 산업별 AX 사업 추진 가속화 / 국방 AI 및 무인체계 적용되는 피지컬 AI 사업 주목 / 표준화에 따른 관련 소프트웨어 기업 생태계 확장 기대"
+    "AI 시대 단순 암기 교육 끝낸다.",
+    "국교위와 KEDI 서울 세미나 개최. 9일 서울신라호텔에서 국제세미나를 열어 논의 진행 / 차정인 위원장 학생 성장 기반 마련의 필요성 강조 / 염재호 총장 주입식 지식 전달 중심의 한계 지적 발표",
+    "인공지능 혁명에 교육 대전환 직면. 12월 3일 ▸ 교육부 GATE 포럼 열어 인재상 점검 / 12월 8일 ▸ 국교위·KEDI 현장 안착 세미나 계획 / 12월 9일 ▸ 4개국 참여해 AI 시대 학교 개혁 발표",
+    "숫자로 정리한 미래 교육 논의 현장. 오전 9시 30분 시작된 서울신라호텔 세미나 개회 시각 / 4개국 한국 싱가포르 대만 에스토니아 현장 정책 공유 / 150여 명 3일 서울 GATE 포럼 참석 전문가 규모",
+    "자율성과 문제해결력 중심 학교 개편. 단순 지식 암기서 벗어나 문제해결력 중심 역량 평가로 / 에스토니아 AI 도약 사례 토대로 학교 현장 자율성 부여 / 사회적 합의 바탕의 중장기 국가교육발전계획 수립 추진"
   ],
   "image_paths": [
-    "cards/20261208/draft03_01.png",
-    "cards/20261208/draft03_02.png",
-    "cards/20261208/draft03_03.png",
-    "cards/20261208/draft03_04.png",
-    "cards/20261208/draft03_05.png"
+    "cards/20261209/draft03_01.png",
+    "cards/20261209/draft03_02.png",
+    "cards/20261209/draft03_03.png",
+    "cards/20261209/draft03_04.png",
+    "cards/20261209/draft03_05.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261208/draft03_01.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261208/draft03_02.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261208/draft03_03.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261208/draft03_04.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261208/draft03_05.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261209/draft03_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261209/draft03_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261209/draft03_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261209/draft03_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261209/draft03_05.png"
   ],
-  "created_at": "2026-12-08T16:39:35+09:00"
+  "created_at": "2026-12-09T15:27:42+09:00"
 }

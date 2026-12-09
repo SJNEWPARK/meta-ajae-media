@@ -78,7 +78,13 @@
       "cards/20261209/draft03_bg1.jpg",
       "cards/20261209/draft03_bg2.jpg",
       "cards/20261209/draft03_bg3.jpg"
-    ]
+    ],
+    "video_path": "reels/20261209/draft03.mp4",
+    "video_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261209/draft03.mp4",
+    "cover_path": "reels/20261209/draft03_cover.jpg",
+    "cover_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261209/draft03_cover.jpg",
+    "duration": 27.29,
+    "rendered_at": "2026-12-09T16:58:16+09:00"
   },
   "alt_texts": [
     "AI 시대 단순 암기 교육 끝낸다.",

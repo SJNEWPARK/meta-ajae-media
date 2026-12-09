@@ -76,7 +76,13 @@
       "cards/20261209/draft01_bg1.jpg",
       "cards/20261209/draft01_bg2.jpg",
       "cards/20261209/draft01_bg3.jpg"
-    ]
+    ],
+    "video_path": "reels/20261209/draft01.mp4",
+    "video_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261209/draft01.mp4",
+    "cover_path": "reels/20261209/draft01_cover.jpg",
+    "cover_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261209/draft01_cover.jpg",
+    "duration": 28.9,
+    "rendered_at": "2026-12-09T16:55:24+09:00"
   },
   "alt_texts": [
     "ADB의 한국 경제 눈높이 대폭 상향.",

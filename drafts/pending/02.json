@@ -76,7 +76,13 @@
       "cards/20261209/draft02_bg1.jpg",
       "cards/20261209/draft02_bg2.jpg",
       "cards/20261209/draft02_bg3.jpg"
-    ]
+    ],
+    "video_path": "reels/20261209/draft02.mp4",
+    "video_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261209/draft02.mp4",
+    "cover_path": "reels/20261209/draft02_cover.jpg",
+    "cover_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261209/draft02_cover.jpg",
+    "duration": 26.04,
+    "rendered_at": "2026-12-09T16:56:49+09:00"
   },
   "alt_texts": [
     "금리 부담에 분양시장 꽁꽁.",

@@ -1,105 +1,110 @@
 {
   "number": 8,
-  "keyword": "부동산 분양",
-  "title": "부동산마케팅협회·프롭테크포럼 맞손… 분양 현장 AI 활용 확대",
-  "source": "아주경제 on MSN",
-  "link": "https://www.msn.com/ko-kr/money/부동산/부동산마케팅협회-프롭테크포럼-맞손-분양-현장-ai-활용-확대/ar-AA2j4P2a",
-  "series_title": "청문회 앞둔 한준호 장관 후보자",
+  "keyword": "KBO",
+  "title": "‘新잠실 더비’로 시작하면→원태인-구자욱 매치도 된다…KBO ‘흥행’, 시작부터 폭발 [SS포커스]",
+  "source": "스포츠서울",
+  "link": "https://www.sportsseoul.com/news/read/1655677",
+  "series_title": "구자욱 SSG행 여파로 2027년 개막전 대구 대진",
   "used_model": "gemini-3.5-flash-lite",
-  "article_count": 3,
-  "article_chars": 7239,
+  "article_count": 1,
+  "article_chars": 1698,
   "warnings": [
-    "기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요."
+    "기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요.",
+    "1장(표지) 제목이 31자로 길다. 22자 이내로 줄인다.",
+    "2장 제목이 27자로 길다. 22자 이내로 줄인다.",
+    "3장 제목이 26자로 길다. 22자 이내로 줄인다.",
+    "3장 bullet '2026년 12월 3일, 구자욱이 8년 총액 308억원에 SSG 이적'이 38자로 길다. 28자 이내로 줄인다.",
+    "3장 bullet '구자욱의 이탈 속 삼성이 원태인과 4년 총액 195억원에 계약'이 34자로 길다. 28자 이내로 줄인다.",
+    "3장의 숫자 '311'을(를) 기사 원문에서 그대로 찾을 수 없다. 기사 표기대로 고치거나 뺀다.",
+    "4장 제목이 25자로 길다. 22자 이내로 줄인다.",
+    "4장 bullet '15년 동안 뛴 삼성을 떠난 구자욱은 모든 비난을 감수 선언'이 33자로 길다. 28자 이내로 줄인다.",
+    "4장 role이 '양측 입장'인데 입장 대비(A ▸ / B ▸)가 없다. 대비할 당사자가 없으면 role을 '숫자로 보기'로 바꾼다.",
+    "5장 제목이 29자로 길다. 22자 이내로 줄인다.",
+    "5장 bullet 'KBO리그는 3년 연속 1000만 관중 돌파의 열기를 이어갈 전망'이 36자로 길다. 28자 이내로 줄인다.",
+    "5장 bullet 'KBO가 흥행과 이동 거리를 고려해 최종 일정을 조율할 예정'이 33자로 길다. 28자 이내로 줄인다.",
+    "4장 ajae_line이 19자로 길다. 14자 이내로 줄인다.",
+    "5장 ajae_line이 17자로 길다. 14자 이내로 줄인다."
   ],
   "card_titles": [
-    "청문회 앞둔 한준호 장관 후보자",
-    "학력 누락에서 수사 기관 고발까지",
-    "잇따른 착오 해명과 과거 발언 사과",
-    "숫자로 살펴본 한준호 후보자 논란",
-    "장관 후보자 자격과 수사 독립성 쟁점"
+    "구자욱 SSG행 여파로 2027년 개막전 대구 대진 성사",
+    "2026년 1위 삼성과 6위 SSG의 대구 개막전",
+    "구자욱 308억원 이적과 원태인 195억원 잔류",
+    "팬들의 실망 속 구자욱의 정면 돌파와 라이벌전",
+    "3년 연속 1000만 관중을 노리는 KBO리그 개막전"
   ],
-  "caption": "📌 청문회 앞둔 한준호 장관 후보자\n학력 누락부터 수사 기관 고발까지 30여개 의혹 논란\n\n✔️ 학력 누락에서 수사 기관 고발까지\n✔️ 잇따른 착오 해명과 과거 발언 사과\n✔️ 숫자로 살펴본 한준호 후보자 논란\n✔️ 장관 후보자 자격과 수사 독립성 쟁점\n\n💬 메타아재 한마디: 인사청문회를 앞둔 후보자의 철저한 소명이 필요하다\n🗞️ 출처: 뉴스핌 · 2026-12-09\n📷 사진: Dick Thomas Johnson from Tokyo, Japan / CC BY 2.0 / Wikimedia Commons\n📷 사진: hyolee2 / CC BY-SA 3.0 / Wikimedia Commons\n📷 사진: *Youngjin / CC BY-SA 4.0 / Wikimedia Commons\n📷 사진: Чемберс, Владимир Яковлевич (1877 или 18 / Public domain / Wikimedia Commons\n\n#메타아재 #사회인물 #카드뉴스 #뉴스정리 #한준호 #서울지방중수청",
+  "caption": "📌 구자욱 SSG행 여파로 2027년 개막전 대구 대진 성사\n삼성 원태인과 SSG 구자욱의 맞대결 가능성\n\n✔️ 2026년 1위 삼성과 6위 SSG의 대구 개막전\n✔️ 구자욱 308억원 이적과 원태인 195억원 잔류\n✔️ 팬들의 실망 속 구자욱의 정면 돌파와 라이벌전\n✔️ 3년 연속 1000만 관중을 노리는 KBO리그 개막전\n\n💬 메타아재 한마디: 새 시즌 시작부터 별들의 전쟁이 펼쳐지네\n🗞️ 출처: 스포츠서울 · 2026-12-10\n📷 사진: WiiWii / CC BY 4.0 / Wikimedia Commons\n📷 사진: Neoalpha / CC0 / Wikimedia Commons\n📷 사진: Cyberdoomslayer / CC BY-SA 4.0 / Wikimedia Commons\n\n#메타아재 #스포츠 #카드뉴스 #뉴스정리 #KBO #삼성라이온즈",
   "reels": {
     "headline": [
-      "청문회 앞둔 한준호",
-      "30여개 의혹 논란 휩싸여"
+      "구자욱 SSG행 여파로",
+      "2027년 대구 개막전 성사"
     ],
     "sentences": [
       {
-        "text": "청문회를 앞둔 한준호 행정안전부 장관 후보자가 30여개의 각종 의혹으로 논란의 중심에 섰습니다.",
+        "text": "구자욱 선수가 8년 총액 308억원에 SSG로 이적하면서 2027년 개막전 대진이 성사됐습니다.",
         "caption": [
-          "장관 후보자 청문회 앞두고",
-          "30여개 의혹 논란 확산"
+          "구자욱 308억원 이적",
+          "2027년 개막전 대진"
         ],
-        "emotion": "serious",
-        "badge": "30여개 의혹"
+        "emotion": "surprised",
+        "badge": "308억원 이적"
       },
       {
-        "text": "원광보건대 졸업 이력 누락과 연세대 입학연도 오기 등 학력 관련 문제부터 수사 기관 고발까지 이어졌어요.",
+        "text": "2026시즌 1위 삼성과 6위 SSG가 대구에서 맞붙게 되면서 원정팀 유니폼을 입은 구자욱 선수를 보게 됩니다.",
         "caption": [
-          "학력 누락과 오기 등",
-          "수사 기관 고발로 확산"
+          "2026시즌 1위 삼성",
+          "6위 SSG와 대구 격돌"
         ],
         "emotion": "thinking",
-        "badge": "학력 누락 논란"
+        "badge": "삼성 vs SSG"
       },
       {
-        "text": "후보자 측은 학번 혼동과 실무자 착오였다고 해명했으며 과거 인종차별 발언 등에 대해서도 사과했습니다.",
+        "text": "구자욱 선수의 이탈 속에서 삼성이 원태인 선수와 4년 총액 195억원에 계약을 체결했습니다.",
         "caption": [
-          "실무자 착오였다고 해명",
-          "과거 발언도 공개 사과"
-        ],
-        "emotion": "worried",
-        "badge": "착오 해명·사과"
-      },
-      {
-        "text": "또한 2021년 4월부터 적발된 교통법규 위반만 14건에 달하며 과태료 총 53만 원이 부과되기도 했습니다.",
-        "caption": [
-          "교통법규 위반 14건",
-          "과태료 총 53만 원"
+          "원태인 잔류",
+          "4년 총액 195억원"
         ],
         "emotion": "serious",
-        "badge": "교통위반 14건"
+        "badge": "195억원 계약"
       },
       {
-        "text": "결국 행안부 산하 수사 기관에 고발 사건이 배당되면서 철저한 소명과 도덕성 검증이 쟁점으로 떠올랐습니다.",
+        "text": "이 때문에 토종 에이스 원태인 선수와 구자욱 선수의 맞대결 가능성이 주목받고 있습니다.",
         "caption": [
-          "수사 기관 고발 배당",
-          "철저한 소명 쟁점"
+          "원태인 선발 투수",
+          "특급 맞대결 주목"
         ],
-        "emotion": "serious",
-        "badge": "고발 사건 배당"
+        "emotion": "smile",
+        "badge": "원태인·구자욱"
       }
     ],
-    "credit": "자료: 아주경제 on MSN",
+    "credit": "자료: 스포츠서울",
     "source": "ai",
     "used_model": "gemini-3.5-flash-lite",
     "backgrounds": [
-      "cards/20261209/draft08_bg1.jpg",
-      "cards/20261209/draft08_bg2.jpg",
-      "cards/20261209/draft08_bg3.jpg"
+      "cards/20261210/draft08_bg1.jpg",
+      "cards/20261210/draft08_bg2.jpg",
+      "cards/20261210/draft08_bg3.jpg"
     ]
   },
   "alt_texts": [
-    "청문회 앞둔 한준호 장관 후보자.",
-    "학력 누락에서 수사 기관 고발까지. 원광보건대 졸업 이력 누락과 연세대 입학연도 오기 / 고액 후원자 자녀 채용과 법인카드 사적 유용 의혹 / 각종 논란이 경찰과 중수청 고발 사건으로 확산",
-    "잇따른 착오 해명과 과거 발언 사과. 후보자 측은 학번 혼동과 실무자 착오라고 해명 / 육아휴직 중 싱가포르 유학 사실 인정하고 사과 / 과거 아나운서 시절 인종차별 발언에 대해 공개 사과",
-    "숫자로 살펴본 한준호 후보자 논란. 공직 후보자 검증 대상에 오른 30여개의 각종 의혹 / 2021년 4월부터 적발된 14건의 교통법규 위반 / 교통법규 위반으로 부과된 과태료 총 53만원",
-    "장관 후보자 자격과 수사 독립성 쟁점. 행안부 산하 수사 기관에 고발되어 공정성 우려 / 청문회를 앞두고 고위공직자 도덕성 검증 집중 / 제기된 의혹에 대한 철저한 소명이 필요한 상황"
+    "구자욱 SSG행 여파로 2027년 개막전 대구 대진 성사.",
+    "2026년 1위 삼성과 6위 SSG의 대구 개막전. 2027년 개막전은 2026시즌 최종 성적을 기준으로 편성 / 2026시즌 1위 삼성과 6위 SSG가 대구에서 격돌 예정 / 구자욱이 원정팀 유니폼을 입고 대구를 방문하는 그림",
+    "구자욱 308억원 이적과 원태인 195억원 잔류. 2026년 12월 3일, 구자욱이 8년 총액 308억원에 SSG 이적 / 노시환의 311억원을 넘어선 KBO리그 역대 최고액 기록 / 구자욱의 이탈 속 삼성이 원태인과 4년 총액 195억원에 계약",
+    "팬들의 실망 속 구자욱의 정면 돌파와 라이벌전. 15년 동안 뛴 삼성을 떠난 구자욱은 모든 비난을 감수 선언 / 토종 에이스 원태인이 삼성의 선발 투수로 나설 가능성 / 잠실구장 철거에 따라 LG와 두산의 개막전 일정 변수 존재",
+    "3년 연속 1000만 관중을 노리는 KBO리그 개막전. KBO리그는 3년 연속 1000만 관중 돌파의 열기를 이어갈 전망 / 신잠실야구장에서 LG와 두산의 신잠실 더비 성사 여부 주목 / KBO가 흥행과 이동 거리를 고려해 최종 일정을 조율할 예정"
   ],
   "image_paths": [
-    "cards/20261209/draft08_01.png",
-    "cards/20261209/draft08_02.png",
-    "cards/20261209/draft08_03.png",
-    "cards/20261209/draft08_04.png",
-    "cards/20261209/draft08_05.png"
+    "cards/20261210/draft08_01.png",
+    "cards/20261210/draft08_02.png",
+    "cards/20261210/draft08_03.png",
+    "cards/20261210/draft08_04.png",
+    "cards/20261210/draft08_05.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261209/draft08_01.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261209/draft08_02.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261209/draft08_03.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261209/draft08_04.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261209/draft08_05.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261210/draft08_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261210/draft08_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261210/draft08_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261210/draft08_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261210/draft08_05.png"
   ],
-  "created_at": "2026-12-09T15:46:18+09:00"
+  "created_at": "2026-12-10T19:21:24+09:00"
 }

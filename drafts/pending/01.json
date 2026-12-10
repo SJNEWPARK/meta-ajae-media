@@ -1,109 +1,106 @@
 {
   "number": 1,
   "keyword": "경제",
-  "title": "ADB, 올해 한국 성장률 3.2% → 3.8% 상향…내년은 3.2% 전망",
-  "source": "서울신문 on MSN",
-  "link": "https://www.msn.com/ko-kr/money/topstories/adb-올해-한국-성장률-32-38-상향-내년은-32-전망/ar-AA2j9tY6",
-  "series_title": "ADB의 한국 경제 눈높이 대폭 상향",
-  "used_model": "gemini-3.8-flash",
+  "title": "韓에 과잉생산 관세 압박하는 美…정작 자국 산업지원은 5년 새 3배 육박",
+  "source": "파이낸셜뉴스",
+  "link": "https://www.fnnews.com/section/002008000",
+  "series_title": "미국은 산업지원 늘리면서 한국엔 관세 압박",
+  "used_model": "gemini-3.5-flash-lite",
   "article_count": 3,
-  "article_chars": 7463,
-  "warnings": [],
-  "card_titles": [
-    "ADB의 한국 경제 눈높이 대폭 상향",
-    "한국 올해 성장률 3.8%로 올려",
-    "반도체 수출 호조와 투자 확대",
-    "수치로 보는 한국 경제 성장세",
-    "AI 투자 둔화 위험성과 물가 변수"
+  "article_chars": 11381,
+  "warnings": [
+    "기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요.",
+    "'2754억'이(가) 3장과 4장에 반복된다. 한 장에만 쓰고 다른 장은 새 정보로 바꾼다."
   ],
-  "caption": "📌 ADB의 한국 경제 눈높이 대폭 상향\nADB, 올해 성장률 3.8% 전망\n\n✔️ 한국 올해 성장률 3.8%로 올려\n✔️ 반도체 수출 호조와 투자 확대\n✔️ 수치로 보는 한국 경제 성장세\n✔️ AI 투자 둔화 위험성과 물가 변수\n\n💬 메타아재 한마디: AI 반도체 질주 뒤 물가 변수도 확인 필요\n🗞️ 출처: 뉴스핌 · 2026-12-09 / 뉴스케이프 · 2026-12-09\n※ 투자 권유가 아닌 정보 제공 목적입니다\n📷 사진: Minseong Kim / CC BY-SA 4.0 / Wikimedia Commons\n📷 사진: Nimal udayanga 12 / CC BY-SA 4.0 / Wikimedia Commons\n\n#메타아재 #경제 #카드뉴스 #뉴스정리 #아시아개발은행ADB #재정경제부",
+  "card_titles": [
+    "미국은 산업지원 늘리면서 한국엔 관세 압박",
+    "한국 등 14개국에 최대 15% 관세 제안",
+    "미국 산업지출 5년 새 3배로 급증 배경",
+    "미국의 관세 공세와 통상 지출 수치",
+    "관세 부과안 최종 확정 여부와 향후 일정"
+  ],
+  "caption": "📌 미국은 산업지원 늘리면서 한국엔 관세 압박\n구조적 과잉생산 명분으로 최대 15% 관세 부과 제안\n\n✔️ 한국 등 14개국에 최대 15% 관세 제안\n✔️ 미국 산업지출 5년 새 3배로 급증 배경\n✔️ 미국의 관세 공세와 통상 지출 수치\n✔️ 관세 부과안 최종 확정 여부와 향후 일정\n\n💬 메타아재 한마디: 최종 확정 전까지 의견수렴 과정을 지켜봐야겠어\n🗞️ 출처: 파이낸셜뉴스 · 2026-12-09 / 아시아경제 · 2026-11-25\n※ 투자 권유가 아닌 정보 제공 목적입니다\n📷 사진: Executive Office of the President of the / Public domain / Wikimedia Commons\n📷 사진: Österreichisches Außenministerium / CC BY 4.0 / Wikimedia Commons\n\n#메타아재 #국제경제 #카드뉴스 #뉴스정리 #미국무역대표부USTR #미국전략국제문제연구소CSIS",
   "reels": {
     "headline": [
-      "한국 성장률 3.8%로 껑충",
-      "ADB, 올해 3.8%·내년 3.2%로 상향"
+      "미국, 한국 등 14개국에",
+      "최대 15% 과잉생산 관세 제안"
     ],
     "sentences": [
       {
-        "text": "아시아개발은행이 한국의 올해 경제성장률을 3.8%로 대폭 올려 잡았습니다.",
+        "text": "미국이 한국을 포함한 14개 경제주체에 최대 15%의 관세를 부과하는 방안을 제안했습니다.",
         "caption": [
-          "한국 올해 성장률 3.8%",
-          "ADB 눈높이 대폭 상향"
+          "한국 등 14개국 대상",
+          "최대 15% 관세 제안"
         ],
-        "emotion": "surprised",
-        "badge": "성장률 3.8%"
+        "emotion": "serious",
+        "badge": "최대 15% 관세"
       },
       {
-        "text": "지난 9월 전망치인 3.2%에서 석 달 만에 0.6%포인트나 더 끌어올린 건데요.",
+        "text": "구조적 과잉생산을 문제 삼으며 무역법 301조를 근거로 내세웠는데요.",
         "caption": [
-          "9월 3.2%에서 3.8%로",
-          "0.6%p 추가 상향"
+          "구조적 과잉생산 문제 삼아",
+          "무역법 301조 근거 제시"
         ],
         "emotion": "thinking",
-        "badge": "0.6%p 상향"
+        "badge": "무역법 301조"
       },
       {
-        "text": "글로벌 AI 수요 확대로 반도체 수출이 급증하고 생산시설 투자가 늘어난 영향입니다.",
+        "text": "그런데 정작 미국의 연간 산업정책 지출은 2019년 989억달러에서 2024년 2754억달러로 5년 새 3배 가까이 급증했습니다.",
         "caption": [
-          "AI 수요 확대에",
-          "반도체 수출·투자 급증"
+          "미국 산업정책 지출",
+          "5년 새 3배 급증"
         ],
-        "emotion": "happy",
-        "badge": "반도체 호조"
+        "emotion": "surprised",
+        "badge": "2754억달러"
       },
       {
-        "text": "그래서 1~3분기 누적 성장률 3.6%를 기록했고, 내년 전망치도 3.2%로 올렸습니다.",
+        "text": "이 때문에 자국 산업 지원은 늘리면서 타국엔 관세 압박을 한다는 지적이 나옵니다.",
         "caption": [
-          "1~3분기 누적 3.6%",
-          "내년 성장률 3.2% 제시"
+          "자국 지원 늘리면서",
+          "타국엔 관세 압박"
         ],
-        "emotion": "smile",
-        "badge": "내년 3.2%"
+        "emotion": "angry",
+        "badge": "178.5% 증가"
       },
       {
-        "text": "다만 AI 투자 사이클 둔화와 에너지·식료품 물가 불안은 하방 위험으로 꼽힙니다.",
+        "text": "결국 의견 검토를 거쳐 최종 관세 부과 여부가 결정될 예정입니다.",
         "caption": [
-          "AI 투자 사이클 둔화와",
-          "물가 변수가 하방 위험"
+          "의견 검토 거쳐",
+          "최종 관세 결정 예정"
         ],
         "emotion": "worried",
-        "badge": "변수와 위험"
+        "badge": "최종 결정 대기"
       }
     ],
-    "credit": "자료: 서울신문 on MSN",
+    "credit": "자료: 파이낸셜뉴스",
     "source": "ai",
-    "used_model": "gemini-3.8-flash",
+    "used_model": "gemini-3.5-flash-lite",
     "backgrounds": [
-      "cards/20261209/draft01_bg1.jpg",
-      "cards/20261209/draft01_bg2.jpg",
-      "cards/20261209/draft01_bg3.jpg"
-    ],
-    "video_path": "reels/20261209/draft01.mp4",
-    "video_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261209/draft01.mp4",
-    "cover_path": "reels/20261209/draft01_cover.jpg",
-    "cover_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261209/draft01_cover.jpg",
-    "duration": 28.9,
-    "rendered_at": "2026-12-09T16:55:24+09:00"
+      "cards/20261210/draft01_bg1.jpg",
+      "cards/20261210/draft01_bg2.jpg",
+      "cards/20261210/draft01_bg3.jpg"
+    ]
   },
   "alt_texts": [
-    "ADB의 한국 경제 눈높이 대폭 상향.",
-    "한국 올해 성장률 3.8%로 올려. ADB가 9일 경제전망 보충 발표를 통해 상향 / 올해 성장률을 9월 3.2%에서 0.6%p 올려 / 내년 경제성장률도 기존 2.3%에서 3.2%로 제시",
-    "반도체 수출 호조와 투자 확대. 글로벌 AI 수요 확대로 반도체 수출 급증세 지속 / 반도체 관련 생산시설 투자가 늘며 성장 견인 / 기업 실적 개선과 정부 지원에 따른 내수 확대",
-    "수치로 보는 한국 경제 성장세. 올해 1~3분기 누적 경제성장률 3.6% 달성 / 3분기 국내총생산 전년 동기 대비 3.4% 증가 / 소비자물가 상승률은 올해 2.7%, 내년 2.4%",
-    "AI 투자 둔화 위험성과 물가 변수. AI 사이클 둔화 시 수출과 투자 위축 가능성 / 기술 기업 자산 가치 조정 여부가 하방 위험 / 내년 에너지 가격과 엘니뇨발 식료품 물가 주시"
+    "미국은 산업지원 늘리면서 한국엔 관세 압박.",
+    "한국 등 14개국에 최대 15% 관세 제안. 무역법 301조 근거 관세 부과안 제시 / 한국 과잉생산 문제 삼아 15% 적용 / 자동차와 반도체 등이 주요 타겟으로 지목",
+    "미국 산업지출 5년 새 3배로 급증 배경. 2019년 989억달러에서 2024년 2754억달러로 증가 / 반도체지원법 등으로 자국 산업 지원 대폭 확대 / 한국과 중국보다 가파른 지출 증가세 기록",
+    "미국의 관세 공세와 통상 지출 수치. 2024년 미국의 산업정책 지출 2754억달러 기록 / 2019년 대비 2024년 지출 178.5% 급증 / 관세 부과 대상에 오른 14개 경제주체",
+    "관세 부과안 최종 확정 여부와 향후 일정. 기존 관세 차감으로 추가 부담 회피 / 내년 1월 5일까지 서면 의견 및 공청회 접수 / 의견 검토를 거쳐 최종 관세 부과 결정 예정"
   ],
   "image_paths": [
-    "cards/20261209/draft01_01.png",
-    "cards/20261209/draft01_02.png",
-    "cards/20261209/draft01_03.png",
-    "cards/20261209/draft01_04.png",
-    "cards/20261209/draft01_05.png"
+    "cards/20261210/draft01_01.png",
+    "cards/20261210/draft01_02.png",
+    "cards/20261210/draft01_03.png",
+    "cards/20261210/draft01_04.png",
+    "cards/20261210/draft01_05.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261209/draft01_01.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261209/draft01_02.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261209/draft01_03.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261209/draft01_04.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261209/draft01_05.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261210/draft01_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261210/draft01_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261210/draft01_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261210/draft01_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261210/draft01_05.png"
   ],
-  "created_at": "2026-12-09T15:19:11+09:00"
+  "created_at": "2026-12-10T19:06:22+09:00"
 }

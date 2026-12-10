@@ -1,105 +1,117 @@
 {
   "number": 7,
   "keyword": "수도권 청약",
-  "title": "\"3억 챙기세요\"…군인·다자녀 특공 노린 불법청약 일당 무더기 검거",
-  "source": "연합뉴스",
-  "link": "https://www.yna.co.kr/view/MYH20261201021600038",
-  "series_title": "군인·다자녀 특공 노린 불법청약 일당 검거",
+  "title": "“서울은 청약 흥행, 경기는 미달되거나 쏠림”…11월 분양시장 ‘온도차’",
+  "source": "매일경제",
+  "link": "https://www.mk.co.kr/news/realestate/12223621",
+  "series_title": "서울은 청약 흥행 훈풍, 경기는 미달과 쏠림",
   "used_model": "gemini-3.5-flash-lite",
-  "article_count": 1,
-  "article_chars": 1052,
+  "article_count": 3,
+  "article_chars": 7349,
   "warnings": [
-    "기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요."
+    "기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요.",
+    "2장 제목이 27자로 길다. 22자 이내로 줄인다.",
+    "3장 bullet '2026-10-30 ㅡ 올해 1~9월 서울 청약 1순위 65대 1 기록'이 39자로 길다. 28자 이내로 줄인다.",
+    "3장 bullet '2026-12-02 ㅡ 화성·평택·안산 등 경기 외곽에 미달 집중'이 36자로 길다. 28자 이내로 줄인다.",
+    "3장 bullet '공급 감소와 전용 84㎡ 평균 20억 돌파로 선별 청약 심화'이 33자로 길다. 28자 이내로 줄인다.",
+    "4장 bullet '서울 ▸ 강남3구 관심이 도심 접근성 좋은 비강남 신축으로 확산'이 35자로 길다. 28자 이내로 줄인다.",
+    "4장 bullet '경기 ▸ 파주 운정 등 자족 기능과 서울 접근성 갖춘 곳만 흥행'이 35자로 길다. 28자 이내로 줄인다.",
+    "5장 제목이 25자로 길다. 22자 이내로 줄인다.",
+    "5장 bullet '국토부, 12월 고양창릉 지분적립형 공공분양 추가 공급 예정'이 33자로 길다. 28자 이내로 줄인다.",
+    "5장 comment가 30자로 길다. 25자 이내로 줄인다.",
+    "3장 ajae_mood '생각 중'은 쓸 수 없다. 기본, 기쁨, 놀람, 슬픔, 추모, 진지, 걱정, 화남, 생각 중에서 고른다.",
+    "5장 ajae_mood '생각 중'은 쓸 수 없다. 기본, 기쁨, 놀람, 슬픔, 추모, 진지, 걱정, 화남, 생각 중에서 고른다.",
+    "5장 ajae_line이 19자로 길다. 14자 이내로 줄인다."
   ],
   "card_titles": [
-    "군인·다자녀 특공 노린 불법청약 일당 검거",
-    "불법 청약으로 아파트 39채 가로채",
-    "군인과 다자녀 가구 노려 통장 매입",
-    "청약통장 62건으로 분양권 확보",
-    "부정 청약 아파트 계약 취소 조치"
+    "서울은 청약 흥행 훈풍, 경기는 미달과 쏠림",
+    "서울 두 자릿수 경쟁률, 경기 외곽은 대규모 미달",
+    "신축 공급 감소와 분양가 상승이 부른 쏠림",
+    "서울 비강남 확산 vs 경기 외곽 양극화",
+    "토지임대부·지분적립형 인기와 12월 창릉 예고"
   ],
-  "caption": "📌 군인·다자녀 특공 노린 불법청약 일당 검거\n419억 원 상당 아파트 39채 부정 당첨\n\n✔️ 불법 청약으로 아파트 39채 가로채\n✔️ 군인과 다자녀 가구 노려 통장 매입\n✔️ 청약통장 62건으로 분양권 확보\n✔️ 부정 청약 아파트 계약 취소 조치\n\n💬 메타아재 한마디: 청약 제도의 허점을 노린 범죄는 끝까지 추적된다\n🗞️ 출처: 연합뉴스 · 2026-12-01\n📷 사진: hyolee2 / CC BY-SA 3.0 / Wikimedia Commons\n📷 사진: Tdorante10 / CC BY-SA 4.0 / Wikimedia Commons\n📷 사진: Staff Sgt. James Pernol, National Guard, / CC0 / Wikimedia Commons\n📷 사진: Internet Archive Book Images / No restrictions / Wikimedia Commons\n📷 사진: Minseong Kim / CC BY-SA 4.0 / Wikimedia Commons\n\n#메타아재 #사회 #카드뉴스 #뉴스정리 #서울경찰청광역병력수사대 #브로커일당",
+  "caption": "📌 서울은 청약 흥행 훈풍, 경기는 미달과 쏠림\n11월 수도권 분양시장 극명한 온도 차\n\n✔️ 서울 두 자릿수 경쟁률, 경기 외곽은 대규모 미달\n✔️ 신축 공급 감소와 분양가 상승이 부른 쏠림\n✔️ 서울 비강남 확산 vs 경기 외곽 양극화\n✔️ 토지임대부·지분적립형 인기와 12월 창릉 예고\n\n💬 메타아재 한마디: 청약 시장도 이제는 철저한 입지 맞춤형 전략이 필수야.\n🗞️ 출처: 매일경제 · 2026-12-02 / 파이낸셜뉴스 · 2026-10-30\n※ 투자 권유가 아닌 정보 제공 목적입니다\n📷 사진: TheSanFranRacer / CC BY-SA 4.0 / Wikimedia Commons\n📷 사진: Brian242 / Public domain / Wikimedia Commons\n📷 사진: Wikideas1 / CC0 / Wikimedia Commons\n\n#메타아재 #부동산 #카드뉴스 #뉴스정리 #내집마련연구소홈두부 #국토교통부",
   "reels": {
     "headline": [
-      "군인·다자녀 특공 노린",
-      "419억 불법청약 118명 검거"
+      "11월 수도권 청약시장",
+      "서울 흥행, 경기 미달 쏠림"
     ],
     "sentences": [
       {
-        "text": "군인·다자녀 특공을 노려 419억 원대 아파트를 챙긴 일당 118명이 적발됐습니다.",
+        "text": "11월 수도권 분양시장에서 서울과 경기의 온도 차가 극명하게 갈렸습니다.",
         "caption": [
-          "군인·다자녀 특공 노려",
-          "419억 아파트 가로채"
-        ],
-        "emotion": "surprised",
-        "badge": "419억 불법청약"
-      },
-      {
-        "text": "이들은 3억을 벌게 해준다며 명의자들에게 최대 2천만 원을 주고 청약통장을 사들였습니다.",
-        "caption": [
-          "'3억 보상' 미끼로",
-          "통장당 최대 2천만 원 매입"
-        ],
-        "emotion": "angry",
-        "badge": "최대 2천만 원"
-      },
-      {
-        "text": "이렇게 확보한 통장으로 서울 12가구와 인천·경기 27가구 등 총 39채를 당첨시켰습니다.",
-        "caption": [
-          "통장 62건 사들여",
-          "수도권 아파트 39채 당첨"
+          "수도권 분양시장",
+          "서울·경기 온도 차"
         ],
         "emotion": "thinking",
-        "badge": "수도권 39채"
+        "badge": "11월 수도권"
       },
       {
-        "text": "결국 브로커가 구속됐고 당첨된 아파트 39채는 모두 공급 계약 취소 조치가 내려졌습니다.",
+        "text": "서울은 종로와 중랑 등 비강남권까지 두 자릿수 경쟁률을 기록하며 훈풍이 불었어요.",
         "caption": [
-          "브로커 구속 송치",
-          "39세대 분양 계약 취소"
+          "서울 비강남권도",
+          "두 자릿수 경쟁률"
         ],
-        "emotion": "serious",
-        "badge": "계약 취소 조치"
+        "emotion": "happy",
+        "badge": "서울 흥행"
       },
       {
-        "text": "경찰은 범죄수익을 전수 조사하고 청약통장을 넘긴 양도자도 계속 추적할 방침입니다.",
+        "text": "그런데 경기 지역은 9곳 중 5곳에서 2750가구가 미달되는 대규모 미달이 발생했습니다.",
         "caption": [
-          "범죄수익 전수 조사",
-          "통장 양도자 추가 수사"
+          "경기 9곳 중 5곳",
+          "2750가구 미달 발생"
         ],
         "emotion": "serious",
-        "badge": "118명 검거"
+        "badge": "2750가구 미달"
+      },
+      {
+        "text": "이 때문에 파주 운정 같은 서울 접근성이 좋은 곳으로만 접수가 81% 몰렸습니다.",
+        "caption": [
+          "파주 운정 등",
+          "접수 81% 쏠림"
+        ],
+        "emotion": "worried",
+        "badge": "파주 81% 쏠림"
+      },
+      {
+        "text": "결국 신축 공급 감소와 분양가 상승 속에서 선별 청약이 더욱 심화되고 있습니다.",
+        "caption": [
+          "신축 공급 감소",
+          "선별 청약 심화"
+        ],
+        "emotion": "serious",
+        "badge": "분양가 상승"
       }
     ],
-    "credit": "자료: 연합뉴스",
+    "credit": "자료: 매일경제",
     "source": "ai",
-    "used_model": "gemini-3.8-flash",
+    "used_model": "gemini-3.5-flash-lite",
     "backgrounds": [
-      "cards/20261209/draft07_bg1.jpg",
-      "cards/20261209/draft07_bg2.jpg",
-      "cards/20261209/draft07_bg3.jpg"
+      "cards/20261210/draft07_bg1.jpg",
+      "cards/20261210/draft07_bg2.jpg",
+      "cards/20261210/draft07_bg3.jpg"
     ]
   },
   "alt_texts": [
-    "군인·다자녀 특공 노린 불법청약 일당 검거.",
-    "불법 청약으로 아파트 39채 가로채. 서울경찰청이 부정 청약 브로커 등 118명 검거 / 수도권 아파트 39채를 부정하게 당첨 받은 혐의 / 부정한 아파트 당첨 규모는 총 419억 원 상당",
-    "군인과 다자녀 가구 노려 통장 매입. 2021년부터 군인 아파트 출입문과 SNS에 광고 게시 / 장기 복무 군인과 다자녀 가구의 특별공급 자격 노림 / 청약통장 명의자에게 최대 2천만 원을 주고 통장 매입",
-    "청약통장 62건으로 분양권 확보. 매입한 청약통장 총 62건으로 분양권 확보 진행 / 서울 12가구와 인천·경기 27가구 당첨 확인 / 통장 14건 넘겨받은 50대 브로커 A씨 지난 10월 구속",
-    "부정 청약 아파트 계약 취소 조치. 수도권 39세대 아파트 공급 계약 취소 및 청약 제한 조치 / 소득세 등 과세 조치 이뤄지도록 국토부와 국세청 통보 / 경찰은 관련 범죄수익 전수 조사와 양도자 추가 특정 방침"
+    "서울은 청약 흥행 훈풍, 경기는 미달과 쏠림.",
+    "서울 두 자릿수 경쟁률, 경기 외곽은 대규모 미달. 서울 종로·중랑·영등포 단지 1순위 두 자릿수 기록 / 경기 9곳 중 5곳은 2순위까지 2750가구 미달 발생 / 파주 운정 두 개 공고에 경기 1순위 접수 81% 몰림",
+    "신축 공급 감소와 분양가 상승이 부른 쏠림. 2026-10-30 ㅡ 올해 1~9월 서울 청약 1순위 65대 1 기록 / 2026-12-02 ㅡ 화성·평택·안산 등 경기 외곽에 미달 집중 / 공급 감소와 전용 84㎡ 평균 20억 돌파로 선별 청약 심화",
+    "서울 비강남 확산 vs 경기 외곽 양극화. 서울 ▸ 강남3구 관심이 도심 접근성 좋은 비강남 신축으로 확산 / 경기 ▸ 파주 운정 등 자족 기능과 서울 접근성 갖춘 곳만 흥행 / 전문가 ▸ 지원할 단지의 생활권과 분양가 결과 꼼꼼히 봐야",
+    "토지임대부·지분적립형 인기와 12월 창릉 예고. 고덕강일 3단지 토지임대부 1순위 34.7대 1 기록 / 광교 지분적립형 공공분양 1순위 경쟁률 100대 1 넘어 / 국토부, 12월 고양창릉 지분적립형 공공분양 추가 공급 예정"
   ],
   "image_paths": [
-    "cards/20261209/draft07_01.png",
-    "cards/20261209/draft07_02.png",
-    "cards/20261209/draft07_03.png",
-    "cards/20261209/draft07_04.png",
-    "cards/20261209/draft07_05.png"
+    "cards/20261210/draft07_01.png",
+    "cards/20261210/draft07_02.png",
+    "cards/20261210/draft07_03.png",
+    "cards/20261210/draft07_04.png",
+    "cards/20261210/draft07_05.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261209/draft07_01.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261209/draft07_02.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261209/draft07_03.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261209/draft07_04.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261209/draft07_05.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261210/draft07_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261210/draft07_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261210/draft07_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261210/draft07_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261210/draft07_05.png"
   ],
-  "created_at": "2026-12-09T15:45:27+09:00"
+  "created_at": "2026-12-10T19:16:27+09:00"
 }

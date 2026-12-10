@@ -1,111 +1,114 @@
 {
   "number": 6,
   "keyword": "수도권 청약",
-  "title": "인천·시흥 등 수도권 공공택지 청약 미달…높아진 분양가 발목",
-  "source": "한겨레 on MSN",
-  "link": "https://www.msn.com/ko-kr/news/other/인천-시흥-등-수도권-공공택지-청약-미달-높아진-분양가-발목/ar-AA2iGITh",
-  "series_title": "수도권 공공주택 5.6만가구 청약",
+  "title": "수도권 아파트 39세대 당첨된 청약통장 불법 거래…118명 검거",
+  "source": "아시아경제",
+  "link": "https://www.asiae.co.kr/article/2026120111322371530",
+  "series_title": "청약통장 불법 거래로 39세대 부정 당첨",
   "used_model": "gemini-3.5-flash-lite",
-  "article_count": 2,
-  "article_chars": 4429,
+  "article_count": 3,
+  "article_chars": 5582,
   "warnings": [
     "기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요.",
-    "2장의 숫자 '56000'을(를) 기사 원문에서 그대로 찾을 수 없다. 기사 표기대로 고치거나 뺀다.",
-    "2장의 숫자 '35000'을(를) 기사 원문에서 그대로 찾을 수 없다. 기사 표기대로 고치거나 뺀다.",
-    "2장의 숫자 '21000'을(를) 기사 원문에서 그대로 찾을 수 없다. 기사 표기대로 고치거나 뺀다.",
-    "3장의 숫자 '28000'을(를) 기사 원문에서 그대로 찾을 수 없다. 기사 표기대로 고치거나 뺀다.",
-    "5장의 숫자 '24000'을(를) 기사 원문에서 그대로 찾을 수 없다. 기사 표기대로 고치거나 뺀다.",
-    "3장 ajae_line이 18자로 길다. 14자 이내로 줄인다."
+    "3장 제목이 26자로 길다. 22자 이내로 줄인다.",
+    "'62건'이(가) 2장과 4장에 반복된다. 한 장에만 쓰고 다른 장은 새 정보로 바꾼다.",
+    "4장 role이 '양측 입장'인데 입장 대비(A ▸ / B ▸)가 없다. 대비할 당사자가 없으면 role을 '숫자로 보기'로 바꾼다.",
+    "'39세'이(가) 2장과 5장에 반복된다. 한 장에만 쓰고 다른 장은 새 정보로 바꾼다.",
+    "5장 comment가 33자로 길다. 25자 이내로 줄인다.",
+    "2장 ajae_line이 19자로 길다. 14자 이내로 줄인다.",
+    "3장 ajae_line이 18자로 길다. 14자 이내로 줄인다.",
+    "4장 ajae_line이 19자로 길다. 14자 이내로 줄인다.",
+    "5장 ajae_line이 24자로 길다. 14자 이내로 줄인다."
   ],
   "card_titles": [
-    "수도권 공공주택 5.6만가구 청약",
-    "수도권 공공주택 5.6만가구 공급",
-    "공사비 상승 청약 미달과 공급 확대",
-    "공급 확대와 서울시 의견 수용",
-    "미분양 매입과 세입자 계획 지원"
+    "청약통장 불법 거래로 39세대 부정 당첨",
+    "청약통장 사고팔아 39채 가로챈 일당",
+    "SNS 미끼 광고로 통장 모으고 군인까지 노렸다",
+    "금품 주고 통장 넘긴 명의자와 브로커들",
+    "공급계약 취소 통보와 추가 수사 진행"
   ],
-  "caption": "📌 수도권 공공주택 5.6만가구 청약\n민간 미분양 매입확약 최초 적용\n\n✔️ 수도권 공공주택 5.6만가구 공급\n✔️ 공사비 상승 청약 미달과 공급 확대\n✔️ 공급 확대와 서울시 의견 수용\n✔️ 미분양 매입과 세입자 계획 지원\n\n💬 메타아재 한마디: 내년 수도권 공공주택 청약 대폭 확대\n🗞️ 출처: 아시아경제 · 2026-11-26 / 한겨레 · 2026-12-02\n※ 투자 권유가 아닌 정보 제공 목적입니다\n📷 사진: Republic of Korea / CC BY-SA 2.0 / Wikimedia Commons\n📷 사진: Minseong Kim / CC BY-SA 4.0 / Wikimedia Commons\n📷 사진: Retired electrician / CC0 / Wikimedia Commons\n\n#메타아재 #부동산정책 #카드뉴스 #뉴스정리 #국토교통부 #김이탁국토교통부제1차관",
+  "caption": "📌 청약통장 불법 거래로 39세대 부정 당첨\n브로커 등 118명 무더기 검거\n\n✔️ 청약통장 사고팔아 39채 가로챈 일당\n✔️ SNS 미끼 광고로 통장 모으고 군인까지 노렸다\n✔️ 금품 주고 통장 넘긴 명의자와 브로커들\n✔️ 공급계약 취소 통보와 추가 수사 진행\n\n💬 메타아재 한마디: 불법 청약은 공급계약 취소는 물론 엄중한 처벌로 이어집니다.\n🗞️ 출처: 아시아경제 · 2026-12-01 / 세계일보 · 2026-12-01 / 파이낸셜뉴스 · 2026-12-01\n📷 사진: hyolee2 / CC BY-SA 3.0 / Wikimedia Commons\n📷 사진: TheSanFranRacer / CC BY-SA 4.0 / Wikimedia Commons\n\n#메타아재 #사회 #카드뉴스 #뉴스정리 #서울경찰청광역범죄수사대 #청약브로커",
   "reels": {
     "headline": [
-      "수도권 5.6만 가구 푼다",
-      "내년 공공주택 청약 물량 2배"
+      "수도권 아파트 39채",
+      "청약통장 불법거래 118명 검거"
     ],
     "sentences": [
       {
-        "text": "정부가 내년 수도권에 공공주택 5만 6000가구를 청약으로 쏟아냅니다.",
+        "text": "청약통장을 불법으로 거래해서 수도권 아파트 39세대를 가로챈 일당이 붙잡혔습니다.",
         "caption": [
-          "수도권 공공주택",
-          "내년 5만 6000가구 공급"
+          "수도권 아파트 39세대",
+          "청약통장 불법 거래 발각"
         ],
         "emotion": "surprised",
-        "badge": "5.6만 가구"
+        "badge": "총 118명 검거"
       },
       {
-        "text": "최근 5년 평균의 2배 수준으로, 공공분양 3만 5000가구가 포함됩니다.",
+        "text": "브로커들이 SNS 광고와 군인아파트 전단지로 통장을 모았고, 명의자들은 금품을 받았어요.",
         "caption": [
-          "최근 5년 평균의 2배",
-          "공공분양만 3.5만 가구"
+          "SNS 광고와 전단지로",
+          "청약통장 무더기 매집"
         ],
         "emotion": "thinking",
-        "badge": "평년의 2배"
+        "badge": "300~2천만 원"
       },
       {
-        "text": "그런데 최근 높아진 분양가 탓에 수도권 공공택지조차 청약 미달이 나고 있죠.",
+        "text": "이들이 아파트 62건에 청약해 받아낸 부정 당첨 분양가는 무려 419억 원에 달합니다.",
         "caption": [
-          "높아진 공사비와 분양가",
-          "공공택지마저 청약 미달"
-        ],
-        "emotion": "worried",
-        "badge": "청약 미달"
-      },
-      {
-        "text": "이 때문에 정부는 미분양 시 LH가 분양가의 최대 90%를 사주기로 했습니다.",
-        "caption": [
-          "미분양 발생하면",
-          "LH가 최대 90% 매입"
+          "아파트 62건 청약 신청",
+          "분양가 기준 419억 원"
         ],
         "emotion": "serious",
-        "badge": "최대 90% 매입"
+        "badge": "419억 원 상당"
       },
       {
-        "text": "결국 청약 시기를 대폭 앞당겨 세입자들의 주거 불확실성을 줄인다는 방침입니다.",
+        "text": "결국 서울경찰청이 주택법 위반 혐의로 총 118명을 검거했습니다.",
         "caption": [
-          "청약 시기 조기 모집",
-          "주거 불확실성 해소 추진"
+          "서울경찰청 광역수사대",
+          "주택법 위반 118명 검거"
         ],
-        "emotion": "smile",
-        "badge": "불확실성 완화"
+        "emotion": "angry",
+        "badge": "주택법 위반"
+      },
+      {
+        "text": "부정 당첨된 39세대에는 계약 취소와 과세 조치가 통보됐습니다.",
+        "caption": [
+          "부정 당첨 39세대",
+          "계약 취소 및 과세 조치"
+        ],
+        "emotion": "worried",
+        "badge": "계약 취소 통보"
       }
     ],
-    "credit": "자료: 한겨레 on MSN",
+    "credit": "자료: 아시아경제",
     "source": "ai",
-    "used_model": "gemini-3.8-flash",
+    "used_model": "gemini-3.5-flash-lite",
     "backgrounds": [
-      "cards/20261209/draft06_bg1.jpg",
-      "cards/20261209/draft06_bg2.jpg",
-      "cards/20261209/draft06_bg3.jpg"
+      "cards/20261210/draft06_bg1.jpg",
+      "cards/20261210/draft06_bg2.jpg",
+      "cards/20261210/draft06_bg3.jpg"
     ]
   },
   "alt_texts": [
-    "수도권 공공주택 5.6만가구 청약.",
-    "수도권 공공주택 5.6만가구 공급. 국토부, 내년 수도권 공공주택 56000가구 청약 발표 / 공공분양 35000가구와 공공임대 21000가구 구성 / 최근 5년 연평균 대비 2배 수준으로 물량 확대",
-    "공사비 상승 청약 미달과 공급 확대. 수도권 공공택지에서 높은 분양가로 청약 미달 발생 / 2021년부터 5년간 연평균 28000가구 모집 기록 / 둔화한 서울 집값 상승세를 공급으로 굳히기 추진",
-    "공급 확대와 서울시 의견 수용. 국토부, 임대주택 청약 시기 2년 6개월 전으로 앞당김 / 수도권 규제지역 민간택지 미분양 매입확약 첫 적용 / 서울 도심복합사업은 용적률 최대치 특례 적용 제외",
-    "미분양 매입과 세입자 계획 지원. LH, 미분양 발생 시 분양가 대비 최대 90% 매입 / 공공임대 조기 모집으로 세입자 이사 계획 지원 / 지방공사 물량 24000가구 투자심사 면제 추진"
+    "청약통장 불법 거래로 39세대 부정 당첨.",
+    "청약통장 사고팔아 39채 가로챈 일당. 서울경찰청, 주택법 위반 혐의로 118명 검거 / 수도권 아파트 62건 청약해 39세대 분양권 획득 / 부정 당첨된 아파트 분양가 기준 총 419억원 상당",
+    "SNS 미끼 광고로 통장 모으고 군인까지 노렸다. 2021년 8월부터 수도권 분양시장 무대로 조직적 거래 / SNS 미끼 광고로 다자녀 특별공급 통장 보유자 유인 / 군인아파트에 전단 뿌려 장기복무 군인 통장도 매집",
+    "금품 주고 통장 넘긴 명의자와 브로커들. 명의자들, 300만~2000만원 받고 통장과 서류 양도 / 브로커들, 확보한 청약 자격으로 아파트 62건 신청 / 군인 11명 명의로 서울 반포동 아파트 2건 당첨 확인",
+    "공급계약 취소 통보와 추가 수사 진행. 부정 당첨 39세대에 계약 취소 및 과세 조치 통보 / 경찰, 아파트 전매 여부와 범죄 수익금 전수 조사 방침 / 압수물 분석 통해 청약통장 양도자 추가 조사 예정"
   ],
   "image_paths": [
-    "cards/20261209/draft06_01.png",
-    "cards/20261209/draft06_02.png",
-    "cards/20261209/draft06_03.png",
-    "cards/20261209/draft06_04.png",
-    "cards/20261209/draft06_05.png"
+    "cards/20261210/draft06_01.png",
+    "cards/20261210/draft06_02.png",
+    "cards/20261210/draft06_03.png",
+    "cards/20261210/draft06_04.png",
+    "cards/20261210/draft06_05.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261209/draft06_01.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261209/draft06_02.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261209/draft06_03.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261209/draft06_04.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261209/draft06_05.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261210/draft06_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261210/draft06_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261210/draft06_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261210/draft06_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261210/draft06_05.png"
   ],
-  "created_at": "2026-12-09T15:43:29+09:00"
+  "created_at": "2026-12-10T19:15:52+09:00"
 }

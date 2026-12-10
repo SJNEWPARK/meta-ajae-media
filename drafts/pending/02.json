@@ -78,7 +78,13 @@
       "cards/20261210/draft02_bg1.jpg",
       "cards/20261210/draft02_bg2.jpg",
       "cards/20261210/draft02_bg3.jpg"
-    ]
+    ],
+    "video_path": "reels/20261210/draft02.mp4",
+    "video_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261210/draft02.mp4",
+    "cover_path": "reels/20261210/draft02_cover.jpg",
+    "cover_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261210/draft02_cover.jpg",
+    "duration": 20.79,
+    "rendered_at": "2026-12-10T20:34:33+09:00"
   },
   "alt_texts": [
     "테슬라와 스페이스X, 4천조 합병 무산.",

@@ -69,7 +69,13 @@
       "cards/20261211/draft03_bg1.jpg",
       "cards/20261211/draft03_bg2.jpg",
       "cards/20261211/draft03_bg3.jpg"
-    ]
+    ],
+    "video_path": "reels/20261211/draft03.mp4",
+    "video_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261211/draft03.mp4",
+    "cover_path": "reels/20261211/draft03_cover.jpg",
+    "cover_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261211/draft03_cover.jpg",
+    "duration": 18.48,
+    "rendered_at": "2026-12-11T21:20:42+09:00"
   },
   "alt_texts": [
     "전국민 AI 경진대회 성황리 폐막.",

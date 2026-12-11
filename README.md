@@ -20,7 +20,7 @@
 
 ---
 
-## 오늘의 카드뉴스 (2026-12-11 20:25 기준)
+## 오늘의 카드뉴스 (2026-12-11 21:20 기준)
 
 **초안 10개**가 올리기를 기다리고 있습니다. 올린 초안은 이 목록에서 사라지고, 올리지 않은 초안은 다음 초안이 만들어질 때 바뀝니다.
 
@@ -37,7 +37,7 @@
 <img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261211/draft01_05.png" width="150">
 </p>
 
-▶ 릴스 대본 준비됨 (영상은 아직 안 만듦 — Actions → **릴스 만들기**)
+▶ [릴스 23초 영상 보기](https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261211/draft01.mp4) <img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261211/draft01_cover.jpg" width="110">
 
 <details><summary>장별 제목 보기</summary>
 
@@ -99,7 +99,7 @@ CJ제일제당 잡곡과 미국 시장 공략 선언
 <img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261211/draft02_05.png" width="150">
 </p>
 
-▶ 릴스 대본 준비됨 (영상은 아직 안 만듦 — Actions → **릴스 만들기**)
+▶ [릴스 31초 영상 보기](https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261211/draft02.mp4) <img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261211/draft02_cover.jpg" width="110">
 
 <details><summary>장별 제목 보기</summary>
 
@@ -162,7 +162,7 @@ CJ제일제당 잡곡과 미국 시장 공략 선언
 <img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261211/draft03_05.png" width="150">
 </p>
 
-▶ 릴스 대본 준비됨 (영상은 아직 안 만듦 — Actions → **릴스 만들기**)
+▶ [릴스 18초 영상 보기](https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261211/draft03.mp4) <img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261211/draft03_cover.jpg" width="110">
 
 <details><summary>장별 제목 보기</summary>
 

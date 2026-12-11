@@ -76,7 +76,13 @@
       "cards/20261211/draft01_bg1.jpg",
       "cards/20261211/draft01_bg2.jpg",
       "cards/20261211/draft01_bg3.jpg"
-    ]
+    ],
+    "video_path": "reels/20261211/draft01.mp4",
+    "video_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261211/draft01.mp4",
+    "cover_path": "reels/20261211/draft01_cover.jpg",
+    "cover_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261211/draft01_cover.jpg",
+    "duration": 23.23,
+    "rendered_at": "2026-12-11T21:18:04+09:00"
   },
   "alt_texts": [
     "햇반 30년, 1조5000억 노린다.",

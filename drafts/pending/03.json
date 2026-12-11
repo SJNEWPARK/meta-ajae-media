@@ -1,111 +1,96 @@
 {
   "number": 3,
   "keyword": "AI",
-  "title": "[단독]\"다마고치 닮은 이거 뭐야?\" 폰 없어도 AI 쓸 수 있잖아…메타 '뮤즈 참' 써보니",
-  "source": "아시아경제",
-  "link": "https://www.asiae.co.kr/article/2026121008193847222",
-  "series_title": "폰 없이 쓰는 AI, 메타 '뮤즈 참'",
+  "title": "'500만명 참여' 전국민 AI 경진대회…내년엔 에이전트로 확대",
+  "source": "연합뉴스",
+  "link": "https://www.yna.co.kr/view/AKR20261211030300017",
+  "series_title": "전국민 AI 경진대회 성황리 폐막",
   "used_model": "gemini-3.5-flash-lite",
-  "article_count": 1,
-  "article_chars": 3532,
+  "article_count": 2,
+  "article_chars": 3691,
   "warnings": [
     "기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요."
   ],
   "card_titles": [
-    "폰 없이 쓰는 AI, 메타 '뮤즈 참'",
-    "299달러에 나온 메타의 AI 전용 단말기",
-    "빅테크의 AI 하드웨어 선점 경쟁 본격화",
-    "독립 통신과 휴대성에 대한 엇갈린 평가",
-    "모바일 생태계 변화와 남은 과제들"
+    "전국민 AI 경진대회 성황리 폐막",
+    "목표 웃돈 500만명 참여와 축제 개막",
+    "출범부터 DDP 페스티벌까지의 과정",
+    "공공기관과 민관이 함께 만든 성과",
+    "내년 AI 에이전트 도입과 외연 확대"
   ],
-  "caption": "📌 폰 없이 쓰는 AI, 메타 '뮤즈 참'\n다마고치 닮은 손안의 기기, 시장 반응은?\n\n✔️ 299달러에 나온 메타의 AI 전용 단말기\n✔️ 빅테크의 AI 하드웨어 선점 경쟁 본격화\n✔️ 독립 통신과 휴대성에 대한 엇갈린 평가\n✔️ 모바일 생태계 변화와 남은 과제들\n\n💬 메타아재 한마디: 스마트폰 없이 AI와 연결되는 새로운 시대의 서막.\n🗞️ 출처: 아시아경제 · 2026-12-10\n📷 사진: InvadingInvader / CC BY-SA 4.0 / Wikimedia Commons\n📷 사진: Dllu / CC BY-SA 4.0 / Wikimedia Commons\n📷 사진: KK IN HK / CC BY-SA 4.0 / Wikimedia Commons\n\n#메타아재 #테크 #카드뉴스 #뉴스정리 #메타 #미국소비자",
+  "caption": "📌 전국민 AI 경진대회 성황리 폐막\n목표치의 2배 넘는 500만명 참여\n\n✔️ 목표 웃돈 500만명 참여와 축제 개막\n✔️ 출범부터 DDP 페스티벌까지의 과정\n✔️ 공공기관과 민관이 함께 만든 성과\n✔️ 내년 AI 에이전트 도입과 외연 확대\n\n💬 메타아재 한마디: 내년엔 더 깊이 있는 AI 도전에 기대가 모인다\n🗞️ 출처: 연합뉴스 · 2026-12-11 / 디지털투데이 · 2026-12-11\n📷 사진: Eugene Lim / CC BY 2.0 / Wikimedia Commons\n\n#메타아재 #사회 #카드뉴스 #뉴스정리 #과학기술정보통신부 #배경훈부총리겸과기정통부장관",
   "reels": {
     "headline": [
-      "폰 없이 쓰는 AI 기기",
-      "메타 '뮤즈 참' 출시"
+      "500만명 참여 AI 경진대회",
+      "내년엔 에이전트로 확대"
     ],
     "sentences": [
       {
-        "text": "메타가 폰 없이도 AI를 쓸 수 있는 전용 단말기 '뮤즈 참'을 미국 시장에 선보였습니다.",
+        "text": "올해 3월에 출범한 전국민 AI 경진대회에 약 500만 명이 참여했습니다.",
         "caption": [
-          "폰 없이 쓰는 AI",
-          "메타 '뮤즈 참' 출시"
+          "전국민 AI 경진대회",
+          "약 500만 명 참여"
         ],
         "emotion": "surprised",
-        "badge": "메타 뮤즈 참"
+        "badge": "500만명 참여"
       },
       {
-        "text": "12월 3일부터 판매를 시작한 이 기기는 299달러 가격에 1년 데이터 서비스가 포함되어 있어요.",
+        "text": "당초 목표였던 200만 명을 크게 웃도는 성과를 기록했어요.",
         "caption": [
-          "가격은 299달러",
-          "1년 데이터 포함"
+          "당초 목표 200만 명",
+          "크게 웃도는 성과"
+        ],
+        "emotion": "happy",
+        "badge": "목표 2배 돌파"
+      },
+      {
+        "text": "민관 기업 30여 곳이 협력해 60여 개의 대회를 성공적으로 운영했습니다.",
+        "caption": [
+          "민관 기업 30여 곳 협력",
+          "60여 개 대회 운영"
         ],
         "emotion": "thinking",
-        "badge": "299달러"
+        "badge": "60여개 대회"
       },
       {
-        "text": "배터리는 최대 24시간 동안 사용할 수 있어서 휴대성이 좋다는 평가를 받고 있습니다.",
+        "text": "과기정통부는 내년에 AI 에이전트 대회를 신설해 온라인 참여 기회를 넓힐 계획입니다.",
         "caption": [
-          "배터리 최대 24시간",
-          "휴대성 강화"
+          "내년 AI 에이전트 신설",
+          "온라인 참여 확대"
         ],
         "emotion": "smile",
-        "badge": "24시간"
-      },
-      {
-        "text": "하지만 독립적인 통신 기능이 호평받는 한편, 답변 정확도 등에서는 엇갈린 평가가 나오고 있어요.",
-        "caption": [
-          "독립 통신은 호평",
-          "기능은 엇갈린 평가"
-        ],
-        "emotion": "serious",
-        "badge": "엇갈린 평가"
-      },
-      {
-        "text": "이 때문에 스마트폰 중심의 구도를 흔들고 AI 전용 단말기 경쟁이 본격화될지 주목됩니다.",
-        "caption": [
-          "스마트폰 구도 변화",
-          "AI 단말기 경쟁 시작"
-        ],
-        "emotion": "thinking",
-        "badge": "생태계 변화"
+        "badge": "내년 에이전트 확대"
       }
     ],
-    "credit": "자료: 아시아경제",
+    "credit": "자료: 연합뉴스",
     "source": "ai",
     "used_model": "gemini-3.5-flash-lite",
     "backgrounds": [
-      "cards/20261210/draft03_bg1.jpg",
-      "cards/20261210/draft03_bg2.jpg",
-      "cards/20261210/draft03_bg3.jpg"
-    ],
-    "video_path": "reels/20261210/draft03.mp4",
-    "video_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261210/draft03.mp4",
-    "cover_path": "reels/20261210/draft03_cover.jpg",
-    "cover_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261210/draft03_cover.jpg",
-    "duration": 28.23,
-    "rendered_at": "2026-12-10T20:36:23+09:00"
+      "cards/20261211/draft03_bg1.jpg",
+      "cards/20261211/draft03_bg2.jpg",
+      "cards/20261211/draft03_bg3.jpg"
+    ]
   },
   "alt_texts": [
-    "폰 없이 쓰는 AI, 메타 '뮤즈 참'.",
-    "299달러에 나온 메타의 AI 전용 단말기. 12월 3일 미국에서 뮤즈 참 매장 판매 시작 / 299달러 가격에 1년 데이터 서비스 포함 / 배터리 사용 시간은 최대 24시간 지원",
-    "빅테크의 AI 하드웨어 선점 경쟁 본격화. 9월 메타가 개인 AI 에이전트 뮤즈 공개 / 애플과 오픈AI 등도 전용 기기 개발 추진 / 기존 스마트워치도 AI 에이전트로 진화 중",
-    "독립 통신과 휴대성에 대한 엇갈린 평가. 독립적인 5G 통신과 상품 주문 기능은 호평 / 답변 정확도와 기억 능력 등 기능 불만 제기 / 스마트워치로 대체 가능한데 구매할지 의문",
-    "모바일 생태계 변화와 남은 과제들. 애플 중심의 스마트폰 접점 구도를 흔들 계기 / 스마트폰을 거치지 않는 AI 에이전트 경쟁 시작 / 전용 단말기의 실효성을 입증할지가 관건"
+    "전국민 AI 경진대회 성황리 폐막.",
+    "목표 웃돈 500만명 참여와 축제 개막. 올해 3월 출범한 경진대회에 약 500만명 참여 / 당초 목표였던 200만명을 크게 웃도는 성과 기록 / 과기정통부, 11일부터 사흘간 DDP서 페스티벌 개최",
+    "출범부터 DDP 페스티벌까지의 과정. 2026년 3월 ▸ 전국민 AI 경진대회 공식 출범 / 12월 ▸ 60여개 대회 거쳐 대규모 성과 달성 / 12월 11일 ▸ DDP에서 성과 공유 축제 개막",
+    "공공기관과 민관이 함께 만든 성과. 민관 기업 30여곳이 협력해 60여개 대회 운영 / 한국서부발전, 가스터빈 운영 사례로 대상 수상 / 인천국제공항공사, 공항 안전관리 사례로 대상",
+    "내년 AI 에이전트 도입과 외연 확대. 과기정통부, 내년 경진대회 온라인 참여 기회 확대 / 문제 해결할 AI 에이전트 및 피지컬 AI 대회 신설 / 배경훈 장관, 산업계와 함께 더 크게 발전시킬 계획"
   ],
   "image_paths": [
-    "cards/20261210/draft03_01.png",
-    "cards/20261210/draft03_02.png",
-    "cards/20261210/draft03_03.png",
-    "cards/20261210/draft03_04.png",
-    "cards/20261210/draft03_05.png"
+    "cards/20261211/draft03_01.png",
+    "cards/20261211/draft03_02.png",
+    "cards/20261211/draft03_03.png",
+    "cards/20261211/draft03_04.png",
+    "cards/20261211/draft03_05.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261210/draft03_01.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261210/draft03_02.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261210/draft03_03.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261210/draft03_04.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261210/draft03_05.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261211/draft03_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261211/draft03_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261211/draft03_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261211/draft03_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261211/draft03_05.png"
   ],
-  "created_at": "2026-12-10T19:07:55+09:00"
+  "created_at": "2026-12-11T20:18:21+09:00"
 }

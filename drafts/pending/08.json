@@ -1,110 +1,105 @@
 {
   "number": 8,
-  "keyword": "KBO",
-  "title": "‘新잠실 더비’로 시작하면→원태인-구자욱 매치도 된다…KBO ‘흥행’, 시작부터 폭발 [SS포커스]",
-  "source": "스포츠서울",
-  "link": "https://www.sportsseoul.com/news/read/1655677",
-  "series_title": "구자욱 SSG행 여파로 2027년 개막전 대구 대진",
+  "keyword": "부동산 분양",
+  "title": "“알아보기만 해도 쌓인다”… 미들맨2.0, 분양 앱에 리워드 도입",
+  "source": "전자신문",
+  "link": "https://www.etnews.com/20261208000125",
+  "series_title": "알아보기만 해도 쌓인다",
   "used_model": "gemini-3.5-flash-lite",
   "article_count": 1,
-  "article_chars": 1698,
+  "article_chars": 1050,
   "warnings": [
-    "기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요.",
-    "1장(표지) 제목이 31자로 길다. 22자 이내로 줄인다.",
-    "2장 제목이 27자로 길다. 22자 이내로 줄인다.",
-    "3장 제목이 26자로 길다. 22자 이내로 줄인다.",
-    "3장 bullet '2026년 12월 3일, 구자욱이 8년 총액 308억원에 SSG 이적'이 38자로 길다. 28자 이내로 줄인다.",
-    "3장 bullet '구자욱의 이탈 속 삼성이 원태인과 4년 총액 195억원에 계약'이 34자로 길다. 28자 이내로 줄인다.",
-    "3장의 숫자 '311'을(를) 기사 원문에서 그대로 찾을 수 없다. 기사 표기대로 고치거나 뺀다.",
-    "4장 제목이 25자로 길다. 22자 이내로 줄인다.",
-    "4장 bullet '15년 동안 뛴 삼성을 떠난 구자욱은 모든 비난을 감수 선언'이 33자로 길다. 28자 이내로 줄인다.",
-    "4장 role이 '양측 입장'인데 입장 대비(A ▸ / B ▸)가 없다. 대비할 당사자가 없으면 role을 '숫자로 보기'로 바꾼다.",
-    "5장 제목이 29자로 길다. 22자 이내로 줄인다.",
-    "5장 bullet 'KBO리그는 3년 연속 1000만 관중 돌파의 열기를 이어갈 전망'이 36자로 길다. 28자 이내로 줄인다.",
-    "5장 bullet 'KBO가 흥행과 이동 거리를 고려해 최종 일정을 조율할 예정'이 33자로 길다. 28자 이내로 줄인다.",
-    "4장 ajae_line이 19자로 길다. 14자 이내로 줄인다.",
-    "5장 ajae_line이 17자로 길다. 14자 이내로 줄인다."
+    "기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요."
   ],
   "card_titles": [
-    "구자욱 SSG행 여파로 2027년 개막전 대구 대진 성사",
-    "2026년 1위 삼성과 6위 SSG의 대구 개막전",
-    "구자욱 308억원 이적과 원태인 195억원 잔류",
-    "팬들의 실망 속 구자욱의 정면 돌파와 라이벌전",
-    "3년 연속 1000만 관중을 노리는 KBO리그 개막전"
+    "알아보기만 해도 쌓인다",
+    "분양 정보 탐색에 리워드 도입",
+    "발로 뛰며 찾은 고객의 불편함",
+    "소모적 시간 줄이고 혜택으로",
+    "12월 모바일 앱 무료 출시"
   ],
-  "caption": "📌 구자욱 SSG행 여파로 2027년 개막전 대구 대진 성사\n삼성 원태인과 SSG 구자욱의 맞대결 가능성\n\n✔️ 2026년 1위 삼성과 6위 SSG의 대구 개막전\n✔️ 구자욱 308억원 이적과 원태인 195억원 잔류\n✔️ 팬들의 실망 속 구자욱의 정면 돌파와 라이벌전\n✔️ 3년 연속 1000만 관중을 노리는 KBO리그 개막전\n\n💬 메타아재 한마디: 새 시즌 시작부터 별들의 전쟁이 펼쳐지네\n🗞️ 출처: 스포츠서울 · 2026-12-10\n📷 사진: WiiWii / CC BY 4.0 / Wikimedia Commons\n📷 사진: Neoalpha / CC0 / Wikimedia Commons\n📷 사진: Cyberdoomslayer / CC BY-SA 4.0 / Wikimedia Commons\n\n#메타아재 #스포츠 #카드뉴스 #뉴스정리 #KBO #삼성라이온즈",
+  "caption": "📌 알아보기만 해도 쌓인다\n태성에이치에스, 분양 앱 미들맨 2.0에 리워드 도입\n\n✔️ 분양 정보 탐색에 리워드 도입\n✔️ 발로 뛰며 찾은 고객의 불편함\n✔️ 소모적 시간 줄이고 혜택으로\n✔️ 12월 모바일 앱 무료 출시\n\n💬 메타아재 한마디: 국토부 인증 받은 플랫폼의 새로운 시도\n🗞️ 출처: 전자신문 · 2026-12-08\n※ 투자 권유가 아닌 정보 제공 목적입니다\n📷 사진: Ka Kit Pang / CC BY 3.0 / Wikimedia Commons\n📷 사진: Jacob Ljørring / CC BY-SA 4.0 / Wikimedia Commons\n\n#메타아재 #부동산테크 #카드뉴스 #뉴스정리 #태성에이치에스 #이주희",
   "reels": {
     "headline": [
-      "구자욱 SSG행 여파로",
-      "2027년 대구 개막전 성사"
+      "알아보기만 해도 쌓인다",
+      "분양 앱 미들맨 2.0 출시"
     ],
     "sentences": [
       {
-        "text": "구자욱 선수가 8년 총액 308억원에 SSG로 이적하면서 2027년 개막전 대진이 성사됐습니다.",
+        "text": "태성에이치에스가 12월 분양 정보 탐색에 포인트를 적립해주는 미들맨 2.0을 출시했습니다.",
         "caption": [
-          "구자욱 308억원 이적",
-          "2027년 개막전 대진"
+          "분양 앱 미들맨 2.0 출시",
+          "알아보기만 해도 쌓인다"
         ],
         "emotion": "surprised",
-        "badge": "308억원 이적"
+        "badge": "미들맨 2.0"
       },
       {
-        "text": "2026시즌 1위 삼성과 6위 SSG가 대구에서 맞붙게 되면서 원정팀 유니폼을 입은 구자욱 선수를 보게 됩니다.",
+        "text": "실제 분양 계약 여부와 상관없이 초기 단계부터 혜택을 받을 수 있는 구조인데요.",
         "caption": [
-          "2026시즌 1위 삼성",
-          "6위 SSG와 대구 격돌"
+          "계약 여부 상관없이",
+          "초기부터 혜택 제공"
         ],
         "emotion": "thinking",
-        "badge": "삼성 vs SSG"
+        "badge": "리워드 도입"
       },
       {
-        "text": "구자욱 선수의 이탈 속에서 삼성이 원태인 선수와 4년 총액 195억원에 계약을 체결했습니다.",
+        "text": "태성에이치에스는 1년간 전국 현장을 순회하며 고객의 불편함을 직접 확인했습니다.",
         "caption": [
-          "원태인 잔류",
-          "4년 총액 195억원"
+          "1년간 전국 현장 순회",
+          "고객 불편함 해소"
         ],
         "emotion": "serious",
-        "badge": "195억원 계약"
+        "badge": "1년 순회"
       },
       {
-        "text": "이 때문에 토종 에이스 원태인 선수와 구자욱 선수의 맞대결 가능성이 주목받고 있습니다.",
+        "text": "이 때문에 묻고 비교하는 활동이 그대로 돌아오는 합리적인 서비스를 경험할 수 있습니다.",
         "caption": [
-          "원태인 선발 투수",
-          "특급 맞대결 주목"
+          "비교하는 활동이",
+          "혜택으로 돌아온다"
+        ],
+        "emotion": "happy",
+        "badge": "양방향 매칭"
+      },
+      {
+        "text": "2026년 국토교통부 우수 부동산서비스 사업자 인증을 받은 애플리케이션은 무료로 제공됩니다.",
+        "caption": [
+          "국토교통부 인증 획득",
+          "애플리케이션 무료 제공"
         ],
         "emotion": "smile",
-        "badge": "원태인·구자욱"
+        "badge": "국토교통부 인증"
       }
     ],
-    "credit": "자료: 스포츠서울",
+    "credit": "자료: 전자신문",
     "source": "ai",
     "used_model": "gemini-3.5-flash-lite",
     "backgrounds": [
-      "cards/20261210/draft08_bg1.jpg",
-      "cards/20261210/draft08_bg2.jpg",
-      "cards/20261210/draft08_bg3.jpg"
+      "cards/20261211/draft08_bg1.jpg",
+      "cards/20261211/draft08_bg2.jpg",
+      "cards/20261211/draft08_bg3.jpg"
     ]
   },
   "alt_texts": [
-    "구자욱 SSG행 여파로 2027년 개막전 대구 대진 성사.",
-    "2026년 1위 삼성과 6위 SSG의 대구 개막전. 2027년 개막전은 2026시즌 최종 성적을 기준으로 편성 / 2026시즌 1위 삼성과 6위 SSG가 대구에서 격돌 예정 / 구자욱이 원정팀 유니폼을 입고 대구를 방문하는 그림",
-    "구자욱 308억원 이적과 원태인 195억원 잔류. 2026년 12월 3일, 구자욱이 8년 총액 308억원에 SSG 이적 / 노시환의 311억원을 넘어선 KBO리그 역대 최고액 기록 / 구자욱의 이탈 속 삼성이 원태인과 4년 총액 195억원에 계약",
-    "팬들의 실망 속 구자욱의 정면 돌파와 라이벌전. 15년 동안 뛴 삼성을 떠난 구자욱은 모든 비난을 감수 선언 / 토종 에이스 원태인이 삼성의 선발 투수로 나설 가능성 / 잠실구장 철거에 따라 LG와 두산의 개막전 일정 변수 존재",
-    "3년 연속 1000만 관중을 노리는 KBO리그 개막전. KBO리그는 3년 연속 1000만 관중 돌파의 열기를 이어갈 전망 / 신잠실야구장에서 LG와 두산의 신잠실 더비 성사 여부 주목 / KBO가 흥행과 이동 거리를 고려해 최종 일정을 조율할 예정"
+    "알아보기만 해도 쌓인다.",
+    "분양 정보 탐색에 리워드 도입. 주식회사 태성에이치에스 12월 미들맨 2.0 출시 / 신축 부동산 분양 정보 탐색 및 상담에 포인트 적립 / 실제 분양 계약 여부와 관계없이 초기 단계부터 혜택",
+    "발로 뛰며 찾은 고객의 불편함. 2016년 설립된 태성에이치에스 1년간 전국 현장 순회 / 개별 현장 수집과 상담 등 정보 탐색 과정의 높은 부담 / 신축 분양 시장 진입장벽 낮추기 위해 시스템 도입",
+    "소모적 시간 줄이고 혜택으로. 이주희 과장 ▸ 묻고 비교하는 활동이 돌아오는 구조 조성 / 희망 지역과 예산 기반 맞춤형 검색 및 실시간 확인 / 희망 조건 부합하는 상담사의 양방향 매칭 기능 적용",
+    "12월 모바일 앱 무료 출시. 2026년 국토교통부 우수 부동산서비스 사업자 인증 획득 / 미들맨 2.0 애플리케이션 통해 일반 고객에게 무료 제공 / 적립된 포인트는 서비스 내에서 사용 가능"
   ],
   "image_paths": [
-    "cards/20261210/draft08_01.png",
-    "cards/20261210/draft08_02.png",
-    "cards/20261210/draft08_03.png",
-    "cards/20261210/draft08_04.png",
-    "cards/20261210/draft08_05.png"
+    "cards/20261211/draft08_01.png",
+    "cards/20261211/draft08_02.png",
+    "cards/20261211/draft08_03.png",
+    "cards/20261211/draft08_04.png",
+    "cards/20261211/draft08_05.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261210/draft08_01.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261210/draft08_02.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261210/draft08_03.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261210/draft08_04.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261210/draft08_05.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261211/draft08_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261211/draft08_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261211/draft08_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261211/draft08_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261211/draft08_05.png"
   ],
-  "created_at": "2026-12-10T19:21:24+09:00"
+  "created_at": "2026-12-11T20:23:59+09:00"
 }

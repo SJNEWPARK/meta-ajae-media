@@ -1,0 +1,105 @@
+{
+  "number": 10,
+  "keyword": "KBO",
+  "title": "KBO 허구연 총재, 불멸의 3085안타 전설 故 장훈 추도식 참석…日 NPB 사카키바라 커미셔너와 회동",
+  "source": "스포츠서울 on MSN",
+  "link": "https://www.msn.com/ko-kr/sports/baseball/kbo-허구연-총재-불멸의-3085안타-전설-故-장훈-추도식-참석-日-npb-사카키바라-커미셔너와-회동/ar-AA2jkqgx",
+  "series_title": "허구연 총재, 도쿄에서 故 장훈 추모",
+  "used_model": "gemini-3.5-flash-lite",
+  "article_count": 3,
+  "article_chars": 1994,
+  "warnings": [
+    "기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요."
+  ],
+  "card_titles": [
+    "허구연 총재, 도쿄에서 故 장훈 추모",
+    "허구연 총재, 1박 2일 일정으로 도쿄 방문",
+    "한국 야구 발전에 기여한 故 장훈의 발자취",
+    "한일 대표팀 교류전 정례화에 뜻 모아",
+    "아시아 야구 동반 발전의 발판 마련"
+  ],
+  "caption": "📌 허구연 총재, 도쿄에서 故 장훈 추모\nNPB 커미셔너와 만나 한일 야구 교류 논의\n\n✔️ 허구연 총재, 1박 2일 일정으로 도쿄 방문\n✔️ 한국 야구 발전에 기여한 故 장훈의 발자취\n✔️ 한일 대표팀 교류전 정례화에 뜻 모아\n✔️ 아시아 야구 동반 발전의 발판 마련\n\n💬 메타아재 한마디: 한일 야구의 전설을 기리며 미래로 나아가는 발걸음\n🗞️ 출처: 스포츠서울 · 2026-12-10 / 스페셜타임스 · 2026-12-11 / 머니투데이 · 2026-12-11\n\n#메타아재 #스포츠 #카드뉴스 #뉴스정리 #허구연 #장훈",
+  "reels": {
+    "headline": [
+      "허구연 총재, 도쿄 방문",
+      "故 장훈 추모와 日 회동"
+    ],
+    "sentences": [
+      {
+        "text": "KBO 허구연 총재가 12월 9일부터 1박 2일 일정으로 일본 도쿄를 방문했습니다.",
+        "caption": [
+          "허구연 총재 도쿄 방문",
+          "12월 9일 일정 시작"
+        ],
+        "emotion": "thinking",
+        "badge": "도쿄 방문"
+      },
+      {
+        "text": "재일동포 야구 영웅이자 일본 통산 3085안타의 전설인 故 장훈의 추도식에 참석했는데요.",
+        "caption": [
+          "故 장훈 추도식 참석",
+          "통산 3085안타 전설"
+        ],
+        "emotion": "sad",
+        "badge": "3085안타"
+      },
+      {
+        "text": "이후 NPB 사카키바라 커미셔너와 공식 회동을 진행했습니다.",
+        "caption": [
+          "NPB 커미셔너 회동",
+          "한일 야구 교류 논의"
+        ],
+        "emotion": "smile",
+        "badge": "NPB 회동"
+      },
+      {
+        "text": "양국 수장은 한일 대표팀 간 교류전을 포함한 국제 경기 정례화에 뜻을 모았습니다.",
+        "caption": [
+          "한일 대표팀 교류전",
+          "국제 경기 정례화"
+        ],
+        "emotion": "happy",
+        "badge": "교류전 정례화"
+      },
+      {
+        "text": "결국 아시아 야구의 동반 발전을 위해 지속적인 소통을 이어가기로 했습니다.",
+        "caption": [
+          "아시아 야구 동반 발전",
+          "지속적인 소통 협력"
+        ],
+        "emotion": "smile",
+        "badge": "동반 발전"
+      }
+    ],
+    "credit": "자료: 스포츠서울 on MSN",
+    "source": "ai",
+    "used_model": "gemini-3.5-flash-lite",
+    "backgrounds": [
+      "cards/20261211/draft10_bg1.jpg",
+      "cards/20261211/draft10_bg2.jpg",
+      "cards/20261211/draft10_bg3.jpg"
+    ]
+  },
+  "alt_texts": [
+    "허구연 총재, 도쿄에서 故 장훈 추모.",
+    "허구연 총재, 1박 2일 일정으로 도쿄 방문. KBO 허구연 총재가 12월 9일부터 도쿄를 방문함 / 재일동포 야구 영웅 故 장훈의 추도식에 참석함 / 일본프로야구기구 커미셔너와 공식 회동을 진행함",
+    "한국 야구 발전에 기여한 故 장훈의 발자취. 1940년 일본 히로시마 출생의 재일동포 2세임 / 1981년 은퇴까지 일본 통산 2752경기에 출장함 / 1982년 KBO 총재 특별보좌역을 맡아 출범을 도움",
+    "한일 대표팀 교류전 정례화에 뜻 모아. KBO와 NPB 수장이 만나 교류 확대 방안을 논의함 / 한일 대표팀 간 교류전을 포함한 국제 경기 정례화 / 리그 운영 전반에 걸쳐 지속적인 소통을 이어가기로 함",
+    "아시아 야구 동반 발전의 발판 마련. 양국 대표팀 교류전으로 아시아 야구 발전을 모색함 / 리그 운영과 관련된 제반 사항의 협조를 계속 이어감 / 재일동포 선수의 가교 역할을 기리며 협력을 강화함"
+  ],
+  "image_paths": [
+    "cards/20261211/draft10_01.png",
+    "cards/20261211/draft10_02.png",
+    "cards/20261211/draft10_03.png",
+    "cards/20261211/draft10_04.png",
+    "cards/20261211/draft10_05.png"
+  ],
+  "image_urls": [
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261211/draft10_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261211/draft10_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261211/draft10_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261211/draft10_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261211/draft10_05.png"
+  ],
+  "created_at": "2026-12-11T20:25:04+09:00"
+}

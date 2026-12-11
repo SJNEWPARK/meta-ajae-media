@@ -1,114 +1,97 @@
 {
   "number": 6,
   "keyword": "수도권 청약",
-  "title": "수도권 아파트 39세대 당첨된 청약통장 불법 거래…118명 검거",
-  "source": "아시아경제",
-  "link": "https://www.asiae.co.kr/article/2026120111322371530",
-  "series_title": "청약통장 불법 거래로 39세대 부정 당첨",
+  "title": "12월 셋째 주 전국 8곳 청약…서초·용인 등 수도권 대거 출격",
+  "source": "파이낸셜뉴스 on MSN",
+  "link": "https://www.msn.com/ko-kr/money/일반/12월-셋째-주-전국-8곳-청약-서초-용인-등-수도권-대거-출격/ar-AA2jjGWO",
+  "series_title": "수도권에 1671가구 청약 집중",
   "used_model": "gemini-3.5-flash-lite",
   "article_count": 3,
-  "article_chars": 5582,
+  "article_chars": 3793,
   "warnings": [
     "기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요.",
-    "3장 제목이 26자로 길다. 22자 이내로 줄인다.",
-    "'62건'이(가) 2장과 4장에 반복된다. 한 장에만 쓰고 다른 장은 새 정보로 바꾼다.",
-    "4장 role이 '양측 입장'인데 입장 대비(A ▸ / B ▸)가 없다. 대비할 당사자가 없으면 role을 '숫자로 보기'로 바꾼다.",
-    "'39세'이(가) 2장과 5장에 반복된다. 한 장에만 쓰고 다른 장은 새 정보로 바꾼다.",
-    "5장 comment가 33자로 길다. 25자 이내로 줄인다.",
-    "2장 ajae_line이 19자로 길다. 14자 이내로 줄인다.",
-    "3장 ajae_line이 18자로 길다. 14자 이내로 줄인다.",
-    "4장 ajae_line이 19자로 길다. 14자 이내로 줄인다.",
-    "5장 ajae_line이 24자로 길다. 14자 이내로 줄인다."
+    "3장 ajae_line이 17자로 길다. 14자 이내로 줄인다."
   ],
   "card_titles": [
-    "청약통장 불법 거래로 39세대 부정 당첨",
-    "청약통장 사고팔아 39채 가로챈 일당",
-    "SNS 미끼 광고로 통장 모으고 군인까지 노렸다",
-    "금품 주고 통장 넘긴 명의자와 브로커들",
-    "공급계약 취소 통보와 추가 수사 진행"
+    "수도권에 1671가구 청약 집중",
+    "전국 8곳에서 총 1821가구 청약 진행",
+    "서초 롯데캐슬부터 고덕까지 일정이 줄줄이",
+    "강남권 소형 신축과 반도체 배후단지로 관심",
+    "강남권 소형 단지와 배후단지 청약 성적 주목"
   ],
-  "caption": "📌 청약통장 불법 거래로 39세대 부정 당첨\n브로커 등 118명 무더기 검거\n\n✔️ 청약통장 사고팔아 39채 가로챈 일당\n✔️ SNS 미끼 광고로 통장 모으고 군인까지 노렸다\n✔️ 금품 주고 통장 넘긴 명의자와 브로커들\n✔️ 공급계약 취소 통보와 추가 수사 진행\n\n💬 메타아재 한마디: 불법 청약은 공급계약 취소는 물론 엄중한 처벌로 이어집니다.\n🗞️ 출처: 아시아경제 · 2026-12-01 / 세계일보 · 2026-12-01 / 파이낸셜뉴스 · 2026-12-01\n📷 사진: hyolee2 / CC BY-SA 3.0 / Wikimedia Commons\n📷 사진: TheSanFranRacer / CC BY-SA 4.0 / Wikimedia Commons\n\n#메타아재 #사회 #카드뉴스 #뉴스정리 #서울경찰청광역범죄수사대 #청약브로커",
+  "caption": "📌 수도권에 1671가구 청약 집중\n서초·용인 등 분양가상한제 단지 대거 출격\n\n✔️ 전국 8곳에서 총 1821가구 청약 진행\n✔️ 서초 롯데캐슬부터 고덕까지 일정이 줄줄이\n✔️ 강남권 소형 신축과 반도체 배후단지로 관심\n✔️ 강남권 소형 단지와 배후단지 청약 성적 주목\n\n💬 메타아재 한마디: 연말 수도권 알짜 청약 시장의 열기가 이어지는 중\n🗞️ 출처: 파이낸셜뉴스 · 2026-12-10 / 위클리오늘 · 2026-12-11\n※ 투자 권유가 아닌 정보 제공 목적입니다\n📷 사진: TheSanFranRacer / CC BY-SA 4.0 / Wikimedia Commons\n📷 사진: Jacob Ljørring / CC BY-SA 4.0 / Wikimedia Commons\n📷 사진: 안우석 / CC BY-SA 3.0 / Wikimedia Commons\n\n#메타아재 #부동산청약 #카드뉴스 #뉴스정리 #리얼투데이 #롯데건설",
   "reels": {
     "headline": [
-      "수도권 아파트 39채",
-      "청약통장 불법거래 118명 검거"
+      "12월 셋째 주 1821가구 청약",
+      "수도권 91.8% 집중 출격"
     ],
     "sentences": [
       {
-        "text": "청약통장을 불법으로 거래해서 수도권 아파트 39세대를 가로챈 일당이 붙잡혔습니다.",
+        "text": "이번 주 전국 8곳에서 총 1821가구 청약이 진행됩니다.",
         "caption": [
-          "수도권 아파트 39세대",
-          "청약통장 불법 거래 발각"
+          "전국 8곳에서",
+          "1821가구 청약"
         ],
         "emotion": "surprised",
-        "badge": "총 118명 검거"
+        "badge": "1821가구"
       },
       {
-        "text": "브로커들이 SNS 광고와 군인아파트 전단지로 통장을 모았고, 명의자들은 금품을 받았어요.",
+        "text": "이 중 91.8%에 달하는 물량이 수도권에 집중됐어요.",
         "caption": [
-          "SNS 광고와 전단지로",
-          "청약통장 무더기 매집"
+          "물량의 91.8%가",
+          "수도권에 집중"
         ],
         "emotion": "thinking",
-        "badge": "300~2천만 원"
+        "badge": "수도권 91.8%"
       },
       {
-        "text": "이들이 아파트 62건에 청약해 받아낸 부정 당첨 분양가는 무려 419억 원에 달합니다.",
+        "text": "특히 서초 롯데캐슬 아트팰리스와 용인반도체클러스터 단지가 포함됐습니다.",
         "caption": [
-          "아파트 62건 청약 신청",
-          "분양가 기준 419억 원"
+          "서초 롯데캐슬",
+          "용인 등 대거 출격"
         ],
-        "emotion": "serious",
-        "badge": "419억 원 상당"
+        "emotion": "smile",
+        "badge": "서초·용인"
       },
       {
-        "text": "결국 서울경찰청이 주택법 위반 혐의로 총 118명을 검거했습니다.",
+        "text": "분양가상한제 적용 단지와 배후단지로 관심이 쏠리고 있어요.",
         "caption": [
-          "서울경찰청 광역수사대",
-          "주택법 위반 118명 검거"
+          "분양가상한제 단지",
+          "실수요자 관심 집중"
         ],
-        "emotion": "angry",
-        "badge": "주택법 위반"
-      },
-      {
-        "text": "부정 당첨된 39세대에는 계약 취소와 과세 조치가 통보됐습니다.",
-        "caption": [
-          "부정 당첨 39세대",
-          "계약 취소 및 과세 조치"
-        ],
-        "emotion": "worried",
-        "badge": "계약 취소 통보"
+        "emotion": "happy",
+        "badge": "실수요 관심"
       }
     ],
-    "credit": "자료: 아시아경제",
+    "credit": "자료: 파이낸셜뉴스 on MSN",
     "source": "ai",
     "used_model": "gemini-3.5-flash-lite",
     "backgrounds": [
-      "cards/20261210/draft06_bg1.jpg",
-      "cards/20261210/draft06_bg2.jpg",
-      "cards/20261210/draft06_bg3.jpg"
+      "cards/20261211/draft06_bg1.jpg",
+      "cards/20261211/draft06_bg2.jpg",
+      "cards/20261211/draft06_bg3.jpg"
     ]
   },
   "alt_texts": [
-    "청약통장 불법 거래로 39세대 부정 당첨.",
-    "청약통장 사고팔아 39채 가로챈 일당. 서울경찰청, 주택법 위반 혐의로 118명 검거 / 수도권 아파트 62건 청약해 39세대 분양권 획득 / 부정 당첨된 아파트 분양가 기준 총 419억원 상당",
-    "SNS 미끼 광고로 통장 모으고 군인까지 노렸다. 2021년 8월부터 수도권 분양시장 무대로 조직적 거래 / SNS 미끼 광고로 다자녀 특별공급 통장 보유자 유인 / 군인아파트에 전단 뿌려 장기복무 군인 통장도 매집",
-    "금품 주고 통장 넘긴 명의자와 브로커들. 명의자들, 300만~2000만원 받고 통장과 서류 양도 / 브로커들, 확보한 청약 자격으로 아파트 62건 신청 / 군인 11명 명의로 서울 반포동 아파트 2건 당첨 확인",
-    "공급계약 취소 통보와 추가 수사 진행. 부정 당첨 39세대에 계약 취소 및 과세 조치 통보 / 경찰, 아파트 전매 여부와 범죄 수익금 전수 조사 방침 / 압수물 분석 통해 청약통장 양도자 추가 조사 예정"
+    "수도권에 1671가구 청약 집중.",
+    "전국 8곳에서 총 1821가구 청약 진행. 리얼투데이에 따르면 14일부터 20일 사이 청약 접수 / 조합원 취소분과 민간임대 및 공공분양 주택 포함 물량 / 전체 공급 물량의 91.8%가 수도권 지역에 집중",
+    "서초 롯데캐슬부터 고덕까지 일정이 줄줄이. 15일, 서초 롯데캐슬 아트팰리스 146가구 일반분양 / 16일, 용인반도체클러스터 라온프라이빗 564가구 청약 / 18일, 평택 힐스테이트 고덕엘리스트 견본주택 개관",
+    "강남권 소형 신축과 반도체 배후단지로 관심. 분양가상한제 적용받는 서초 롯데캐슬 아트팰리스에 주목 / 지난 4월 아크로 드 서초 1순위 평균 1099대 1 기록 / 삼성전자 평택캠퍼스 인근 고덕엘리스트에도 실수요 유입",
+    "강남권 소형 단지와 배후단지 청약 성적 주목. 도보권 지하철역과 법조타운 인접한 서초 단지 청약 진행 / 의왕역 한신더휴 조합원 취소분 16가구 1순위 청약 접수 / 수도권 중심의 실수요자 관심이 청약 시장에 반영"
   ],
   "image_paths": [
-    "cards/20261210/draft06_01.png",
-    "cards/20261210/draft06_02.png",
-    "cards/20261210/draft06_03.png",
-    "cards/20261210/draft06_04.png",
-    "cards/20261210/draft06_05.png"
+    "cards/20261211/draft06_01.png",
+    "cards/20261211/draft06_02.png",
+    "cards/20261211/draft06_03.png",
+    "cards/20261211/draft06_04.png",
+    "cards/20261211/draft06_05.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261210/draft06_01.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261210/draft06_02.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261210/draft06_03.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261210/draft06_04.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261210/draft06_05.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261211/draft06_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261211/draft06_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261211/draft06_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261211/draft06_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261211/draft06_05.png"
   ],
-  "created_at": "2026-12-10T19:15:52+09:00"
+  "created_at": "2026-12-11T20:20:55+09:00"
 }

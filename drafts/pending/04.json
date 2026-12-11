@@ -1,107 +1,105 @@
 {
   "number": 4,
   "keyword": "AI",
-  "title": "AI 도움 받아 기사 작성? AI 아나운서 진행? 언론인들은 어떻게 생각할까",
-  "source": "미디어오늘 on MSN",
-  "link": "https://www.msn.com/ko-kr/news/other/ai-도움-받아-기사-작성-ai-아나운서-진행-언론인들은-어떻게-생각할까/ar-AA2jbHpH",
-  "series_title": "AI가 답 알려주면, 혼자 풀 땐 더 빨리 포기",
-  "used_model": "gemma-4-31b-it",
-  "article_count": 3,
-  "article_chars": 4284,
+  "title": "AI 열풍 뒤에 쌓인 빚…청구일이 다가오고 있다",
+  "source": "한겨레",
+  "link": "https://www.hani.co.kr/arti/science/future/1291563.html",
+  "series_title": "AI 열풍 뒤에 쌓인 빚, 청구일이 다가온다",
+  "used_model": "gemini-3.5-flash-lite",
+  "article_count": 1,
+  "article_chars": 5454,
   "warnings": [
-    "Gemini가 모두 붐벼서 Gemma(gemma-4-31b-it)가 작성했어요. 문장을 한 번 더 확인해 주세요.",
-    "기본 모델이 붐벼서 gemma-4-31b-it(으)로 대신 작성했어요.",
-    "1장(표지) 제목이 26자로 길다. 22자 이내로 줄인다."
+    "기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요."
   ],
   "card_titles": [
-    "AI가 답 알려주면, 혼자 풀 땐 더 빨리 포기",
-    "AI 도움 후 정답률 급락, 포기 속도 증가",
-    "즉각적인 정답 환경이 '인내심' 앗아가",
-    "단 10분 AI 사용이 가져온 능력 변화",
-    "정답 제공보다 '단계적 안내'로 진화해야"
+    "AI 열풍 뒤에 쌓인 빚, 청구일이 다가온다",
+    "AI 효과 보이지 않는 95%와 빚의 질주",
+    "영업 현금 흐름 대신 회사채와 순환 금융",
+    "시가총액과 설비투자에서 가장 높은 AI 비중",
+    "이자의 날 전에 던질 세 질문"
   ],
-  "caption": "📌 AI가 답 알려주면, 혼자 풀 땐 더 빨리 포기\nUC버클리 연구진이 밝힌 AI 의존의 함정\n\n✔️ AI 도움 후 정답률 급락, 포기 속도 증가\n✔️ 즉각적인 정답 환경이 '인내심' 앗아가\n✔️ 단 10분 AI 사용이 가져온 능력 변화\n✔️ 정답 제공보다 '단계적 안내'로 진화해야\n\n💬 메타아재 한마디: 정답만 주는 AI보다 생각하게 돕는 AI가 필요함\n🗞️ 출처: ZD넷 코리아 · 2026-10-28\n📷 사진: Gku / CC BY-SA 3.0 / Wikimedia Commons\n📷 사진: JPxG / Public domain / Wikimedia Commons\n\n#메타아재 #사회IT #카드뉴스 #뉴스정리 #미국UC버클리공동연구진 #브라이언크리스천연구원",
+  "caption": "📌 AI 열풍 뒤에 쌓인 빚, 청구일이 다가온다\n주가 뒤에 숨겨진 빚과 투자금 회수의 진실\n\n✔️ AI 효과 보이지 않는 95%와 빚의 질주\n✔️ 영업 현금 흐름 대신 회사채와 순환 금융\n✔️ 시가총액과 설비투자에서 가장 높은 AI 비중\n✔️ 이자의 날 전에 던질 세 질문\n\n💬 메타아재 한마디: 주가는 마음을 바꿔도 이자를 낼 날은 다가온다\n🗞️ 출처: 한겨레 · 2026-12-11\n※ 투자 권유가 아닌 정보 제공 목적입니다\n📷 사진: IMarcoHerrera / CC BY-SA 4.0 / Wikimedia Commons\n📷 사진: JPxG / Public domain / Wikimedia Commons\n📷 사진: Unknown author Unknown author / Public domain / Wikimedia Commons\n\n#메타아재 #증권경제 #카드뉴스 #뉴스정리 #빅테크 #국제결제은행BIS",
   "reels": {
     "headline": [
-      "AI 도움 10분 받았더니",
-      "혼자 풀 땐 포기 더 빨라"
+      "AI 투자 붐 뒤에 쌓인 빚",
+      "2026년 청구일이 다가온다"
     ],
     "sentences": [
       {
-        "text": "미국 UC버클리 연구진이 AI 의존의 함정을 밝혔습니다.",
+        "text": "AI 인프라 투자는 붐 시작 이후 3년 만에 네 배로 늘었습니다.",
         "caption": [
-          "UC버클리 연구진",
-          "AI 의존의 함정 발표"
+          "투자 붐 시작 3년 만에",
+          "네 배로 늘어난 인프라"
         ],
         "emotion": "thinking",
-        "badge": "UC버클리 연구"
+        "badge": "투자 4배 증가"
       },
       {
-        "text": "수학과 독해 문제 실험에 총 1222명이 참여했는데요.",
+        "text": "하지만 조사 대상 조직의 약 95%는 AI 효과가 손익에 미미합니다.",
         "caption": [
-          "수학·독해 실험",
-          "총 1222명 참여"
-        ],
-        "emotion": "serious",
-        "badge": "참여 1222명"
-      },
-      {
-        "text": "단 10분 동안 AI 도움을 받은 뒤 사용을 중단하자, 정답률이 빠르게 하락했습니다.",
-        "caption": [
-          "10분 AI 도움 받은 후",
-          "정답률 빠르게 하락"
-        ],
-        "emotion": "surprised",
-        "badge": "10분 AI 사용"
-      },
-      {
-        "text": "즉각적인 정답 환경에 익숙해져서 혼자 풀 때는 더 빨리 포기하게 된 것입니다.",
-        "caption": [
-          "즉각적인 정답 환경",
-          "혼자 풀 땐 포기 빨라져"
+          "조사 대상의 약 95%",
+          "손익 효과는 미미해요"
         ],
         "emotion": "worried",
-        "badge": "빠른 포기"
+        "badge": "효과 95% 미미"
       },
       {
-        "text": "결국 정답만 주는 방식보다 단계적 안내로 발전할 필요가 있다는 지적입니다.",
+        "text": "이 때문에 2026년 8월까지 빅테크의 회사채 발행은 2200억달러를 돌파했습니다.",
         "caption": [
-          "정답만 주는 방식 대신",
-          "단계적 안내 필요"
+          "회사채 발행 급증",
+          "2200억달러 돌파"
         ],
         "emotion": "serious",
-        "badge": "단계적 안내"
+        "badge": "회사채 2200억$"
+      },
+      {
+        "text": "결국 오픈AI는 분기 영업손실이 100억달러를 넘으며 우려를 키우고 있습니다.",
+        "caption": [
+          "오픈AI 분기 영업손실",
+          "100억달러 넘어"
+        ],
+        "emotion": "angry",
+        "badge": "손실 100억$"
+      },
+      {
+        "text": "이 가치가 이야기에서 오는지 현금에서 오는지 스스로 점검해야 합니다.",
+        "caption": [
+          "이야기에서 올까",
+          "현금에서 올까 점검"
+        ],
+        "emotion": "thinking",
+        "badge": "가치 점검"
       }
     ],
-    "credit": "자료: 미디어오늘 on MSN",
+    "credit": "자료: 한겨레",
     "source": "ai",
     "used_model": "gemini-3.5-flash-lite",
     "backgrounds": [
-      "cards/20261210/draft04_bg1.jpg",
-      "cards/20261210/draft04_bg2.jpg",
-      "cards/20261210/draft04_bg3.jpg"
+      "cards/20261211/draft04_bg1.jpg",
+      "cards/20261211/draft04_bg2.jpg",
+      "cards/20261211/draft04_bg3.jpg"
     ]
   },
   "alt_texts": [
-    "AI가 답 알려주면, 혼자 풀 땐 더 빨리 포기.",
-    "AI 도움 후 정답률 급락, 포기 속도 증가. UC버클리 연구진, 수학·독해 문제로 AI 영향 분석 / AI 도움 후 사용 중단 시 정답률 빠르게 하락 / AI 없이 푼 집단은 상대적으로 안정적 성과 유지",
-    "즉각적인 정답 환경이 '인내심' 앗아가. AI의 즉각적 정답 제공 환경에 익숙해짐 / 스스로 고민하는 과정이 비효율적으로 느껴짐 / 어려움을 견디는 경험 감소로 쉽게 포기함",
-    "단 10분 AI 사용이 가져온 능력 변화. 1222명 - 수학·독해 실험에 참여한 총 인원 / 10분 - 문제 풀이 중 AI 도움을 받은 시간 / 15개 - 1차 실험에서 푼 기초 분수 문제 수",
-    "정답 제공보다 '단계적 안내'로 진화해야. 정답만 주는 방식보다 단계적 안내로 발전 필요 / AI 의존 시 문제 해결 지속성 떨어지는 결과 초래 / 장기적 지능·학습 능력 저하 여부는 미입증 상태"
+    "AI 열풍 뒤에 쌓인 빚, 청구일이 다가온다.",
+    "AI 효과 보이지 않는 95%와 빚의 질주. 조사 대상 조직의 약 95%는 AI 효과가 손익에 미미 / AI 인프라 투자는 붐 시작 이후 3년 만에 네 배로 증가 / 2026년 빅테크 설비투자 7천억~8천억달러 전망",
+    "영업 현금 흐름 대신 회사채와 순환 금융. 빅테크 회사채 발행은 2026년 8월 2200억달러 돌파 / 재무제표에 잡히지 않는 부외 차입과 순환 금융 급증 / 오픈AI 분기 영업손실 100억달러 넘으며 우려 증대",
+    "시가총액과 설비투자에서 가장 높은 AI 비중. 2025년 AI 시총 비중 미국 40%와 한국 39% / 2024년 한국 AI 설비투자 비중 26%로 미국 웃돌아 / 기업이 빚 못 갚으면 노후 자금까지 손실 위험",
+    "이자의 날 전에 던질 세 질문. 이 회사는 누구의 돈으로 무엇을 사서 파는지 확인 / 이 가치가 이야기에서 오는지 현금에서 오는지 점검 / 내가 사는 이유가 계산인지 불안인지 스스로 묻기"
   ],
   "image_paths": [
-    "cards/20261210/draft04_01.png",
-    "cards/20261210/draft04_02.png",
-    "cards/20261210/draft04_03.png",
-    "cards/20261210/draft04_04.png",
-    "cards/20261210/draft04_05.png"
+    "cards/20261211/draft04_01.png",
+    "cards/20261211/draft04_02.png",
+    "cards/20261211/draft04_03.png",
+    "cards/20261211/draft04_04.png",
+    "cards/20261211/draft04_05.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261210/draft04_01.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261210/draft04_02.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261210/draft04_03.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261210/draft04_04.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261210/draft04_05.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261211/draft04_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261211/draft04_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261211/draft04_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261211/draft04_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261211/draft04_05.png"
   ],
-  "created_at": "2026-12-10T19:12:43+09:00"
+  "created_at": "2026-12-11T20:19:17+09:00"
 }

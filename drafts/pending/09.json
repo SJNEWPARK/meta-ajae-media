@@ -1,0 +1,97 @@
+{
+  "number": 9,
+  "keyword": "부동산 분양",
+  "title": "규제지역 미분양, LH가 사준다…분양가·감정가 중 낮은 가격 최대 100% 보장 [부동산360]",
+  "source": "헤럴드경제 on MSN",
+  "link": "https://www.msn.com/ko-kr/news/other/규제지역-미분양-lh가-사준다-분양가-감정가-중-낮은-가격-최대-100-보장-부동산360/ar-AA2jeTsk",
+  "series_title": "규제지역 미분양, LH가 최대 100% 매입",
+  "used_model": "gemini-3.5-flash-lite",
+  "article_count": 3,
+  "article_chars": 5519,
+  "warnings": [
+    "기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요.",
+    "3장 bullet '서울 주택분 종부세 대상 45만 9263명으로 40.1% 급증'이 34자로 길다. 28자 이내로 줄인다."
+  ],
+  "card_titles": [
+    "규제지역 미분양, LH가 최대 100% 매입",
+    "수도권 미분양 LH 매입확약 시행",
+    "착공 부진과 세금·금리 이중 압박",
+    "사업자 안전망 확보와 적정성 심사",
+    "주택공급 통합지원센터 가동"
+  ],
+  "caption": "📌 규제지역 미분양, LH가 최대 100% 매입\n정부, 주택공급 지원방안 발표와 통합지원센터 출범\n\n✔️ 수도권 미분양 LH 매입확약 시행\n✔️ 착공 부진과 세금·금리 이중 압박\n✔️ 사업자 안전망 확보와 적정성 심사\n✔️ 주택공급 통합지원센터 가동\n\n💬 메타아재 한마디: 미분양 매입확약으로 공급 불안이 해소될지 지켜본다.\n🗞️ 출처: 헤럴드경제 · 2026-12-09 / 서울경제 · 2026-11-27 / 파이낸셜뉴스 · 2026-12-10\n※ 투자 권유가 아닌 정보 제공 목적입니다\n📷 사진: Narubaru7 / CC BY-SA 4.0 / Wikimedia Commons\n📷 사진: Minseong Kim / CC BY-SA 4.0 / Wikimedia Commons\n📷 사진: Republic of Korea / CC BY-SA 2.0 / Wikimedia Commons\n\n#메타아재 #부동산정책 #카드뉴스 #뉴스정리 #국토교통부 #한국토지주택공사LH",
+  "reels": {
+    "headline": [
+      "규제지역 미분양 주택",
+      "LH가 최대 100% 매입"
+    ],
+    "sentences": [
+      {
+        "text": "정부가 수도권 민간택지 미분양 주택을 LH가 최대 100% 매입하기로 했습니다.",
+        "caption": [
+          "수도권 민간택지 미분양",
+          "LH가 최대 100% 매입"
+        ],
+        "emotion": "surprised",
+        "badge": "최대 100% 보장"
+      },
+      {
+        "text": "분양가와 감정가 중 낮은 가격을 기준으로 삼아 사업자들의 안전망을 확보합니다.",
+        "caption": [
+          "분양가·감정가 중 낮은 가격",
+          "사업자 안전망 확보"
+        ],
+        "emotion": "thinking",
+        "badge": "기준가 매입"
+      },
+      {
+        "text": "최근 수도권 착공 물량이 목표의 절반 수준에 그치고 금리 압박까지 겹쳤기 때문입니다.",
+        "caption": [
+          "착공 물량 목표의 절반",
+          "금리 압박까지 겹쳐"
+        ],
+        "emotion": "serious",
+        "badge": "착공 부진"
+      },
+      {
+        "text": "결국 PF 조달이 원활해져 적기 착공이 이뤄질 수 있도록 지원을 강화합니다.",
+        "caption": [
+          "PF 조달 원활화로",
+          "적기 착공 유도"
+        ],
+        "emotion": "smile",
+        "badge": "적기 착공"
+      }
+    ],
+    "credit": "자료: 헤럴드경제 on MSN",
+    "source": "ai",
+    "used_model": "gemini-3.5-flash-lite",
+    "backgrounds": [
+      "cards/20261211/draft09_bg1.jpg",
+      "cards/20261211/draft09_bg2.jpg",
+      "cards/20261211/draft09_bg3.jpg"
+    ]
+  },
+  "alt_texts": [
+    "규제지역 미분양, LH가 최대 100% 매입.",
+    "수도권 미분양 LH 매입확약 시행. 국토부, LH 매입확약을 수도권 민간택지로 확대 / 분양가·감정가 중 낮은 금액 기준 최대 100% 인정 / 인허가 완료된 전용 30~85㎡ 주택 대상 적용",
+    "착공 부진과 세금·금리 이중 압박. 수도권 착공 물량은 목표의 절반 수준에 그침 / 서울 주택분 종부세 대상 45만 9263명으로 40.1% 급증 / 한국은행 기준금리 3.25% 인상으로 압박 가중",
+    "사업자 안전망 확보와 적정성 심사. 국토부 ▸ PF 조달 원활화로 적기 착공 유도 / 투자자 ▸ 금리 추가 인상 시나리오 대비 필요 / 정부 ▸ 도덕적 해이 방지 위해 분양가 엄격 심사",
+    "주택공급 통합지원센터 가동. 인허가·금융 문제 해결할 통합지원센터 가동 / 수도권 8개 권역 전담팀 배치해 현장밀착 지원 / 내년 상반기 착공 실적과 미분양 해소 효과 점검"
+  ],
+  "image_paths": [
+    "cards/20261211/draft09_01.png",
+    "cards/20261211/draft09_02.png",
+    "cards/20261211/draft09_03.png",
+    "cards/20261211/draft09_04.png",
+    "cards/20261211/draft09_05.png"
+  ],
+  "image_urls": [
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261211/draft09_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261211/draft09_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261211/draft09_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261211/draft09_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261211/draft09_05.png"
+  ],
+  "created_at": "2026-12-11T20:24:27+09:00"
+}

@@ -1,111 +1,103 @@
 {
   "number": 2,
   "keyword": "경제",
-  "title": "[경제읽기] 테슬라·스페이스X 합병무산…'머스크 제국' 제동",
-  "source": "연합뉴스",
-  "link": "https://www.yna.co.kr/view/MYH20261208010900038",
-  "series_title": "테슬라와 스페이스X, 4천조 합병 무산",
-  "used_model": "gemini-3.5-flash-lite",
+  "title": "경제·외교 성과 강조한 이재명 대통령… 양극화 극복 과제",
+  "source": "시사위크 on MSN",
+  "link": "https://www.msn.com/ko-kr/news/other/경제-외교-성과-강조한-이재명-대통령-양극화-극복-과제/ar-AA2jjgL1",
+  "series_title": "성장률 4%대 전망과 825조 예산",
+  "used_model": "gemini-3.8-flash",
   "article_count": 3,
-  "article_chars": 6320,
-  "warnings": [
-    "기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요."
-  ],
+  "article_chars": 6816,
+  "warnings": [],
   "card_titles": [
-    "테슬라와 스페이스X, 4천조 합병 무산",
-    "SEC 공시로 밝혀진 테슬라·스페이스X 결렬",
-    "주가 급등이 발목 잡은 합병 협상",
-    "합병 무산 직후 양사 주가 타격",
-    "테라팹 프로젝트와 재협상 가능성"
+    "성장률 4%대 전망과 825조 예산",
+    "국정 성과 발표와 예산안 의결",
+    "반도체 호조와 경기 격차의 누적",
+    "재정 확대와 부채 상환 시각차",
+    "수출 호조 속 민생 체감도 숙제"
   ],
-  "caption": "📌 테슬라와 스페이스X, 4천조 합병 무산\n기업가치 이견으로 초대형 M&A 협상 결렬\n\n✔️ SEC 공시로 밝혀진 테슬라·스페이스X 결렬\n✔️ 주가 급등이 발목 잡은 합병 협상\n✔️ 합병 무산 직후 양사 주가 타격\n✔️ 테라팹 프로젝트와 재협상 가능성\n\n💬 메타아재 한마디: 완전한 끝이 아니라 잠시 숨 고르기일지도\n🗞️ 출처: 연합뉴스 · 2026-12-08 / 파이낸셜뉴스 · 2026-12-08\n※ 투자 권유가 아닌 정보 제공 목적입니다\n\n#메타아재 #증권경제 #카드뉴스 #뉴스정리 #테슬라 #스페이스X",
+  "caption": "📌 성장률 4%대 전망과 825조 예산\n정부 국정운영 발표와 민생 지표 과제를 언론 보도로 살피다\n\n✔️ 국정 성과 발표와 예산안 의결\n✔️ 반도체 호조와 경기 격차의 누적\n✔️ 재정 확대와 부채 상환 시각차\n✔️ 수출 호조 속 민생 체감도 숙제\n\n💬 메타아재 한마디: 거시 성장과 실질소득 격차 해소가 과제다\n🗞️ 출처: 시사프리즘 · 2026.12.11 / 파이낸셜뉴스 · 2026.12.04 / 시사위크 · 2026.12.10\n※ 투자 권유가 아닌 정보 제공 목적입니다\n📷 사진: AnbyG / CC BY-SA 4.0 / Wikimedia Commons\n📷 사진: Republic of Korea / CC BY-SA 2.0 / Wikimedia Commons\n\n#메타아재 #경제정책 #카드뉴스 #뉴스정리 #이재명대통령 #정부",
   "reels": {
     "headline": [
-      "테슬라·스페이스X",
-      "4천조 합병 무산"
+      "연간 수출 1조 달러",
+      "825조 예산과 민생 과제"
     ],
     "sentences": [
       {
-        "text": "테슬라와 스페이스X의 4천조 합병이 무산됐습니다.",
+        "text": "언론 보도에 따르면 연간 수출 1조 달러를 넘기며 내년 성장률 4.1%가 전망됐습니다.",
         "caption": [
-          "테슬라·스페이스X",
-          "4천조 합병 무산"
+          "연간 수출 1조 달러",
+          "내년 성장률 4.1% 전망"
         ],
-        "emotion": "surprised",
-        "badge": "4천조 합병"
+        "emotion": "happy",
+        "badge": "수출 1조 달러"
       },
       {
-        "text": "합병 기대감으로 테슬라 주가가 2주간 19%나 급등했는데요.",
+        "text": "반도체 호조 덕분이지만, 3분기 가계 실질소득은 2.1% 감소해 체감 경기는 여전히 차갑습니다.",
         "caption": [
-          "테슬라 주가 19% 급등",
-          "합병 기대감 반영"
-        ],
-        "emotion": "thinking",
-        "badge": "주가 19% 급등"
-      },
-      {
-        "text": "기업가치 평가에 대한 이견을 좁히지 못해 결국 협상이 끝났습니다.",
-        "caption": [
-          "기업가치 이견",
-          "협상 최종 결렬"
-        ],
-        "emotion": "serious",
-        "badge": "협상 결렬"
-      },
-      {
-        "text": "이 때문에 테슬라는 전 거래일보다 10.4% 하락했습니다.",
-        "caption": [
-          "테슬라 주가 타격",
-          "10.4% 하락"
+          "반도체 호조 속",
+          "가계 실질소득 2.1% 감소"
         ],
         "emotion": "worried",
-        "badge": "10.4% 하락"
+        "badge": "실질소득 -2.1%"
       },
       {
-        "text": "다만 양사는 테라팹 프로젝트 등 공동 반도체 생산은 계속 이어갑니다.",
+        "text": "이 때문에 국회는 민생 안정을 위해 전년보다 13.3% 늘어난 825조 원 예산을 확정했어요.",
         "caption": [
-          "테라팹 프로젝트",
-          "협력은 계속"
+          "2027년 예산 확정",
+          "825조 원 · 13.3% 증액"
+        ],
+        "emotion": "serious",
+        "badge": "825조 예산"
+      },
+      {
+        "text": "그런데 국민의힘은 초과세수를 1,509조 원대의 국가채무 상환에 써야 한다고 맞섰어요.",
+        "caption": [
+          "여야 엇갈린 시각",
+          "국가채무 상환 우선 주장"
+        ],
+        "emotion": "thinking",
+        "badge": "국가채무 1,509조"
+      },
+      {
+        "text": "결국 정부가 실용 외교와 함께 소득 격차를 줄이는 '모두의 성장'을 이끌지가 핵심 과제입니다.",
+        "caption": [
+          "실용 국익 외교와",
+          "'모두의 성장' 과제"
         ],
         "emotion": "smile",
-        "badge": "테라팹 프로젝트"
+        "badge": "모두의 성장"
       }
     ],
-    "credit": "자료: 연합뉴스",
+    "credit": "자료: 시사위크 on MSN",
     "source": "ai",
-    "used_model": "gemini-3.5-flash-lite",
+    "used_model": "gemini-3.8-flash",
     "backgrounds": [
-      "cards/20261210/draft02_bg1.jpg",
-      "cards/20261210/draft02_bg2.jpg",
-      "cards/20261210/draft02_bg3.jpg"
-    ],
-    "video_path": "reels/20261210/draft02.mp4",
-    "video_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261210/draft02.mp4",
-    "cover_path": "reels/20261210/draft02_cover.jpg",
-    "cover_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261210/draft02_cover.jpg",
-    "duration": 20.79,
-    "rendered_at": "2026-12-10T20:34:33+09:00"
+      "cards/20261211/draft02_bg1.jpg",
+      "cards/20261211/draft02_bg2.jpg",
+      "cards/20261211/draft02_bg3.jpg"
+    ]
   },
   "alt_texts": [
-    "테슬라와 스페이스X, 4천조 합병 무산.",
-    "SEC 공시로 밝혀진 테슬라·스페이스X 결렬. 7일(현지시간) 테슬라와 스페이스X 합병 협상 종료 / 기업가치 밸류에이션 이견으로 합의 도달 실패 / 양사 모두 합병 논의를 위한 특별위원회 해산",
-    "주가 급등이 발목 잡은 합병 협상. 합병 기대감으로 테슬라 주가 2주간 19% 급등 / 스페이스X의 테슬라 인수 가격 산정 복잡화 / 머스크의 스페이스X 의결권 80% 이상 장악 구조",
-    "합병 무산 직후 양사 주가 타격. 테슬라 전 거래일 대비 10.4% 하락한 368.12달러 / 스페이스X 2.9% 내린 128.20달러로 마감 / 합병 시가총액 최소 3조5천억 달러 전망 무산",
-    "테라팹 프로젝트와 재협상 가능성. 애널리스트 다수, 추후 재협상 가능성 제기 / 양사 공동 반도체 생산 테라팹 프로젝트 지속 / 합병 외 조인트벤처 설립 등 대안 검토"
+    "성장률 4%대 전망과 825조 예산.",
+    "국정 성과 발표와 예산안 의결. 시사프리즘 보도 기준 정부 국정 활동 전개 / 10일 방송서 자본시장 정상화 정책 과제 제시 / 국회는 825조 원 규모 2027년 예산 확정",
+    "반도체 호조와 경기 격차의 누적. 2024년 ▸ 수도권 GRDP 비중 52.8% 기록 / 2025년 ▸ 국내 경제성장률 1.0% 저성장 국면 / 2026년 ▸ 11월 한은 내년 성장률 4.1% 발표",
+    "재정 확대와 부채 상환 시각차. 정부·여당 ▸ 민생 안정 위해 재정 확대 필요 강조 / 국민의힘 ▸ 초과세수를 국가채무 상환에 우선 투입 / KDI 분석 ▸ 서비스업 부진으로 경기 격차 잔존",
+    "수출 호조 속 민생 체감도 숙제. 연간 수출 1조 달러 달성으로 세계 4강권 진입 / 3분기 가계 실질소득 2.1% 감소로 부담 상존 / 13~19일 미국 G20 및 페루 방문 정상외교 추진"
   ],
   "image_paths": [
-    "cards/20261210/draft02_01.png",
-    "cards/20261210/draft02_02.png",
-    "cards/20261210/draft02_03.png",
-    "cards/20261210/draft02_04.png",
-    "cards/20261210/draft02_05.png"
+    "cards/20261211/draft02_01.png",
+    "cards/20261211/draft02_02.png",
+    "cards/20261211/draft02_03.png",
+    "cards/20261211/draft02_04.png",
+    "cards/20261211/draft02_05.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261210/draft02_01.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261210/draft02_02.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261210/draft02_03.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261210/draft02_04.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261210/draft02_05.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261211/draft02_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261211/draft02_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261211/draft02_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261211/draft02_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261211/draft02_05.png"
   ],
-  "created_at": "2026-12-10T19:07:11+09:00"
+  "created_at": "2026-12-11T20:17:30+09:00"
 }

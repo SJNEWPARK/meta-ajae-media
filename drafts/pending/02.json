@@ -76,7 +76,13 @@
       "cards/20261212/draft02_bg1.jpg",
       "cards/20261212/draft02_bg2.jpg",
       "cards/20261212/draft02_bg3.jpg"
-    ]
+    ],
+    "video_path": "reels/20261212/draft02.mp4",
+    "video_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261212/draft02.mp4",
+    "cover_path": "reels/20261212/draft02_cover.jpg",
+    "cover_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261212/draft02_cover.jpg",
+    "duration": 30.27,
+    "rendered_at": "2026-12-12T21:30:49+09:00"
   },
   "alt_texts": [
     "이재명 정부 825조 예산 확정.",

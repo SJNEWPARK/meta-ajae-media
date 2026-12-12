@@ -1,105 +1,103 @@
 {
   "number": 10,
   "keyword": "KBO",
-  "title": "KBO 허구연 총재, 불멸의 3085안타 전설 故 장훈 추도식 참석…日 NPB 사카키바라 커미셔너와 회동",
-  "source": "스포츠서울 on MSN",
-  "link": "https://www.msn.com/ko-kr/sports/baseball/kbo-허구연-총재-불멸의-3085안타-전설-故-장훈-추도식-참석-日-npb-사카키바라-커미셔너와-회동/ar-AA2jkqgx",
-  "series_title": "허구연 총재, 도쿄에서 故 장훈 추모",
-  "used_model": "gemini-3.5-flash-lite",
-  "article_count": 3,
-  "article_chars": 1994,
-  "warnings": [
-    "기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요."
-  ],
+  "title": "KBO, 야구 심판 5년마다 보수교육 의무화…게임 라이선스 사업 입찰도",
+  "source": "세계일보 on MSN",
+  "link": "https://www.msn.com/ko-kr/sports/other/kbo-야구-심판-5년마다-보수교육-의무화-게임-라이선스-사업-입찰도/ar-AA2jjebN",
+  "series_title": "KBO 심판 정기 보수교육 전격 도입",
+  "used_model": "gemini-3.8-flash",
+  "article_count": 2,
+  "article_chars": 1311,
+  "warnings": [],
   "card_titles": [
-    "허구연 총재, 도쿄에서 故 장훈 추모",
-    "허구연 총재, 1박 2일 일정으로 도쿄 방문",
-    "한국 야구 발전에 기여한 故 장훈의 발자취",
-    "한일 대표팀 교류전 정례화에 뜻 모아",
-    "아시아 야구 동반 발전의 발판 마련"
+    "KBO 심판 정기 보수교육 전격 도입",
+    "심판 자격 갱신 위한 의무 교육 신설",
+    "연말 접수 거쳐 1월 첫 교육 일정",
+    "권역별 50명 선발과 24시간 이수",
+    "클린베이스볼 조성과 사업자 공모"
   ],
-  "caption": "📌 허구연 총재, 도쿄에서 故 장훈 추모\nNPB 커미셔너와 만나 한일 야구 교류 논의\n\n✔️ 허구연 총재, 1박 2일 일정으로 도쿄 방문\n✔️ 한국 야구 발전에 기여한 故 장훈의 발자취\n✔️ 한일 대표팀 교류전 정례화에 뜻 모아\n✔️ 아시아 야구 동반 발전의 발판 마련\n\n💬 메타아재 한마디: 한일 야구의 전설을 기리며 미래로 나아가는 발걸음\n🗞️ 출처: 스포츠서울 · 2026-12-10 / 스페셜타임스 · 2026-12-11 / 머니투데이 · 2026-12-11\n\n#메타아재 #스포츠 #카드뉴스 #뉴스정리 #허구연 #장훈",
+  "caption": "📌 KBO 심판 정기 보수교육 전격 도입\nKBO가 심판 자질 관리를 위해 보수교육을 신설한다\n\n✔️ 심판 자격 갱신 위한 의무 교육 신설\n✔️ 연말 접수 거쳐 1월 첫 교육 일정\n✔️ 권역별 50명 선발과 24시간 이수\n✔️ 클린베이스볼 조성과 사업자 공모\n\n💬 메타아재 한마디: 판정 신뢰 높일 정기 검증 체계의 출발점\n🗞️ 출처: 세계일보 · 2026-12-11 / 조선비즈 · 2026-12-11\n📷 사진: Trainholic / CC BY-SA 3.0 / Wikimedia Commons\n📷 사진: Chu / CC BY-SA 3.0 / Wikimedia Commons\n\n#메타아재 #스포츠 #카드뉴스 #뉴스정리 #한국야구위원회KBO총재허구연 #대한야구소프트볼협회KBSA",
   "reels": {
     "headline": [
-      "허구연 총재, 도쿄 방문",
-      "故 장훈 추모와 日 회동"
+      "야구 심판 5년마다",
+      "KBO 보수교육 전격 의무화"
     ],
     "sentences": [
       {
-        "text": "KBO 허구연 총재가 12월 9일부터 1박 2일 일정으로 일본 도쿄를 방문했습니다.",
+        "text": "앞으로 프로야구 심판들도 5년마다 의무적으로 보수교육을 받아야 합니다.",
         "caption": [
-          "허구연 총재 도쿄 방문",
-          "12월 9일 일정 시작"
+          "야구 심판 자질 관리",
+          "5년 주기 보수교육 신설"
+        ],
+        "emotion": "surprised",
+        "badge": "5년 주기 의무화"
+      },
+      {
+        "text": "KBO가 심판 자질을 검증하기 위해 양성과정 5년 경과자 대상의 새 제도를 도입했습니다.",
+        "caption": [
+          "양성과정 5년 경과 대상",
+          "심판 자질 검증 제도 도입"
         ],
         "emotion": "thinking",
-        "badge": "도쿄 방문"
+        "badge": "자질 검증 신설"
       },
       {
-        "text": "재일동포 야구 영웅이자 일본 통산 3085안타의 전설인 故 장훈의 추도식에 참석했는데요.",
+        "text": "첫 교육은 서울과 부산에서 50명씩 선발해 주말 2주 동안 총 24시간 진행돼요.",
         "caption": [
-          "故 장훈 추도식 참석",
-          "통산 3085안타 전설"
+          "서울·부산 각 50명 모집",
+          "주말 2주간 총 24시간"
         ],
-        "emotion": "sad",
-        "badge": "3085안타"
+        "emotion": "serious",
+        "badge": "총 24시간 교육"
       },
       {
-        "text": "이후 NPB 사카키바라 커미셔너와 공식 회동을 진행했습니다.",
+        "text": "그런데 성범죄 등 중대 범죄 사실이 확인되면 신청 단계부터 바로 제외됩니다.",
         "caption": [
-          "NPB 커미셔너 회동",
-          "한일 야구 교류 논의"
+          "성범죄 등 중대 범죄",
+          "확인 시 선발서 즉시 제외"
         ],
-        "emotion": "smile",
-        "badge": "NPB 회동"
+        "emotion": "worried",
+        "badge": "중대 범죄 제외"
       },
       {
-        "text": "양국 수장은 한일 대표팀 간 교류전을 포함한 국제 경기 정례화에 뜻을 모았습니다.",
+        "text": "결국 기준을 충족해야 5년 인증 수료증을 주며 상시 검증 체계를 다져갈 방침입니다.",
         "caption": [
-          "한일 대표팀 교류전",
-          "국제 경기 정례화"
-        ],
-        "emotion": "happy",
-        "badge": "교류전 정례화"
-      },
-      {
-        "text": "결국 아시아 야구의 동반 발전을 위해 지속적인 소통을 이어가기로 했습니다.",
-        "caption": [
-          "아시아 야구 동반 발전",
-          "지속적인 소통 협력"
+          "기준 충족 시 공인 수료증",
+          "클린베이스볼 검증 체계"
         ],
         "emotion": "smile",
-        "badge": "동반 발전"
+        "badge": "5년 공인 인증"
       }
     ],
-    "credit": "자료: 스포츠서울 on MSN",
+    "credit": "자료: 세계일보 on MSN",
     "source": "ai",
-    "used_model": "gemini-3.5-flash-lite",
+    "used_model": "gemini-3.8-flash",
     "backgrounds": [
-      "cards/20261211/draft10_bg1.jpg",
-      "cards/20261211/draft10_bg2.jpg",
-      "cards/20261211/draft10_bg3.jpg"
+      "cards/20261212/draft10_bg1.jpg",
+      "cards/20261212/draft10_bg2.jpg",
+      "cards/20261212/draft10_bg3.jpg"
     ]
   },
   "alt_texts": [
-    "허구연 총재, 도쿄에서 故 장훈 추모.",
-    "허구연 총재, 1박 2일 일정으로 도쿄 방문. KBO 허구연 총재가 12월 9일부터 도쿄를 방문함 / 재일동포 야구 영웅 故 장훈의 추도식에 참석함 / 일본프로야구기구 커미셔너와 공식 회동을 진행함",
-    "한국 야구 발전에 기여한 故 장훈의 발자취. 1940년 일본 히로시마 출생의 재일동포 2세임 / 1981년 은퇴까지 일본 통산 2752경기에 출장함 / 1982년 KBO 총재 특별보좌역을 맡아 출범을 도움",
-    "한일 대표팀 교류전 정례화에 뜻 모아. KBO와 NPB 수장이 만나 교류 확대 방안을 논의함 / 한일 대표팀 간 교류전을 포함한 국제 경기 정례화 / 리그 운영 전반에 걸쳐 지속적인 소통을 이어가기로 함",
-    "아시아 야구 동반 발전의 발판 마련. 양국 대표팀 교류전으로 아시아 야구 발전을 모색함 / 리그 운영과 관련된 제반 사항의 협조를 계속 이어감 / 재일동포 선수의 가교 역할을 기리며 협력을 강화함"
+    "KBO 심판 정기 보수교육 전격 도입.",
+    "심판 자격 갱신 위한 의무 교육 신설. KBO 등 3개 기관 공동으로 보수교육 전격 도입 / 기존 소속 심판 및 양성과정 5년 경과자가 대상 / 기준 충족한 수료생에게 정기 공인 수료증 수여",
+    "연말 접수 거쳐 1월 첫 교육 일정. 2026년 ▸ 12월 18일부터 24일까지 지원서 접수 / 2026년 ▸ 12월 27일 서류심사 거쳐 선발 통보 / 2027년 ▸ 1월 9일부터 17일까지 현장 교육",
+    "권역별 50명 선발과 24시간 이수. 서울 명지전문대 50명·부산 동의대 50명 모집 / 토·일 주말 2주 동안 총 24시간 집중 교육 / 성범죄 등 중대 범죄 사실 확인 시 신청서 제외",
+    "클린베이스볼 조성과 사업자 공모. 지방 교육생 배려해 매년 권역별 순회 방식으로 진행 / 클린베이스볼 기조 맞춰 상시 자질 검증 체계 확립 / 2027~2029년 CI 활용 게임 라이선스 사업자 선정"
   ],
   "image_paths": [
-    "cards/20261211/draft10_01.png",
-    "cards/20261211/draft10_02.png",
-    "cards/20261211/draft10_03.png",
-    "cards/20261211/draft10_04.png",
-    "cards/20261211/draft10_05.png"
+    "cards/20261212/draft10_01.png",
+    "cards/20261212/draft10_02.png",
+    "cards/20261212/draft10_03.png",
+    "cards/20261212/draft10_04.png",
+    "cards/20261212/draft10_05.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261211/draft10_01.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261211/draft10_02.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261211/draft10_03.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261211/draft10_04.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261211/draft10_05.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261212/draft10_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261212/draft10_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261212/draft10_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261212/draft10_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261212/draft10_05.png"
   ],
-  "created_at": "2026-12-11T20:25:04+09:00"
+  "created_at": "2026-12-12T20:54:23+09:00"
 }

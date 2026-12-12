@@ -4,102 +4,100 @@
   "title": "“알아보기만 해도 쌓인다”… 미들맨2.0, 분양 앱에 리워드 도입",
   "source": "전자신문",
   "link": "https://www.etnews.com/20261208000125",
-  "series_title": "알아보기만 해도 쌓인다",
-  "used_model": "gemini-3.5-flash-lite",
+  "series_title": "분양 정보만 찾아도 리워드 적립",
+  "used_model": "gemini-3.8-flash",
   "article_count": 1,
   "article_chars": 1050,
-  "warnings": [
-    "기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요."
-  ],
+  "warnings": [],
   "card_titles": [
-    "알아보기만 해도 쌓인다",
-    "분양 정보 탐색에 리워드 도입",
-    "발로 뛰며 찾은 고객의 불편함",
-    "소모적 시간 줄이고 혜택으로",
-    "12월 모바일 앱 무료 출시"
+    "분양 정보만 찾아도 리워드 적립",
+    "알아보기만 해도 포인트가 쌓인다",
+    "발품 파는 부담 덜기 위한 개편",
+    "세 가지 숫자로 보는 사업 배경",
+    "양방향 매칭과 플랫폼 내 혜택"
   ],
-  "caption": "📌 알아보기만 해도 쌓인다\n태성에이치에스, 분양 앱 미들맨 2.0에 리워드 도입\n\n✔️ 분양 정보 탐색에 리워드 도입\n✔️ 발로 뛰며 찾은 고객의 불편함\n✔️ 소모적 시간 줄이고 혜택으로\n✔️ 12월 모바일 앱 무료 출시\n\n💬 메타아재 한마디: 국토부 인증 받은 플랫폼의 새로운 시도\n🗞️ 출처: 전자신문 · 2026-12-08\n※ 투자 권유가 아닌 정보 제공 목적입니다\n📷 사진: Ka Kit Pang / CC BY 3.0 / Wikimedia Commons\n📷 사진: Jacob Ljørring / CC BY-SA 4.0 / Wikimedia Commons\n\n#메타아재 #부동산테크 #카드뉴스 #뉴스정리 #태성에이치에스 #이주희",
+  "caption": "📌 분양 정보만 찾아도 리워드 적립\n태성에이치에스 미들맨2.0 플랫폼 출시\n\n✔️ 알아보기만 해도 포인트가 쌓인다\n✔️ 발품 파는 부담 덜기 위한 개편\n✔️ 세 가지 숫자로 보는 사업 배경\n✔️ 양방향 매칭과 플랫폼 내 혜택\n\n💬 메타아재 한마디: 발품 파는 시간에 보상을 붙인 새 분양 모델\n🗞️ 출처: 전자신문 · 2026-12-08\n※ 투자 권유가 아닌 정보 제공 목적입니다\n📷 사진: TheSanFranRacer / CC BY-SA 4.0 / Wikimedia Commons\n📷 사진: Captainmorlypogi1959 / CC BY-SA 4.0 / Wikimedia Commons\n📷 사진: Jacob Ljørring / CC BY-SA 4.0 / Wikimedia Commons\n📷 사진: Minseong Kim / CC BY-SA 4.0 / Wikimedia Commons\n\n#메타아재 #부동산 #카드뉴스 #뉴스정리 #주식회사태성에이치에스 #미들맨20",
   "reels": {
     "headline": [
-      "알아보기만 해도 쌓인다",
-      "분양 앱 미들맨 2.0 출시"
+      "발품 팔면 포인트가 쌓인다",
+      "미들맨2.0 리워드 도입"
     ],
     "sentences": [
       {
-        "text": "태성에이치에스가 12월 분양 정보 탐색에 포인트를 적립해주는 미들맨 2.0을 출시했습니다.",
+        "text": "태성에이치에스가 12월에 분양 앱 미들맨2.0을 출시합니다.",
         "caption": [
-          "분양 앱 미들맨 2.0 출시",
-          "알아보기만 해도 쌓인다"
-        ],
-        "emotion": "surprised",
-        "badge": "미들맨 2.0"
-      },
-      {
-        "text": "실제 분양 계약 여부와 상관없이 초기 단계부터 혜택을 받을 수 있는 구조인데요.",
-        "caption": [
-          "계약 여부 상관없이",
-          "초기부터 혜택 제공"
-        ],
-        "emotion": "thinking",
-        "badge": "리워드 도입"
-      },
-      {
-        "text": "태성에이치에스는 1년간 전국 현장을 순회하며 고객의 불편함을 직접 확인했습니다.",
-        "caption": [
-          "1년간 전국 현장 순회",
-          "고객 불편함 해소"
-        ],
-        "emotion": "serious",
-        "badge": "1년 순회"
-      },
-      {
-        "text": "이 때문에 묻고 비교하는 활동이 그대로 돌아오는 합리적인 서비스를 경험할 수 있습니다.",
-        "caption": [
-          "비교하는 활동이",
-          "혜택으로 돌아온다"
-        ],
-        "emotion": "happy",
-        "badge": "양방향 매칭"
-      },
-      {
-        "text": "2026년 국토교통부 우수 부동산서비스 사업자 인증을 받은 애플리케이션은 무료로 제공됩니다.",
-        "caption": [
-          "국토교통부 인증 획득",
-          "애플리케이션 무료 제공"
+          "12월 미들맨2.0 출시",
+          "분양 앱 리워드 도입"
         ],
         "emotion": "smile",
-        "badge": "국토교통부 인증"
+        "badge": "12월 출시"
+      },
+      {
+        "text": "실제 계약을 하지 않아도 상담을 받으면 포인트를 받을 수 있어요.",
+        "caption": [
+          "계약 안 해도 OK",
+          "상담만 해도 포인트 적립"
+        ],
+        "emotion": "thinking",
+        "badge": "상담 시 적립"
+      },
+      {
+        "text": "지난 1년간 전국 현장을 돌며 수요자 불편을 청취해 이런 기능을 만들었습니다.",
+        "caption": [
+          "1년간 현장 돌며",
+          "수요자 불편 청취"
+        ],
+        "emotion": "serious",
+        "badge": "1년의 소통"
+      },
+      {
+        "text": "일반 고객은 서비스 이용료가 0원으로 전액 무료입니다.",
+        "caption": [
+          "일반 고객 이용료",
+          "전액 무료 0원"
+        ],
+        "emotion": "happy",
+        "badge": "이용료 0원"
+      },
+      {
+        "text": "적립된 포인트는 앱 서비스 안에서 유용하게 쓸 수 있어요.",
+        "caption": [
+          "적립된 포인트는",
+          "앱 안에서 활용"
+        ],
+        "emotion": "smile",
+        "badge": "리워드 활용"
       }
     ],
     "credit": "자료: 전자신문",
     "source": "ai",
     "used_model": "gemini-3.5-flash-lite",
     "backgrounds": [
-      "cards/20261211/draft08_bg1.jpg",
-      "cards/20261211/draft08_bg2.jpg",
-      "cards/20261211/draft08_bg3.jpg"
+      "cards/20261212/draft08_bg1.jpg",
+      "cards/20261212/draft08_bg2.jpg",
+      "cards/20261212/draft08_bg3.jpg"
     ]
   },
   "alt_texts": [
-    "알아보기만 해도 쌓인다.",
-    "분양 정보 탐색에 리워드 도입. 주식회사 태성에이치에스 12월 미들맨 2.0 출시 / 신축 부동산 분양 정보 탐색 및 상담에 포인트 적립 / 실제 분양 계약 여부와 관계없이 초기 단계부터 혜택",
-    "발로 뛰며 찾은 고객의 불편함. 2016년 설립된 태성에이치에스 1년간 전국 현장 순회 / 개별 현장 수집과 상담 등 정보 탐색 과정의 높은 부담 / 신축 분양 시장 진입장벽 낮추기 위해 시스템 도입",
-    "소모적 시간 줄이고 혜택으로. 이주희 과장 ▸ 묻고 비교하는 활동이 돌아오는 구조 조성 / 희망 지역과 예산 기반 맞춤형 검색 및 실시간 확인 / 희망 조건 부합하는 상담사의 양방향 매칭 기능 적용",
-    "12월 모바일 앱 무료 출시. 2026년 국토교통부 우수 부동산서비스 사업자 인증 획득 / 미들맨 2.0 애플리케이션 통해 일반 고객에게 무료 제공 / 적립된 포인트는 서비스 내에서 사용 가능"
+    "분양 정보만 찾아도 리워드 적립.",
+    "알아보기만 해도 포인트가 쌓인다. 태성에이치에스 12월 미들맨2.0 출시 / 실제 계약 여부 상관없이 상담 시 포인트 지급 / 희망 예산과 평형 기반 실시간 현장 확인",
+    "발품 파는 부담 덜기 위한 개편. 기존 분양 정보 탐색의 긴 시간과 피로 개선 / 지난 1년간 전국 현장 돌며 수요자 불편 청취 / 이주희 과장 \"묻고 비교하는 활동 돌아오는 구조\"",
+    "세 가지 숫자로 보는 사업 배경. 2016년 태성에이치에스 설립 후 관련 사업 전개 / 2026년 국토교통부 우수 부동산서비스 사업자 인증 / 일반 고객 서비스 이용료 0원으로 전액 무료화",
+    "양방향 매칭과 플랫폼 내 혜택. 분양상담사가 조건 맞는 고객에 먼저 상담 제안 / 적립된 리워드 포인트는 앱 서비스 내에서 활용 / 신축 부동산 시장 고객 진입장벽 낮출지 지켜볼 점"
   ],
   "image_paths": [
-    "cards/20261211/draft08_01.png",
-    "cards/20261211/draft08_02.png",
-    "cards/20261211/draft08_03.png",
-    "cards/20261211/draft08_04.png",
-    "cards/20261211/draft08_05.png"
+    "cards/20261212/draft08_01.png",
+    "cards/20261212/draft08_02.png",
+    "cards/20261212/draft08_03.png",
+    "cards/20261212/draft08_04.png",
+    "cards/20261212/draft08_05.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261211/draft08_01.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261211/draft08_02.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261211/draft08_03.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261211/draft08_04.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261211/draft08_05.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261212/draft08_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261212/draft08_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261212/draft08_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261212/draft08_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261212/draft08_05.png"
   ],
-  "created_at": "2026-12-11T20:23:59+09:00"
+  "created_at": "2026-12-12T20:51:16+09:00"
 }

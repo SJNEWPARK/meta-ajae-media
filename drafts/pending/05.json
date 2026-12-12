@@ -4,102 +4,100 @@
   "title": "[부동산진단] 공급 늘고 청약 줄고…2026년 수도권 분양시장 ‘엇박자’",
   "source": "조세금융신문",
   "link": "https://www.tfmedia.co.kr/news/article.html?no=209670",
-  "series_title": "공급 늘어도 청약 줄었다",
-  "used_model": "gemini-3.5-flash-lite",
+  "series_title": "공급 늘어도 통장 안 썼다",
+  "used_model": "gemini-3.8-flash",
   "article_count": 3,
-  "article_chars": 11846,
-  "warnings": [
-    "기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요."
-  ],
+  "article_chars": 11889,
+  "warnings": [],
   "card_titles": [
-    "공급 늘어도 청약 줄었다",
-    "수도권 일반공급 12% 증가",
-    "청약 신청 33% 급감한 이유",
-    "지역별로 엇갈린 청약 성적",
-    "자금 중심 시장으로 바뀐다"
+    "공급 늘어도 통장 안 썼다",
+    "아파트 분양 늘어도 청약 반토막",
+    "치솟은 분양가와 대출 규제 부담",
+    "상위 1.2%에 쏠린 45%의 통장",
+    "공사비 반영 분양가와 공급 일정"
   ],
-  "caption": "📌 공급 늘어도 청약 줄었다\n2026년 수도권 청약시장 엇박자의 진실\n\n✔️ 수도권 일반공급 12% 증가\n✔️ 청약 신청 33% 급감한 이유\n✔️ 지역별로 엇갈린 청약 성적\n✔️ 자금 중심 시장으로 바뀐다\n\n💬 메타아재 한마디: 분양가와 대출 여건이 청약을 가르는 기준\n🗞️ 출처: 조세금융신문 · 서울신문 · ETODAY / 2026-12-11\n※ 투자 권유가 아닌 정보 제공 목적입니다\n📷 사진: TheSanFranRacer / CC BY-SA 4.0 / Wikimedia Commons\n📷 사진: Brian242 / Public domain / Wikimedia Commons\n\n#메타아재 #부동산 #카드뉴스 #뉴스정리 #직방 #리얼투데이",
+  "caption": "📌 공급 늘어도 통장 안 썼다\n수도권 분양 12% 늘 때 청약 접수 33% 급감\n\n✔️ 아파트 분양 늘어도 청약 반토막\n✔️ 치솟은 분양가와 대출 규제 부담\n✔️ 상위 1.2%에 쏠린 45%의 통장\n✔️ 공사비 반영 분양가와 공급 일정\n\n💬 메타아재 한마디: 자금력 없인 청약 당첨도 그림의 떡인 시대\n🗞️ 출처: 조세금융신문 · 2026.12.11 / 서울신문 · 2026.10.06 / ETODAY · 2026.11.15\n※ 투자 권유가 아닌 정보 제공 목적입니다\n📷 사진: Tdorante10 / CC BY-SA 4.0 / Wikimedia Commons\n\n#메타아재 #부동산 #카드뉴스 #뉴스정리 #직방 #한국부동산원",
   "reels": {
     "headline": [
-      "공급 느는데 청약은 뚝",
-      "28만 건 접수 '수도권 엇박자'"
+      "수도권 분양 12% 늘어도",
+      "청약 접수는 33% 급감했다"
     ],
     "sentences": [
       {
-        "text": "수도권 아파트 분양 공급은 늘었는데 1순위 청약 접수는 33%나 줄어들었습니다.",
+        "text": "수도권 아파트 분양이 12% 늘었는데, 1순위 청약 접수는 33%나 급감했습니다.",
         "caption": [
-          "공급 12% 늘었지만",
-          "청약 접수는 33% 급감"
+          "수도권 분양 12% 늘었지만",
+          "청약 접수 32.9% 급감"
         ],
         "emotion": "surprised",
-        "badge": "청약 32.9% 급감"
+        "badge": "청약 33% 급감"
       },
       {
-        "text": "분양가가 오른 데다 대출 규제가 겹치면서 청약자들의 자금 부담이 커졌기 때문입니다.",
+        "text": "서울 평당 분양가가 6287만 원으로 치솟고, 대출 규제까지 겹쳤기 때문입니다.",
         "caption": [
-          "분양가 상승·대출 규제",
-          "자금 부담 크게 늘어"
+          "서울 평당 6287만원 폭등",
+          "대출 규제로 자금 부담"
+        ],
+        "emotion": "worried",
+        "badge": "평당 6287만원"
+      },
+      {
+        "text": "이러다 보니 전체 청약자의 45%가 상위 단지 열 곳으로만 우르르 쏠렸습니다.",
+        "caption": [
+          "상위 10개 단지에",
+          "전체 청약 44.7% 쏠림"
         ],
         "emotion": "thinking",
-        "badge": "대출 규제 여파"
+        "badge": "상위 10곳 쏠림"
       },
       {
-        "text": "실제로 일반공급은 4만 4509가구로 늘었지만 청약 신청은 28만여 건에 그쳤습니다.",
+        "text": "서초구 아크로 드 서초는 1099대 1을 찍었지만, 미달의 87%는 경기에 집중됐어요.",
         "caption": [
-          "일반공급 4만 가구 돌파",
-          "신청은 28만 건 그쳐"
+          "서초 단지 1099대 1",
+          "미달 87%는 경기 집중"
         ],
         "emotion": "serious",
-        "badge": "4만 4509가구"
-      },
-      {
-        "text": "그런데 서초구 아크로드서초는 1099.1대 1을 기록하며 쏠림이 뚜렷했습니다.",
-        "caption": [
-          "아크로드서초 청약",
-          "1099.1대 1 쏠림 심화"
-        ],
-        "emotion": "surprised",
         "badge": "1099.1대 1"
       },
       {
-        "text": "결국 분양시장은 당첨보다 대출과 상환 능력을 따지는 자금 중심 시장으로 바뀌었습니다.",
+        "text": "결국 자금 부담과 분양가에 따라, 수도권 청약 시장의 양극화가 극심해지는 모습입니다.",
         "caption": [
-          "상환 능력 따지는",
-          "자금 중심 시장 변화"
+          "자금 부담과 분양가 탓",
+          "수도권 청약 양극화 심화"
         ],
-        "emotion": "thinking",
-        "badge": "자금 중심 시장"
+        "emotion": "worried",
+        "badge": "수도권 양극화"
       }
     ],
     "credit": "자료: 조세금융신문",
     "source": "ai",
     "used_model": "gemini-3.8-flash",
     "backgrounds": [
-      "cards/20261211/draft05_bg1.jpg",
-      "cards/20261211/draft05_bg2.jpg",
-      "cards/20261211/draft05_bg3.jpg"
+      "cards/20261212/draft05_bg1.jpg",
+      "cards/20261212/draft05_bg2.jpg",
+      "cards/20261212/draft05_bg3.jpg"
     ]
   },
   "alt_texts": [
-    "공급 늘어도 청약 줄었다.",
-    "수도권 일반공급 12% 증가. 올해 1~10월 수도권 일반공급 4만 4509가구 / 전년 동기 3만 9665가구보다 12.2% 증가 / 집계 대상 단지 97곳에서 127곳으로 확대",
-    "청약 신청 33% 급감한 이유. 1순위 청약 접수 28만 687건으로 32.9% 감소 / 강남 3구 일반분양 73가구로 88.8% 급감 / 분양가 상승과 대출 규제로 자금 부담 확대",
-    "지역별로 엇갈린 청약 성적. 서울 1순위 평균 경쟁률 65.92대 1로 하락 / 수도권 미달 가구 87%는 경기 지역에 집중 / 인천 1순위 청약 접수 180.2% 대폭 증가",
-    "자금 중심 시장으로 바뀐다. 서초구 아크로드서초 1099.1대 1 최고 경쟁률 / 분양가와 상환 능력 따지는 자금 중심 시장 변화 / 내년 분양시장은 금리와 대출 규제가 주요 변수"
+    "공급 늘어도 통장 안 썼다.",
+    "아파트 분양 늘어도 청약 반토막. 수도권 공급 4만4509가구로 12% 증가 / 수도권 1순위 접수는 28만687건으로 32.9% 급감 / 수도권 경쟁률 10.5대 1에서 6.3대 1로 하락",
+    "치솟은 분양가와 대출 규제 부담. 서울 평당 분양가 6287만원으로 34% 폭등 / 대출 규제로 초기 계약금과 잔금 자금조달 부담 확대 / 강남3구 일반분양 73가구로 줄어 로또 청약 기대감 감소",
+    "상위 1.2%에 쏠린 45%의 통장. 경쟁률 상위 10개 공고에 전체 청약의 44.7% 집중 / 서초구 아크로 드 서초 30가구에 1099.1대 1 기록 / 수도권 미달 2만216가구 중 87%는 경기 지역에 집중",
+    "공사비 반영 분양가와 공급 일정. 공사비 상승 반영된 신규 단지 최종 분양가격 확인 / 3기 신도시 및 수도권 공공택지 본청약 분양 일정 점검 / 강남권 분상제 단지와 외곽 미분양 단지 간 양극화 주시"
   ],
   "image_paths": [
-    "cards/20261211/draft05_01.png",
-    "cards/20261211/draft05_02.png",
-    "cards/20261211/draft05_03.png",
-    "cards/20261211/draft05_04.png",
-    "cards/20261211/draft05_05.png"
+    "cards/20261212/draft05_01.png",
+    "cards/20261212/draft05_02.png",
+    "cards/20261212/draft05_03.png",
+    "cards/20261212/draft05_04.png",
+    "cards/20261212/draft05_05.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261211/draft05_01.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261211/draft05_02.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261211/draft05_03.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261211/draft05_04.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261211/draft05_05.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261212/draft05_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261212/draft05_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261212/draft05_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261212/draft05_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261212/draft05_05.png"
   ],
-  "created_at": "2026-12-11T20:20:23+09:00"
+  "created_at": "2026-12-12T20:46:43+09:00"
 }

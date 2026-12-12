@@ -1,105 +1,103 @@
 {
   "number": 4,
   "keyword": "AI",
-  "title": "AI 열풍 뒤에 쌓인 빚…청구일이 다가오고 있다",
-  "source": "한겨레",
-  "link": "https://www.hani.co.kr/arti/science/future/1291563.html",
-  "series_title": "AI 열풍 뒤에 쌓인 빚, 청구일이 다가온다",
-  "used_model": "gemini-3.5-flash-lite",
-  "article_count": 1,
-  "article_chars": 5454,
-  "warnings": [
-    "기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요."
-  ],
+  "title": "미국, 첨단 AI ‘소프트 국유화’ 논의…정부 승인·연구 기밀화 거론 - AI타임스",
+  "source": "AI타임스",
+  "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBObEt2UTlCREhDa2g3MDg4c0pKdjFuQVNzSWRpYkl4T3NhaWhzWTdBQ19hV0JsdDYtN1JqQlNtaWREd0lNY3VqRjZvcTlIbF9iT1ZkZ3ZZbGQ0SUlENWJRdkNLMzU2LWUybHc?oc=5",
+  "series_title": "첨단 AI 기밀 군사화 논의 착수",
+  "used_model": "gemini-3.8-flash",
+  "article_count": 3,
+  "article_chars": 3007,
+  "warnings": [],
   "card_titles": [
-    "AI 열풍 뒤에 쌓인 빚, 청구일이 다가온다",
-    "AI 효과 보이지 않는 95%와 빚의 질주",
-    "영업 현금 흐름 대신 회사채와 순환 금융",
-    "시가총액과 설비투자에서 가장 높은 AI 비중",
-    "이자의 날 전에 던질 세 질문"
+    "첨단 AI 기밀 군사화 논의 착수",
+    "핵심 기술 통제하는 소프트 국유화",
+    "외국 스파이 위험에 맨해튼식 관리",
+    "안보 지키기 대 인재 유출 우려",
+    "대출 보증 지원과 제도 도입 여부"
   ],
-  "caption": "📌 AI 열풍 뒤에 쌓인 빚, 청구일이 다가온다\n주가 뒤에 숨겨진 빚과 투자금 회수의 진실\n\n✔️ AI 효과 보이지 않는 95%와 빚의 질주\n✔️ 영업 현금 흐름 대신 회사채와 순환 금융\n✔️ 시가총액과 설비투자에서 가장 높은 AI 비중\n✔️ 이자의 날 전에 던질 세 질문\n\n💬 메타아재 한마디: 주가는 마음을 바꿔도 이자를 낼 날은 다가온다\n🗞️ 출처: 한겨레 · 2026-12-11\n※ 투자 권유가 아닌 정보 제공 목적입니다\n📷 사진: IMarcoHerrera / CC BY-SA 4.0 / Wikimedia Commons\n📷 사진: JPxG / Public domain / Wikimedia Commons\n📷 사진: Unknown author Unknown author / Public domain / Wikimedia Commons\n\n#메타아재 #증권경제 #카드뉴스 #뉴스정리 #빅테크 #국제결제은행BIS",
+  "caption": "📌 첨단 AI 기밀 군사화 논의 착수\n미국 정부가 모델 배포 승인권과 연구 통제를 검토 중이다\n\n✔️ 핵심 기술 통제하는 소프트 국유화\n✔️ 외국 스파이 위험에 맨해튼식 관리\n✔️ 안보 지키기 대 인재 유출 우려\n✔️ 대출 보증 지원과 제도 도입 여부\n\n💬 메타아재 한마디: 국가안보 명분 아래 빅테크 자율성이 흔들린다\n🗞️ 출처: AI타임스 · 2026-12-12 / 디지털포커스 · 2026-12-12\n📷 사진: (top) Cezary p (bottom) MattWade / CC BY-SA 4.0 / Wikimedia Commons\n📷 사진: National Security Agency / Public domain / Wikimedia Commons\n📷 사진: Anderseidesvik / CC BY-SA 4.0 / Wikimedia Commons\n\n#메타아재 #국제IT #카드뉴스 #뉴스정리 #미국국가안보관리들 #주요AI기업",
   "reels": {
     "headline": [
-      "AI 투자 붐 뒤에 쌓인 빚",
-      "2026년 청구일이 다가온다"
+      "美 첨단 AI '소프트 국유화'",
+      "정부 승인 없인 출시도 못 한다?"
     ],
     "sentences": [
       {
-        "text": "AI 인프라 투자는 붐 시작 이후 3년 만에 네 배로 늘었습니다.",
+        "text": "미국 정부가 첨단 AI 모델 배포 전 직접 승인받게 하는 강력한 통제를 논의 중입니다.",
         "caption": [
-          "투자 붐 시작 3년 만에",
-          "네 배로 늘어난 인프라"
+          "미국, 첨단 AI 통제 논의",
+          "모델 공개 전 사전 승인 검토"
+        ],
+        "emotion": "surprised",
+        "badge": "소프트 국유화"
+      },
+      {
+        "text": "외국 정보기관의 기술 첩보 위협과 안보 스캔들이 터지자 기술 유출 차단에 나선 건데요.",
+        "caption": [
+          "외국 정보기관 첩보 위협",
+          "핵심 기술 유출 원천 차단"
         ],
         "emotion": "thinking",
-        "badge": "투자 4배 증가"
+        "badge": "기술 스파이"
       },
       {
-        "text": "하지만 조사 대상 조직의 약 95%는 AI 효과가 손익에 미미합니다.",
+        "text": "핵심 연구를 기밀로 묶고 민간 기업 내부에 국가안보 인력을 상주시키는 방안이 포함됐습니다.",
         "caption": [
-          "조사 대상의 약 95%",
-          "손익 효과는 미미해요"
-        ],
-        "emotion": "worried",
-        "badge": "효과 95% 미미"
-      },
-      {
-        "text": "이 때문에 2026년 8월까지 빅테크의 회사채 발행은 2200억달러를 돌파했습니다.",
-        "caption": [
-          "회사채 발행 급증",
-          "2200억달러 돌파"
+          "연구 기밀 지정 검토",
+          "기업 내 안보 인력 상주"
         ],
         "emotion": "serious",
-        "badge": "회사채 2200억$"
+        "badge": "연구 기밀화"
       },
       {
-        "text": "결국 오픈AI는 분기 영업손실이 100억달러를 넘으며 우려를 키우고 있습니다.",
+        "text": "그런데 수개월 걸리는 보안 심사와 비시민권자 배제 탓에 핵심 인재 이탈 우려도 커지고 있어요.",
         "caption": [
-          "오픈AI 분기 영업손실",
-          "100억달러 넘어"
+          "수개월 걸리는 보안 인가",
+          "외국 인재 이탈 우려"
         ],
-        "emotion": "angry",
-        "badge": "손실 100억$"
+        "emotion": "worried",
+        "badge": "인재 유출 우려"
       },
       {
-        "text": "이 가치가 이야기에서 오는지 현금에서 오는지 스스로 점검해야 합니다.",
+        "text": "결국 정부 지원책과 함께 연방 승인제와 기밀 지정 도입 여부가 최종 결정될 관측입니다.",
         "caption": [
-          "이야기에서 올까",
-          "현금에서 올까 점검"
+          "대출 보증 지원 논의",
+          "연방 승인제 최종 결정 관측"
         ],
         "emotion": "thinking",
-        "badge": "가치 점검"
+        "badge": "최종 결정 주목"
       }
     ],
-    "credit": "자료: 한겨레",
+    "credit": "자료: AI타임스",
     "source": "ai",
-    "used_model": "gemini-3.5-flash-lite",
+    "used_model": "gemini-3.8-flash",
     "backgrounds": [
-      "cards/20261211/draft04_bg1.jpg",
-      "cards/20261211/draft04_bg2.jpg",
-      "cards/20261211/draft04_bg3.jpg"
+      "cards/20261212/draft04_bg1.jpg",
+      "cards/20261212/draft04_bg2.jpg",
+      "cards/20261212/draft04_bg3.jpg"
     ]
   },
   "alt_texts": [
-    "AI 열풍 뒤에 쌓인 빚, 청구일이 다가온다.",
-    "AI 효과 보이지 않는 95%와 빚의 질주. 조사 대상 조직의 약 95%는 AI 효과가 손익에 미미 / AI 인프라 투자는 붐 시작 이후 3년 만에 네 배로 증가 / 2026년 빅테크 설비투자 7천억~8천억달러 전망",
-    "영업 현금 흐름 대신 회사채와 순환 금융. 빅테크 회사채 발행은 2026년 8월 2200억달러 돌파 / 재무제표에 잡히지 않는 부외 차입과 순환 금융 급증 / 오픈AI 분기 영업손실 100억달러 넘으며 우려 증대",
-    "시가총액과 설비투자에서 가장 높은 AI 비중. 2025년 AI 시총 비중 미국 40%와 한국 39% / 2024년 한국 AI 설비투자 비중 26%로 미국 웃돌아 / 기업이 빚 못 갚으면 노후 자금까지 손실 위험",
-    "이자의 날 전에 던질 세 질문. 이 회사는 누구의 돈으로 무엇을 사서 파는지 확인 / 이 가치가 이야기에서 오는지 현금에서 오는지 점검 / 내가 사는 이유가 계산인지 불안인지 스스로 묻기"
+    "첨단 AI 기밀 군사화 논의 착수.",
+    "핵심 기술 통제하는 소프트 국유화. 악시오스, 11일(현지시간) 당국 비공개 논의 보도 / 최첨단 모델 공개 전 연방정부 승인받는 절차 검토 / 국가안보 인력을 민간 기업 내부에 상주시키는 방안 포함",
+    "외국 스파이 위험에 맨해튼식 관리. 2026년 9월 29일 ▸ 백악관 초지능 협약 체결 / 이후 ▸ 엔비디아 CEO 연루 국가안보 스캔들 발생 / 현재 ▸ 외국 정보기관의 핵심 기술 첩보 위협 확인",
+    "안보 지키기 대 인재 유출 우려. 정부 ▸ 모델과 연구 기밀 지정해 외부 유출 원천 차단 / 업계 ▸ 수개월 걸리는 보안 인가로 연구 차질 불가피 / 연구진 ▸ 비시민권자 배제와 사생활 조사에 반발 조짐",
+    "대출 보증 지원과 제도 도입 여부. 정부 개입 반대급부로 대출 보증과 세액공제 제공 논의 / 중국 등 외국 출신 고급 두뇌의 민간 이탈 가능성 제기 / 연방 승인제 도입과 기밀 지정 여부 최종 결정 관측"
   ],
   "image_paths": [
-    "cards/20261211/draft04_01.png",
-    "cards/20261211/draft04_02.png",
-    "cards/20261211/draft04_03.png",
-    "cards/20261211/draft04_04.png",
-    "cards/20261211/draft04_05.png"
+    "cards/20261212/draft04_01.png",
+    "cards/20261212/draft04_02.png",
+    "cards/20261212/draft04_03.png",
+    "cards/20261212/draft04_04.png",
+    "cards/20261212/draft04_05.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261211/draft04_01.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261211/draft04_02.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261211/draft04_03.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261211/draft04_04.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261211/draft04_05.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261212/draft04_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261212/draft04_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261212/draft04_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261212/draft04_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261212/draft04_05.png"
   ],
-  "created_at": "2026-12-11T20:19:17+09:00"
+  "created_at": "2026-12-12T20:44:37+09:00"
 }

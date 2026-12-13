@@ -1,103 +1,105 @@
 {
   "number": 10,
   "keyword": "KBO",
-  "title": "KBO, 야구 심판 5년마다 보수교육 의무화…게임 라이선스 사업 입찰도",
-  "source": "세계일보 on MSN",
-  "link": "https://www.msn.com/ko-kr/sports/other/kbo-야구-심판-5년마다-보수교육-의무화-게임-라이선스-사업-입찰도/ar-AA2jjebN",
-  "series_title": "KBO 심판 정기 보수교육 전격 도입",
-  "used_model": "gemini-3.8-flash",
-  "article_count": 2,
-  "article_chars": 1311,
-  "warnings": [],
-  "card_titles": [
-    "KBO 심판 정기 보수교육 전격 도입",
-    "심판 자격 갱신 위한 의무 교육 신설",
-    "연말 접수 거쳐 1월 첫 교육 일정",
-    "권역별 50명 선발과 24시간 이수",
-    "클린베이스볼 조성과 사업자 공모"
+  "title": "'KBO 홀드왕→NPB 지명' 기적 써낸 日 투수… \"韓 타자들 높은 수준에 놀랐어\" 살아남으려 투구 스타일까지 뜯어고쳤다!",
+  "source": "스포탈코리아",
+  "link": "https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553780058",
+  "series_title": "KBO 홀드왕 스기모토, 소프트뱅크 지명",
+  "used_model": "gemini-3.5-flash-lite",
+  "article_count": 3,
+  "article_chars": 5103,
+  "warnings": [
+    "기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요."
   ],
-  "caption": "📌 KBO 심판 정기 보수교육 전격 도입\nKBO가 심판 자질 관리를 위해 보수교육을 신설한다\n\n✔️ 심판 자격 갱신 위한 의무 교육 신설\n✔️ 연말 접수 거쳐 1월 첫 교육 일정\n✔️ 권역별 50명 선발과 24시간 이수\n✔️ 클린베이스볼 조성과 사업자 공모\n\n💬 메타아재 한마디: 판정 신뢰 높일 정기 검증 체계의 출발점\n🗞️ 출처: 세계일보 · 2026-12-11 / 조선비즈 · 2026-12-11\n📷 사진: Trainholic / CC BY-SA 3.0 / Wikimedia Commons\n📷 사진: Chu / CC BY-SA 3.0 / Wikimedia Commons\n\n#메타아재 #스포츠 #카드뉴스 #뉴스정리 #한국야구위원회KBO총재허구연 #대한야구소프트볼협회KBSA",
+  "card_titles": [
+    "KBO 홀드왕 스기모토, 소프트뱅크 지명",
+    "독립리그서 낙방하던 투수의 극적 도약",
+    "수막뇌염 이겨내고 쓴 KBO 홀드왕",
+    "기록으로 증명한 마당쇠의 1년 활약",
+    "아시아쿼터 제도가 만든 새로운 통로"
+  ],
+  "caption": "📌 KBO 홀드왕 스기모토, 소프트뱅크 지명\n역수입 신화 쓰며 일본프로야구 진출 확정\n\n✔️ 독립리그서 낙방하던 투수의 극적 도약\n✔️ 수막뇌염 이겨내고 쓴 KBO 홀드왕\n✔️ 기록으로 증명한 마당쇠의 1년 활약\n✔️ 아시아쿼터 제도가 만든 새로운 통로\n\n💬 메타아재 한마디: 포기를 모르는 도전이 만든 기적\n🗞️ 출처: 스포탈코리아 · 2026-12-13 / 조선비즈 · 2026-10-24 / 엑스포츠뉴스 · 2026-11-27\n📷 사진: Dick Thomas Johnson / CC BY 2.0 / Wikimedia Commons\n📷 사진: Fetx2002 / CC BY-SA 4.0 / Wikimedia Commons\n\n#메타아재 #야구KBONPB #카드뉴스 #뉴스정리 #스기모토코우키 #KT위즈",
   "reels": {
     "headline": [
-      "야구 심판 5년마다",
-      "KBO 보수교육 전격 의무화"
+      "KBO 홀드왕 스기모토",
+      "소프트뱅크 지명 '역수입 신화'"
     ],
     "sentences": [
       {
-        "text": "앞으로 프로야구 심판들도 5년마다 의무적으로 보수교육을 받아야 합니다.",
+        "text": "KBO리그 홀드왕을 차지한 KT 스기모토 선수가 일본프로야구 지명을 받았습니다.",
         "caption": [
-          "야구 심판 자질 관리",
-          "5년 주기 보수교육 신설"
+          "KBO 홀드왕 스기모토",
+          "소프트뱅크 지명 확정"
         ],
         "emotion": "surprised",
-        "badge": "5년 주기 의무화"
+        "badge": "역수입 신화"
       },
       {
-        "text": "KBO가 심판 자질을 검증하기 위해 양성과정 5년 경과자 대상의 새 제도를 도입했습니다.",
+        "text": "일본 독립리그 출신인 그는 뇌염으로 열흘간 의식을 잃는 위기를 이겨내고 한국에 왔는데요.",
         "caption": [
-          "양성과정 5년 경과 대상",
-          "심판 자질 검증 제도 도입"
+          "열흘간 의식불명 딛고",
+          "12만 달러에 KT 입성"
         ],
         "emotion": "thinking",
-        "badge": "자질 검증 신설"
+        "badge": "위기 극복"
       },
       {
-        "text": "첫 교육은 서울과 부산에서 50명씩 선발해 주말 2주 동안 총 24시간 진행돼요.",
+        "text": "올 시즌 KT에서 73경기에 등판해 25홀드를 올리며 마당쇠 역할을 톡톡히 해냈습니다.",
         "caption": [
-          "서울·부산 각 50명 모집",
-          "주말 2주간 총 24시간"
+          "73경기 등판 25홀드",
+          "KBO 홀드왕 등극"
         ],
-        "emotion": "serious",
-        "badge": "총 24시간 교육"
+        "emotion": "happy",
+        "badge": "73경기 25홀드"
       },
       {
-        "text": "그런데 성범죄 등 중대 범죄 사실이 확인되면 신청 단계부터 바로 제외됩니다.",
+        "text": "결국 소프트뱅크 육성 드래프트 3순위로 지명되며 사상 첫 역수입 역사를 썼습니다.",
         "caption": [
-          "성범죄 등 중대 범죄",
-          "확인 시 선발서 즉시 제외"
-        ],
-        "emotion": "worried",
-        "badge": "중대 범죄 제외"
-      },
-      {
-        "text": "결국 기준을 충족해야 5년 인증 수료증을 주며 상시 검증 체계를 다져갈 방침입니다.",
-        "caption": [
-          "기준 충족 시 공인 수료증",
-          "클린베이스볼 검증 체계"
+          "소프트뱅크 육성 3순위",
+          "사상 첫 역수입 지명"
         ],
         "emotion": "smile",
-        "badge": "5년 공인 인증"
+        "badge": "육성 3순위"
+      },
+      {
+        "text": "스기모토는 한국에서 야구한 시간을 평생 잊지 못할 것이라며 동료와 팬들에게 감사했습니다.",
+        "caption": [
+          "\"한국서 뛴 기억 평생 못 잊어\"",
+          "팬과 동료에게 감사"
+        ],
+        "emotion": "smile",
+        "badge": "새로운 도전"
       }
     ],
-    "credit": "자료: 세계일보 on MSN",
+    "credit": "자료: 스포탈코리아",
     "source": "ai",
     "used_model": "gemini-3.8-flash",
     "backgrounds": [
-      "cards/20261212/draft10_bg1.jpg",
-      "cards/20261212/draft10_bg2.jpg",
-      "cards/20261212/draft10_bg3.jpg"
+      "cards/20261213/draft10_bg1.jpg",
+      "cards/20261213/draft10_bg2.jpg",
+      "cards/20261213/draft10_bg3.jpg"
     ]
   },
   "alt_texts": [
-    "KBO 심판 정기 보수교육 전격 도입.",
-    "심판 자격 갱신 위한 의무 교육 신설. KBO 등 3개 기관 공동으로 보수교육 전격 도입 / 기존 소속 심판 및 양성과정 5년 경과자가 대상 / 기준 충족한 수료생에게 정기 공인 수료증 수여",
-    "연말 접수 거쳐 1월 첫 교육 일정. 2026년 ▸ 12월 18일부터 24일까지 지원서 접수 / 2026년 ▸ 12월 27일 서류심사 거쳐 선발 통보 / 2027년 ▸ 1월 9일부터 17일까지 현장 교육",
-    "권역별 50명 선발과 24시간 이수. 서울 명지전문대 50명·부산 동의대 50명 모집 / 토·일 주말 2주 동안 총 24시간 집중 교육 / 성범죄 등 중대 범죄 사실 확인 시 신청서 제외",
-    "클린베이스볼 조성과 사업자 공모. 지방 교육생 배려해 매년 권역별 순회 방식으로 진행 / 클린베이스볼 기조 맞춰 상시 자질 검증 체계 확립 / 2027~2029년 CI 활용 게임 라이선스 사업자 선정"
+    "KBO 홀드왕 스기모토, 소프트뱅크 지명.",
+    "독립리그서 낙방하던 투수의 극적 도약. 2000년생 스기모토, NPB 지명 받지 못해 / 일본 독립리그 거쳐 KT 위즈에 아시아쿼터 합류 / 12만 달러 조건으로 KT 유니폼 입고 KBO 입성",
+    "수막뇌염 이겨내고 쓴 KBO 홀드왕. 2024년 바이러스성 수막뇌염으로 열흘간 의식 잃어 / 투구 스타일 전면 수정해 한국 타자들에 대응 / 73경기 등판해 25홀드로 KBO리그 홀드왕 차지",
+    "기록으로 증명한 마당쇠의 1년 활약. 71⅔이닝 소화하며 KT 불펜의 마당쇠로 맹활약 / 소프트뱅크 육성 드래프트 3순위로 일본 복귀 / 역대 최초 KBO 거친 역수입 지명 사례 기록",
+    "아시아쿼터 제도가 만든 새로운 통로. 아시아쿼터 활용해 한국 거쳐 일본 진출 길 열려 / 동료 안현민의 축하 속에 일본 무대 새 도전 시작 / 스기모토 \"한국에서 야구한 것 평생 잊지 못할 것\""
   ],
   "image_paths": [
-    "cards/20261212/draft10_01.png",
-    "cards/20261212/draft10_02.png",
-    "cards/20261212/draft10_03.png",
-    "cards/20261212/draft10_04.png",
-    "cards/20261212/draft10_05.png"
+    "cards/20261213/draft10_01.png",
+    "cards/20261213/draft10_02.png",
+    "cards/20261213/draft10_03.png",
+    "cards/20261213/draft10_04.png",
+    "cards/20261213/draft10_05.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261212/draft10_01.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261212/draft10_02.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261212/draft10_03.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261212/draft10_04.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261212/draft10_05.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261213/draft10_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261213/draft10_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261213/draft10_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261213/draft10_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261213/draft10_05.png"
   ],
-  "created_at": "2026-12-12T20:54:23+09:00"
+  "created_at": "2026-12-13T18:39:39+09:00"
 }

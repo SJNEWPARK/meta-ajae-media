@@ -1,103 +1,103 @@
 {
   "number": 9,
   "keyword": "부동산 분양",
-  "title": "[줌in제주] 부동산 침체 직격탄 맞은 미분양 대형 아파트들 공매행",
-  "source": "연합뉴스 on MSN",
-  "link": "https://www.msn.com/ko-kr/money/부동산/줌in제주-부동산-침체-직격탄-맞은-미분양-대형-아파트들-공매행/ar-AA2jmVoY",
-  "series_title": "짓고도 안 팔려 통째 공매행",
+  "title": "[분양캘린더] 12월 셋째주 ‘서초 롯데캐슬 아트팰리스’ 등 1821가구",
+  "source": "메트로신문",
+  "link": "https://www.metroseoul.co.kr/article/20261213500090",
+  "series_title": "수도권에 91.8% 쏠린 셋째 주 청약",
   "used_model": "gemini-3.8-flash",
-  "article_count": 2,
-  "article_chars": 1098,
+  "article_count": 3,
+  "article_chars": 8097,
   "warnings": [],
   "card_titles": [
-    "짓고도 안 팔려 통째 공매행",
-    "다 지은 아파트마저 공매 처분",
-    "공사비 부담에 지방 미분양 누적",
-    "103조원 본PF 3분기 연속 상승",
-    "본PF 연체율 추세적 상승 여부"
+    "수도권에 91.8% 쏠린 셋째 주 청약",
+    "1821가구 공급 속 수도권 집중 현상",
+    "강남 분상제와 역세권 입지로 쏠림",
+    "수치로 확인하는 셋째 주 주요 물량",
+    "15일 청약 접수와 18일 견본주택 확인"
   ],
-  "caption": "📌 짓고도 안 팔려 통째 공매행\n본PF 연체율 4% 육박에 건설 금융 비상\n\n✔️ 다 지은 아파트마저 공매 처분\n✔️ 공사비 부담에 지방 미분양 누적\n✔️ 103조원 본PF 3분기 연속 상승\n✔️ 본PF 연체율 추세적 상승 여부\n\n💬 메타아재 한마디: 지방 미분양이 본PF 103조원을 흔들고 있다\n🗞️ 출처: 연합뉴스 · 2026.12.11 / 한겨레 · 2026.10.13\n※ 투자 권유가 아닌 정보 제공 목적입니다\n📷 사진: Mailolstar / CC0 / Wikimedia Commons\n\n#메타아재 #부동산 #카드뉴스 #뉴스정리 #금융위원회 #금융감독원",
+  "caption": "📌 수도권에 91.8% 쏠린 셋째 주 청약\n서초 롯데캐슬 포함 전국 1821가구 분양 돌입\n\n✔️ 1821가구 공급 속 수도권 집중 현상\n✔️ 강남 분상제와 역세권 입지로 쏠림\n✔️ 수치로 확인하는 셋째 주 주요 물량\n✔️ 15일 청약 접수와 18일 견본주택 확인\n\n💬 메타아재 한마디: 강남 분상제 146가구에 쏠린 통장들\n🗞️ 출처: 메트로신문 · 2026-12-13 / 서울경제 · 2026-12-13 / 디지털타임스 · 2026-12-13\n※ 투자 권유가 아닌 정보 제공 목적입니다\n📷 사진: 안우석 / CC BY-SA 3.0 / Wikimedia Commons\n📷 사진: Joon Kyu Park / CC BY-SA 3.0 / Wikimedia Commons\n📷 사진: LERK / CC BY-SA 4.0 / Wikimedia Commons\n📷 사진: Hankook12 / CC0 / Wikimedia Commons\n\n#메타아재 #부동산 #카드뉴스 #뉴스정리 #리얼투데이 #롯데건설",
   "reels": {
     "headline": [
-      "다 지었는데 공매행",
-      "제주 미분양 단지 통째 매각"
+      "수도권 91.8% 쏠림",
+      "서초 롯데캐슬 등 1821가구"
     ],
     "sentences": [
       {
-        "text": "다 지은 아파트가 안 팔려 통째로 공매에 넘어가고 있습니다.",
+        "text": "12월 셋째 주에는 전국 8곳에서 총 1821가구의 청약 접수가 시작됩니다.",
         "caption": [
-          "다 지은 대형 아파트",
-          "결국 통째로 공매행"
+          "12월 셋째 주 청약",
+          "전국 8곳 1821가구"
         ],
         "emotion": "surprised",
-        "badge": "제주 단지 공매"
+        "badge": "1821가구"
       },
       {
-        "text": "제주 한경면 164가구와 애월읍 424가구 단지가 결국 매각 절차를 밟게 된 건데요.",
+        "text": "그런데 이 중 수도권 물량만 1671가구로 전체의 91.8%나 차지하고 있어요.",
         "caption": [
-          "한경면 164가구",
-          "애월읍 424가구 처분"
-        ],
-        "emotion": "serious",
-        "badge": "미분양 누적"
-      },
-      {
-        "text": "이 때문에 2분기 말 본PF 대출 연체율이 3.92%까지 오르며 4%에 육박했습니다.",
-        "caption": [
-          "본PF 연체율 3.92%",
-          "4% 수준에 육박"
-        ],
-        "emotion": "worried",
-        "badge": "연체율 3.92%"
-      },
-      {
-        "text": "결국 103조 4천억 원에 달하는 본PF 대출 연체율이 3개 분기 연속으로 상승했습니다.",
-        "caption": [
-          "본PF 103조 4천억",
-          "3개 분기 연속 상승"
+          "수도권만 1671가구",
+          "전체의 91.8% 집중"
         ],
         "emotion": "thinking",
-        "badge": "103조 4천억"
+        "badge": "수도권 91.8%"
       },
       {
-        "text": "금감원은 이런 오름세가 추세적으로 계속 이어질지 지켜봐야 한다는 입장입니다.",
+        "text": "특히 분양가상한제가 적용되는 서초 롯데캐슬 아트팰리스 146가구가 공급됩니다.",
         "caption": [
-          "추세적 상승 여부",
-          "금감원 관망 입장"
+          "서초 롯데캐슬 아트팰리스",
+          "일반분양 146가구"
+        ],
+        "emotion": "smile",
+        "badge": "서초 146가구"
+      },
+      {
+        "text": "이와 함께 15일에는 8.59대 1을 기록했던 의왕역 한신더휴 취소분 16가구도 나옵니다.",
+        "caption": [
+          "의왕역 한신더휴 16가구",
+          "조합원 취소분 청약 접수"
+        ],
+        "emotion": "thinking",
+        "badge": "취소분 16가구"
+      },
+      {
+        "text": "결국 15일 1순위 접수와 18일 견본주택 일정을 꼼꼼하게 점검하셔야겠습니다.",
+        "caption": [
+          "15일 1순위 청약 접수",
+          "18일 견본주택 개관"
         ],
         "emotion": "serious",
-        "badge": "금감원 점검"
+        "badge": "청약 일정 점검"
       }
     ],
-    "credit": "자료: 연합뉴스 on MSN",
+    "credit": "자료: 메트로신문",
     "source": "ai",
     "used_model": "gemini-3.8-flash",
     "backgrounds": [
-      "cards/20261212/draft09_bg1.jpg",
-      "cards/20261212/draft09_bg2.jpg",
-      "cards/20261212/draft09_bg3.jpg"
+      "cards/20261213/draft09_bg1.jpg",
+      "cards/20261213/draft09_bg2.jpg",
+      "cards/20261213/draft09_bg3.jpg"
     ]
   },
   "alt_texts": [
-    "짓고도 안 팔려 통째 공매행.",
-    "다 지은 아파트마저 공매 처분. 제주 한경면 164가구 단지 통째 매각 추진 / 애월읍 424가구 아파트 역시 공매 절차 / 본PF 연체율 3.92% 기록하며 부실 위험",
-    "공사비 부담에 지방 미분양 누적. 금리와 공사비 부담 상승으로 사업성 악화 / 비수도권 분양 침체로 완공 후 미분양 증가 / 분양 대금 안 들어와 금융사 대출 상환 차질",
-    "103조원 본PF 3분기 연속 상승. 2분기 본PF 잔액은 전체 89.3% 차지 / 본PF 대출 규모 총 103조4천억원 집계 / 브릿지론 연체율은 9.91%로 하락세",
-    "본PF 연체율 추세적 상승 여부. 부실 사업장 정리로 금융당국 관리 범위 안 / 시공 건설사와 대출 금융회사 동반 영향 점검 / 금감원은 연체율 추세 이어질지 관망 입장"
+    "수도권에 91.8% 쏠린 셋째 주 청약.",
+    "1821가구 공급 속 수도권 집중 현상. 14일부터 전국 8곳에서 1821가구 청약 진행 / 수도권 물량만 1671가구로 전체의 91.8% 달해 / 서울 서초구 분양가상한제 아파트 청약 접수 돌입",
+    "강남 분상제와 역세권 입지로 쏠림. 분양가상한제 적용으로 강남권 시세 차익 기대 / 남부터미널역과 교대역 이동 쉬운 교통 입지 강점 / 공급 부족 우려 속에 수도권 알짜 단지로 수요 집중",
+    "수치로 확인하는 셋째 주 주요 물량. 146가구: 서초 롯데캐슬 아트팰리스 일반분양 물량 / 16가구: 8.59대 1 기록한 의왕역 한신더휴 취소분 / 2122가구: 18일 오픈할 평택 힐스테이트 대단지 규모",
+    "15일 청약 접수와 18일 견본주택 확인. 15일 서초 롯데캐슬 1순위 청약 접수 일정 확인 / 18일 평택 등 4곳 견본주택 개관 일정 점검 필요 / 공공분양과 조합원 취소분 청약 자격 조건 확인"
   ],
   "image_paths": [
-    "cards/20261212/draft09_01.png",
-    "cards/20261212/draft09_02.png",
-    "cards/20261212/draft09_03.png",
-    "cards/20261212/draft09_04.png",
-    "cards/20261212/draft09_05.png"
+    "cards/20261213/draft09_01.png",
+    "cards/20261213/draft09_02.png",
+    "cards/20261213/draft09_03.png",
+    "cards/20261213/draft09_04.png",
+    "cards/20261213/draft09_05.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261212/draft09_01.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261212/draft09_02.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261212/draft09_03.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261212/draft09_04.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261212/draft09_05.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261213/draft09_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261213/draft09_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261213/draft09_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261213/draft09_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261213/draft09_05.png"
   ],
-  "created_at": "2026-12-12T20:52:36+09:00"
+  "created_at": "2026-12-13T18:38:53+09:00"
 }

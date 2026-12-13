@@ -1,103 +1,105 @@
 {
   "number": 8,
   "keyword": "부동산 분양",
-  "title": "“알아보기만 해도 쌓인다”… 미들맨2.0, 분양 앱에 리워드 도입",
-  "source": "전자신문",
-  "link": "https://www.etnews.com/20261208000125",
-  "series_title": "분양 정보만 찾아도 리워드 적립",
+  "title": "[줌in제주] 부동산 침체 직격탄 맞은 미분양 대형 아파트들 공매행",
+  "source": "연합뉴스 on MSN",
+  "link": "https://www.msn.com/ko-kr/money/부동산/줌in제주-부동산-침체-직격탄-맞은-미분양-대형-아파트들-공매행/ar-AA2jmVoY",
+  "series_title": "지방 미분양에 본PF 연체율 4% 육박",
   "used_model": "gemini-3.8-flash",
-  "article_count": 1,
-  "article_chars": 1050,
-  "warnings": [],
-  "card_titles": [
-    "분양 정보만 찾아도 리워드 적립",
-    "알아보기만 해도 포인트가 쌓인다",
-    "발품 파는 부담 덜기 위한 개편",
-    "세 가지 숫자로 보는 사업 배경",
-    "양방향 매칭과 플랫폼 내 혜택"
+  "article_count": 2,
+  "article_chars": 1098,
+  "warnings": [
+    "5장 comment가 30자로 길다. 25자 이내로 줄인다."
   ],
-  "caption": "📌 분양 정보만 찾아도 리워드 적립\n태성에이치에스 미들맨2.0 플랫폼 출시\n\n✔️ 알아보기만 해도 포인트가 쌓인다\n✔️ 발품 파는 부담 덜기 위한 개편\n✔️ 세 가지 숫자로 보는 사업 배경\n✔️ 양방향 매칭과 플랫폼 내 혜택\n\n💬 메타아재 한마디: 발품 파는 시간에 보상을 붙인 새 분양 모델\n🗞️ 출처: 전자신문 · 2026-12-08\n※ 투자 권유가 아닌 정보 제공 목적입니다\n📷 사진: TheSanFranRacer / CC BY-SA 4.0 / Wikimedia Commons\n📷 사진: Captainmorlypogi1959 / CC BY-SA 4.0 / Wikimedia Commons\n📷 사진: Jacob Ljørring / CC BY-SA 4.0 / Wikimedia Commons\n📷 사진: Minseong Kim / CC BY-SA 4.0 / Wikimedia Commons\n\n#메타아재 #부동산 #카드뉴스 #뉴스정리 #주식회사태성에이치에스 #미들맨20",
+  "card_titles": [
+    "지방 미분양에 본PF 연체율 4% 육박",
+    "지방 미분양 속출에 공매 넘어가",
+    "공사비와 미분양 겹친 이중고",
+    "3분기 연속 뛴 본PF 연체율",
+    "시공사와 대출 금융사 부실 촉각"
+  ],
+  "caption": "📌 지방 미분양에 본PF 연체율 4% 육박\n공사 끝내도 안 팔려 통째 공매로 넘어가는 아파트\n\n✔️ 지방 미분양 속출에 공매 넘어가\n✔️ 공사비와 미분양 겹친 이중고\n✔️ 3분기 연속 뛴 본PF 연체율\n✔️ 시공사와 대출 금융사 부실 촉각\n\n💬 메타아재 한마디: 완공 후 미분양이 103조원 본PF 대출의 뇌관이 됐다\n🗞️ 출처: 한겨레 · 2026-10-13 / 연합뉴스 · 2026-12-11\n※ 투자 권유가 아닌 정보 제공 목적입니다\n📷 사진: Financial Supervisory Service Uploaded b / CC BY-SA 3.0 / Wikimedia Commons\n📷 사진: J. Patrick Fischer / CC BY-SA 3.0 / Wikimedia Commons\n\n#메타아재 #부동산 #카드뉴스 #뉴스정리 #금융위원회 #금융감독원",
   "reels": {
     "headline": [
-      "발품 팔면 포인트가 쌓인다",
-      "미들맨2.0 리워드 도입"
+      "다 지었는데 안 팔려",
+      "제주 아파트 통째 공매행"
     ],
     "sentences": [
       {
-        "text": "태성에이치에스가 12월에 분양 앱 미들맨2.0을 출시합니다.",
+        "text": "다 지어놓고도 안 팔린 제주 아파트 단지들이 통째로 공매에 넘어가고 있습니다.",
         "caption": [
-          "12월 미들맨2.0 출시",
-          "분양 앱 리워드 도입"
+          "완공 후에도 안 팔려",
+          "제주 단지 통째 공매행"
         ],
-        "emotion": "smile",
-        "badge": "12월 출시"
+        "emotion": "surprised",
+        "badge": "제주 단지 공매"
       },
       {
-        "text": "실제 계약을 하지 않아도 상담을 받으면 포인트를 받을 수 있어요.",
+        "text": "제주 한경면 164가구와 애월읍 424가구 대단지가 미분양을 버티지 못했습니다.",
         "caption": [
-          "계약 안 해도 OK",
-          "상담만 해도 포인트 적립"
-        ],
-        "emotion": "thinking",
-        "badge": "상담 시 적립"
-      },
-      {
-        "text": "지난 1년간 전국 현장을 돌며 수요자 불편을 청취해 이런 기능을 만들었습니다.",
-        "caption": [
-          "1년간 현장 돌며",
-          "수요자 불편 청취"
+          "한경면 164가구",
+          "애월읍 424가구 공매"
         ],
         "emotion": "serious",
-        "badge": "1년의 소통"
+        "badge": "총 588가구"
       },
       {
-        "text": "일반 고객은 서비스 이용료가 0원으로 전액 무료입니다.",
+        "text": "이 때문에 본PF 연체율은 3분기 연속 올라 3.92%로 4%에 육박했습니다.",
         "caption": [
-          "일반 고객 이용료",
-          "전액 무료 0원"
+          "본PF 연체율 3.92%",
+          "3분기 연속 상승세"
         ],
-        "emotion": "happy",
-        "badge": "이용료 0원"
+        "emotion": "worried",
+        "badge": "연체율 3.92%"
       },
       {
-        "text": "적립된 포인트는 앱 서비스 안에서 유용하게 쓸 수 있어요.",
+        "text": "본PF 대출 잔액만 103조4천억원으로 전체 PF 잔액의 89.3%를 차지합니다.",
         "caption": [
-          "적립된 포인트는",
-          "앱 안에서 활용"
+          "본PF 103조4천억원",
+          "전체 잔액의 89.3%"
         ],
-        "emotion": "smile",
-        "badge": "리워드 활용"
+        "emotion": "thinking",
+        "badge": "103조4천억"
+      },
+      {
+        "text": "금감원은 연체율 오름세가 계속 이어질지 지켜봐야 한다며 부실 전이를 점검 중입니다.",
+        "caption": [
+          "연체율 추세 주시",
+          "건설·금융 부실 점검"
+        ],
+        "emotion": "serious",
+        "badge": "금융당국 점검"
       }
     ],
-    "credit": "자료: 전자신문",
+    "credit": "자료: 연합뉴스 on MSN",
     "source": "ai",
-    "used_model": "gemini-3.5-flash-lite",
+    "used_model": "gemini-3.8-flash",
     "backgrounds": [
-      "cards/20261212/draft08_bg1.jpg",
-      "cards/20261212/draft08_bg2.jpg",
-      "cards/20261212/draft08_bg3.jpg"
+      "cards/20261213/draft08_bg1.jpg",
+      "cards/20261213/draft08_bg2.jpg",
+      "cards/20261213/draft08_bg3.jpg"
     ]
   },
   "alt_texts": [
-    "분양 정보만 찾아도 리워드 적립.",
-    "알아보기만 해도 포인트가 쌓인다. 태성에이치에스 12월 미들맨2.0 출시 / 실제 계약 여부 상관없이 상담 시 포인트 지급 / 희망 예산과 평형 기반 실시간 현장 확인",
-    "발품 파는 부담 덜기 위한 개편. 기존 분양 정보 탐색의 긴 시간과 피로 개선 / 지난 1년간 전국 현장 돌며 수요자 불편 청취 / 이주희 과장 \"묻고 비교하는 활동 돌아오는 구조\"",
-    "세 가지 숫자로 보는 사업 배경. 2016년 태성에이치에스 설립 후 관련 사업 전개 / 2026년 국토교통부 우수 부동산서비스 사업자 인증 / 일반 고객 서비스 이용료 0원으로 전액 무료화",
-    "양방향 매칭과 플랫폼 내 혜택. 분양상담사가 조건 맞는 고객에 먼저 상담 제안 / 적립된 리워드 포인트는 앱 서비스 내에서 활용 / 신축 부동산 시장 고객 진입장벽 낮출지 지켜볼 점"
+    "지방 미분양에 본PF 연체율 4% 육박.",
+    "지방 미분양 속출에 공매 넘어가. 제주 한경면 164가구 아파트 단지 통째 매각 추진 / 애월읍 424가구 대단지도 미분양 여파로 공매행 / 2022년 분양 시작한 단지도 결국 매각 절차 진입",
+    "공사비와 미분양 겹친 이중고. 금리와 공사비 부담 상승으로 사업장 비용 압박 가중 / 비수도권 주거 및 비주거 시설 분양 침체 지속 / 완공 뒤에도 미분양 남아 공사 대금 회수 차질",
+    "3분기 연속 뛴 본PF 연체율. 본PF 연체율 3.35%에서 3.92%로 급등 / 전체 피에프 잔액 중 본PF 비중 89.3% 차지 / 2분기 말 본PF 총 대출 잔액 103조4천억원 기록",
+    "시공사와 대출 금융사 부실 촉각. 금융당국은 과거 정리 거쳐 대응 가능한 수준 판단 / 금감원 연체율 오름세 지속 여부 지켜볼 필요 언급 / 시공 건설사와 대출 금융기관 부실 전이 점검 필요"
   ],
   "image_paths": [
-    "cards/20261212/draft08_01.png",
-    "cards/20261212/draft08_02.png",
-    "cards/20261212/draft08_03.png",
-    "cards/20261212/draft08_04.png",
-    "cards/20261212/draft08_05.png"
+    "cards/20261213/draft08_01.png",
+    "cards/20261213/draft08_02.png",
+    "cards/20261213/draft08_03.png",
+    "cards/20261213/draft08_04.png",
+    "cards/20261213/draft08_05.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261212/draft08_01.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261212/draft08_02.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261212/draft08_03.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261212/draft08_04.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261212/draft08_05.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261213/draft08_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261213/draft08_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261213/draft08_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261213/draft08_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261213/draft08_05.png"
   ],
-  "created_at": "2026-12-12T20:51:16+09:00"
+  "created_at": "2026-12-13T18:35:52+09:00"
 }

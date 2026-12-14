@@ -1,109 +1,106 @@
 {
   "number": 3,
   "keyword": "AI",
-  "title": "'500만명 참여' 전국민 AI 경진대회…내년엔 에이전트로 확대",
-  "source": "연합뉴스",
-  "link": "https://www.yna.co.kr/view/AKR20261211030300017",
-  "series_title": "목표 두 배 훌쩍 넘긴 AI 경진대회",
+  "title": "전국민 무료 AI 비서 ‘모두아이’ 나왔다",
+  "source": "서울신문 on MSN",
+  "link": "https://www.msn.com/ko-kr/money/topstories/전국민-무료-ai-비서-모두아이-나왔다/ar-AA2jvKbz",
+  "series_title": "전국민 무료 AI 비서 본격 개시",
   "used_model": "gemini-3.8-flash",
   "article_count": 2,
-  "article_chars": 3718,
-  "warnings": [],
-  "card_titles": [
-    "목표 두 배 훌쩍 넘긴 AI 경진대회",
-    "동대문 DDP서 사흘간 성과 축제",
-    "봄부터 달려온 전국민 도전 결실",
-    "예상 뛰어넘은 전 세대 참여 열기",
-    "일상 문제 푸는 에이전트로 외연 확대"
+  "article_chars": 2327,
+  "warnings": [
+    "3장 bullet '2026년 12월 ▸ 전화 발신과 행정 대행 비서 정식 출시'이 33자로 길다. 28자 이내로 줄인다.",
+    "'1000명'이(가) 3장과 4장에 반복된다. 한 장에만 쓰고 다른 장은 새 정보로 바꾼다."
   ],
-  "caption": "📌 목표 두 배 훌쩍 넘긴 AI 경진대회\n과기정통부가 500만명 참여 성과 공유 페스티벌을 열었다\n\n✔️ 동대문 DDP서 사흘간 성과 축제\n✔️ 봄부터 달려온 전국민 도전 결실\n✔️ 예상 뛰어넘은 전 세대 참여 열기\n✔️ 일상 문제 푸는 에이전트로 외연 확대\n\n💬 메타아재 한마디: 500만 명이 만진 AI, 다음은 생활 에이전트\n🗞️ 출처: 연합뉴스 · 2026-12-11 / 디지털투데이 · 2026-12-11\n📷 사진: Eugene Lim / CC BY 2.0 / Wikimedia Commons\n\n#메타아재 #IT정책 #카드뉴스 #뉴스정리 #과학기술정보통신부 #배경훈부총리겸과기정통부장관",
+  "card_titles": [
+    "전국민 무료 AI 비서 본격 개시",
+    "공공 행정부터 전화까지 AI 대행",
+    "생활 밀착 서비스 도입의 발자취",
+    "국민 설문으로 드러난 AI 핵심 수요",
+    "권한 기준 정비와 책임 소재 과제"
+  ],
+  "caption": "📌 전국민 무료 AI 비서 본격 개시\n정부와 통신 3사가 일상 업무 대행 서비스를 출시했다\n\n✔️ 공공 행정부터 전화까지 AI 대행\n✔️ 생활 밀착 서비스 도입의 발자취\n✔️ 국민 설문으로 드러난 AI 핵심 수요\n✔️ 권한 기준 정비와 책임 소재 과제\n\n💬 메타아재 한마디: 편리한 비서 뒤엔 철저한 보안과 권한 통제가 필수다\n🗞️ 출처: 서울신문 · 2026-12-14 / 파이낸셜뉴스 · 2026-11-15\n📷 사진: JPxG / Public domain / Wikimedia Commons\n\n#메타아재 #IT정책 #카드뉴스 #뉴스정리 #정부 #SK텔레콤",
   "reels": {
     "headline": [
-      "목표 2배 넘긴 500만 명",
-      "전국민 AI 경진대회 열렸다"
+      "전국민 무료 AI 비서",
+      "행정 대행 서비스 전격 출시"
     ],
     "sentences": [
       {
-        "text": "전국민 AI 경진대회에 당초 목표 200만 명을 훌쩍 넘겨 약 500만 명이 몰렸습니다.",
+        "text": "정부와 주요 IT 기업들이 손잡고 전국민 무료 AI 비서 서비스를 시작했습니다.",
         "caption": [
-          "목표 200만 명 훌쩍 넘어",
-          "약 500만 명 참여 완료"
+          "전국민 무료 AI 비서",
+          "2026년 12월 공식 개시"
         ],
         "emotion": "surprised",
-        "badge": "약 500만 명"
+        "badge": "무료 AI 비서"
       },
       {
-        "text": "과기정통부는 11일부터 사흘 동안 동대문 DDP에서 한 해 성과를 결산하는 축제를 열었습니다.",
+        "text": "그래서 전화 발신부터 정부24 서류 발급까지 일상 업무를 AI가 직접 대행합니다.",
         "caption": [
-          "11일부터 사흘간 DDP서",
-          "한 해 성과 공유 페스티벌"
-        ],
-        "emotion": "thinking",
-        "badge": "DDP 사흘간"
-      },
-      {
-        "text": "초등생부터 시니어까지 60여 개 대회에 참여했고 105개 공공기관도 316건 과제를 냈습니다.",
-        "caption": [
-          "초등생부터 시니어까지",
-          "공공기관도 316건 출품"
+          "전화 발신부터 서류 발급까지",
+          "일상 행정 업무 직접 대행"
         ],
         "emotion": "happy",
-        "badge": "60여 개 대회"
+        "badge": "행정·전화 대행"
       },
       {
-        "text": "여기서 대상을 받은 중학생 4명은 내년 6월 스위스 제네바 국제대회에도 출전하게 됩니다.",
+        "text": "1000명 조사 결과 정보 검색 요구가 68.5%, 공공서비스 신청이 38.6%에 달했습니다.",
         "caption": [
-          "로봇 챌린지 중학생 4명",
-          "내년 6월 국제대회 출전"
+          "정보 검색 요구 68.5%",
+          "공공서비스 신청 38.6%"
         ],
-        "emotion": "smile",
-        "badge": "중학생 4명"
+        "emotion": "thinking",
+        "badge": "1000명 설문"
       },
       {
-        "text": "정부는 내년 온라인 기회를 더 넓히고 일상 문제를 해결하는 AI 에이전트 대회를 새로 만듭니다.",
+        "text": "그런데 결제나 민원 신청 전에 이용자가 내용을 확인하고 최종 승인해야 한다는 지적이 나옵니다.",
         "caption": [
-          "내년 에이전트 대회 신설",
-          "일상 속 AI 참여 넓힌다"
+          "민원·결제 실행 전",
+          "이용자 최종 승인 필수"
         ],
-        "emotion": "smile",
-        "badge": "에이전트 신설"
+        "emotion": "serious",
+        "badge": "최종 승인 필요"
+      },
+      {
+        "text": "결국 공공 행정데이터 접근 기준을 정하고 오류 발생 시 책임 소재를 밝히는 일이 남았습니다.",
+        "caption": [
+          "행정데이터 접근 기준과",
+          "오류 책임 규정 과제"
+        ],
+        "emotion": "worried",
+        "badge": "책임 기준 과제"
       }
     ],
-    "credit": "자료: 연합뉴스",
+    "credit": "자료: 서울신문 on MSN",
     "source": "ai",
     "used_model": "gemini-3.8-flash",
     "backgrounds": [
-      "cards/20261213/draft03_bg1.jpg",
-      "cards/20261213/draft03_bg2.jpg",
-      "cards/20261213/draft03_bg3.jpg"
-    ],
-    "video_path": "reels/20261213/draft03.mp4",
-    "video_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261213/draft03.mp4",
-    "cover_path": "reels/20261213/draft03_cover.jpg",
-    "cover_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261213/draft03_cover.jpg",
-    "duration": 28.94,
-    "rendered_at": "2026-12-13T19:18:06+09:00"
+      "cards/20261214/draft03_bg1.jpg",
+      "cards/20261214/draft03_bg2.jpg",
+      "cards/20261214/draft03_bg3.jpg"
+    ]
   },
   "alt_texts": [
-    "목표 두 배 훌쩍 넘긴 AI 경진대회.",
-    "동대문 DDP서 사흘간 성과 축제. 과기정통부 11일부터 사흘간 DDP서 AI 축제 개최 / 정지선 셰프와 유튜버 말왕의 AI 라이브 대결 마련 / 마이크로소프트와 EBS 등 28개 부스 체험관 운영",
-    "봄부터 달려온 전국민 도전 결실. 2026년 3월 ▸ 민관 협력 전국민 경진대회 첫 출범 / 2026년 가을 ▸ 초등생 동요부터 공공 혁신까지 출품 / 2026년 12월 ▸ 한 해 성과 결산 페스티벌 본격 개최",
-    "예상 뛰어넘은 전 세대 참여 열기. 목표 200만명 웃돈 경진대회 약 500만명 참여 / 초등생부터 시니어까지 총 60여개 세부 대회 운영 / 105개 공공기관이 316건 실증 과제 출품 완료",
-    "일상 문제 푸는 에이전트로 외연 확대. 내년 온라인 기회 넓히고 AI 에이전트 대회 신설 / 로보틱스 챌린지 중학생 4명 내년 6월 국제전 출전 / 국산 AI 모델 활용 촉진 및 현장 문제 해결 주력"
+    "전국민 무료 AI 비서 본격 개시.",
+    "공공 행정부터 전화까지 AI 대행. 정부와 IT 3사가 전국민 무료 AI 비서 서비스 개시 / SKT는 A.X K2 기반으로 정부24 서류 발급 추진 / KT는 포털 다음·직방·BC카드 제휴 기능 연결 계획",
+    "생활 밀착 서비스 도입의 발자취. 2026년 11월 ▸ 통신 3사 참여 비공개 베타 진행 / 2026년 11월 ▸ 국민 1000명 대상 수요 조사 실시 / 2026년 12월 ▸ 전화 발신과 행정 대행 비서 정식 출시",
+    "국민 설문으로 드러난 AI 핵심 수요. 오픈서베이 설문 대상 전국 성인 남녀 수 1000명 / 가장 많은 기능 요구인 정보 검색 및 답변 68.5% / 공공서비스 안내와 신청을 원하는 응답자 38.6%",
+    "권한 기준 정비와 책임 소재 과제. 민간 AI의 공공 행정데이터 접근 허용 기준 마련 필요 / 오류와 사이버 침해 발생 시 사업자 책임 구체화 요구 / 결제나 민원 실행 전 이용자의 최종 승인 절차 도입 과제"
   ],
   "image_paths": [
-    "cards/20261213/draft03_01.png",
-    "cards/20261213/draft03_02.png",
-    "cards/20261213/draft03_03.png",
-    "cards/20261213/draft03_04.png",
-    "cards/20261213/draft03_05.png"
+    "cards/20261214/draft03_01.png",
+    "cards/20261214/draft03_02.png",
+    "cards/20261214/draft03_03.png",
+    "cards/20261214/draft03_04.png",
+    "cards/20261214/draft03_05.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261213/draft03_01.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261213/draft03_02.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261213/draft03_03.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261213/draft03_04.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261213/draft03_05.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261214/draft03_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261214/draft03_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261214/draft03_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261214/draft03_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261214/draft03_05.png"
   ],
-  "created_at": "2026-12-13T18:26:44+09:00"
+  "created_at": "2026-12-14T19:03:31+09:00"
 }

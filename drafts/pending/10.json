@@ -1,105 +1,108 @@
 {
   "number": 10,
   "keyword": "KBO",
-  "title": "'KBO 홀드왕→NPB 지명' 기적 써낸 日 투수… \"韓 타자들 높은 수준에 놀랐어\" 살아남으려 투구 스타일까지 뜯어고쳤다!",
-  "source": "스포탈코리아",
-  "link": "https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553780058",
-  "series_title": "KBO 홀드왕 스기모토, 소프트뱅크 지명",
+  "title": "KBO 출신 또 빅리그 대박? 25승 에이스, NEW 역수출 신화 주인공 될까 메츠의 조용한 선택, 알짜 영입 될 수도",
+  "source": "OSEN on MSN",
+  "link": "https://www.msn.com/ko-kr/sports/baseball/kbo-출신-또-빅리그-대박-25승-에이스-new-역수출-신화-주인공-될까-메츠의-조용한-선택-알짜-영입-될-수도/ar-AA2juyuv",
+  "series_title": "KBO 역수출 에이스 앤더슨, 메이저리그 선발 위기",
   "used_model": "gemini-3.5-flash-lite",
   "article_count": 3,
-  "article_chars": 5103,
+  "article_chars": 4674,
   "warnings": [
-    "기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요."
+    "기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요.",
+    "1장(표지) 제목이 28자로 길다. 22자 이내로 줄인다.",
+    "3장 ajae_mood '생각 중'은 쓸 수 없다. 기본, 기쁨, 놀람, 슬픔, 추모, 진지, 걱정, 화남, 생각 중에서 고른다.",
+    "4장 ajae_line이 18자로 길다. 14자 이내로 줄인다."
   ],
   "card_titles": [
-    "KBO 홀드왕 스기모토, 소프트뱅크 지명",
-    "독립리그서 낙방하던 투수의 극적 도약",
-    "수막뇌염 이겨내고 쓴 KBO 홀드왕",
-    "기록으로 증명한 마당쇠의 1년 활약",
-    "아시아쿼터 제도가 만든 새로운 통로"
+    "KBO 역수출 에이스 앤더슨, 메이저리그 선발 위기",
+    "가우스먼 합류로 앤더슨 선발 밀려날 위기",
+    "화려한 선발진 구축한 디트로이트의 구상",
+    "KBO 출신 투수들이 남긴 놀라운 기록들",
+    "새로운 팀에서 반등 노리는 KBO 출신들"
   ],
-  "caption": "📌 KBO 홀드왕 스기모토, 소프트뱅크 지명\n역수입 신화 쓰며 일본프로야구 진출 확정\n\n✔️ 독립리그서 낙방하던 투수의 극적 도약\n✔️ 수막뇌염 이겨내고 쓴 KBO 홀드왕\n✔️ 기록으로 증명한 마당쇠의 1년 활약\n✔️ 아시아쿼터 제도가 만든 새로운 통로\n\n💬 메타아재 한마디: 포기를 모르는 도전이 만든 기적\n🗞️ 출처: 스포탈코리아 · 2026-12-13 / 조선비즈 · 2026-10-24 / 엑스포츠뉴스 · 2026-11-27\n📷 사진: Dick Thomas Johnson / CC BY 2.0 / Wikimedia Commons\n📷 사진: Fetx2002 / CC BY-SA 4.0 / Wikimedia Commons\n\n#메타아재 #야구KBONPB #카드뉴스 #뉴스정리 #스기모토코우키 #KT위즈",
+  "caption": "📌 KBO 역수출 에이스 앤더슨, 메이저리그 선발 위기\n베테랑 영입 유탄 맞은 134억 대박 투수의 운명\n\n✔️ 가우스먼 합류로 앤더슨 선발 밀려날 위기\n✔️ 화려한 선발진 구축한 디트로이트의 구상\n✔️ KBO 출신 투수들이 남긴 놀라운 기록들\n✔️ 새로운 팀에서 반등 노리는 KBO 출신들\n\n💬 메타아재 한마디: 역수출 신화 앤더슨의 반격을 응원한다\n🗞️ 출처: 스포탈코리아 · 2026-11-28 / 조선비즈 · 2026-05-21\n※ 투자 권유가 아닌 정보 제공 목적입니다\n📷 사진: Ian D'Andrea / CC BY-SA 2.0 / Wikimedia Commons\n📷 사진: User MJCdetroit on en.wikipedia / CC BY-SA 3.0 / Wikimedia Commons\n📷 사진: SidewalkMD / CC BY-SA 4.0 / Wikimedia Commons\n\n#메타아재 #스포츠 #카드뉴스 #뉴스정리 #드류앤더슨 #디트로이트타이거스",
   "reels": {
     "headline": [
-      "KBO 홀드왕 스기모토",
-      "소프트뱅크 지명 '역수입 신화'"
+      "134억 대박 KBO 에이스",
+      "빅리그 선발 탈락 위기?"
     ],
     "sentences": [
       {
-        "text": "KBO리그 홀드왕을 차지한 KT 스기모토 선수가 일본프로야구 지명을 받았습니다.",
+        "text": "KBO를 평정하고 134억 대박을 터뜨린 드류 앤더슨이 선발 탈락 위기에 놓였습니다.",
         "caption": [
-          "KBO 홀드왕 스기모토",
-          "소프트뱅크 지명 확정"
+          "134억 대박 앤더슨",
+          "MLB 선발 제외 위기"
         ],
         "emotion": "surprised",
-        "badge": "역수입 신화"
+        "badge": "134억 옵션"
       },
       {
-        "text": "일본 독립리그 출신인 그는 뇌염으로 열흘간 의식을 잃는 위기를 이겨내고 한국에 왔는데요.",
+        "text": "디트로이트가 2,500만 달러에 베테랑 케빈 가우스먼을 전격 영입했기 때문인데요.",
         "caption": [
-          "열흘간 의식불명 딛고",
-          "12만 달러에 KT 입성"
+          "2,500만 달러 계약",
+          "베테랑 가우스먼 영입"
         ],
         "emotion": "thinking",
-        "badge": "위기 극복"
+        "badge": "2500만 달러"
       },
       {
-        "text": "올 시즌 KT에서 73경기에 등판해 25홀드를 올리며 마당쇠 역할을 톡톡히 해냈습니다.",
+        "text": "여기에 멜튼과 4,650만 달러 장기 계약까지 맺으며 선발진 경쟁이 더 치열해졌어요.",
         "caption": [
-          "73경기 등판 25홀드",
-          "KBO 홀드왕 등극"
+          "멜튼 4650만 달러 계약",
+          "선발 로테이션 포화"
         ],
-        "emotion": "happy",
-        "badge": "73경기 25홀드"
+        "emotion": "serious",
+        "badge": "선발진 포화"
       },
       {
-        "text": "결국 소프트뱅크 육성 드래프트 3순위로 지명되며 사상 첫 역수입 역사를 썼습니다.",
+        "text": "이 때문에 팬그래프는 앤더슨이 선발에서 빠져 불펜에 배치될 것으로 내다봤습니다.",
         "caption": [
-          "소프트뱅크 육성 3순위",
-          "사상 첫 역수입 지명"
+          "팬그래프 선발 제외",
+          "불펜 강등 가능성"
         ],
-        "emotion": "smile",
-        "badge": "육성 3순위"
+        "emotion": "worried",
+        "badge": "불펜 배치 전망"
       },
       {
-        "text": "스기모토는 한국에서 야구한 시간을 평생 잊지 못할 것이라며 동료와 팬들에게 감사했습니다.",
+        "text": "134억 옵션을 따낸 역수출 에이스 앤더슨이 이 위기를 어떻게 뚫어낼지 지켜봐야겠네요.",
         "caption": [
-          "\"한국서 뛴 기억 평생 못 잊어\"",
-          "팬과 동료에게 감사"
+          "역수출 신화 앤더슨",
+          "위기 뚫어낼 수 있을까"
         ],
-        "emotion": "smile",
-        "badge": "새로운 도전"
+        "emotion": "thinking",
+        "badge": "역수출 에이스"
       }
     ],
-    "credit": "자료: 스포탈코리아",
+    "credit": "자료: OSEN on MSN",
     "source": "ai",
     "used_model": "gemini-3.8-flash",
     "backgrounds": [
-      "cards/20261213/draft10_bg1.jpg",
-      "cards/20261213/draft10_bg2.jpg",
-      "cards/20261213/draft10_bg3.jpg"
+      "cards/20261214/draft10_bg1.jpg",
+      "cards/20261214/draft10_bg2.jpg",
+      "cards/20261214/draft10_bg3.jpg"
     ]
   },
   "alt_texts": [
-    "KBO 홀드왕 스기모토, 소프트뱅크 지명.",
-    "독립리그서 낙방하던 투수의 극적 도약. 2000년생 스기모토, NPB 지명 받지 못해 / 일본 독립리그 거쳐 KT 위즈에 아시아쿼터 합류 / 12만 달러 조건으로 KT 유니폼 입고 KBO 입성",
-    "수막뇌염 이겨내고 쓴 KBO 홀드왕. 2024년 바이러스성 수막뇌염으로 열흘간 의식 잃어 / 투구 스타일 전면 수정해 한국 타자들에 대응 / 73경기 등판해 25홀드로 KBO리그 홀드왕 차지",
-    "기록으로 증명한 마당쇠의 1년 활약. 71⅔이닝 소화하며 KT 불펜의 마당쇠로 맹활약 / 소프트뱅크 육성 드래프트 3순위로 일본 복귀 / 역대 최초 KBO 거친 역수입 지명 사례 기록",
-    "아시아쿼터 제도가 만든 새로운 통로. 아시아쿼터 활용해 한국 거쳐 일본 진출 길 열려 / 동료 안현민의 축하 속에 일본 무대 새 도전 시작 / 스기모토 \"한국에서 야구한 것 평생 잊지 못할 것\""
+    "KBO 역수출 에이스 앤더슨, 메이저리그 선발 위기.",
+    "가우스먼 합류로 앤더슨 선발 밀려날 위기. 디트로이트, 케빈 가우스먼과 2500만 달러 계약 / 팬그래프, 디트로이트 선발진에서 앤더슨 제외 / 앤더슨은 잠재적 선발 자원과 함께 불펜 배치",
+    "화려한 선발진 구축한 디트로이트의 구상. 디트로이트, 프람버 발데스 선발진 유지 전망 / 트로이 멜튼과 6년 4650만 달러 장기 재계약 / 케이더 몬테로와 잭슨 조브도 선발진 합류",
+    "KBO 출신 투수들이 남긴 놀라운 기록들. 앤더슨, KBO 시절 245탈삼진으로 SSG 에이스 활약 / 앤더슨, 선발 11경기 평균자책점 2.61로 호투 / 다저스, 9억 원에 토론토 출신 라우어 영입",
+    "새로운 팀에서 반등 노리는 KBO 출신들. 디트로이트, 134억 원 연장 옵션으로 앤더슨 중용 / 다저스, 프라이어 코치와 라우어 기술적 조정 / 라우어, 샌디에이고전 선발 등판 기회 확보"
   ],
   "image_paths": [
-    "cards/20261213/draft10_01.png",
-    "cards/20261213/draft10_02.png",
-    "cards/20261213/draft10_03.png",
-    "cards/20261213/draft10_04.png",
-    "cards/20261213/draft10_05.png"
+    "cards/20261214/draft10_01.png",
+    "cards/20261214/draft10_02.png",
+    "cards/20261214/draft10_03.png",
+    "cards/20261214/draft10_04.png",
+    "cards/20261214/draft10_05.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261213/draft10_01.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261213/draft10_02.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261213/draft10_03.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261213/draft10_04.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261213/draft10_05.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261214/draft10_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261214/draft10_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261214/draft10_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261214/draft10_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261214/draft10_05.png"
   ],
-  "created_at": "2026-12-13T18:39:39+09:00"
+  "created_at": "2026-12-14T19:24:38+09:00"
 }

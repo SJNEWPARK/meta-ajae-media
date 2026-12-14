@@ -1,103 +1,105 @@
 {
   "number": 4,
   "keyword": "AI",
-  "title": "오픈AI, 새 AI 'GPT-6.3 아스트라' 공개…\"하루 이상 자율 작업\"",
-  "source": "연합뉴스",
-  "link": "https://www.yna.co.kr/view/AKR20261212007400091",
-  "series_title": "오픈AI 새 모델 GPT-6.3 발표",
+  "title": "AI가 일 쏟아낼수록 병목은 ‘사람’...마이크로소프트가 꼽은 2027년 7대 질문",
+  "source": "매일경제 on MSN",
+  "link": "https://www.msn.com/ko-kr/money/일반/ai가-일-쏟아낼수록-병목은-사람-마이크로소프트가-꼽은-2027년-7대-질문/ar-AA2jv52A",
+  "series_title": "실적으로 증명한 MS, 하루 시총 신기록",
   "used_model": "gemini-3.8-flash",
   "article_count": 3,
-  "article_chars": 6358,
-  "warnings": [],
-  "card_titles": [
-    "오픈AI 새 모델 GPT-6.3 발표",
-    "24시간 스스로 일하는 AI 등장",
-    "3주 만에 신작을 내놓은 배경",
-    "비용은 낮추고 추론 점수는 상승",
-    "유료 사용자 한도 3배 늘린다"
+  "article_chars": 4327,
+  "warnings": [
+    "4장 bullet '593억달러 ▸ 4분기 클라우드 매출 전년 대비 27% 증가'이 33자로 길다. 28자 이내로 줄인다."
   ],
-  "caption": "📌 오픈AI 새 모델 GPT-6.3 발표\n하루 동안 스스로 작업하고 영상까지 직접 본다\n\n✔️ 24시간 스스로 일하는 AI 등장\n✔️ 3주 만에 신작을 내놓은 배경\n✔️ 비용은 낮추고 추론 점수는 상승\n✔️ 유료 사용자 한도 3배 늘린다\n\n💬 메타아재 한마디: 작업 시간은 늘고 비용은 줄어 개발 판도 변화\n🗞️ 출처: 연합뉴스 · 2026-12-12 / 파이낸셜신문 · 2026-12-13 / 아이티데일리 · 2026-12-12\n📷 사진: HaeB / CC BY-SA 4.0 / Wikimedia Commons\n📷 사진: en:User:Paul.h / Public domain / Wikimedia Commons\n\n#메타아재 #IT테크 #카드뉴스 #뉴스정리 #오픈AI #샘올트먼",
+  "card_titles": [
+    "실적으로 증명한 MS, 하루 시총 신기록",
+    "호실적 발표에 주가 장중 15% 폭등",
+    "수익성 입증한 클라우드와 AI 수요",
+    "견조한 성장세를 증명한 3대 지표",
+    "인프라 투자 지속과 월가의 목표가"
+  ],
+  "caption": "📌 실적으로 증명한 MS, 하루 시총 신기록\n마이크로소프트 시총 하루 4850억달러 급증\n\n✔️ 호실적 발표에 주가 장중 15% 폭등\n✔️ 수익성 입증한 클라우드와 AI 수요\n✔️ 견조한 성장세를 증명한 3대 지표\n✔️ 인프라 투자 지속과 월가의 목표가\n\n💬 메타아재 한마디: 투자가 수익으로 이어질 때 시장은 화답한다\n🗞️ 출처: 이비엔뉴스센터 · 2026-07-31 / 이데일리 · 2026-11-18\n※ 투자 권유가 아닌 정보 제공 목적입니다\n📷 사진: Coolcaesar / CC BY-SA 4.0 / Wikimedia Commons\n📷 사진: OFFICIAL LEWEB PHOTOS / CC BY 2.0 / Wikimedia Commons\n\n#메타아재 #증권 #카드뉴스 #뉴스정리 #마이크로소프트 #사티아나델라",
   "reels": {
     "headline": [
-      "24시간 혼자 일하는 AI",
-      "오픈AI 신작 GPT-6.3 공개"
+      "MS 하루 시총 4850억$",
+      "엔비디아 제치고 세계 신기록"
     ],
     "sentences": [
       {
-        "text": "오픈AI가 최대 24시간 동안 혼자 일하는 신작 GPT-6.3을 공개했습니다.",
+        "text": "마이크로소프트가 하루 만에 시총 4850억 달러를 불리며 글로벌 신기록을 썼습니다.",
         "caption": [
-          "최대 24시간 자율 작업",
-          "GPT-6.3 아스트라 공개"
+          "하루 만에 4850억 달러",
+          "MS 역대 최대 시총 폭증"
         ],
         "emotion": "surprised",
-        "badge": "24시간 자율"
+        "badge": "하루 4850억$"
       },
       {
-        "text": "그런데 전작의 까다로운 사용성 탓에, 단 3주 만에 신작을 서둘러 내놓은 겁니다.",
+        "text": "호실적에 주가가 장중 15% 넘게 폭등하며 지난 4월 엔비디아 기록을 갈아치웠어요.",
         "caption": [
-          "전작 출시 3주 만에",
-          "사용성 문제로 기습 공개"
-        ],
-        "emotion": "thinking",
-        "badge": "3주 만에 발표"
-      },
-      {
-        "text": "작업당 비용은 1.01달러로 47% 낮췄고, 전문 업무 평가 1위를 달성했어요.",
-        "caption": [
-          "작업 비용 1.01달러",
-          "전문 업무 평가 1위"
+          "주가 장중 15% 폭등",
+          "엔비디아 기록 추월"
         ],
         "emotion": "happy",
-        "badge": "비용 47% 절감"
+        "badge": "장중 15% 폭등"
       },
       {
-        "text": "그래서 오픈AI는 유료 이용자의 모델 사용량을 전작보다 3배로 확대합니다.",
+        "text": "이 때문에 AI 수요가 몰린 애저 매출이 43% 뛰었고 클라우드 매출도 593억 달러를 찍었습니다.",
         "caption": [
-          "유료 회원 사용 한도",
-          "전작 대비 3배 확대"
+          "애저 매출 43% 성장",
+          "클라우드 593억 달러"
         ],
-        "emotion": "smile",
-        "badge": "사용량 3배"
+        "emotion": "thinking",
+        "badge": "애저 43% 급증"
       },
       {
-        "text": "올트먼 CEO는 다만 자율 개선 같은 위험 단계는 아니라며 우려를 일축했습니다.",
+        "text": "투자 회수 우려를 지운 MS는 2026회계연도에 1750억 달러의 대규모 지출을 이어갑니다.",
         "caption": [
-          "올트먼 \"자율 개선 위험",
-          "단계는 아니다\" 선언"
+          "인프라 투자 우려 완화",
+          "연간 1750억 달러 투자"
         ],
         "emotion": "serious",
-        "badge": "위험 우려 일축"
+        "badge": "1750억$ 지출"
+      },
+      {
+        "text": "결국 실적으로 AI 수익성을 증명해 내며 월가 평균 목표주가도 560.90달러로 올랐습니다.",
+        "caption": [
+          "AI 수익성 입증 성공",
+          "평균 목표가 560.90$"
+        ],
+        "emotion": "smile",
+        "badge": "목표가 560.90$"
       }
     ],
-    "credit": "자료: 연합뉴스",
+    "credit": "자료: 매일경제 on MSN",
     "source": "ai",
     "used_model": "gemini-3.8-flash",
     "backgrounds": [
-      "cards/20261213/draft04_bg1.jpg",
-      "cards/20261213/draft04_bg2.jpg",
-      "cards/20261213/draft04_bg3.jpg"
+      "cards/20261214/draft04_bg1.jpg",
+      "cards/20261214/draft04_bg2.jpg",
+      "cards/20261214/draft04_bg3.jpg"
     ]
   },
   "alt_texts": [
-    "오픈AI 새 모델 GPT-6.3 발표.",
-    "24시간 스스로 일하는 AI 등장. 오픈AI가 11일 GPT-6.3 아스트라를 공개 / 하루 이상 가설 검토를 반복하는 모드를 탑재 / 외부 도구 없이 음성과 동영상을 직접 분석",
-    "3주 만에 신작을 내놓은 배경. 전작 출시 3주 만에 성능을 개선해 서둘러 공개 / 전작의 까다로운 사용성이 4분기 매출에 영향 / 소티오 총괄은 전작을 다듬지 않은 원석이라 평가",
-    "비용은 낮추고 추론 점수는 상승. 작업당 비용 1.01달러로 제미나이보다 47% 절감 / 전문 업무 평가 지수에서 71.7%로 종합 1위 달성 / 장시간 모드에서 수학 연구 문제 점수 78.5% 기록",
-    "유료 사용자 한도 3배 늘린다. 유료 가입자의 모델 사용량을 전작 대비 3배로 확대 / 올트먼 CEO는 자율 개선 위험 단계는 아니라고 선언 / 오디오와 영상 분석 기능은 순차 적용으로 대응 예정"
+    "실적으로 증명한 MS, 하루 시총 신기록.",
+    "호실적 발표에 주가 장중 15% 폭등. 2025회계연도 4분기 실적 호조로 장중 15% 이상 상승 / 하루 시총 4850억달러 증가로 글로벌 증시 신기록 달성 / 지난 4월 엔비디아의 4410억달러 증가 기록을 추월",
+    "수익성 입증한 클라우드와 AI 수요. AI 서비스 확대로 기업용 클라우드 수요 급증세 견인 / 대규모 인프라 투자 회수에 대한 시장 우려 대폭 완화 / AI 기술 지출이 실제 매출로 연결되며 실적 개선 가속",
+    "견조한 성장세를 증명한 3대 지표. 593억달러 ▸ 4분기 클라우드 매출 전년 대비 27% 증가 / 43% ▸ 클라우드 컴퓨팅 플랫폼 애저의 분기 매출 성장률 / 1750억달러 ▸ 2026회계연도 연간 예상 자본지출 규모",
+    "인프라 투자 지속과 월가의 목표가. 2027회계연도 1분기 자본지출 500억달러 집행 전망 / 데이터센터와 컴퓨팅 인프라 대규모 확충 기조 유지 / 월가 주요 증권사의 평균 목표주가는 560.90달러"
   ],
   "image_paths": [
-    "cards/20261213/draft04_01.png",
-    "cards/20261213/draft04_02.png",
-    "cards/20261213/draft04_03.png",
-    "cards/20261213/draft04_04.png",
-    "cards/20261213/draft04_05.png"
+    "cards/20261214/draft04_01.png",
+    "cards/20261214/draft04_02.png",
+    "cards/20261214/draft04_03.png",
+    "cards/20261214/draft04_04.png",
+    "cards/20261214/draft04_05.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261213/draft04_01.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261213/draft04_02.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261213/draft04_03.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261213/draft04_04.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261213/draft04_05.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261214/draft04_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261214/draft04_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261214/draft04_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261214/draft04_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261214/draft04_05.png"
   ],
-  "created_at": "2026-12-13T18:28:02+09:00"
+  "created_at": "2026-12-14T19:06:30+09:00"
 }

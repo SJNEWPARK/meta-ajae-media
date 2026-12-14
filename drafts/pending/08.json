@@ -1,105 +1,119 @@
 {
   "number": 8,
   "keyword": "부동산 분양",
-  "title": "[줌in제주] 부동산 침체 직격탄 맞은 미분양 대형 아파트들 공매행",
-  "source": "연합뉴스 on MSN",
-  "link": "https://www.msn.com/ko-kr/money/부동산/줌in제주-부동산-침체-직격탄-맞은-미분양-대형-아파트들-공매행/ar-AA2jmVoY",
-  "series_title": "지방 미분양에 본PF 연체율 4% 육박",
-  "used_model": "gemini-3.8-flash",
+  "title": "“분양 안 되면 LH가 사준다는데”…건설사들이 당장 삽 못 뜨는 이유",
+  "source": "매일경제",
+  "link": "https://www.mk.co.kr/news/realestate/12233660",
+  "series_title": "LH 미분양 매입확약 도입과 경산 대임지구 분양",
+  "used_model": "gemini-3.5-flash-lite",
   "article_count": 2,
-  "article_chars": 1098,
+  "article_chars": 5043,
   "warnings": [
-    "5장 comment가 30자로 길다. 25자 이내로 줄인다."
+    "기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요.",
+    "1장(표지) 제목이 26자로 길다. 22자 이내로 줄인다.",
+    "2장 bullet 'LH 대구경북본부가 경산 대임지구 B-1블록 공동주택 분양 추진'이 35자로 길다. 28자 이내로 줄인다.",
+    "3장 bullet '2025년 3월 대구 미분양 9177호에서 2026년 3월 4996호로 감소'이 42자로 길다. 28자 이내로 줄인다.",
+    "3장 bullet '준공 전 실질 미분양은 946호에 불과해 구조적 리스크 해소'이 33자로 길다. 28자 이내로 줄인다.",
+    "4장 bullet '송원배 대표는 신도시 초기 진입자가 상승분을 누릴 것이라고 분석'이 35자로 길다. 28자 이내로 줄인다.",
+    "4장 role이 '양측 입장'인데 입장 대비(A ▸ / B ▸)가 없다. 대비할 당사자가 없으면 role을 '숫자로 보기'로 바꾼다.",
+    "5장 bullet '전용면적 85㎡ 이하 서민 주거지로 지원 대상이 엄격히 제한'이 33자로 길다. 28자 이내로 줄인다.",
+    "5장 bullet '경산 대임지구는 전용 60~85㎡ 중소형 실수요 중심 주택형으로 구성'이 38자로 길다. 28자 이내로 줄인다.",
+    "5장 bullet '단기적 공급 폭증보다 사업장별 여건에 따른 점진적 착공 재개 전망'이 36자로 길다. 28자 이내로 줄인다.",
+    "5장 comment '단기 반전보다 사업성 검토가 먼저라는 점을 기억하자'이 교훈·권유형이다. 이 뉴스의 사실을 넣은 한 줄 관점으로 바꾼다.",
+    "2장 ajae_line이 18자로 길다. 14자 이내로 줄인다.",
+    "3장 ajae_line이 23자로 길다. 14자 이내로 줄인다.",
+    "4장 ajae_line이 21자로 길다. 14자 이내로 줄인다.",
+    "5장 ajae_line이 23자로 길다. 14자 이내로 줄인다."
   ],
   "card_titles": [
-    "지방 미분양에 본PF 연체율 4% 육박",
-    "지방 미분양 속출에 공매 넘어가",
-    "공사비와 미분양 겹친 이중고",
-    "3분기 연속 뛴 본PF 연체율",
-    "시공사와 대출 금융사 부실 촉각"
+    "LH 미분양 매입확약 도입과 경산 대임지구 분양",
+    "정부의 미분양 매입확약과 LH의 신규 분양",
+    "미분양 감소와 미착공 택지 문제",
+    "공공 매입확약에 대한 기대와 우려",
+    "중산층 주거 안정과 점진적 착공 재개"
   ],
-  "caption": "📌 지방 미분양에 본PF 연체율 4% 육박\n공사 끝내도 안 팔려 통째 공매로 넘어가는 아파트\n\n✔️ 지방 미분양 속출에 공매 넘어가\n✔️ 공사비와 미분양 겹친 이중고\n✔️ 3분기 연속 뛴 본PF 연체율\n✔️ 시공사와 대출 금융사 부실 촉각\n\n💬 메타아재 한마디: 완공 후 미분양이 103조원 본PF 대출의 뇌관이 됐다\n🗞️ 출처: 한겨레 · 2026-10-13 / 연합뉴스 · 2026-12-11\n※ 투자 권유가 아닌 정보 제공 목적입니다\n📷 사진: Financial Supervisory Service Uploaded b / CC BY-SA 3.0 / Wikimedia Commons\n📷 사진: J. Patrick Fischer / CC BY-SA 3.0 / Wikimedia Commons\n\n#메타아재 #부동산 #카드뉴스 #뉴스정리 #금융위원회 #금융감독원",
+  "caption": "📌 LH 미분양 매입확약 도입과 경산 대임지구 분양\n건설사들이 당장 삽을 뜨지 못하는 이유와 공공 공급 현황\n\n✔️ 정부의 미분양 매입확약과 LH의 신규 분양\n✔️ 미분양 감소와 미착공 택지 문제\n✔️ 공공 매입확약에 대한 기대와 우려\n✔️ 중산층 주거 안정과 점진적 착공 재개\n\n💬 메타아재 한마디: 단기 반전보다 사업성 검토가 먼저라는 점을 기억하자\n🗞️ 출처: 매일경제 · 2026-12-14 / 위키트리 · 2026-06-23\n※ 투자 권유가 아닌 정보 제공 목적입니다\n📷 사진: Narubaru7 / CC BY-SA 4.0 / Wikimedia Commons\n📷 사진: Whiteghost.ink / CC BY-SA 4.0 / Wikimedia Commons\n\n#메타아재 #부동산정책 #카드뉴스 #뉴스정리 #정부 #한국토지주택공사LH",
   "reels": {
     "headline": [
-      "다 지었는데 안 팔려",
-      "제주 아파트 통째 공매행"
+      "LH가 사준다는데도",
+      "건설사들이 못 뜨는 이유"
     ],
     "sentences": [
       {
-        "text": "다 지어놓고도 안 팔린 제주 아파트 단지들이 통째로 공매에 넘어가고 있습니다.",
+        "text": "정부가 미분양 리스크를 줄이려고 LH의 공공 매입확약 인센티브를 도입했습니다.",
         "caption": [
-          "완공 후에도 안 팔려",
-          "제주 단지 통째 공매행"
-        ],
-        "emotion": "surprised",
-        "badge": "제주 단지 공매"
-      },
-      {
-        "text": "제주 한경면 164가구와 애월읍 424가구 대단지가 미분양을 버티지 못했습니다.",
-        "caption": [
-          "한경면 164가구",
-          "애월읍 424가구 공매"
-        ],
-        "emotion": "serious",
-        "badge": "총 588가구"
-      },
-      {
-        "text": "이 때문에 본PF 연체율은 3분기 연속 올라 3.92%로 4%에 육박했습니다.",
-        "caption": [
-          "본PF 연체율 3.92%",
-          "3분기 연속 상승세"
-        ],
-        "emotion": "worried",
-        "badge": "연체율 3.92%"
-      },
-      {
-        "text": "본PF 대출 잔액만 103조4천억원으로 전체 PF 잔액의 89.3%를 차지합니다.",
-        "caption": [
-          "본PF 103조4천억원",
-          "전체 잔액의 89.3%"
+          "정부의 공공 매입확약",
+          "인센티브 도입"
         ],
         "emotion": "thinking",
-        "badge": "103조4천억"
+        "badge": "매입확약 도입"
       },
       {
-        "text": "금감원은 연체율 오름세가 계속 이어질지 지켜봐야 한다며 부실 전이를 점검 중입니다.",
+        "text": "그런데도 건설사들은 분양 성패가 불투명해서 그동안 착공을 미뤄왔는데요.",
         "caption": [
-          "연체율 추세 주시",
-          "건설·금융 부실 점검"
+          "분양 성패가 불투명해",
+          "착공을 미뤄온 상황"
+        ],
+        "emotion": "worried",
+        "badge": "착공 지연"
+      },
+      {
+        "text": "대구 미분양은 2025년 3월 9177호에서 2026년 3월 4996호로 줄었습니다.",
+        "caption": [
+          "대구 미분양 공동주택",
+          "4996호로 감소"
         ],
         "emotion": "serious",
-        "badge": "금융당국 점검"
+        "badge": "4996호"
+      },
+      {
+        "text": "하지만 매입 가격이 기대치보다 낮아서 철저한 수익성 검토가 필수적입니다.",
+        "caption": [
+          "매입 가격이 낮아",
+          "수익성 검토 필수"
+        ],
+        "emotion": "thinking",
+        "badge": "수익성 검토"
+      },
+      {
+        "text": "결국 단기적 폭증보다는 사업장 여건에 따라 점진적으로 착공이 재개될 전망입니다.",
+        "caption": [
+          "여건에 따라",
+          "점진적 착공 재개"
+        ],
+        "emotion": "smile",
+        "badge": "점진적 착공"
       }
     ],
-    "credit": "자료: 연합뉴스 on MSN",
+    "credit": "자료: 매일경제",
     "source": "ai",
-    "used_model": "gemini-3.8-flash",
+    "used_model": "gemini-3.5-flash-lite",
     "backgrounds": [
-      "cards/20261213/draft08_bg1.jpg",
-      "cards/20261213/draft08_bg2.jpg",
-      "cards/20261213/draft08_bg3.jpg"
+      "cards/20261214/draft08_bg1.jpg",
+      "cards/20261214/draft08_bg2.jpg",
+      "cards/20261214/draft08_bg3.jpg"
     ]
   },
   "alt_texts": [
-    "지방 미분양에 본PF 연체율 4% 육박.",
-    "지방 미분양 속출에 공매 넘어가. 제주 한경면 164가구 아파트 단지 통째 매각 추진 / 애월읍 424가구 대단지도 미분양 여파로 공매행 / 2022년 분양 시작한 단지도 결국 매각 절차 진입",
-    "공사비와 미분양 겹친 이중고. 금리와 공사비 부담 상승으로 사업장 비용 압박 가중 / 비수도권 주거 및 비주거 시설 분양 침체 지속 / 완공 뒤에도 미분양 남아 공사 대금 회수 차질",
-    "3분기 연속 뛴 본PF 연체율. 본PF 연체율 3.35%에서 3.92%로 급등 / 전체 피에프 잔액 중 본PF 비중 89.3% 차지 / 2분기 말 본PF 총 대출 잔액 103조4천억원 기록",
-    "시공사와 대출 금융사 부실 촉각. 금융당국은 과거 정리 거쳐 대응 가능한 수준 판단 / 금감원 연체율 오름세 지속 여부 지켜볼 필요 언급 / 시공 건설사와 대출 금융기관 부실 전이 점검 필요"
+    "LH 미분양 매입확약 도입과 경산 대임지구 분양.",
+    "정부의 미분양 매입확약과 LH의 신규 분양. 정부가 민간택지 조기 착공 유도 위해 공공 매입확약 도입 / LH 대구경북본부가 경산 대임지구 B-1블록 공동주택 분양 추진 / 대구 미분양 공동주택이 1년 만에 절반 수준으로 급감",
+    "미분양 감소와 미착공 택지 문제. 2025년 3월 대구 미분양 9177호에서 2026년 3월 4996호로 감소 / 준공 전 실질 미분양은 946호에 불과해 구조적 리스크 해소 / 분양 성패 불투명으로 건설사들이 그동안 착공을 미뤄온 상황",
+    "공공 매입확약에 대한 기대와 우려. 이은형 연구위원은 도덕적 해이 방지 측면에서 긍정적 평가 / 매입 가격이 사업자 기대치보다 낮아 수익성 검토가 필수적 / 송원배 대표는 신도시 초기 진입자가 상승분을 누릴 것이라고 분석",
+    "중산층 주거 안정과 점진적 착공 재개. 전용면적 85㎡ 이하 서민 주거지로 지원 대상이 엄격히 제한 / 경산 대임지구는 전용 60~85㎡ 중소형 실수요 중심 주택형으로 구성 / 단기적 공급 폭증보다 사업장별 여건에 따른 점진적 착공 재개 전망"
   ],
   "image_paths": [
-    "cards/20261213/draft08_01.png",
-    "cards/20261213/draft08_02.png",
-    "cards/20261213/draft08_03.png",
-    "cards/20261213/draft08_04.png",
-    "cards/20261213/draft08_05.png"
+    "cards/20261214/draft08_01.png",
+    "cards/20261214/draft08_02.png",
+    "cards/20261214/draft08_03.png",
+    "cards/20261214/draft08_04.png",
+    "cards/20261214/draft08_05.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261213/draft08_01.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261213/draft08_02.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261213/draft08_03.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261213/draft08_04.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261213/draft08_05.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261214/draft08_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261214/draft08_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261214/draft08_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261214/draft08_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261214/draft08_05.png"
   ],
-  "created_at": "2026-12-13T18:35:52+09:00"
+  "created_at": "2026-12-14T19:19:34+09:00"
 }

@@ -1,103 +1,103 @@
 {
   "number": 9,
   "keyword": "부동산 분양",
-  "title": "[분양캘린더] 12월 셋째주 ‘서초 롯데캐슬 아트팰리스’ 등 1821가구",
-  "source": "메트로신문",
-  "link": "https://www.metroseoul.co.kr/article/20261213500090",
-  "series_title": "수도권에 91.8% 쏠린 셋째 주 청약",
+  "title": "“알아보기만 해도 쌓인다”… 미들맨2.0, 분양 앱에 리워드 도입",
+  "source": "전자신문",
+  "link": "https://www.etnews.com/20261208000125",
+  "series_title": "알아보기만 해도 포인트 쌓인다",
   "used_model": "gemini-3.8-flash",
-  "article_count": 3,
-  "article_chars": 8097,
+  "article_count": 1,
+  "article_chars": 1050,
   "warnings": [],
   "card_titles": [
-    "수도권에 91.8% 쏠린 셋째 주 청약",
-    "1821가구 공급 속 수도권 집중 현상",
-    "강남 분상제와 역세권 입지로 쏠림",
-    "수치로 확인하는 셋째 주 주요 물량",
-    "15일 청약 접수와 18일 견본주택 확인"
+    "알아보기만 해도 포인트 쌓인다",
+    "발품 파는 고객 위해 리워드 도입",
+    "정보 탐색 부담 낮추려 1년 준비",
+    "국토부 인증 받고 2.0으로 도약",
+    "맞춤 검색에 무료 이용까지 지원"
   ],
-  "caption": "📌 수도권에 91.8% 쏠린 셋째 주 청약\n서초 롯데캐슬 포함 전국 1821가구 분양 돌입\n\n✔️ 1821가구 공급 속 수도권 집중 현상\n✔️ 강남 분상제와 역세권 입지로 쏠림\n✔️ 수치로 확인하는 셋째 주 주요 물량\n✔️ 15일 청약 접수와 18일 견본주택 확인\n\n💬 메타아재 한마디: 강남 분상제 146가구에 쏠린 통장들\n🗞️ 출처: 메트로신문 · 2026-12-13 / 서울경제 · 2026-12-13 / 디지털타임스 · 2026-12-13\n※ 투자 권유가 아닌 정보 제공 목적입니다\n📷 사진: 안우석 / CC BY-SA 3.0 / Wikimedia Commons\n📷 사진: Joon Kyu Park / CC BY-SA 3.0 / Wikimedia Commons\n📷 사진: LERK / CC BY-SA 4.0 / Wikimedia Commons\n📷 사진: Hankook12 / CC0 / Wikimedia Commons\n\n#메타아재 #부동산 #카드뉴스 #뉴스정리 #리얼투데이 #롯데건설",
+  "caption": "📌 알아보기만 해도 포인트 쌓인다\n태성에이치에스, 미들맨 2.0 분양 앱에 리워드 도입\n\n✔️ 발품 파는 고객 위해 리워드 도입\n✔️ 정보 탐색 부담 낮추려 1년 준비\n✔️ 국토부 인증 받고 2.0으로 도약\n✔️ 맞춤 검색에 무료 이용까지 지원\n\n💬 메타아재 한마디: 발품 파는 시간에 가치를 매긴 발상의 전환\n🗞️ 출처: 전자신문 · 2026-12-08\n※ 투자 권유가 아닌 정보 제공 목적입니다\n📷 사진: Tdorante10 / CC BY-SA 4.0 / Wikimedia Commons\n📷 사진: Captainmorlypogi1959 / CC BY-SA 4.0 / Wikimedia Commons\n📷 사진: Brian242 / Public domain / Wikimedia Commons\n📷 사진: Minseong Kim / CC BY-SA 4.0 / Wikimedia Commons\n\n#메타아재 #부동산 #카드뉴스 #뉴스정리 #태성에이치에스",
   "reels": {
     "headline": [
-      "수도권 91.8% 쏠림",
-      "서초 롯데캐슬 등 1821가구"
+      "상담만 받아도 포인트 적립",
+      "미들맨 2.0, 12월 분양 앱 출시"
     ],
     "sentences": [
       {
-        "text": "12월 셋째 주에는 전국 8곳에서 총 1821가구의 청약 접수가 시작됩니다.",
+        "text": "분양 정보 알아보고 상담만 받아도 포인트가 쌓이는 분양 앱이 나옵니다.",
         "caption": [
-          "12월 셋째 주 청약",
-          "전국 8곳 1821가구"
+          "상담만 받아도 포인트 적립",
+          "분양 앱에 리워드 도입"
         ],
         "emotion": "surprised",
-        "badge": "1821가구"
+        "badge": "알아만 봐도 적립"
       },
       {
-        "text": "그런데 이 중 수도권 물량만 1671가구로 전체의 91.8%나 차지하고 있어요.",
+        "text": "태성에이치에스가 12월 출시할 '미들맨 2.0'에 리워드 방식을 전격 도입해요.",
         "caption": [
-          "수도권만 1671가구",
-          "전체의 91.8% 집중"
+          "태성에이치에스 미들맨 2.0",
+          "12월 모바일 앱 출시"
+        ],
+        "emotion": "happy",
+        "badge": "12월 출시 예정"
+      },
+      {
+        "text": "지난 1년 동안 전국 분양 현장을 직접 돌며 발품 파는 고객 불편을 파악했습니다.",
+        "caption": [
+          "지난 1년간 전국 순회",
+          "정보 탐색 불편 개선"
         ],
         "emotion": "thinking",
-        "badge": "수도권 91.8%"
+        "badge": "1년간 현장 소통"
       },
       {
-        "text": "특히 분양가상한제가 적용되는 서초 롯데캐슬 아트팰리스 146가구가 공급됩니다.",
+        "text": "2026년 국토부 인증을 받은 이 앱은 일반 고객 누구나 무료로 쓸 수 있습니다.",
         "caption": [
-          "서초 롯데캐슬 아트팰리스",
-          "일반분양 146가구"
+          "2026년 국토부 사업자 인증",
+          "일반 고객은 무료 이용"
         ],
         "emotion": "smile",
-        "badge": "서초 146가구"
+        "badge": "국토부 우수 인증"
       },
       {
-        "text": "이와 함께 15일에는 8.59대 1을 기록했던 의왕역 한신더휴 취소분 16가구도 나옵니다.",
+        "text": "계약 여부와 상관없이 묻고 비교한 만큼 혜택이 돌아올지 기대를 모으고 있습니다.",
         "caption": [
-          "의왕역 한신더휴 16가구",
-          "조합원 취소분 청약 접수"
+          "계약 여부 상관없이 적립",
+          "양방향 매칭 안착 관건"
         ],
         "emotion": "thinking",
-        "badge": "취소분 16가구"
-      },
-      {
-        "text": "결국 15일 1순위 접수와 18일 견본주택 일정을 꼼꼼하게 점검하셔야겠습니다.",
-        "caption": [
-          "15일 1순위 청약 접수",
-          "18일 견본주택 개관"
-        ],
-        "emotion": "serious",
-        "badge": "청약 일정 점검"
+        "badge": "계약 무관 혜택"
       }
     ],
-    "credit": "자료: 메트로신문",
+    "credit": "자료: 전자신문",
     "source": "ai",
     "used_model": "gemini-3.8-flash",
     "backgrounds": [
-      "cards/20261213/draft09_bg1.jpg",
-      "cards/20261213/draft09_bg2.jpg",
-      "cards/20261213/draft09_bg3.jpg"
+      "cards/20261214/draft09_bg1.jpg",
+      "cards/20261214/draft09_bg2.jpg",
+      "cards/20261214/draft09_bg3.jpg"
     ]
   },
   "alt_texts": [
-    "수도권에 91.8% 쏠린 셋째 주 청약.",
-    "1821가구 공급 속 수도권 집중 현상. 14일부터 전국 8곳에서 1821가구 청약 진행 / 수도권 물량만 1671가구로 전체의 91.8% 달해 / 서울 서초구 분양가상한제 아파트 청약 접수 돌입",
-    "강남 분상제와 역세권 입지로 쏠림. 분양가상한제 적용으로 강남권 시세 차익 기대 / 남부터미널역과 교대역 이동 쉬운 교통 입지 강점 / 공급 부족 우려 속에 수도권 알짜 단지로 수요 집중",
-    "수치로 확인하는 셋째 주 주요 물량. 146가구: 서초 롯데캐슬 아트팰리스 일반분양 물량 / 16가구: 8.59대 1 기록한 의왕역 한신더휴 취소분 / 2122가구: 18일 오픈할 평택 힐스테이트 대단지 규모",
-    "15일 청약 접수와 18일 견본주택 확인. 15일 서초 롯데캐슬 1순위 청약 접수 일정 확인 / 18일 평택 등 4곳 견본주택 개관 일정 점검 필요 / 공공분양과 조합원 취소분 청약 자격 조건 확인"
+    "알아보기만 해도 포인트 쌓인다.",
+    "발품 파는 고객 위해 리워드 도입. 태성에이치에스가 분양 매칭 앱 개편 계획을 발표 / 현장을 둘러보거나 상담만 받아도 포인트 적립 / 분양 계약 여부와 무관하게 서비스 내 사용 가능",
+    "정보 탐색 부담 낮추려 1년 준비. 2016년 ▸ 태성에이치에스 설립 뒤 분양 사업 전개 / 이후 ▸ 개별 현장 수집과 상담 과정의 불편 파악 / 지난 1년 ▸ 전국 분양 현장 돌며 고객 의견 청취",
+    "국토부 인증 받고 2.0으로 도약. 버전 2.0 ▸ 탐색과 상담 리워드 도입한 새 플랫폼 / 2026년 ▸ 국토부 우수 부동산서비스 사업자 인증 / 12월 ▸ 리워드 기능 탑재한 모바일 전용 앱 출시",
+    "맞춤 검색에 무료 이용까지 지원. 현재 위치 기반 신축 분양 현장 실시간 확인 / 일반 고객은 추가 비용 없이 모바일 앱 무료 이용 / 상담사가 먼저 제안하는 양방향 매칭 안착 관건"
   ],
   "image_paths": [
-    "cards/20261213/draft09_01.png",
-    "cards/20261213/draft09_02.png",
-    "cards/20261213/draft09_03.png",
-    "cards/20261213/draft09_04.png",
-    "cards/20261213/draft09_05.png"
+    "cards/20261214/draft09_01.png",
+    "cards/20261214/draft09_02.png",
+    "cards/20261214/draft09_03.png",
+    "cards/20261214/draft09_04.png",
+    "cards/20261214/draft09_05.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261213/draft09_01.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261213/draft09_02.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261213/draft09_03.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261213/draft09_04.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261213/draft09_05.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261214/draft09_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261214/draft09_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261214/draft09_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261214/draft09_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261214/draft09_05.png"
   ],
-  "created_at": "2026-12-13T18:38:53+09:00"
+  "created_at": "2026-12-14T19:22:35+09:00"
 }

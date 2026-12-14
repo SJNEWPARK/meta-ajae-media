@@ -1,103 +1,94 @@
 {
   "number": 6,
   "keyword": "수도권 청약",
-  "title": "이번주 전국 8곳 1821가구 청약…92%가 수도권 포진",
-  "source": "뉴시스",
-  "link": "https://www.newsis.com/view/NISX20261213_0003906617",
-  "series_title": "수도권 쏠린 12월 셋째주 청약",
+  "title": "[부동산진단] 공급 늘고 청약 줄고…2026년 수도권 분양시장 ‘엇박자’",
+  "source": "조세금융신문",
+  "link": "https://www.tfmedia.co.kr/news/article.html?no=209670",
+  "series_title": "공급 늘어도 청약은 반토막",
   "used_model": "gemini-3.8-flash",
   "article_count": 3,
-  "article_chars": 5461,
+  "article_chars": 11669,
   "warnings": [],
   "card_titles": [
-    "수도권 쏠린 12월 셋째주 청약",
-    "전국 8곳 총 1821가구 청약 접수",
-    "강남 분상제 단지 중심 수요 집중",
-    "수도권 대단지와 무순위 물량",
-    "견본주택 4곳 개관과 청약 일정"
+    "공급 늘어도 청약은 반토막",
+    "수도권 아파트 분양시장 양극화",
+    "고분양가와 대출 규제가 부른 위축",
+    "상위 1.2% 물량에 쏠린 청약 통장",
+    "자금 여력과 분양가 따지는 선별 청약"
   ],
-  "caption": "📌 수도권 쏠린 12월 셋째주 청약\n전국 1821가구 중 92%가 수도권에 집중 공급된다\n\n✔️ 전국 8곳 총 1821가구 청약 접수\n✔️ 강남 분상제 단지 중심 수요 집중\n✔️ 수도권 대단지와 무순위 물량\n✔️ 견본주택 4곳 개관과 청약 일정\n\n💬 메타아재 한마디: 수도권 알짜 단지로 청약 쏠림이 뚜렷하다.\n🗞️ 출처: 뉴시스 · 2026.12.13 / 서울경제 · 2026.12.13 / 디지털타임스 · 2026.12.13\n※ 투자 권유가 아닌 정보 제공 목적입니다\n📷 사진: Tristan Surtel / CC BY-SA 4.0 / Wikimedia Commons\n📷 사진: Jacob Ljørring / CC BY-SA 4.0 / Wikimedia Commons\n📷 사진: 안우석 / CC BY-SA 3.0 / Wikimedia Commons\n\n#메타아재 #부동산 #카드뉴스 #뉴스정리 #리얼투데이 #롯데건설",
+  "caption": "📌 공급 늘어도 청약은 반토막\n수도권 일반공급 12% 늘었지만 청약은 33% 급감\n\n✔️ 수도권 아파트 분양시장 양극화\n✔️ 고분양가와 대출 규제가 부른 위축\n✔️ 상위 1.2% 물량에 쏠린 청약 통장\n✔️ 자금 여력과 분양가 따지는 선별 청약\n\n💬 메타아재 한마디: 묻지마 청약 끝, 자금 계획 철저히 세워야\n🗞️ 출처: 조세금융신문 · 2026.12.11 / 서울신문 · 2026.10.06 / ETODAY · 2026.11.15\n※ 투자 권유가 아닌 정보 제공 목적입니다\n📷 사진: Tdorante10 / CC BY-SA 4.0 / Wikimedia Commons\n📷 사진: Oskar Alexanderson / CC BY-SA 2.0 / Wikimedia Commons\n\n#메타아재 #부동산 #카드뉴스 #뉴스정리 #한국부동산원청약홈 #직방",
   "reels": {
     "headline": [
-      "이번 주 1821가구 청약",
-      "92%가 수도권에 쏠렸다"
+      "수도권 아파트 공급 늘었는데",
+      "청약은 왜 반토막 났을까?"
     ],
     "sentences": [
       {
-        "text": "이번 주 전국 8곳에서 1821가구 청약이 시작되는데, 물량의 92%가 수도권입니다.",
+        "text": "올해 수도권 아파트 일반공급은 12% 넘게 늘었지만, 정작 청약 접수는 33%나 급감했습니다.",
         "caption": [
-          "이번 주 1821가구 청약",
-          "92%가 수도권 집중"
+          "공급 12.2% 증가",
+          "청약 32.9% 급감"
         ],
         "emotion": "surprised",
-        "badge": "전국 1821가구"
+        "badge": "공급 vs 청약"
       },
       {
-        "text": "특히 분양가상한제가 적용되는 서초 롯데캐슬 아트팰리스 146가구가 나옵니다.",
+        "text": "서울 아파트 분양가가 1년 새 34%나 치솟고 대출 규제까지 더해지면서 수요가 얼어붙은 건데요.",
         "caption": [
-          "서초 롯데캐슬 146가구",
-          "분양가상한제 적용"
+          "분양가 34% 상승",
+          "대출 규제 강화"
         ],
         "emotion": "thinking",
-        "badge": "강남 분상제"
+        "badge": "6,287만 원"
       },
       {
-        "text": "여기에 용인 반도체클러스터 564가구와 의정부 법조타운 물량도 함께 풀립니다.",
+        "text": "이 때문에 청약 통장은 시세 차익이 확실한 상위 1.2% 인기 단지에만 쏠리는 양극화가 심해졌습니다.",
         "caption": [
-          "용인 클러스터 564가구",
-          "의정부 법조타운 공급"
-        ],
-        "emotion": "thinking",
-        "badge": "수도권 대단지"
-      },
-      {
-        "text": "이 때문에 수도권 주요 단지는 15일부터 본격적인 1순위 청약 접수에 들어갑니다.",
-        "caption": [
-          "15일부터 1순위 접수",
-          "수도권 청약 본격화"
+          "상위 10개 단지에",
+          "청약 44.7% 집중"
         ],
         "emotion": "serious",
-        "badge": "15일 청약 시작"
+        "badge": "양극화 심화"
       },
       {
-        "text": "전국에서 견본주택 네 곳이 새로 열리고 11개 단지 당첨자도 발표될 예정이에요.",
+        "text": "결국 분양가와 대출 한도를 꼼꼼히 따져보고 입주 시점의 상환 능력까지 계산하는 선별 청약이 필수입니다.",
         "caption": [
-          "견본주택 4곳 개관",
-          "11개 단지 당첨자 발표"
+          "자금 여력 확인",
+          "선별 청약 필수"
         ],
-        "emotion": "smile",
-        "badge": "분양 캘린더"
+        "emotion": "worried",
+        "badge": "청약 전략"
       }
     ],
-    "credit": "자료: 뉴시스",
+    "credit": "자료: 조세금융신문",
     "source": "ai",
-    "used_model": "gemini-3.8-flash",
+    "used_model": "gemini-3.1-flash-lite",
     "backgrounds": [
-      "cards/20261213/draft06_bg1.jpg",
-      "cards/20261213/draft06_bg2.jpg",
-      "cards/20261213/draft06_bg3.jpg"
+      "cards/20261214/draft06_bg1.jpg",
+      "cards/20261214/draft06_bg2.jpg",
+      "cards/20261214/draft06_bg3.jpg"
     ]
   },
   "alt_texts": [
-    "수도권 쏠린 12월 셋째주 청약.",
-    "전국 8곳 총 1821가구 청약 접수. 리얼투데이, 12월 셋째주 8개 단지 분양 일정 공개 / 전체 물량의 91.8%인 1671가구가 수도권에 포진 / 오피스텔·공공분양 포함, 행복주택은 집계서 제외",
-    "강남 분상제 단지 중심 수요 집중. 서초 롯데캐슬 아트팰리스, 분양가상한제 적용으로 출격 / 835가구 중 전용 35~46㎡ 146가구 일반분양 / 지난 4월 아크로 드 서초는 1099대 1 경쟁률 기록",
-    "수도권 대단지와 무순위 물량. 용인반도체클러스터 라온프라이빗 564가구 접수 시작 / 의정부법조타운 S1 354가구와 S3 544가구 접수 / 의왕역 한신더휴는 조합원 취소분 16가구 1순위 진행",
-    "견본주택 4곳 개관과 청약 일정. 힐스테이트 고덕엘리스트 등 견본주택 4곳 오픈 예정 / 전국 청약 당첨자 발표 11곳, 정당 계약 13곳 진행 / 15일 롯데캐슬 아트팰리스 1순위 청약 접수 실시"
+    "공급 늘어도 청약은 반토막.",
+    "수도권 아파트 분양시장 양극화. 수도권 일반공급은 12.2% 증가한 4만 4509가구 / 1순위 청약 접수는 28만 687건으로 32.9% 급감 / 수도권 평균 경쟁률 10.54대 1에서 6.31대 1 하락",
+    "고분양가와 대출 규제가 부른 위축. 서울 아파트 평당 분양가 1년 새 34% 올라 6287만원 / 대출 규제 강화로 초기 계약금과 잔금 마련 부담 가중 / 시세차익 기대 큰 분양가상한제 일부 단지에만 쏠림",
+    "상위 1.2% 물량에 쏠린 청약 통장. 아크로 드 서초는 30가구 모집에 1099.1대 1 기록 / 상위 10개 공고 530가구에 전체 청약의 44.7% 집중 / 수도권 미달 가구의 87%인 1만 7580가구가 경기 집중",
+    "자금 여력과 분양가 따지는 선별 청약. 분양가에 공사비와 금융비용이 얼마나 반영될지 확인 필요 / 3기 신도시와 서울 정비사업 일반분양 일정 주시해야 / 대출 한도와 입주 시점 상환 능력 계산한 청약 전략 필수"
   ],
   "image_paths": [
-    "cards/20261213/draft06_01.png",
-    "cards/20261213/draft06_02.png",
-    "cards/20261213/draft06_03.png",
-    "cards/20261213/draft06_04.png",
-    "cards/20261213/draft06_05.png"
+    "cards/20261214/draft06_01.png",
+    "cards/20261214/draft06_02.png",
+    "cards/20261214/draft06_03.png",
+    "cards/20261214/draft06_04.png",
+    "cards/20261214/draft06_05.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261213/draft06_01.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261213/draft06_02.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261213/draft06_03.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261213/draft06_04.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261213/draft06_05.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261214/draft06_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261214/draft06_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261214/draft06_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261214/draft06_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261214/draft06_05.png"
   ],
-  "created_at": "2026-12-13T18:31:03+09:00"
+  "created_at": "2026-12-14T19:16:22+09:00"
 }

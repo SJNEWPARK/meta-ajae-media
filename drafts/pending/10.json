@@ -1,108 +1,105 @@
 {
   "number": 10,
   "keyword": "KBO",
-  "title": "KBO 출신 또 빅리그 대박? 25승 에이스, NEW 역수출 신화 주인공 될까 메츠의 조용한 선택, 알짜 영입 될 수도",
-  "source": "OSEN on MSN",
-  "link": "https://www.msn.com/ko-kr/sports/baseball/kbo-출신-또-빅리그-대박-25승-에이스-new-역수출-신화-주인공-될까-메츠의-조용한-선택-알짜-영입-될-수도/ar-AA2juyuv",
-  "series_title": "KBO 역수출 에이스 앤더슨, 메이저리그 선발 위기",
+  "title": "KBO 10개 구단 모두 2026년 연봉 상한액 143억 9,723만원 넘지 않았다",
+  "source": "스페셜타임스",
+  "link": "https://www.specialtimes.co.kr/news/articleView.html?idxno=498643",
+  "series_title": "KBO 10개 구단 연봉 상한액 준수",
   "used_model": "gemini-3.5-flash-lite",
-  "article_count": 3,
-  "article_chars": 4674,
+  "article_count": 2,
+  "article_chars": 2910,
   "warnings": [
-    "기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요.",
-    "1장(표지) 제목이 28자로 길다. 22자 이내로 줄인다.",
-    "3장 ajae_mood '생각 중'은 쓸 수 없다. 기본, 기쁨, 놀람, 슬픔, 추모, 진지, 걱정, 화남, 생각 중에서 고른다.",
-    "4장 ajae_line이 18자로 길다. 14자 이내로 줄인다."
+    "기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요."
   ],
   "card_titles": [
-    "KBO 역수출 에이스 앤더슨, 메이저리그 선발 위기",
-    "가우스먼 합류로 앤더슨 선발 밀려날 위기",
-    "화려한 선발진 구축한 디트로이트의 구상",
-    "KBO 출신 투수들이 남긴 놀라운 기록들",
-    "새로운 팀에서 반등 노리는 KBO 출신들"
+    "KBO 10개 구단 연봉 상한액 준수",
+    "10개 구단 모두 상한액 이내 기록",
+    "경쟁균형세 도입과 상한액 조정 배경",
+    "구단별 연봉 총액과 선수당 평균",
+    "2027년 하한액 도입과 상한액 변화"
   ],
-  "caption": "📌 KBO 역수출 에이스 앤더슨, 메이저리그 선발 위기\n베테랑 영입 유탄 맞은 134억 대박 투수의 운명\n\n✔️ 가우스먼 합류로 앤더슨 선발 밀려날 위기\n✔️ 화려한 선발진 구축한 디트로이트의 구상\n✔️ KBO 출신 투수들이 남긴 놀라운 기록들\n✔️ 새로운 팀에서 반등 노리는 KBO 출신들\n\n💬 메타아재 한마디: 역수출 신화 앤더슨의 반격을 응원한다\n🗞️ 출처: 스포탈코리아 · 2026-11-28 / 조선비즈 · 2026-05-21\n※ 투자 권유가 아닌 정보 제공 목적입니다\n📷 사진: Ian D'Andrea / CC BY-SA 2.0 / Wikimedia Commons\n📷 사진: User MJCdetroit on en.wikipedia / CC BY-SA 3.0 / Wikimedia Commons\n📷 사진: SidewalkMD / CC BY-SA 4.0 / Wikimedia Commons\n\n#메타아재 #스포츠 #카드뉴스 #뉴스정리 #드류앤더슨 #디트로이트타이거스",
+  "caption": "📌 KBO 10개 구단 연봉 상한액 준수\n2026년 상한액 143억 9,723만원 전 구단 통과\n\n✔️ 10개 구단 모두 상한액 이내 기록\n✔️ 경쟁균형세 도입과 상한액 조정 배경\n✔️ 구단별 연봉 총액과 선수당 평균\n✔️ 2027년 하한액 도입과 상한액 변화\n\n💬 메타아재 한마디: 내년부터는 하한액도 생긴다니 주목돼.\n🗞️ 출처: 스페셜타임스 · 2026-12-15 / 대전일보 · 2026-12-15\n📷 사진: Christophe95 / CC BY-SA 4.0 / Wikimedia Commons\n\n#메타아재 #스포츠 #카드뉴스 #뉴스정리 #KBO #LG트윈스",
   "reels": {
     "headline": [
-      "134억 대박 KBO 에이스",
-      "빅리그 선발 탈락 위기?"
+      "KBO 10개 구단 모두",
+      "연봉 상한액 준수 완료"
     ],
     "sentences": [
       {
-        "text": "KBO를 평정하고 134억 대박을 터뜨린 드류 앤더슨이 선발 탈락 위기에 놓였습니다.",
+        "text": "KBO 10개 구단이 올해 연봉 상한액을 모두 지켰다는 소식입니다.",
         "caption": [
-          "134억 대박 앤더슨",
-          "MLB 선발 제외 위기"
+          "KBO 10개 구단",
+          "연봉 상한액 준수"
         ],
-        "emotion": "surprised",
-        "badge": "134억 옵션"
+        "emotion": "smile",
+        "badge": "상한액 준수"
       },
       {
-        "text": "디트로이트가 2,500만 달러에 베테랑 케빈 가우스먼을 전격 영입했기 때문인데요.",
+        "text": "지난 15일 발표에 따르면, 모든 구단이 2026년 상한액인 143억 9,723만 원을 넘지 않았습니다.",
         "caption": [
-          "2,500만 달러 계약",
-          "베테랑 가우스먼 영입"
+          "2026년 상한액",
+          "143억 9,723만원"
         ],
         "emotion": "thinking",
-        "badge": "2500만 달러"
+        "badge": "143억 9,723만"
       },
       {
-        "text": "여기에 멜튼과 4,650만 달러 장기 계약까지 맺으며 선발진 경쟁이 더 치열해졌어요.",
+        "text": "구단별로 보면 LG트윈스는 137억 2,886만 원, 키움 히어로즈는 48억 9,044만 원을 기록했는데요.",
         "caption": [
-          "멜튼 4650만 달러 계약",
-          "선발 로테이션 포화"
+          "LG 137억 2,886만",
+          "키움 48억 9,044만"
         ],
         "emotion": "serious",
-        "badge": "선발진 포화"
+        "badge": "구단별 연봉"
       },
       {
-        "text": "이 때문에 팬그래프는 앤더슨이 선발에서 빠져 불펜에 배치될 것으로 내다봤습니다.",
+        "text": "이번에 조사된 선수 400명의 평균 연봉은 2억 7,772만 원으로 집계되었습니다.",
         "caption": [
-          "팬그래프 선발 제외",
-          "불펜 강등 가능성"
-        ],
-        "emotion": "worried",
-        "badge": "불펜 배치 전망"
-      },
-      {
-        "text": "134억 옵션을 따낸 역수출 에이스 앤더슨이 이 위기를 어떻게 뚫어낼지 지켜봐야겠네요.",
-        "caption": [
-          "역수출 신화 앤더슨",
-          "위기 뚫어낼 수 있을까"
+          "선수 400명 평균",
+          "2억 7,772만원"
         ],
         "emotion": "thinking",
-        "badge": "역수출 에이스"
+        "badge": "평균 2억 7천"
+      },
+      {
+        "text": "참고로 2027년에는 상한액이 151억 1,709만 원으로 오르고 하한액도 신설될 예정입니다.",
+        "caption": [
+          "2027년 상한액",
+          "151억 1,709만원"
+        ],
+        "emotion": "smile",
+        "badge": "2027년 변화"
       }
     ],
-    "credit": "자료: OSEN on MSN",
+    "credit": "자료: 스페셜타임스",
     "source": "ai",
-    "used_model": "gemini-3.8-flash",
+    "used_model": "gemini-3.1-flash-lite",
     "backgrounds": [
-      "cards/20261214/draft10_bg1.jpg",
-      "cards/20261214/draft10_bg2.jpg",
-      "cards/20261214/draft10_bg3.jpg"
+      "cards/20261216/draft10_bg1.jpg",
+      "cards/20261216/draft10_bg2.jpg",
+      "cards/20261216/draft10_bg3.jpg"
     ]
   },
   "alt_texts": [
-    "KBO 역수출 에이스 앤더슨, 메이저리그 선발 위기.",
-    "가우스먼 합류로 앤더슨 선발 밀려날 위기. 디트로이트, 케빈 가우스먼과 2500만 달러 계약 / 팬그래프, 디트로이트 선발진에서 앤더슨 제외 / 앤더슨은 잠재적 선발 자원과 함께 불펜 배치",
-    "화려한 선발진 구축한 디트로이트의 구상. 디트로이트, 프람버 발데스 선발진 유지 전망 / 트로이 멜튼과 6년 4650만 달러 장기 재계약 / 케이더 몬테로와 잭슨 조브도 선발진 합류",
-    "KBO 출신 투수들이 남긴 놀라운 기록들. 앤더슨, KBO 시절 245탈삼진으로 SSG 에이스 활약 / 앤더슨, 선발 11경기 평균자책점 2.61로 호투 / 다저스, 9억 원에 토론토 출신 라우어 영입",
-    "새로운 팀에서 반등 노리는 KBO 출신들. 디트로이트, 134억 원 연장 옵션으로 앤더슨 중용 / 다저스, 프라이어 코치와 라우어 기술적 조정 / 라우어, 샌디에이고전 선발 등판 기회 확보"
+    "KBO 10개 구단 연봉 상한액 준수.",
+    "10개 구단 모두 상한액 이내 기록. KBO가 15일 연봉 상위 40명 합계 발표 / 2026년 상한액 143억 9,723만원 미만 기록 / 10개 구단 모두 경쟁균형세 한도 지켜",
+    "경쟁균형세 도입과 상한액 조정 배경. 2023 ▸ KBO 리그 전력 상향 평준화 위해 도입 / 2025 ▸ 제3차 이사회 결과로 상한액 매년 5% 상향 / 2026 ▸ 예외 선수 제도 적용으로 50% 제외 계산",
+    "구단별 연봉 총액과 선수당 평균. LG트윈스 연봉 총액 137억 2,886만원 / 키움 히어로즈 연봉 총액 48억 9,044만원 / 총 400명의 선수당 평균 2억 7,772만원",
+    "2027년 하한액 도입과 상한액 변화. 2027년 상한액 151억 1,709만원으로 상향 / 2027년부터 재정 형평성 위해 하한액 신설 / 2028년 상한액 158억 7,294만원으로 조정"
   ],
   "image_paths": [
-    "cards/20261214/draft10_01.png",
-    "cards/20261214/draft10_02.png",
-    "cards/20261214/draft10_03.png",
-    "cards/20261214/draft10_04.png",
-    "cards/20261214/draft10_05.png"
+    "cards/20261216/draft10_01.png",
+    "cards/20261216/draft10_02.png",
+    "cards/20261216/draft10_03.png",
+    "cards/20261216/draft10_04.png",
+    "cards/20261216/draft10_05.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261214/draft10_01.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261214/draft10_02.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261214/draft10_03.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261214/draft10_04.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261214/draft10_05.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261216/draft10_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261216/draft10_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261216/draft10_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261216/draft10_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261216/draft10_05.png"
   ],
-  "created_at": "2026-12-14T19:24:38+09:00"
+  "created_at": "2026-12-16T01:15:48+09:00"
 }

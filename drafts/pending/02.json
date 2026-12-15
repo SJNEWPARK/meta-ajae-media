@@ -1,113 +1,99 @@
 {
   "number": 2,
   "keyword": "경제",
-  "title": "손화정 영종구청장, 공약 이행 본격화… 공항경제 수도 완성 주력",
-  "source": "디지털타임스 on MSN",
-  "link": "https://www.msn.com/ko-kr/news/other/손화정-영종구청장-공약-이행-본격화-공항경제-수도-완성-주력/ar-AA2juStp",
-  "series_title": "손화정 영종구청장, 69개 공약으로 공항경제 수도 ",
-  "used_model": "gemini-3.1-flash-lite",
+  "title": "[경제읽기] G20 첫날부터 충돌…미중 '무역휴전' 담판 주목",
+  "source": "연합뉴스TV on MSN",
+  "link": "https://www.msn.com/ko-kr/news/other/경제읽기-g20-첫날부터-충돌-미중-무역휴전-담판-주목/vi-AA2jzw0T",
+  "series_title": "G20 첫날부터 정면 충돌한 미중, 무역 휴전 담판",
+  "used_model": "gemini-3.5-flash-lite",
   "article_count": 3,
-  "article_chars": 1624,
+  "article_chars": 4360,
   "warnings": [
-    "기본 모델이 붐벼서 gemini-3.1-flash-lite(으)로 대신 작성했어요.",
-    "1장(표지) 제목이 30자로 길다. 22자 이내로 줄인다.",
-    "5장 comment가 35자로 길다. 25자 이내로 줄인다."
+    "기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요.",
+    "1장(표지) 제목이 31자로 길다. 22자 이내로 줄인다.",
+    "3장에 금지 표현 '긴장 고조'이 있다. 이 뉴스의 구체적인 사실로 바꾼다.",
+    "4장 ajae_line이 17자로 길다. 14자 이내로 줄인다."
   ],
   "card_titles": [
-    "손화정 영종구청장, 69개 공약으로 공항경제 수도 완성",
-    "영종구, 민선 9기 공약 실천 로드맵 확정",
-    "글로벌 공항경제도시 도약을 위한 준비",
-    "영종구의 5대 핵심 공약과 미래 비전",
-    "구민 소통 바탕으로 위대한 도약 실현"
+    "G20 첫날부터 정면 충돌한 미중, 무역 휴전 담판 주목",
+    "마이애미 G20 회의서 관세 두고 격돌",
+    "한 달 남은 무역 휴전과 공급망 갈등",
+    "미국 투자 압박과 다자 무역 수호",
+    "관세율 40% 복귀 기로와 정상 만찬"
   ],
-  "caption": "📌 손화정 영종구청장, 69개 공약으로 공항경제 수도 완성\n민선 9기 실천계획 보고회 개최, 핵심 과제 점검\n\n✔️ 영종구, 민선 9기 공약 실천 로드맵 확정\n✔️ 글로벌 공항경제도시 도약을 위한 준비\n✔️ 영종구의 5대 핵심 공약과 미래 비전\n✔️ 구민 소통 바탕으로 위대한 도약 실현\n\n💬 메타아재 한마디: 구민과의 약속을 체계적으로 이행해 영종의 도약을 실현하겠습니다.\n🗞️ 출처: 디지털타임스 · 2026-12-14 / 세정포커스 · 2026-12-14\n\n#메타아재 #정책 #카드뉴스 #뉴스정리 #손화정영종구청장 #인천영종구",
+  "caption": "📌 G20 첫날부터 정면 충돌한 미중, 무역 휴전 담판 주목\n트럼프 관세 자찬에 시진핑 보호주의 비판으로 맞받아\n\n✔️ 마이애미 G20 회의서 관세 두고 격돌\n✔️ 한 달 남은 무역 휴전과 공급망 갈등\n✔️ 미국 투자 압박과 다자 무역 수호\n✔️ 관세율 40% 복귀 기로와 정상 만찬\n\n💬 메타아재 한마디: 15일 만찬 회담 결과에 전 세계 눈이 쏠려 있어\n🗞️ 출처: 연합뉴스TV · 2026-12-15 / 한국일보 · 2026-12-15 / 직썰 · 2026-12-15\n※ 투자 권유가 아닌 정보 제공 목적입니다\n📷 사진: Daniel Torok / Public domain / Wikimedia Commons\n📷 사진: Cfmyers / CC0 / Wikimedia Commons\n📷 사진: Coolcaesar / CC BY-SA 4.0 / Wikimedia Commons\n\n#메타아재 #국제경제 #카드뉴스 #뉴스정리 #도널드트럼프 #시진핑",
   "reels": {
     "headline": [
-      "영종구 69개 공약 확정",
-      "GTX 직결·병원 등 공항경제 시동"
+      "G20 첫날부터 정면충돌한 미중",
+      "무역 휴전 담판 결과 주목"
     ],
     "sentences": [
       {
-        "text": "손화정 영종구청장이 공항경제 수도 완성을 위한 69개 공약을 확정했습니다.",
+        "text": "플로리다 G20 정상회의에서 트럼프와 시진핑이 관세 정책을 두고 정면으로 충돌했습니다.",
         "caption": [
-          "영종구 69개 공약 확정",
-          "공항경제 수도 주력"
-        ],
-        "emotion": "surprised",
-        "badge": "69개 세부 공약"
-      },
-      {
-        "text": "지난 11일 실천계획 보고회를 열고 구민 체감을 위한 단위 사업을 점검했어요.",
-        "caption": [
-          "실천계획 보고회 개최",
-          "단위 사업 집중 점검"
-        ],
-        "emotion": "thinking",
-        "badge": "11일 실천 보고회"
-      },
-      {
-        "text": "그래서 GTX-D·E 직결과 공공종합병원, 행정타운 등 5대 공약을 추진합니다.",
-        "caption": [
-          "GTX 직결·병원 추진",
-          "5대 핵심 공약 집중"
-        ],
-        "emotion": "smile",
-        "badge": "5대 핵심 공약"
-      },
-      {
-        "text": "이 때문에 연차별 계획을 재정비해 이달 말까지 누리집에 투명하게 공개합니다.",
-        "caption": [
-          "이달 말 최종 확정",
-          "누리집 투명 공개"
+          "G20 정상회의",
+          "미중 관세 충돌"
         ],
         "emotion": "serious",
-        "badge": "이달 말 누리집 공개"
+        "badge": "G20 격돌"
       },
       {
-        "text": "결국 소통을 바탕으로 글로벌 공항경제도시로서의 위상을 키워갈 계획입니다.",
+        "text": "트럼프는 관세 정책을 자찬했지만, 시진핑은 보호주의를 강하게 비판하며 맞섰습니다.",
         "caption": [
-          "구민 소통 바탕으로",
-          "글로벌 도약 실현"
+          "트럼프 관세 자찬",
+          "시진핑 보호주의 비판"
         ],
-        "emotion": "happy",
-        "badge": "글로벌 공항도시"
+        "emotion": "angry",
+        "badge": "입장 차이"
+      },
+      {
+        "text": "내년 1월 10일 무역 휴전 만료를 앞두고 결렬 시 관세율이 40%까지 치솟을 수 있습니다.",
+        "caption": [
+          "무역 휴전 만료",
+          "관세 40% 인상"
+        ],
+        "emotion": "worried",
+        "badge": "40% 관세"
+      },
+      {
+        "text": "결국 오늘 열리는 단독 만찬 회담에서 휴전 연장 여부가 최종 결정될 예정입니다.",
+        "caption": [
+          "15일 단독 만찬",
+          "휴전 연장 담판"
+        ],
+        "emotion": "thinking",
+        "badge": "정상회담"
       }
     ],
-    "credit": "자료: 디지털타임스 on MSN",
+    "credit": "자료: 연합뉴스TV on MSN",
     "source": "ai",
-    "used_model": "gemini-3.8-flash",
+    "used_model": "gemini-3.1-flash-lite",
     "backgrounds": [
-      "cards/20261214/draft02_bg1.jpg",
-      "cards/20261214/draft02_bg2.jpg",
-      "cards/20261214/draft02_bg3.jpg"
-    ],
-    "video_path": "reels/20261214/draft02.mp4",
-    "video_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261214/draft02.mp4",
-    "cover_path": "reels/20261214/draft02_cover.jpg",
-    "cover_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261214/draft02_cover.jpg",
-    "duration": 24.48,
-    "rendered_at": "2026-12-14T20:00:49+09:00"
+      "cards/20261216/draft02_bg1.jpg",
+      "cards/20261216/draft02_bg2.jpg",
+      "cards/20261216/draft02_bg3.jpg"
+    ]
   },
   "alt_texts": [
-    "손화정 영종구청장, 69개 공약으로 공항경제 수도 완성.",
-    "영종구, 민선 9기 공약 실천 로드맵 확정. 11일 구청 대회의실에서 공약사항 실천계획 보고회 개최 / 손화정 구청장과 간부들이 모여 단위 사업별 전략 점검 / 구민이 체감하는 변화를 위해 69개 세부 공약 과제 확립",
-    "글로벌 공항경제도시 도약을 위한 준비. 민선 9기 출범 이후 공약 이행의 속도감 있는 추진 필요 / 사업별 이행 목표 지표와 연차별 계획을 면밀히 재정비 / 이달 말까지 최종 계획을 확정해 누리집에 투명하게 공개",
-    "영종구의 5대 핵심 공약과 미래 비전. 공공종합병원 추진 및 GTX-D·E 노선 영종 직결 / 행정타운 조성과 공항경제권 미래 일자리 확대 집중 / 환승관광 활성화 및 관광특구 지정으로 위상 구축",
-    "구민 소통 바탕으로 위대한 도약 실현. 지속적인 소통을 통해 공약 사업의 차질 없는 이행 도모 / 글로벌 공항경제도시로서의 지역 위상 강화 기대 / 사업별 추진 상황을 지속 점검하여 공약 실효성 제고"
+    "G20 첫날부터 정면 충돌한 미중, 무역 휴전 담판 주목.",
+    "마이애미 G20 회의서 관세 두고 격돌. 14일 플로리다주 G20 정상회의 개막 / 트럼프 대통령이 고율 관세 정책을 자찬 / 시진핑 주석이 보호주의를 정면으로 비판",
+    "한 달 남은 무역 휴전과 공급망 갈등. 2027년 1월 10일 미중 무역 휴전 만료 / 미국의 AI 반도체 대중국 수출 규제 강화 / 중국의 희토류 수출 통제 카드로 긴장 고조",
+    "미국 투자 압박과 다자 무역 수호. 트럼프 ▸ 미국에 공장을 지어야 관세 면제 / 시진핑 ▸ 호혜적 협력으로 무역 불균형 해결 / 미국산 원유 중국 정제 방안 등 협력 모색",
+    "관세율 40% 복귀 기로와 정상 만찬. 휴전 결렬 시 대중국 추가 관세율 40% 상승 / 미국 소비재 물가 상승과 수출기업 타격 우려 / 15일 단독 만찬 회담에서 휴전 연장 여부 결정"
   ],
   "image_paths": [
-    "cards/20261214/draft02_01.png",
-    "cards/20261214/draft02_02.png",
-    "cards/20261214/draft02_03.png",
-    "cards/20261214/draft02_04.png",
-    "cards/20261214/draft02_05.png"
+    "cards/20261216/draft02_01.png",
+    "cards/20261216/draft02_02.png",
+    "cards/20261216/draft02_03.png",
+    "cards/20261216/draft02_04.png",
+    "cards/20261216/draft02_05.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261214/draft02_01.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261214/draft02_02.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261214/draft02_03.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261214/draft02_04.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261214/draft02_05.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261216/draft02_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261216/draft02_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261216/draft02_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261216/draft02_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261216/draft02_05.png"
   ],
-  "created_at": "2026-12-14T18:56:11+09:00"
+  "created_at": "2026-12-16T01:00:42+09:00"
 }

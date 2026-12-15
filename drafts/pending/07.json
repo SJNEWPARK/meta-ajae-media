@@ -1,96 +1,106 @@
 {
   "number": 7,
   "keyword": "수도권 청약",
-  "title": "[이번 주 분양 일정] 12월 셋째 주 1821가구 청약…92% 수도권 집중",
-  "source": "대한경제",
-  "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612131425256350069",
-  "series_title": "청약 1821가구 중 92%가 수도권으로",
-  "used_model": "gemini-3.5-flash-lite",
+  "title": "이번주 전국 8곳 1821가구 청약…92%가 수도권 포진",
+  "source": "뉴시스",
+  "link": "https://www.newsis.com/view/NISX20261213_0003906617",
+  "series_title": "전국 1821가구 청약, 92%가 수도권 집중",
+  "used_model": "gemini-3.1-flash-lite",
   "article_count": 3,
-  "article_chars": 5816,
+  "article_chars": 6323,
   "warnings": [
-    "기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요."
+    "기본 모델이 붐벼서 gemini-3.1-flash-lite(으)로 대신 작성했어요.",
+    "1장(표지) 제목이 25자로 길다. 22자 이내로 줄인다."
   ],
   "card_titles": [
-    "청약 1821가구 중 92%가 수도권으로",
-    "전국 8개 단지서 1821가구 청약 진행",
-    "전체 물량의 91.8%가 수도권에 쏠린 이유",
-    "이번 주 청약 시장 주요 핵심 수치 3가지",
-    "강남권 분양가상한제 적용 단지 관심 집중"
+    "전국 1821가구 청약, 92%가 수도권 집중",
+    "전국 8곳에서 새 아파트 청약 접수 시작",
+    "강남 분양가상한제 단지 등장에 관심 집중",
+    "용인과 의정부에서도 대규모 분양 이어져",
+    "모델하우스 오픈과 당첨 발표 일정 확인 필수"
   ],
-  "caption": "📌 청약 1821가구 중 92%가 수도권으로\n서초 롯데캐슬 아트팰리스 등 전국 8곳 분양 일정 시작\n\n✔️ 전국 8개 단지서 1821가구 청약 진행\n✔️ 전체 물량의 91.8%가 수도권에 쏠린 이유\n✔️ 이번 주 청약 시장 주요 핵심 수치 3가지\n✔️ 강남권 분양가상한제 적용 단지 관심 집중\n\n💬 메타아재 한마디: 강남권 분양가상한제 단지라 관심이 쏠리네\n🗞️ 출처: 대한경제 · 2026-12-13 / 조선비즈 · 2026-12-13 / 뉴시스 · 2026-12-13\n※ 투자 권유가 아닌 정보 제공 목적입니다\n📷 사진: TheSanFranRacer / CC BY-SA 4.0 / Wikimedia Commons\n\n#메타아재 #부동산 #카드뉴스 #뉴스정리 #리얼투데이 #롯데건설",
+  "caption": "📌 전국 1821가구 청약, 92%가 수도권 집중\n서초 롯데캐슬 아트팰리스 등 주요 단지 분양 일정 공개\n\n✔️ 전국 8곳에서 새 아파트 청약 접수 시작\n✔️ 강남 분양가상한제 단지 등장에 관심 집중\n✔️ 용인과 의정부에서도 대규모 분양 이어져\n✔️ 모델하우스 오픈과 당첨 발표 일정 확인 필수\n\n💬 메타아재 한마디: 수도권 쏠림 속 내 집 마련 전략이 필요합니다.\n🗞️ 출처: 뉴시스 · 2026-12-13\n※ 투자 권유가 아닌 정보 제공 목적입니다\n📷 사진: TheSanFranRacer / CC BY-SA 4.0 / Wikimedia Commons\n📷 사진: Oskar Alexanderson / CC BY-SA 2.0 / Wikimedia Commons\n\n#메타아재 #부동산 #카드뉴스 #뉴스정리 #리얼투데이 #롯데건설",
   "reels": {
     "headline": [
-      "12월 셋째 주 1821가구 청약",
-      "92%가 수도권에 쏠렸습니다"
+      "이번주 전국 1821가구 청약",
+      "92%가 수도권에 쏠렸다"
     ],
     "sentences": [
       {
-        "text": "12월 셋째 주 전국 8개 단지에서 총 1821가구 청약 접수가 시작됩니다.",
+        "text": "12월 셋째 주, 전국 8곳에서 총 1821가구의 청약 접수가 시작됩니다.",
         "caption": [
-          "전국 8개 단지에서",
-          "1821가구 청약 시작"
-        ],
-        "emotion": "surprised",
-        "badge": "1821가구 청약"
-      },
-      {
-        "text": "그런데 이 물량의 91.8%에 달하는 1671가구가 수도권에 집중됐습니다.",
-        "caption": [
-          "물량의 91.8%가",
-          "수도권에 집중"
+          "전국 8곳 청약 시작",
+          "총 1821가구 공급"
         ],
         "emotion": "thinking",
-        "badge": "수도권 91.8%"
+        "badge": "1821가구"
       },
       {
-        "text": "특히 서울 서초구의 서초 롯데캐슬 아트팰리스 일반분양 등이 포함됐습니다.",
+        "text": "특히 전체 물량의 92%가 수도권에 집중돼 있어 청약 열기가 뜨거울 전망인데요.",
         "caption": [
-          "서초 롯데캐슬 아트팰리스",
-          "일반분양 포함"
+          "물량 92%가 수도권",
+          "청약 열기 집중"
+        ],
+        "emotion": "surprised",
+        "badge": "수도권 92%"
+      },
+      {
+        "text": "강남 서초 롯데캐슬 아트팰리스는 분양가상한제가 적용돼 3.3㎡당 4971만 원에 공급됩니다.",
+        "caption": [
+          "서초 롯데캐슬",
+          "분양가 4971만원"
+        ],
+        "emotion": "serious",
+        "badge": "서초 4971만원"
+      },
+      {
+        "text": "용인반도체클러스터 라온프라이빗과 의정부법조타운 등 대규모 분양도 줄줄이 이어집니다.",
+        "caption": [
+          "용인·의정부",
+          "대규모 분양"
         ],
         "emotion": "smile",
-        "badge": "서초 롯데캐슬"
+        "badge": "용인·의정부"
       },
       {
-        "text": "이 때문에 강남권 분양가상한제 적용 단지에 관심이 크게 쏠리고 있어요.",
+        "text": "전국 4곳의 모델하우스 오픈과 당첨 발표가 예정돼 있으니 일정을 꼭 확인하세요.",
         "caption": [
-          "강남권 분양가상한제",
-          "단지 관심 집중"
+          "모델하우스 오픈",
+          "일정 확인 필수"
         ],
-        "emotion": "happy",
-        "badge": "분양가상한제"
+        "emotion": "worried",
+        "badge": "일정 확인"
       }
     ],
-    "credit": "자료: 대한경제",
+    "credit": "자료: 뉴시스",
     "source": "ai",
-    "used_model": "gemini-3.5-flash-lite",
+    "used_model": "gemini-3.1-flash-lite",
     "backgrounds": [
-      "cards/20261214/draft07_bg1.jpg",
-      "cards/20261214/draft07_bg2.jpg",
-      "cards/20261214/draft07_bg3.jpg"
+      "cards/20261216/draft07_bg1.jpg",
+      "cards/20261216/draft07_bg2.jpg",
+      "cards/20261216/draft07_bg3.jpg"
     ]
   },
   "alt_texts": [
-    "청약 1821가구 중 92%가 수도권으로.",
-    "전국 8개 단지서 1821가구 청약 진행. 리얼투데이 집계, 12월 셋째 주 청약 일정 발표 / 전국 8개 단지에서 총 1821가구 청약 접수 개시 / 오피스텔·공공분양·민간임대 등 포함, 행복주택 제외",
-    "전체 물량의 91.8%가 수도권에 쏠린 이유. 총 청약 물량 1821가구 중 1671가구가 수도권 집중 / 서울 서초구 '서초 롯데캐슬 아트팰리스' 일반분양 포함 / 용인·의정부 등 경기권 주요 단지 물량도 대거 가세",
-    "이번 주 청약 시장 주요 핵심 수치 3가지. 1821가구는 이번 주 전국 총 청약 물량 / 91.8%는 전체 물량 중 수도권 집중 비율 / 835가구는 서초 롯데캐슬 총 조성 규모",
-    "강남권 분양가상한제 적용 단지 관심 집중. 아트팰리스 35~46㎡ 146가구 일반분양 / 지난 4월 아크로 드 서초 1099대 1 기록 / 평택 고덕엘리스트 등 4곳 견본주택 개관"
+    "전국 1821가구 청약, 92%가 수도권 집중.",
+    "전국 8곳에서 새 아파트 청약 접수 시작. 12월 셋째 주 전국 8곳에서 총 1821가구 청약 진행 / 전체 물량의 91.8%인 1671가구가 수도권에 집중 / 오피스텔·공공분양·조합원 취소분 등이 포함된 물량",
+    "강남 분양가상한제 단지 등장에 관심 집중. 서초 롯데캐슬 아트팰리스 15일 1순위 청약 접수 / 분양가상한제 적용으로 3.3㎡당 4971만원에 공급 / 지난 4월 아크로 드 서초 1099대 1 경쟁률 기록",
+    "용인과 의정부에서도 대규모 분양 이어져. 용인반도체클러스터 라온프라이빗 564가구 공급 / SK하이닉스 생산시설 배후 주거지로 관심 증대 / 의정부법조타운 S1·S3블록 공공분양 일정 시작",
+    "모델하우스 오픈과 당첨 발표 일정 확인 필수. 전국 4곳 모델하우스 개관 및 11곳 당첨자 발표 예정 / 13곳 단지에서 정당 계약 진행하며 분양 일정 마무리 / 수도권 중심 공급이 청약 시장 열기 이어갈지 주목"
   ],
   "image_paths": [
-    "cards/20261214/draft07_01.png",
-    "cards/20261214/draft07_02.png",
-    "cards/20261214/draft07_03.png",
-    "cards/20261214/draft07_04.png",
-    "cards/20261214/draft07_05.png"
+    "cards/20261216/draft07_01.png",
+    "cards/20261216/draft07_02.png",
+    "cards/20261216/draft07_03.png",
+    "cards/20261216/draft07_04.png",
+    "cards/20261216/draft07_05.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261214/draft07_01.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261214/draft07_02.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261214/draft07_03.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261214/draft07_04.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261214/draft07_05.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261216/draft07_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261216/draft07_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261216/draft07_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261216/draft07_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261216/draft07_05.png"
   ],
-  "created_at": "2026-12-14T19:19:03+09:00"
+  "created_at": "2026-12-16T01:12:47+09:00"
 }

@@ -1,105 +1,105 @@
 {
   "number": 4,
   "keyword": "AI",
-  "title": "AI가 일 쏟아낼수록 병목은 ‘사람’...마이크로소프트가 꼽은 2027년 7대 질문",
-  "source": "매일경제 on MSN",
-  "link": "https://www.msn.com/ko-kr/money/일반/ai가-일-쏟아낼수록-병목은-사람-마이크로소프트가-꼽은-2027년-7대-질문/ar-AA2jv52A",
-  "series_title": "실적으로 증명한 MS, 하루 시총 신기록",
-  "used_model": "gemini-3.8-flash",
-  "article_count": 3,
-  "article_chars": 4327,
+  "title": "‘모두아이’ 뜬 날, 구글도 한국 진출… 개인 AI 비서 경쟁 후끈",
+  "source": "서울신문",
+  "link": "https://www.seoul.co.kr/news/economy/IT/2026/12/16/20261216031002",
+  "series_title": "정부 '모두의 AI' 출시와 빅테크 경쟁",
+  "used_model": "gemini-3.1-flash-lite",
+  "article_count": 2,
+  "article_chars": 3378,
   "warnings": [
-    "4장 bullet '593억달러 ▸ 4분기 클라우드 매출 전년 대비 27% 증가'이 33자로 길다. 28자 이내로 줄인다."
+    "기본 모델이 붐벼서 gemini-3.1-flash-lite(으)로 대신 작성했어요."
   ],
   "card_titles": [
-    "실적으로 증명한 MS, 하루 시총 신기록",
-    "호실적 발표에 주가 장중 15% 폭등",
-    "수익성 입증한 클라우드와 AI 수요",
-    "견조한 성장세를 증명한 3대 지표",
-    "인프라 투자 지속과 월가의 목표가"
+    "정부 '모두의 AI' 출시와 빅테크 경쟁",
+    "불안하게 출발한 '모두의 AI'",
+    "치열해지는 개인 AI 비서 시장",
+    "개인 AI 비서 시장 현황",
+    "시장 안착을 위한 과제"
   ],
-  "caption": "📌 실적으로 증명한 MS, 하루 시총 신기록\n마이크로소프트 시총 하루 4850억달러 급증\n\n✔️ 호실적 발표에 주가 장중 15% 폭등\n✔️ 수익성 입증한 클라우드와 AI 수요\n✔️ 견조한 성장세를 증명한 3대 지표\n✔️ 인프라 투자 지속과 월가의 목표가\n\n💬 메타아재 한마디: 투자가 수익으로 이어질 때 시장은 화답한다\n🗞️ 출처: 이비엔뉴스센터 · 2026-07-31 / 이데일리 · 2026-11-18\n※ 투자 권유가 아닌 정보 제공 목적입니다\n📷 사진: Coolcaesar / CC BY-SA 4.0 / Wikimedia Commons\n📷 사진: OFFICIAL LEWEB PHOTOS / CC BY 2.0 / Wikimedia Commons\n\n#메타아재 #증권 #카드뉴스 #뉴스정리 #마이크로소프트 #사티아나델라",
+  "caption": "📌 정부 '모두의 AI' 출시와 빅테크 경쟁\n국내외 AI 비서 서비스가 쏟아지며 시장 경쟁이 뜨거워진다\n\n✔️ 불안하게 출발한 '모두의 AI'\n✔️ 치열해지는 개인 AI 비서 시장\n✔️ 개인 AI 비서 시장 현황\n✔️ 시장 안착을 위한 과제\n\n💬 메타아재 한마디: 기술 완성도가 곧 경쟁력, 차별점이 필요해.\n🗞️ 출처: 서울신문 · 2026-12-16 / 전자신문 · 2026-11-23\n※ 투자 권유가 아닌 정보 제공 목적입니다\n📷 사진: Takeshi Aida from Hong Kong, Hong Kong / CC BY-SA 2.0 / Wikimedia Commons\n📷 사진: Asoundd / CC BY-SA 4.0 / Wikimedia Commons\n\n#메타아재 #경제IT #카드뉴스 #뉴스정리 #정부 #국내통신플랫폼기업",
   "reels": {
     "headline": [
-      "MS 하루 시총 4850억$",
-      "엔비디아 제치고 세계 신기록"
+      "정부 '모두의 AI' 출시",
+      "구글과 AI 비서 전쟁 시작"
     ],
     "sentences": [
       {
-        "text": "마이크로소프트가 하루 만에 시총 4850억 달러를 불리며 글로벌 신기록을 썼습니다.",
+        "text": "정부와 국내 기업이 합작한 '모두의 AI'가 15일 정식 출시됐습니다.",
         "caption": [
-          "하루 만에 4850억 달러",
-          "MS 역대 최대 시총 폭증"
-        ],
-        "emotion": "surprised",
-        "badge": "하루 4850억$"
-      },
-      {
-        "text": "호실적에 주가가 장중 15% 넘게 폭등하며 지난 4월 엔비디아 기록을 갈아치웠어요.",
-        "caption": [
-          "주가 장중 15% 폭등",
-          "엔비디아 기록 추월"
-        ],
-        "emotion": "happy",
-        "badge": "장중 15% 폭등"
-      },
-      {
-        "text": "이 때문에 AI 수요가 몰린 애저 매출이 43% 뛰었고 클라우드 매출도 593억 달러를 찍었습니다.",
-        "caption": [
-          "애저 매출 43% 성장",
-          "클라우드 593억 달러"
+          "정부 '모두의 AI'",
+          "15일 정식 출시"
         ],
         "emotion": "thinking",
-        "badge": "애저 43% 급증"
+        "badge": "12월 15일"
       },
       {
-        "text": "투자 회수 우려를 지운 MS는 2026회계연도에 1750억 달러의 대규모 지출을 이어갑니다.",
+        "text": "그런데 출시 직후 접속 지연과 답변 오류가 발생하며 불안한 출발을 보였어요.",
         "caption": [
-          "인프라 투자 우려 완화",
-          "연간 1750억 달러 투자"
+          "출시 직후 접속 지연",
+          "답변 생성 오류 발생"
         ],
-        "emotion": "serious",
-        "badge": "1750억$ 지출"
+        "emotion": "worried",
+        "badge": "불안한 출발"
       },
       {
-        "text": "결국 실적으로 AI 수익성을 증명해 내며 월가 평균 목표주가도 560.90달러로 올랐습니다.",
+        "text": "이때 구글은 한국을 제미나이 에이전트 첫 출시 지역으로 정하며 맞불을 놨습니다.",
         "caption": [
-          "AI 수익성 입증 성공",
-          "평균 목표가 560.90$"
+          "구글 제미나이",
+          "한국 시장 정조준"
+        ],
+        "emotion": "surprised",
+        "badge": "글로벌 경쟁"
+      },
+      {
+        "text": "이미 피클은 주간 이용자 117만 명을 확보하며 내년 700만 명을 목표로 달리고 있죠.",
+        "caption": [
+          "피클 이용자 117만명",
+          "내년 700만명 목표"
         ],
         "emotion": "smile",
-        "badge": "목표가 560.90$"
+        "badge": "117만 명"
+      },
+      {
+        "text": "결국 차별화된 강점을 누가 먼저 보여주느냐가 시장 안착의 핵심이 될 전망입니다.",
+        "caption": [
+          "차별화된 강점 필수",
+          "시장 경쟁 본격화"
+        ],
+        "emotion": "serious",
+        "badge": "시장 과제"
       }
     ],
-    "credit": "자료: 매일경제 on MSN",
+    "credit": "자료: 서울신문",
     "source": "ai",
-    "used_model": "gemini-3.8-flash",
+    "used_model": "gemini-3.1-flash-lite",
     "backgrounds": [
-      "cards/20261214/draft04_bg1.jpg",
-      "cards/20261214/draft04_bg2.jpg",
-      "cards/20261214/draft04_bg3.jpg"
+      "cards/20261216/draft04_bg1.jpg",
+      "cards/20261216/draft04_bg2.jpg",
+      "cards/20261216/draft04_bg3.jpg"
     ]
   },
   "alt_texts": [
-    "실적으로 증명한 MS, 하루 시총 신기록.",
-    "호실적 발표에 주가 장중 15% 폭등. 2025회계연도 4분기 실적 호조로 장중 15% 이상 상승 / 하루 시총 4850억달러 증가로 글로벌 증시 신기록 달성 / 지난 4월 엔비디아의 4410억달러 증가 기록을 추월",
-    "수익성 입증한 클라우드와 AI 수요. AI 서비스 확대로 기업용 클라우드 수요 급증세 견인 / 대규모 인프라 투자 회수에 대한 시장 우려 대폭 완화 / AI 기술 지출이 실제 매출로 연결되며 실적 개선 가속",
-    "견조한 성장세를 증명한 3대 지표. 593억달러 ▸ 4분기 클라우드 매출 전년 대비 27% 증가 / 43% ▸ 클라우드 컴퓨팅 플랫폼 애저의 분기 매출 성장률 / 1750억달러 ▸ 2026회계연도 연간 예상 자본지출 규모",
-    "인프라 투자 지속과 월가의 목표가. 2027회계연도 1분기 자본지출 500억달러 집행 전망 / 데이터센터와 컴퓨팅 인프라 대규모 확충 기조 유지 / 월가 주요 증권사의 평균 목표주가는 560.90달러"
+    "정부 '모두의 AI' 출시와 빅테크 경쟁.",
+    "불안하게 출발한 '모두의 AI'. 정부와 국내 기업이 합작한 무료 AI 서비스 15일 출시 / 출시 직후 30분간 답변 생성 오류와 접속 지연 발생 / KTX 예매와 병원 예약 등 일부 기능 완성도 부족",
+    "치열해지는 개인 AI 비서 시장. 구글, 비영어권 중 한국에 제미나이 에이전트 출시 / 메타의 뮤즈, 국내 플랫폼과 협업하며 서비스 확대 / 피클, 일상 업무 대행으로 주간 이용자 117만명 확보",
+    "개인 AI 비서 시장 현황. 피클, 내년 상반기 이용자 500만~700만명 확보 목표 / 구글, 한국을 제미나이 첫 출시 지역으로 선정 / 공간정보산업 포럼에 관계자 40여명 모여 상생 논의",
+    "시장 안착을 위한 과제. 기존 서비스 대비 차별화된 강점 확보가 필수 / 기술력 갖춘 전문기업의 보급 지원이 대안 / 민간 기업 간의 혁신 경쟁 촉진이 관건"
   ],
   "image_paths": [
-    "cards/20261214/draft04_01.png",
-    "cards/20261214/draft04_02.png",
-    "cards/20261214/draft04_03.png",
-    "cards/20261214/draft04_04.png",
-    "cards/20261214/draft04_05.png"
+    "cards/20261216/draft04_01.png",
+    "cards/20261216/draft04_02.png",
+    "cards/20261216/draft04_03.png",
+    "cards/20261216/draft04_04.png",
+    "cards/20261216/draft04_05.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261214/draft04_01.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261214/draft04_02.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261214/draft04_03.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261214/draft04_04.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261214/draft04_05.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261216/draft04_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261216/draft04_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261216/draft04_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261216/draft04_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261216/draft04_05.png"
   ],
-  "created_at": "2026-12-14T19:06:30+09:00"
+  "created_at": "2026-12-16T01:05:17+09:00"
 }

@@ -72,7 +72,13 @@
       "cards/20261216/draft02_bg1.jpg",
       "cards/20261216/draft02_bg2.jpg",
       "cards/20261216/draft02_bg3.jpg"
-    ]
+    ],
+    "video_path": "reels/20261216/draft02.mp4",
+    "video_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261216/draft02.mp4",
+    "cover_path": "reels/20261216/draft02_cover.jpg",
+    "cover_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261216/draft02_cover.jpg",
+    "duration": 22.76,
+    "rendered_at": "2026-12-16T02:01:53+09:00"
   },
   "alt_texts": [
     "G20 첫날부터 정면 충돌한 미중, 무역 휴전 담판 주목.",

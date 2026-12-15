@@ -79,7 +79,13 @@
       "cards/20261216/draft03_bg1.jpg",
       "cards/20261216/draft03_bg2.jpg",
       "cards/20261216/draft03_bg3.jpg"
-    ]
+    ],
+    "video_path": "reels/20261216/draft03.mp4",
+    "video_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261216/draft03.mp4",
+    "cover_path": "reels/20261216/draft03_cover.jpg",
+    "cover_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261216/draft03_cover.jpg",
+    "duration": 28.33,
+    "rendered_at": "2026-12-16T02:03:07+09:00"
   },
   "alt_texts": [
     "공부 0시간 만에 대학 학위 취득?.",

@@ -76,7 +76,13 @@
       "cards/20261216/draft03_bg1.jpg",
       "cards/20261216/draft03_bg2.jpg",
       "cards/20261216/draft03_bg3.jpg"
-    ]
+    ],
+    "video_path": "reels/20261216/draft03.mp4",
+    "video_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261216/draft03.mp4",
+    "cover_path": "reels/20261216/draft03_cover.jpg",
+    "cover_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261216/draft03_cover.jpg",
+    "duration": 26.19,
+    "rendered_at": "2026-12-16T19:22:48+09:00"
   },
   "alt_texts": [
     "오픈AI 난제 증명 발표에 석학들 검증 착수.",

@@ -1,0 +1,41 @@
+name: 인스타 연결 확인
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: studio
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+
+      - name: 패키지 설치
+        run: pip install -q requests python-dotenv pillow
+
+      - name: 어느 계정에 올라가는지 확인
+        env:
+          ENV_FILE: ${{ secrets.ENV_FILE }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_API_BASE: https://graph.instagram.com/v22.0
+        run: |
+          if [ -n "$ENV_FILE" ]; then
+            printf '%s\n' "$ENV_FILE" | tr -d '\r' > .env
+          fi
+          for v in IG_ACCESS_TOKEN IG_USER_ID; do
+            if [ -z "${!v}" ]; then unset "$v"; fi
+          done
+          unset ENV_FILE
+          python cli_ig_check.py
+          rm -f .env

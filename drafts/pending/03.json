@@ -1,109 +1,105 @@
 {
   "number": 3,
   "keyword": "AI",
-  "title": "수학 다음은 물리학 난제 돌파…AI가 바꿀 2027년 전망",
-  "source": "동아사이언스",
-  "link": "https://www.dongascience.com/ko/news/81440",
-  "series_title": "오픈AI 난제 증명 발표에 석학들 검증 착수",
-  "used_model": "gemini-3.8-flash",
-  "article_count": 3,
-  "article_chars": 7001,
-  "warnings": [],
-  "card_titles": [
-    "오픈AI 난제 증명 발표에 석학들 검증 착수",
-    "AI 모델이 3대 기초과학 난제를 풀었다",
-    "수학 연구 거쳐 이론물리학 영역까지 확장",
-    "수치로 확인하는 오픈AI 기초과학 발표",
-    "학계 검증 착수와 AI 자가발전 기술의 예고"
+  "title": "“매달 나가던 AI 구독료가 0원”… 기차표 예매·서류 발급까지 돕는 ‘모두의 AI’ 사용법",
+  "source": "서울신문",
+  "link": "https://www.seoul.co.kr/news/policy-info/welfare-support/2026/12/17/20261217500047",
+  "series_title": "구독료 0원 공공 AI 출시",
+  "used_model": "gemini-3.5-flash-lite",
+  "article_count": 1,
+  "article_chars": 2079,
+  "warnings": [
+    "기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요."
   ],
-  "caption": "📌 오픈AI 난제 증명 발표에 석학들 검증 착수\nAI가 수학과 물리 3대 난제를 풀었다고 밝혔다\n\n✔️ AI 모델이 3대 기초과학 난제를 풀었다\n✔️ 수학 연구 거쳐 이론물리학 영역까지 확장\n✔️ 수치로 확인하는 오픈AI 기초과학 발표\n✔️ 학계 검증 착수와 AI 자가발전 기술의 예고\n\n💬 메타아재 한마디: 기초과학 증명마저 AI가 이끄는 시대가 열렸다\n🗞️ 출처: 동아사이언스 · 2026-10-28 / 전자신문 · 2026-10-27\n📷 사진: HaeB / CC BY-SA 4.0 / Wikimedia Commons\n\n#메타아재 #IT과학 #카드뉴스 #뉴스정리 #오픈AI #데이비드그로스",
+  "card_titles": [
+    "구독료 0원 공공 AI 출시",
+    "소득 기준 없는 대국민 AI 서비스",
+    "최소 2030년까지 이어지는 정부 지원",
+    "기업별 특색을 살린 세 가지 서비스",
+    "해외 AI 대비 90% 성능 확보"
+  ],
+  "caption": "📌 구독료 0원 공공 AI 출시\n전 국민 무료 '모두의 AI' 서비스 시작\n\n✔️ 소득 기준 없는 대국민 AI 서비스\n✔️ 최소 2030년까지 이어지는 정부 지원\n✔️ 기업별 특색을 살린 세 가지 서비스\n✔️ 해외 AI 대비 90% 성능 확보\n\n💬 메타아재 한마디: 일상 업무가 한결 편해지겠어\n🗞️ 출처: 스밈뉴스 · 2026-12-17\n📷 사진: Captainmorlypogi1959 / CC BY-SA 4.0 / Wikimedia Commons\n\n#메타아재 #정책IT #카드뉴스 #뉴스정리 #정부 #SK텔레콤",
   "reels": {
     "headline": [
-      "오픈AI, 3대 난제 풀었다",
-      "석학들 독립 검증에 500만 불 지원"
+      "매달 내던 AI 구독료가 0원",
+      "‘모두의 AI’ 전 국민 무료 출시"
     ],
     "sentences": [
       {
-        "text": "오픈AI가 수학과 물리학 등 기초과학 3대 난제를 자체 모델로 풀었다고 밝혔습니다.",
+        "text": "매달 나가던 AI 구독료를 아낄 수 있는 모두의 AI 서비스가 시작됐습니다.",
         "caption": [
-          "오픈AI 기초과학 발표",
-          "수학·물리 3대 난제 증명"
+          "구독료 0원 공공 AI",
+          "모두의 AI 서비스 시작"
         ],
-        "emotion": "surprised",
-        "badge": "3대 난제 해결"
+        "emotion": "happy",
+        "badge": "구독료 0원"
       },
       {
-        "text": "이달 초 AI가 쓴 수학 논문 700편을 낸 데 이어, 이론물리학 영역까지 파고든 겁니다.",
+        "text": "소득이나 재산 심사 없이 누구나 자유롭게 이용할 수 있어요.",
         "caption": [
-          "AI 수학 논문 700편 공개",
-          "이론물리학 영역까지 확장"
-        ],
-        "emotion": "thinking",
-        "badge": "논문 700편 공개"
-      },
-      {
-        "text": "오픈AI는 학계 검증을 돕겠다며 시몬스재단에 500만 달러를 전격 지원했습니다.",
-        "caption": [
-          "시몬스재단 학술회의에",
-          "500만 달러 지원금 쾌척"
-        ],
-        "emotion": "serious",
-        "badge": "500만 달러 지원"
-      },
-      {
-        "text": "이에 노벨상 수상자를 포함한 전 세계 석학들이 공식 독립 검증에 들어갔습니다.",
-        "caption": [
-          "노벨상 수상자 포함 석학들",
-          "공식 독립 검증 본격 착수"
-        ],
-        "emotion": "thinking",
-        "badge": "세계 석학 검증"
-      },
-      {
-        "text": "학계에선 AI가 인간 과학자의 연구 영역을 풀 만큼 급속히 진화했다고 평가했습니다.",
-        "caption": [
-          "급속히 진화하는 AI 모델",
-          "과학 연구 역량에 학계 주목"
+          "소득 기준 없는",
+          "대국민 AI 서비스"
         ],
         "emotion": "smile",
-        "badge": "AI 연구 진화"
+        "badge": "전 국민 무료"
+      },
+      {
+        "text": "이 때문에 SK텔레콤, KT, 카카오 등 기업별 특색을 살린 세 가지 서비스를 쓸 수 있습니다.",
+        "caption": [
+          "SKT·KT·카카오",
+          "세 가지 맞춤 서비스"
+        ],
+        "emotion": "thinking",
+        "badge": "맞춤 서비스"
+      },
+      {
+        "text": "해외 무료 인공지능 대비 약 90% 수준의 성능을 제공합니다.",
+        "caption": [
+          "해외 AI 대비",
+          "90% 성능 확보"
+        ],
+        "emotion": "surprised",
+        "badge": "90% 성능"
+      },
+      {
+        "text": "정부는 2030년까지 국민 접근성 보장을 위한 지원을 유지할 방침입니다.",
+        "caption": [
+          "최소 2030년까지",
+          "정부 지원 유지"
+        ],
+        "emotion": "happy",
+        "badge": "2030년까지"
       }
     ],
-    "credit": "자료: 동아사이언스",
+    "credit": "자료: 서울신문",
     "source": "ai",
-    "used_model": "gemini-3.8-flash",
+    "used_model": "gemini-3.5-flash-lite",
     "backgrounds": [
-      "cards/20261216/draft03_bg1.jpg",
-      "cards/20261216/draft03_bg2.jpg",
-      "cards/20261216/draft03_bg3.jpg"
-    ],
-    "video_path": "reels/20261216/draft03.mp4",
-    "video_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261216/draft03.mp4",
-    "cover_path": "reels/20261216/draft03_cover.jpg",
-    "cover_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261216/draft03_cover.jpg",
-    "duration": 26.19,
-    "rendered_at": "2026-12-16T19:22:48+09:00"
+      "cards/20261217/draft03_bg1.jpg",
+      "cards/20261217/draft03_bg2.jpg",
+      "cards/20261217/draft03_bg3.jpg"
+    ]
   },
   "alt_texts": [
-    "오픈AI 난제 증명 발표에 석학들 검증 착수.",
-    "AI 모델이 3대 기초과학 난제를 풀었다. 오픈AI는 26일(현지시간) 기초과학 난제 증명 발표 / 조화해석학과 계산복잡도와 양자장론 난제 해결 주장 / 노벨상 수상자 포함 세계 석학들이 독립 검증에 착수",
-    "수학 연구 거쳐 이론물리학 영역까지 확장. 1991년 ▸ 소기 교수가 국소 평활화 추측 제안 / 2019년 ▸ 공간 2차원에서만 해당 추측 부분 증명 / 2026년 ▸ 수학 논문 700편 공개 뒤 난제 증명",
-    "수치로 확인하는 오픈AI 기초과학 발표. 3개 - AI 모델이 공식 증명을 제시한 난제 분야 수 / 4차원 - 양자장론에서 수학적 존재를 입증한 차원 / 500만달러 - 검증 학술회의 위해 시몬스재단 지원금",
-    "학계 검증 착수와 AI 자가발전 기술의 예고. 학계 검증으로 입자물리학 표준모형의 이론적 기초 보완 / 즉각적인 산업 영향보다 AI 연구 역량 진화에 학계 주목 / 자가 코딩과 머신러닝 결합으로 과학 연구 자동화 확대"
+    "구독료 0원 공공 AI 출시.",
+    "소득 기준 없는 대국민 AI 서비스. 2026년 12월 15일 전 국민 무료 AI 서비스 시작 / 소득이나 재산 심사 없이 누구나 자유롭게 이용 / 월 구독료와 이용량 제한 없는 공공 성격 서비스",
+    "최소 2030년까지 이어지는 정부 지원. 2026년 12월 15일 오전 10시 정식 서비스 개시 / 2030년까지 국민 접근성 보장을 위한 지원 유지 / 12월 30일까지 국민체험단 운영해 시스템 보완",
+    "기업별 특색을 살린 세 가지 서비스. SK텔레콤 에이닷올은 KTX 예매와 증명서 발급 지원 / KT 이음큐브는 부동산과 금융정보 안내 서비스 제공 / 카카오 톡톡박사는 문서 편집과 공공시설 예약 지원",
+    "해외 AI 대비 90% 성능 확보. 해외 무료 인공지능 대비 약 90% 수준의 성능 제공 / 추가 특화 기능은 향후 유료화될 가능성 열려 있음 / 승차권 구입비 등 실제 결제 비용은 본인 부담"
   ],
   "image_paths": [
-    "cards/20261216/draft03_01.png",
-    "cards/20261216/draft03_02.png",
-    "cards/20261216/draft03_03.png",
-    "cards/20261216/draft03_04.png",
-    "cards/20261216/draft03_05.png"
+    "cards/20261217/draft03_01.png",
+    "cards/20261217/draft03_02.png",
+    "cards/20261217/draft03_03.png",
+    "cards/20261217/draft03_04.png",
+    "cards/20261217/draft03_05.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261216/draft03_01.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261216/draft03_02.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261216/draft03_03.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261216/draft03_04.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261216/draft03_05.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261217/draft03_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261217/draft03_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261217/draft03_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261217/draft03_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261217/draft03_05.png"
   ],
-  "created_at": "2026-12-16T18:43:17+09:00"
+  "created_at": "2026-12-17T11:07:43+09:00"
 }

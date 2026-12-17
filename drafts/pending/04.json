@@ -1,103 +1,96 @@
 {
   "number": 4,
   "keyword": "AI",
-  "title": "혹평받는 ‘모두의 AI’... “수능 수학 22점” 글도 올라와",
-  "source": "조선일보 on MSN",
-  "link": "https://www.msn.com/ko-kr/news/other/혹평받는-모두의-ai-수능-수학-22점-글도-올라와/ar-AA2jEWjR",
-  "series_title": "만점 받고도 숨은 수험생들",
-  "used_model": "gemini-3.8-flash",
+  "title": "수학 다음은 물리학 난제 돌파…AI가 바꿀 2027년 전망",
+  "source": "동아사이언스",
+  "link": "https://www.dongascience.com/ko/news/81440",
+  "series_title": "오픈AI, 수학·물리 난제 풀었다",
+  "used_model": "gemini-3.5-flash-lite",
   "article_count": 3,
-  "article_chars": 3572,
-  "warnings": [],
-  "card_titles": [
-    "만점 받고도 숨은 수험생들",
-    "의혹 부담에 감춘 만점 성적표",
-    "AI 컨닝 논란이 부른 후폭풍",
-    "숫자로 보는 수능과 부정행위",
-    "공식 채점과 집중 신고 착수"
+  "article_chars": 7001,
+  "warnings": [
+    "기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요."
   ],
-  "caption": "📌 만점 받고도 숨은 수험생들\n수능 만점자 3명 전원 신원 공개 사양\n\n✔️ 의혹 부담에 감춘 만점 성적표\n✔️ AI 컨닝 논란이 부른 후폭풍\n✔️ 숫자로 보는 수능과 부정행위\n✔️ 공식 채점과 집중 신고 착수\n\n💬 메타아재 한마디: 땀 흘린 만점도 의심받는 씁쓸한 현실\n🗞️ 출처: 파이낸셜뉴스 · 2026-11-26 / 아주경제 · 2026-11-20\n📷 사진: Happy700 / CC BY-SA 4.0 / Wikimedia Commons\n📷 사진: Minseong Kim / CC BY-SA 4.0 / Wikimedia Commons\n📷 사진: JPxG / Public domain / Wikimedia Commons\n\n#메타아재 #사회 #카드뉴스 #뉴스정리 #수능만점자수험생 #베리타스알파",
+  "card_titles": [
+    "오픈AI, 수학·물리 난제 풀었다",
+    "오픈AI, 3대 과학 난제 증명 발표",
+    "수학서 물리학까지 확장된 배경",
+    "학계의 검증 착수와 기대",
+    "2027년 다가올 AI 생태계 변화"
+  ],
+  "caption": "📌 오픈AI, 수학·물리 난제 풀었다\n소프트웨어를 넘어 과학계 정복에 나선 AI의 진화\n\n✔️ 오픈AI, 3대 과학 난제 증명 발표\n✔️ 수학서 물리학까지 확장된 배경\n✔️ 학계의 검증 착수와 기대\n✔️ 2027년 다가올 AI 생태계 변화\n\n💬 메타아재 한마디: AI가 스스로 코드를 짜는 시대로 가고 있다\n🗞️ 출처: 동아사이언스 · 2026-12-16 / 전자신문 · 2026-10-27\n📷 사진: 작자 미상 / Public domain / Wikimedia Commons\n📷 사진: JPxG / Public domain / Wikimedia Commons\n📷 사진: Attributed to Meliacin Master / Public domain / Wikimedia Commons\n\n#메타아재 #과학기술 #카드뉴스 #뉴스정리 #오픈AI #네이처",
   "reels": {
     "headline": [
-      "수능 만점자 전원 숨었다",
-      "AI 컨닝 의혹에 신원 비공개"
+      "오픈AI, 과학계 난제 돌파",
+      "2027년 AI 생태계 전망"
     ],
     "sentences": [
       {
-        "text": "2027학년도 수능 가채점 만점자 최소 3명이 신원 공개를 전원 거부했습니다.",
+        "text": "오픈AI가 수십 년간 풀리지 않았던 과학계 난제들을 해결했다고 발표했습니다.",
         "caption": [
-          "수능 가채점 만점 3명",
-          "신원 공개 전원 거부"
+          "오픈AI, 과학계 난제 해결",
+          "수십 년간 풀리지 않은 숙제"
         ],
         "emotion": "surprised",
-        "badge": "최소 3명 만점"
+        "badge": "과학계 난제 돌파"
       },
       {
-        "text": "최근 세무사시험 수석의 AI 부정행위 사태 이후 고득점자를 향한 의혹이 커진 탓입니다.",
+        "text": "조화해석학과 계산복잡도 이론 등 수학과 물리학의 오랜 추측을 증명해 냈는데요.",
         "caption": [
-          "세무사시험 AI 부정 여파",
-          "고득점자 마녀사냥 우려"
+          "수학과 물리학 추측 증명",
+          "조화해석학·양자장론 난제"
         ],
         "emotion": "thinking",
-        "badge": "AI 논란 후폭풍"
+        "badge": "3대 과학 난제"
       },
       {
-        "text": "올해 수능 전자기기 부정행위는 111건 적발됐고, 실제 사용도 5건이나 있었습니다.",
+        "text": "이 때문에 노벨상 수상자 등 외부 석학들이 독립적인 검증에 착수했습니다.",
         "caption": [
-          "전자기기 적발 111건",
-          "실제 사용도 5건 확인"
+          "노벨상 수상자 등 외부 석학",
+          "독립적 검증 본격 착수"
         ],
         "emotion": "serious",
-        "badge": "적발 111건"
+        "badge": "외부 석학 검증"
       },
       {
-        "text": "결국 매년 출신 학교를 알리던 입시 전문 매체조차 올해는 보도를 포기하기로 했습니다.",
+        "text": "결국 2027년에는 AI가 로봇과 물리적으로 결합할 것이란 전망이 나옵니다.",
         "caption": [
-          "출신교 공개 매체도",
-          "올해는 보도 포기"
+          "2027년 AI 생태계 변화",
+          "로봇과 물리적 결합 전망"
         ],
-        "emotion": "worried",
-        "badge": "보도 포기"
-      },
-      {
-        "text": "공식 성적은 12월 11일에 통지되며, 권익위는 내년 1월 19일까지 집중 신고를 받습니다.",
-        "caption": [
-          "12월 11일 성적 통지",
-          "1월 19일까지 집중 신고"
-        ],
-        "emotion": "serious",
-        "badge": "집중신고 기간"
+        "emotion": "smile",
+        "badge": "2027년 전망"
       }
     ],
-    "credit": "자료: 조선일보 on MSN",
+    "credit": "자료: 동아사이언스",
     "source": "ai",
-    "used_model": "gemini-3.8-flash",
+    "used_model": "gemini-3.5-flash-lite",
     "backgrounds": [
-      "cards/20261216/draft04_bg1.jpg",
-      "cards/20261216/draft04_bg2.jpg",
-      "cards/20261216/draft04_bg3.jpg"
+      "cards/20261217/draft04_bg1.jpg",
+      "cards/20261217/draft04_bg2.jpg",
+      "cards/20261217/draft04_bg3.jpg"
     ]
   },
   "alt_texts": [
-    "만점 받고도 숨은 수험생들.",
-    "의혹 부담에 감춘 만점 성적표. 2027학년도 수능 가채점 만점자 최소 3명 확인 / 수험생과 학부모 전원 신원 비공개 의사 전달 / 매년 출신교 공개하던 전문 매체도 보도 포기",
-    "AI 컨닝 논란이 부른 후폭풍. 세무사시험 수석합격자의 AI 부정행위 시인 사태 / 국가시험 고득점자 겨냥한 부정행위 의혹 확산 / 정상 응시생까지 마녀사냥 휘말릴 우려 확산",
-    "숫자로 보는 수능과 부정행위. 전자기기 부정행위 111건 적발, 실사용 5건 / 부정행위 신고 포상금 최소 1억에서 최대 5억원 / 최근 10년간 수능 만점자 총 69명으로 집계",
-    "공식 채점과 집중 신고 착수. 강화된 전자기기 단속 속 성적 공개 부담 가중 / 한국교육과정평가원 공식 성적 12월 11일 통지 / 권익위 집중신고기간 내년 1월 19일까지 운영"
+    "오픈AI, 수학·물리 난제 풀었다.",
+    "오픈AI, 3대 과학 난제 증명 발표. 오픈AI가 26일 홈페이지를 통해 성과 공개 / 조화해석학·계산복잡도 이론·양자장론 난제 해결 / 수십 년간 풀리지 않았던 수학적 추측의 증명 도출",
+    "수학서 물리학까지 확장된 배경. 1991 ▸ 국소 평활화 추측 제안 / 2019 ▸ 2차원 공간서 추측 증명 완료 / 2026년 9월 ▸ 오픈AI의 해법 공개",
+    "학계의 검증 착수와 기대. 오픈AI ▸ AI 자료를 연구 원시 데이터로 규정 / 외부 석학 ▸ 노벨상 수상자 등의 독립적 검증 / 학계 평가 ▸ 건물의 빈 주춧돌을 메우는 의미",
+    "2027년 다가올 AI 생태계 변화. NeurIPS 학회서 내년 AI 전망 제기 / 로봇과 물리적으로 결합하는 AI 전망 / 해킹 우려로 더욱 강력한 규제 도입 전망"
   ],
   "image_paths": [
-    "cards/20261216/draft04_01.png",
-    "cards/20261216/draft04_02.png",
-    "cards/20261216/draft04_03.png",
-    "cards/20261216/draft04_04.png",
-    "cards/20261216/draft04_05.png"
+    "cards/20261217/draft04_01.png",
+    "cards/20261217/draft04_02.png",
+    "cards/20261217/draft04_03.png",
+    "cards/20261217/draft04_04.png",
+    "cards/20261217/draft04_05.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261216/draft04_01.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261216/draft04_02.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261216/draft04_03.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261216/draft04_04.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261216/draft04_05.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261217/draft04_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261217/draft04_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261217/draft04_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261217/draft04_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261217/draft04_05.png"
   ],
-  "created_at": "2026-12-16T18:44:00+09:00"
+  "created_at": "2026-12-17T11:08:15+09:00"
 }

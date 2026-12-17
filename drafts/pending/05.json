@@ -1,103 +1,96 @@
 {
   "number": 5,
   "keyword": "수도권 청약",
-  "title": "12월 셋째주 1821가구 청약…수도권 90% 집중",
-  "source": "디지털타임스",
-  "link": "https://www.dt.co.kr/article/12100360",
-  "series_title": "수도권 쏠림 속 청약 시장 개막",
-  "used_model": "gemini-3.8-flash",
+  "title": "[부동산진단] 공급 늘고 청약 줄고…2026년 수도권 분양시장 ‘엇박자’",
+  "source": "조세금융신문",
+  "link": "https://www.tfmedia.co.kr/news/article.html?no=209670",
+  "series_title": "공급은 늘었는데 청약은 반토막 난 이유",
+  "used_model": "gemini-3.5-flash-lite",
   "article_count": 3,
-  "article_chars": 8447,
-  "warnings": [],
-  "card_titles": [
-    "수도권 쏠림 속 청약 시장 개막",
-    "수도권 핵심 단지 중심 분양 시작",
-    "전주 대비 80% 줄어든 공급 절벽",
-    "대단지 모델하우스와 취소분 공급",
-    "견본주택 4곳 개관과 당첨자 일정"
+  "article_chars": 12043,
+  "warnings": [
+    "기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요."
   ],
-  "caption": "📌 수도권 쏠림 속 청약 시장 개막\n12월 셋째 주 전국 1821가구 공급 실시\n\n✔️ 수도권 핵심 단지 중심 분양 시작\n✔️ 전주 대비 80% 줄어든 공급 절벽\n✔️ 대단지 모델하우스와 취소분 공급\n✔️ 견본주택 4곳 개관과 당첨자 일정\n\n💬 메타아재 한마디: 수도권 쏠림 속 청약 옥석 가리기가 본격화된다.\n🗞️ 출처: 디지털타임스 · 2026-12-13 / 딜사이트 · 2026-12-12 / 메트로신문 · 2026-12-13\n※ 투자 권유가 아닌 정보 제공 목적입니다\n📷 사진: Oskar Alexanderson / CC BY-SA 2.0 / Wikimedia Commons\n📷 사진: Minseong Kim / CC BY-SA 4.0 / Wikimedia Commons\n\n#메타아재 #부동산 #카드뉴스 #뉴스정리 #롯데건설 #현대건설",
+  "card_titles": [
+    "공급은 늘었는데 청약은 반토막 난 이유",
+    "공급 늘었지만 청약은 33% 줄었다",
+    "분양가 상승과 대출 규제 부담",
+    "서울 청약자 최저이나 강남은 과열",
+    "내년 분양시장을 가를 핵심 변수"
+  ],
+  "caption": "📌 공급은 늘었는데 청약은 반토막 난 이유\n2026년 수도권 분양시장 엇박자와 양극화 분석\n\n✔️ 공급 늘었지만 청약은 33% 줄었다\n✔️ 분양가 상승과 대출 규제 부담\n✔️ 서울 청약자 최저이나 강남은 과열\n✔️ 내년 분양시장을 가를 핵심 변수\n\n💬 메타아재 한마디: 분양가와 자금 여건을 꼼꼼히 따져야 할 때\n🗞️ 출처: 조세금융신문 · 서울신문 · ETODAY\n※ 투자 권유가 아닌 정보 제공 목적입니다\n\n#메타아재 #부동산경제 #카드뉴스 #뉴스정리 #직방 #리얼투데이",
   "reels": {
     "headline": [
-      "전국 청약 1821가구",
-      "수도권에 91.8% 쏠렸다"
+      "수도권 공급은 늘었는데",
+      "청약은 오히려 반토막"
     ],
     "sentences": [
       {
-        "text": "12월 셋째 주 전국 청약 물량이 1821가구로 뚝 떨어졌습니다.",
+        "text": "올해 수도권 일반공급은 12% 늘었지만 1순위 청약 접수는 33% 가까이 줄었습니다.",
         "caption": [
-          "12월 셋째 주 청약",
-          "전국 1821가구 공급"
-        ],
-        "emotion": "surprised",
-        "badge": "1821가구"
-      },
-      {
-        "text": "전주 9666가구 대비 80% 이상 급감하며 공급 절벽을 보였습니다.",
-        "caption": [
-          "전주 9666가구서",
-          "80% 이상 급감"
-        ],
-        "emotion": "serious",
-        "badge": "80% 급감"
-      },
-      {
-        "text": "그런데 전체 물량 중 무려 91.8%인 1671가구가 수도권에 쏠렸습니다.",
-        "caption": [
-          "전체 물량 중 91.8%",
-          "수도권 1671가구"
+          "공급은 12% 늘었는데",
+          "청약은 33% 감소"
         ],
         "emotion": "thinking",
-        "badge": "수도권 91.8%"
+        "badge": "청약 33% 감소"
       },
       {
-        "text": "서초 롯데캐슬 146가구 등이 열리지만 지방 신규는 고흥 150가구뿐입니다.",
+        "text": "이 때문에 평균 1순위 청약 경쟁률은 6.31대 1로 크게 하락했습니다.",
         "caption": [
-          "수도권 중심 분양",
-          "지방 신규는 150가구"
+          "평균 경쟁률은",
+          "6.31대 1로 하락"
+        ],
+        "emotion": "serious",
+        "badge": "6.31대 1"
+      },
+      {
+        "text": "치솟은 분양가와 강한 대출 규제로 자금 부담이 커졌기 때문입니다.",
+        "caption": [
+          "분양가 상승과",
+          "대출 규제 부담"
         ],
         "emotion": "worried",
-        "badge": "지방 150가구"
+        "badge": "대출 규제 부담"
       },
       {
-        "text": "여기에 평택 고덕 등 견본주택 4곳이 열리고 11곳이 당첨자를 발표해요.",
+        "text": "결국 자금력을 갖춘 수요자가 몰리며 서울 서초구 아크로 드 서초는 1099대 1을 기록했습니다.",
         "caption": [
-          "견본주택 4곳 개관",
-          "11곳 당첨자 발표"
+          "서초 아크로 드 서초",
+          "1099대 1 기록"
         ],
-        "emotion": "smile",
-        "badge": "분양 일정"
+        "emotion": "surprised",
+        "badge": "1099대 1"
       }
     ],
-    "credit": "자료: 디지털타임스",
+    "credit": "자료: 조세금융신문",
     "source": "ai",
-    "used_model": "gemini-3.8-flash",
+    "used_model": "gemini-3.5-flash-lite",
     "backgrounds": [
-      "cards/20261216/draft05_bg1.jpg",
-      "cards/20261216/draft05_bg2.jpg",
-      "cards/20261216/draft05_bg3.jpg"
+      "cards/20261217/draft05_bg1.jpg",
+      "cards/20261217/draft05_bg2.jpg",
+      "cards/20261217/draft05_bg3.jpg"
     ]
   },
   "alt_texts": [
-    "수도권 쏠림 속 청약 시장 개막.",
-    "수도권 핵심 단지 중심 분양 시작. 서초 롯데캐슬 146가구 15일 1순위 청약 접수 / 용인반도체클러스터 라온프라이빗 564가구 공급 / 의정부법조타운 S1·S3블록 898가구 청약 돌입",
-    "전주 대비 80% 줄어든 공급 절벽. 전주 9666가구 대비 청약 물량 80% 이상 급감 / 전체 1821가구 중 수도권 물량이 91.8% 차지 / 지방 신규는 고흥도양 150가구 공공임대에 그침",
-    "대단지 모델하우스와 취소분 공급. 평택 고덕 힐스테이트 2122가구 견본주택 공개 / 의왕역 한신더휴 조합원 취소분 16가구 청약 모집 / 교대역 도무스서초 민간임대 물량 42가구 입찰",
-    "견본주택 4곳 개관과 당첨자 일정. 신규 견본주택 4곳 18일 일제히 문을 열 예정 / 전국 11곳 단지에서 당첨자 발표 순차적 진행 / 청약 마친 전국 13곳 현장 정당계약 일정 돌입"
+    "공급은 늘었는데 청약은 반토막 난 이유.",
+    "공급 늘었지만 청약은 33% 줄었다. 올해 수도권 일반공급은 4만 4509가구로 12% 증가 / 1순위 청약 접수는 28만 687건으로 33% 가까이 감소 / 평균 1순위 청약 경쟁률은 6.31대 1로 크게 하락",
+    "분양가 상승과 대출 규제 부담. HUG 기준 서울 민간아파트 평균 분양가 대폭 상승 / 강한 대출 규제로 계약금과 중도금 마련 부담 확대 / 자금력을 갖춘 수요자 중심의 선별 청약으로 전환",
+    "서울 청약자 최저이나 강남은 과열. 올해 서울 1순위 청약 신청자는 15만 5890명 기록 / 서초구 아크로 드 서초 1099대 1로 최고 경쟁률 기록 / 상위 10개 공고에 수도권 전체 청약 접수의 44% 집중",
+    "내년 분양시장을 가를 핵심 변수. 공사비와 금융비용이 분양가에 미치는 영향 주시 / 3기 신도시 등 수도권 공공택지 공급 일정 확인 / 지역별 입지와 자금조달 여건에 따른 양극화 대비"
   ],
   "image_paths": [
-    "cards/20261216/draft05_01.png",
-    "cards/20261216/draft05_02.png",
-    "cards/20261216/draft05_03.png",
-    "cards/20261216/draft05_04.png",
-    "cards/20261216/draft05_05.png"
+    "cards/20261217/draft05_01.png",
+    "cards/20261217/draft05_02.png",
+    "cards/20261217/draft05_03.png",
+    "cards/20261217/draft05_04.png",
+    "cards/20261217/draft05_05.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261216/draft05_01.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261216/draft05_02.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261216/draft05_03.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261216/draft05_04.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261216/draft05_05.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261217/draft05_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261217/draft05_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261217/draft05_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261217/draft05_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261217/draft05_05.png"
   ],
-  "created_at": "2026-12-16T18:46:14+09:00"
+  "created_at": "2026-12-17T11:08:47+09:00"
 }

@@ -1,96 +1,105 @@
 {
   "number": 10,
   "keyword": "KBO",
-  "title": "KBO 통산 200승 앞둔 양현종, 꿈은 현역 최초 영구 결번 (라스)",
-  "source": "iMBC 연예 on MSN",
-  "link": "https://www.msn.com/ko-kr/entertainment/news/kbo-통산-200승-앞둔-양현종-꿈은-현역-최초-영구-결번-라스/ar-AA2jCUgN",
-  "series_title": "양현종, KBO 통산 200승 정조준",
-  "used_model": "gemini-3.1-flash-lite",
+  "title": "KBO, 전국 10개 소년원에 1500만원 상당 티볼 세트 후원... 이만수·조계현 학생 대상 기본기 지도",
+  "source": "머니투데이",
+  "link": "https://www.mt.co.kr/sports/2026/12/17/2026121710313155387",
+  "series_title": "아시아나 품은 대한항공 통합 출범",
+  "used_model": "gemini-3.5-flash-lite",
   "article_count": 2,
-  "article_chars": 2222,
+  "article_chars": 5127,
   "warnings": [
-    "기본 모델이 붐벼서 gemini-3.1-flash-lite(으)로 대신 작성했어요."
+    "기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요."
   ],
   "card_titles": [
-    "양현종, KBO 통산 200승 정조준",
-    "통산 200승까지 단 2승 남았다",
-    "기록을 넘어 전설을 꿈꾸는 투수",
-    "숫자로 보는 양현종의 위엄",
-    "꾸준함이 만든 위대한 도전"
+    "아시아나 품은 대한항공 통합 출범",
+    "6년 만의 인수 마무리, 통합 항공사 출범",
+    "2020년 인수 결정부터 오늘 출범까지",
+    "조원태 회장이 밝힌 통합 출범의 포부",
+    "항공기 230대 보유한 초대형 항공사 규모"
   ],
-  "caption": "📌 양현종, KBO 통산 200승 정조준\n현역 최초 영구 결번을 향한 대기록 도전\n\n✔️ 통산 200승까지 단 2승 남았다\n✔️ 기록을 넘어 전설을 꿈꾸는 투수\n✔️ 숫자로 보는 양현종의 위엄\n✔️ 꾸준함이 만든 위대한 도전\n\n💬 메타아재 한마디: 지혜로운 투구로 대기록을 써 내려가네요.\n🗞️ 출처: iMBC 연예 · 2026-12-16 / 서울신문 · 2026-09-06\n📷 사진: Own work / CC BY-SA 3.0 / Wikimedia Commons\n\n#메타아재 #스포츠 #카드뉴스 #뉴스정리 #양현종 #KIA타이거즈",
+  "caption": "📌 아시아나 품은 대한항공 통합 출범\n항공기 230대의 거대 항공사 탄생\n\n✔️ 6년 만의 인수 마무리, 통합 항공사 출범\n✔️ 2020년 인수 결정부터 오늘 출범까지\n✔️ 조원태 회장이 밝힌 통합 출범의 포부\n✔️ 항공기 230대 보유한 초대형 항공사 규모\n\n💬 메타아재 한마디: 항공기 230대의 거대 항공사가 출범했다\n🗞️ 출처: ETODAY · 2026-12-17\n📷 사진: 4300streetcar / CC BY 4.0 / Wikimedia Commons\n📷 사진: Colin Brown Photography from St Louis, M / CC BY 2.0 / Wikimedia Commons\n📷 사진: jae joon lee / CC BY-SA 4.0 / Wikimedia Commons\n📷 사진: Simply Aviation / CC BY-SA 4.0 / Wikimedia Commons\n📷 사진: mr_t_77 / CC BY-SA 2.0 / Wikimedia Commons\n\n#메타아재 #항공기업 #카드뉴스 #뉴스정리 #대한항공 #아시아나항공",
   "reels": {
     "headline": [
-      "양현종 200승 도전",
-      "현역 최초 영구 결번?"
+      "대한항공·아시아나 통합",
+      "항공기 230대 초대형 출범"
     ],
     "sentences": [
       {
-        "text": "KIA 타이거즈 양현종 선수가 KBO 통산 200승 대기록에 도전합니다.",
+        "text": "대한항공과 아시아나항공의 통합이 드디어 마무리됐습니다.",
         "caption": [
-          "양현종 200승 도전",
-          "대기록 눈앞에 둬"
-        ],
-        "emotion": "surprised",
-        "badge": "통산 200승"
-      },
-      {
-        "text": "현재 통산 196승으로 200승까지 단 4승만을 남겨두고 있어요.",
-        "caption": [
-          "현재 통산 196승",
-          "단 4승 남았다"
-        ],
-        "emotion": "thinking",
-        "badge": "196승"
-      },
-      {
-        "text": "구위 대신 노련한 볼 배합으로 송진우에 이어 두 번째 200승 투수를 노립니다.",
-        "caption": [
-          "노련한 볼 배합",
-          "두 번째 200승"
-        ],
-        "emotion": "smile",
-        "badge": "두 번째 도전"
-      },
-      {
-        "text": "유니폼을 벗는 날까지 현역 최초 영구 결번을 꼭 이루고 싶다고 밝혔습니다.",
-        "caption": [
-          "현역 최초 영구 결번",
-          "꼭 이루고 싶은 목표"
+          "대한항공·아시아나 통합",
+          "6년 만에 절차 완료"
         ],
         "emotion": "happy",
-        "badge": "영구 결번"
+        "badge": "6년 1개월"
+      },
+      {
+        "text": "2020년 11월에 인수를 결정한 지 6년 1개월 만인데요.",
+        "caption": [
+          "2020년 11월 인수 결정",
+          "17일 공식 출범 선언"
+        ],
+        "emotion": "thinking",
+        "badge": "2026년 12월 17일"
+      },
+      {
+        "text": "이 때문에 항공기 230대를 가진 초대형 항공사가 탄생했습니다.",
+        "caption": [
+          "보유 항공기 약 230대",
+          "거대 항공사 탄생"
+        ],
+        "emotion": "surprised",
+        "badge": "항공기 230대"
+      },
+      {
+        "text": "임직원 2만 8100명과 함께 전 세계 41개국을 연결합니다.",
+        "caption": [
+          "임직원 2만 8100명",
+          "41개국 126개 도시 연결"
+        ],
+        "emotion": "smile",
+        "badge": "41개국 126개 도시"
+      },
+      {
+        "text": "조원태 회장은 글로벌 항공시장의 새 기준을 만들겠다고 밝혔습니다.",
+        "caption": [
+          "조원태 회장 포부",
+          "글로벌 항공시장 새 기준"
+        ],
+        "emotion": "serious",
+        "badge": "퍼스트 무버"
       }
     ],
-    "credit": "자료: iMBC 연예 on MSN",
+    "credit": "자료: 머니투데이",
     "source": "ai",
     "used_model": "gemini-3.5-flash-lite",
     "backgrounds": [
-      "cards/20261216/draft10_bg1.jpg",
-      "cards/20261216/draft10_bg2.jpg",
-      "cards/20261216/draft10_bg3.jpg"
+      "cards/20261217/draft10_bg1.jpg",
+      "cards/20261217/draft10_bg2.jpg",
+      "cards/20261217/draft10_bg3.jpg"
     ]
   },
   "alt_texts": [
-    "양현종, KBO 통산 200승 정조준.",
-    "통산 200승까지 단 2승 남았다. KIA 타이거즈 양현종이 대기록에 근접 / 현재 통산 196승으로 200승까지 4승 차 / 현역 선수 최초 영구 결번을 목표로 설정",
-    "기록을 넘어 전설을 꿈꾸는 투수. 송진우 이후 KBO 두 번째 200승 투수 도전 / 구위 대신 노련한 볼 배합으로 경기 운영 / 은퇴 전까지 최다승 경신을 목표로 정진",
-    "숫자로 보는 양현종의 위엄. 210승은 송진우가 보유한 통산 최다승 / 3003이닝은 송진우의 통산 최다 이닝 기록 / 10승은 양현종의 2026 시즌 달성 승수",
-    "꾸준함이 만든 위대한 도전. 노련한 경기 운영으로 가파른 상승세 유지 / 2027년 통산 최다승 경신을 향한 발판 / 기록 달성 후 포스트시즌 활약 기대"
+    "아시아나 품은 대한항공 통합 출범.",
+    "6년 만의 인수 마무리, 통합 항공사 출범. 2020년 11월 아시아나항공 인수 결정 / 인수 결의 6년 1개월 만에 절차 완료 / 17일 통합 대한항공 공식 출범 선언",
+    "2020년 인수 결정부터 오늘 출범까지. 2020년 11월 ▸ 아시아나항공 인수 결의 / 각국 기업결합 심사 거쳐 절차 진행 / 2026년 12월 17일 ▸ 통합 항공사 출범",
+    "조원태 회장이 밝힌 통합 출범의 포부. 조원태 회장 ▸ 글로벌 항공시장 새 기준 제시 / 조원태 회장 ▸ 항공업계 퍼스트 무버로 도약 / 안전과 고객 중심 경영 방침 강조",
+    "항공기 230대 보유한 초대형 항공사 규모. 통합 대한항공의 보유 항공기 약 230대 / 임직원 2만8100명이 새로운 출범 함께 / 전 세계 41개국 126개 도시 연결 예정"
   ],
   "image_paths": [
-    "cards/20261216/draft10_01.png",
-    "cards/20261216/draft10_02.png",
-    "cards/20261216/draft10_03.png",
-    "cards/20261216/draft10_04.png",
-    "cards/20261216/draft10_05.png"
+    "cards/20261217/draft10_01.png",
+    "cards/20261217/draft10_02.png",
+    "cards/20261217/draft10_03.png",
+    "cards/20261217/draft10_04.png",
+    "cards/20261217/draft10_05.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261216/draft10_01.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261216/draft10_02.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261216/draft10_03.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261216/draft10_04.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261216/draft10_05.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261217/draft10_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261217/draft10_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261217/draft10_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261217/draft10_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261217/draft10_05.png"
   ],
-  "created_at": "2026-12-16T18:53:46+09:00"
+  "created_at": "2026-12-17T11:13:24+09:00"
 }

@@ -1,109 +1,105 @@
 {
   "number": 1,
   "keyword": "경제",
-  "title": "대구시, 사회연대경제 성과평가서 특별교부세 16억원 확보",
-  "source": "연합뉴스",
-  "link": "https://www.yna.co.kr/view/AKR20261216048900053",
-  "series_title": "대구시, 사회연대경제 평가 5관왕 달성",
+  "title": "부산진해경자청, 외국인투자 신기록 썼다",
+  "source": "파이낸셜뉴스 on MSN",
+  "link": "https://www.msn.com/ko-kr/news/other/부산진해경자청-외국인투자-신기록-썼다/ar-AA2jG91J",
+  "series_title": "외투 7억달러 첫 돌파한 경자청",
   "used_model": "gemini-3.8-flash",
-  "article_count": 3,
-  "article_chars": 6080,
-  "warnings": [],
-  "card_titles": [
-    "대구시, 사회연대경제 평가 5관왕 달성",
-    "전국 지자체 중 최대 특교세 확보",
-    "대통령 표창에 이은 연이은 정책 결실",
-    "금융과 청년 일자리로 입증한 성과",
-    "민관협력 기반 자생 생태계 조성 추진"
+  "article_count": 2,
+  "article_chars": 1468,
+  "warnings": [
+    "'7억'이(가) 2장과 3장에 반복된다. 한 장에만 쓰고 다른 장은 새 정보로 바꾼다."
   ],
-  "caption": "📌 대구시, 사회연대경제 평가 5관왕 달성\n행안부 평가서 특별교부세 16억원을 따냈다\n\n✔️ 전국 지자체 중 최대 특교세 확보\n✔️ 대통령 표창에 이은 연이은 정책 결실\n✔️ 금융과 청년 일자리로 입증한 성과\n✔️ 민관협력 기반 자생 생태계 조성 추진\n\n💬 메타아재 한마디: 확보한 16억원이 청년들의 진짜 일자리가 될 때다\n🗞️ 출처: 연합뉴스 · 2026-12-16 / ETODAY · 2026-12-16 / 경북매일 · 2026-12-16\n\n#메타아재 #행정 #카드뉴스 #뉴스정리 #대구광역시 #행정안전부",
+  "card_titles": [
+    "외투 7억달러 첫 돌파한 경자청",
+    "외투 목표치 4배 훌쩍 넘겼다",
+    "미국발 첨단산업 자본이 이끌어",
+    "세부 숫자로 본 투자 유치 실적",
+    "신항만 중심 인프라 확장 속도"
+  ],
+  "caption": "📌 외투 7억달러 첫 돌파한 경자청\n부산진해경자청 개청 이래 최대 외국인투자 달성\n\n✔️ 외투 목표치 4배 훌쩍 넘겼다\n✔️ 미국발 첨단산업 자본이 이끌어\n✔️ 세부 숫자로 본 투자 유치 실적\n✔️ 신항만 중심 인프라 확장 속도\n\n💬 메타아재 한마디: 첨단 자본 유치로 동남권 물류 기지 체질 개선\n🗞️ 출처: 파이낸셜뉴스 · 2026-12-16\n※ 투자 권유가 아닌 정보 제공 목적입니다\n\n#메타아재 #경제 #카드뉴스 #뉴스정리 #부산진해경제자유구역청 #박성호부산진해경제자유구역청장",
   "reels": {
     "headline": [
-      "대구시 평가 5관왕 달성",
-      "전국 최대 특교세 16억 확보"
+      "부산진해경자청 외투 7억달러",
+      "개청 이래 역대 최대 실적"
     ],
     "sentences": [
       {
-        "text": "대구시가 정부 성과평가 5개 전 분야에서 우수 지자체로 뽑혀 특별교부세 16억 원을 따냈습니다.",
+        "text": "부산진해경제자유구역청이 올해 외국인직접투자 신고액 7억 8686만 달러를 기록했습니다.",
         "caption": [
-          "행안부 평가 5개 전 분야 석권",
-          "특별교부세 16억 원 확보"
+          "외국인직접투자 7억달러",
+          "역대 최대 실적 달성"
+        ],
+        "emotion": "happy",
+        "badge": "7억 8686만 달러"
+      },
+      {
+        "text": "연간 목표였던 2억 달러의 393.4%를 달성하며 2004년 개청 이후 처음으로 7억 달러를 돌파했어요.",
+        "caption": [
+          "연간 목표의 393.4%",
+          "첫 7억 달러 돌파"
         ],
         "emotion": "surprised",
-        "badge": "특교세 16억"
+        "badge": "목표의 393.4%"
       },
       {
-        "text": "이 때문에 전국 243개 지자체에 배정된 총 100억 원 중 16%를 대구시가 홀로 차지했어요.",
+        "text": "특히 미주 지역 자본을 중심으로 첨단산업에 7억 351만 달러가 집중됐습니다.",
         "caption": [
-          "전국 총 100억 중 16%",
-          "전국 지자체 중 최대 규모"
-        ],
-        "emotion": "happy",
-        "badge": "전국 16% 차지"
-      },
-      {
-        "text": "대구시는 20억 원 규모의 가치금융을 만들고 청년 128명에게 일경험을 제공해 큰 평가를 받았습니다.",
-        "caption": [
-          "민간 재원 20억 조성",
-          "청년 128명 일경험 지원"
+          "미주 지역 자본 중심",
+          "첨단산업에 집중"
         ],
         "emotion": "thinking",
-        "badge": "청년 128명"
+        "badge": "첨단산업 89.4%"
       },
       {
-        "text": "결국 지난달 대통령 표창에 이어 금융 활성화와 혁신모델 등 2개 분야 최우수 상금까지 거머쥐었습니다.",
+        "text": "결과적으로 전년 대비 신고액이 73.5% 급증했는데요.",
         "caption": [
-          "대통령 표창 단독 수상 이어",
-          "최우수 인센티브 8억 수령"
-        ],
-        "emotion": "happy",
-        "badge": "평가 5관왕"
-      },
-      {
-        "text": "앞으로 대구시는 확보한 16억 원을 투입해 지역 일자리 창출 생태계를 본격적으로 안착시킬 계획입니다.",
-        "caption": [
-          "확보한 특교세 16억 원 투입",
-          "일자리 생태계 안착 추진"
+          "전년 대비 73.5% 급증",
+          "투자 경쟁력 입증"
         ],
         "emotion": "smile",
-        "badge": "일자리 생태계"
+        "badge": "73.5% 증가"
+      },
+      {
+        "text": "박성호 청장은 이번 성과가 구역의 성장 가능성을 대내외에 입증한 것이라고 밝혔습니다.",
+        "caption": [
+          "박성호 청장 발표",
+          "성장 가능성 입증"
+        ],
+        "emotion": "smile",
+        "badge": "역대 최대 성과"
       }
     ],
-    "credit": "자료: 연합뉴스",
+    "credit": "자료: 파이낸셜뉴스 on MSN",
     "source": "ai",
-    "used_model": "gemini-3.8-flash",
+    "used_model": "gemini-3.5-flash-lite",
     "backgrounds": [
-      "cards/20261216/draft01_bg1.jpg",
-      "cards/20261216/draft01_bg2.jpg",
-      "cards/20261216/draft01_bg3.jpg"
-    ],
-    "video_path": "reels/20261216/draft01.mp4",
-    "video_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261216/draft01.mp4",
-    "cover_path": "reels/20261216/draft01_cover.jpg",
-    "cover_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261216/draft01_cover.jpg",
-    "duration": 31.5,
-    "rendered_at": "2026-12-16T19:19:27+09:00"
+      "cards/20261217/draft01_bg1.jpg",
+      "cards/20261217/draft01_bg2.jpg",
+      "cards/20261217/draft01_bg3.jpg"
+    ]
   },
   "alt_texts": [
-    "대구시, 사회연대경제 평가 5관왕 달성.",
-    "전국 지자체 중 최대 특교세 확보. 행안부 주관 성과평가 5개 전 분야서 우수 선정 / 전국 243개 지자체 지원금 100억원 중 16% 차지 / 최우수 2개 분야와 우수 3개 분야로 인센티브 수령",
-    "대통령 표창에 이은 연이은 정책 결실. 2017년 ▸ 공공판로 조직 무한상사 설립해 유통 지원 / 2026년 11월 ▸ 활성화 유공 대통령 표창 단독 수상 / 2026년 12월 ▸ 세종 공유회서 특교세 16억원 확정",
-    "금융과 청년 일자리로 입증한 성과. 민간 재원 20억원 ▸ 대구사회가치금융 자금 지원망 / 최우수 상금 8억원 ▸ 금융 활성화 5억·혁신모델 3억 / 청년 128명 ▸ 기업 58곳서 수개월간 일경험 제공",
-    "민관협력 기반 자생 생태계 조성 추진. 확보한 특교세로 지역 맞춤형 사회문제 해결 가속 / 기업 판로 개척과 청년 정규직 전환 지원 지속 / 민관협력 통한 일자리 창출 생태계 안착 여부 시험대"
+    "외투 7억달러 첫 돌파한 경자청.",
+    "외투 목표치 4배 훌쩍 넘겼다. 경자청 12월 외투 7억 8686만 달러 신고 / 연간 목표 2억 달러의 393.4% 기록 / 2004년 개청 후 처음 7억 달러 돌파 달성",
+    "미국발 첨단산업 자본이 이끌어. 첨단산업에 7억 351만 달러 몰려 집중 / 미주 지역 자본이 6억 5330만 달러 차지 / 지난해 신고액 대비 73.5% 급증한 수치",
+    "세부 숫자로 본 투자 유치 실적. 외투 신고 총액 중 첨단산업 비중 89.4% / 국내 유치액 5966억 원 중 물류 3017억 / 비일본 아시아 1억 2289만 달러 기록",
+    "신항만 중심 인프라 확장 속도. 물류 외투 6485만 달러로 2위 안착 / 국내투자 연간 목표 6000억 99.4% 도달 / 박성호 청장 성장 가능성 입증 평가 발표"
   ],
   "image_paths": [
-    "cards/20261216/draft01_01.png",
-    "cards/20261216/draft01_02.png",
-    "cards/20261216/draft01_03.png",
-    "cards/20261216/draft01_04.png",
-    "cards/20261216/draft01_05.png"
+    "cards/20261217/draft01_01.png",
+    "cards/20261217/draft01_02.png",
+    "cards/20261217/draft01_03.png",
+    "cards/20261217/draft01_04.png",
+    "cards/20261217/draft01_05.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261216/draft01_01.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261216/draft01_02.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261216/draft01_03.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261216/draft01_04.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261216/draft01_05.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261217/draft01_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261217/draft01_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261217/draft01_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261217/draft01_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261217/draft01_05.png"
   ],
-  "created_at": "2026-12-16T18:41:20+09:00"
+  "created_at": "2026-12-17T11:04:35+09:00"
 }

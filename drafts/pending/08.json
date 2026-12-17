@@ -1,105 +1,96 @@
 {
   "number": 8,
   "keyword": "부동산 분양",
-  "title": "[속보] '분양가 120억'… 하정우·차정원 '100평 신혼집' 어디길래 [집코노미-핫!부동산]",
-  "source": "한국경제 on MSN",
-  "link": "https://www.msn.com/ko-kr/news/other/속보-분양가-120억-하정우-차정원-100평-신혼집-어디길래-집코노미-핫부동산/ar-AA2jDntU",
-  "series_title": "하정우·차정원 100억대 신혼집",
+  "title": "“알아보기만 해도 쌓인다”… 미들맨2.0, 분양 앱에 리워드 도입",
+  "source": "전자신문",
+  "link": "https://www.etnews.com/20261208000125",
+  "series_title": "미들맨 2.0 리워드 도입",
   "used_model": "gemini-3.5-flash-lite",
-  "article_count": 2,
-  "article_chars": 5924,
+  "article_count": 1,
+  "article_chars": 1050,
   "warnings": [
     "기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요."
   ],
   "card_titles": [
-    "하정우·차정원 100억대 신혼집",
-    "13일 신라호텔서 비공개 결혼식",
-    "유력한 신혼집은 이태원 고급 빌라",
-    "분양가 120억 원과 73평 규모",
-    "10년 살던 잠원동 빌라 매각 후 이동"
+    "미들맨 2.0 리워드 도입",
+    "분양 정보 탐색만 해도 포인트 적립",
+    "고객 소통과 불편 해소에서 시작된 배경",
+    "미들맨 2.0이 거쳐온 성장과 인증 기록",
+    "맞춤형 검색과 양방향 매칭으로 만든 구조"
   ],
-  "caption": "📌 하정우·차정원 100억대 신혼집\n이태원 고급 빌라 거론된 배경\n\n✔️ 13일 신라호텔서 비공개 결혼식\n✔️ 유력한 신혼집은 이태원 고급 빌라\n✔️ 분양가 120억 원과 73평 규모\n✔️ 10년 살던 잠원동 빌라 매각 후 이동\n\n💬 메타아재 한마디: 10년 살던 집을 떠나 새로운 보금자리로 향했네\n🗞️ 출처: 한국경제 on MSN · 2026-12-15 / 기독일보 · 2026-12-16\n※ 투자 권유가 아닌 정보 제공 목적입니다\n📷 사진: Seoul Institute / CC BY 4.0 / Wikimedia Commons\n📷 사진: sisaprime / CC BY 4.0 / Wikimedia Commons\n📷 사진: 안우석 / CC0 / Wikimedia Commons\n📷 사진: Tdorante10 / CC BY-SA 4.0 / Wikimedia Commons\n📷 사진: Eunmi Park / CC BY-SA 4.0 / Wikimedia Commons\n\n#메타아재 #연예부동산 #카드뉴스 #뉴스정리 #하정우 #차정원",
+  "caption": "📌 미들맨 2.0 리워드 도입\n태성에이치에스, 분양 앱 탐색 활동에 포인트 적립\n\n✔️ 분양 정보 탐색만 해도 포인트 적립\n✔️ 고객 소통과 불편 해소에서 시작된 배경\n✔️ 미들맨 2.0이 거쳐온 성장과 인증 기록\n✔️ 맞춤형 검색과 양방향 매칭으로 만든 구조\n\n💬 메타아재 한마디: 내 집 마련 준비 시간이 더 유익해지겠어\n🗞️ 출처: 전자신문 · 2026-12-08\n※ 투자 권유가 아닌 정보 제공 목적입니다\n📷 사진: Ka Kit Pang / CC BY 3.0 / Wikimedia Commons\n📷 사진: TheSanFranRacer / CC BY-SA 4.0 / Wikimedia Commons\n\n#메타아재 #부동산테크 #카드뉴스 #뉴스정리 #태성에이치에스 #이주희과장",
   "reels": {
     "headline": [
-      "하정우·차정원 신혼집",
-      "분양가 120억 이태원 빌라?"
+      "알아보기만 해도 쌓인다",
+      "미들맨 2.0 리워드 도입"
     ],
     "sentences": [
       {
-        "text": "배우 하정우와 차정원이 신라호텔에서 비공개 결혼식을 올렸습니다.",
+        "text": "태성에이치에스가 12월 신축 부동산 분양 플랫폼 미들맨 2.0에 리워드 기능을 도입했습니다.",
         "caption": [
-          "신라호텔 비공개 결혼식",
-          "하정우·차정원 부부 탄생"
-        ],
-        "emotion": "happy",
-        "badge": "13일 결혼식"
-      },
-      {
-        "text": "교제 사실을 인정한 지 10개월 만에 백년가약을 맺은 건데요.",
-        "caption": [
-          "교제 인정 10개월 만에",
-          "백년가약을 맺었습니다"
+          "미들맨 2.0 리워드 도입",
+          "정보 확인만 해도 포인트"
         ],
         "emotion": "smile",
-        "badge": "10개월 만에"
+        "badge": "미들맨 2.0"
       },
       {
-        "text": "이 때문에 새로운 신혼집으로 이태원의 고급 빌라가 거론되고 있습니다.",
+        "text": "정보를 확인하고 상담하는 탐색 활동만 해도 포인트가 적립되는 방식인데요.",
         "caption": [
-          "새로운 신혼집으로",
-          "이태원 빌라 거론"
+          "탐색 활동만 해도",
+          "포인트가 쌓인다"
         ],
         "emotion": "thinking",
-        "badge": "이태원 빌라"
+        "badge": "포인트 적립"
       },
       {
-        "text": "해당 주택의 전용면적은 약 73평이고 분양가는 120억 원으로 책정됐습니다.",
+        "text": "계약 여부와 상관없이 초기 단계부터 혜택을 받을 수 있게 만들었습니다.",
         "caption": [
-          "전용면적 약 73평",
-          "분양가 120억 원"
+          "계약 여부 상관없이",
+          "초기 단계부터 혜택"
         ],
-        "emotion": "surprised",
-        "badge": "분양가 120억"
+        "emotion": "happy",
+        "badge": "초기 혜택"
       },
       {
-        "text": "하정우는 지난 2024년 8월에 이 주택의 소유권 이전 등기를 마쳤습니다.",
+        "text": "결국 내 집 마련을 준비하는 시간이 소모적으로 느껴지지 않게 하려는 취지입니다.",
         "caption": [
-          "2024년 8월",
-          "소유권 이전 등기 완료"
+          "소모적으로 느껴지지",
+          "않도록 만든 구조"
         ],
-        "emotion": "serious",
-        "badge": "소유권 이전"
+        "emotion": "smile",
+        "badge": "맞춤 매칭"
       }
     ],
-    "credit": "자료: 한국경제 on MSN",
+    "credit": "자료: 전자신문",
     "source": "ai",
     "used_model": "gemini-3.5-flash-lite",
     "backgrounds": [
-      "cards/20261216/draft08_bg1.jpg",
-      "cards/20261216/draft08_bg2.jpg",
-      "cards/20261216/draft08_bg3.jpg"
+      "cards/20261217/draft08_bg1.jpg",
+      "cards/20261217/draft08_bg2.jpg",
+      "cards/20261217/draft08_bg3.jpg"
     ]
   },
   "alt_texts": [
-    "하정우·차정원 100억대 신혼집.",
-    "13일 신라호텔서 비공개 결혼식. 11년 나이 차 극복하고 13일 백년가약 / 신라호텔서 비공개로 예식을 진행 / 동료 연예인 대거 참석해 축하",
-    "유력한 신혼집은 이태원 고급 빌라. 신접살림 공식 발표 없으나 이태원 빌라 거론 / 하정우가 2022년 분양받은 어퍼하우스 남산 / 2024년 8월 소유권 이전 등기를 완료",
-    "분양가 120억 원과 73평 규모. 해당 주택 전용면적은 243.6㎡로 약 73.7평 / 남아 있던 가구의 분양가는 120억 원 책정 / 올해 2월 단지 내 유사 면적은 102억·103억 원 거래",
-    "10년 살던 잠원동 빌라 매각 후 이동. 10년 동안 살았던 잠원동 빌라 50억 원에 정리 / 교제 인정 10개월 만에 결혼식 올리며 새 출발 / 결혼 소식과 함께 새로운 거처에도 관심 집중"
+    "미들맨 2.0 리워드 도입.",
+    "분양 정보 탐색만 해도 포인트 적립. 태성에이치에스, 미들맨 2.0 앱 12월 출시 / 정보 확인 및 상담 활동에 포인트 적립 방식 / 계약 여부 상관없이 초기 단계부터 혜택 제공",
+    "고객 소통과 불편 해소에서 시작된 배경. 2016년 설립 후 분양 홈쇼핑 등 관련 사업 전개 / 지난 1년간 전국 분양 현장 순회하며 고객 소통 / 진입장벽 낮추려 탐색 활동을 혜택으로 연결",
+    "미들맨 2.0이 거쳐온 성장과 인증 기록. 1년간 전국 분양 현장 순회하며 수요 파악 / 2016년 회사 설립 이후 디지털 콘텐츠 제작 / 2026년 국토부 우수 부동산서비스 사업자 인증",
+    "맞춤형 검색과 양방향 매칭으로 만든 구조. 희망 지역과 예산 기반 맞춤형 검색 기능 제공 / 주변 신축 분양 현장 실시간 확인 기능 강화 / 희망 조건 부합하는 상담사의 먼저 제안 매칭"
   ],
   "image_paths": [
-    "cards/20261216/draft08_01.png",
-    "cards/20261216/draft08_02.png",
-    "cards/20261216/draft08_03.png",
-    "cards/20261216/draft08_04.png",
-    "cards/20261216/draft08_05.png"
+    "cards/20261217/draft08_01.png",
+    "cards/20261217/draft08_02.png",
+    "cards/20261217/draft08_03.png",
+    "cards/20261217/draft08_04.png",
+    "cards/20261217/draft08_05.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261216/draft08_01.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261216/draft08_02.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261216/draft08_03.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261216/draft08_04.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261216/draft08_05.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261217/draft08_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261217/draft08_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261217/draft08_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261217/draft08_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261217/draft08_05.png"
   ],
-  "created_at": "2026-12-16T18:50:02+09:00"
+  "created_at": "2026-12-17T11:10:33+09:00"
 }

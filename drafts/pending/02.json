@@ -76,7 +76,13 @@
       "cards/20261218/draft02_bg1.jpg",
       "cards/20261218/draft02_bg2.jpg",
       "cards/20261218/draft02_bg3.jpg"
-    ]
+    ],
+    "video_path": "reels/20261218/draft02.mp4",
+    "video_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261218/draft02.mp4",
+    "cover_path": "reels/20261218/draft02_cover.jpg",
+    "cover_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261218/draft02_cover.jpg",
+    "duration": 25.41,
+    "rendered_at": "2026-12-18T11:43:00+09:00"
   },
   "alt_texts": [
     "일·대만 단교 후 첫 경협 체결.",

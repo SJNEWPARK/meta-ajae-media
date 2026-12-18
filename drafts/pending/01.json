@@ -76,7 +76,13 @@
       "cards/20261218/draft01_bg1.jpg",
       "cards/20261218/draft01_bg2.jpg",
       "cards/20261218/draft01_bg3.jpg"
-    ]
+    ],
+    "video_path": "reels/20261218/draft01.mp4",
+    "video_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261218/draft01.mp4",
+    "cover_path": "reels/20261218/draft01_cover.jpg",
+    "cover_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261218/draft01_cover.jpg",
+    "duration": 25.73,
+    "rendered_at": "2026-12-18T11:41:25+09:00"
   },
   "alt_texts": [
     "미·중 무역전쟁 휴전 추가 연장 합의.",

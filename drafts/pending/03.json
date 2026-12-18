@@ -76,7 +76,13 @@
       "cards/20261218/draft03_bg1.jpg",
       "cards/20261218/draft03_bg2.jpg",
       "cards/20261218/draft03_bg3.jpg"
-    ]
+    ],
+    "video_path": "reels/20261218/draft03.mp4",
+    "video_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261218/draft03.mp4",
+    "cover_path": "reels/20261218/draft03_cover.jpg",
+    "cover_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261218/draft03_cover.jpg",
+    "duration": 26.02,
+    "rendered_at": "2026-12-18T11:44:38+09:00"
   },
   "alt_texts": [
     "정부 지원에 AI 구독료 0원 시대.",

@@ -1,105 +1,105 @@
 {
   "number": 10,
   "keyword": "KBO",
-  "title": "KBO, 전국 10개 소년원에 1500만원 상당 티볼 세트 후원... 이만수·조계현 학생 대상 기본기 지도",
-  "source": "머니투데이",
-  "link": "https://www.mt.co.kr/sports/2026/12/17/2026121710313155387",
-  "series_title": "아시아나 품은 대한항공 통합 출범",
+  "title": "KBO, Japan's Next Base Sign Deal to Build and Operate KBO Training Center",
+  "source": "Maeil Business Newspaper",
+  "link": "https://www.mk.co.kr/en/sports/12237141",
+  "series_title": "KBO, 부산에 첨단 훈련 센터 짓는다",
   "used_model": "gemini-3.5-flash-lite",
-  "article_count": 2,
-  "article_chars": 5127,
+  "article_count": 3,
+  "article_chars": 7369,
   "warnings": [
     "기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요."
   ],
   "card_titles": [
-    "아시아나 품은 대한항공 통합 출범",
-    "6년 만의 인수 마무리, 통합 항공사 출범",
-    "2020년 인수 결정부터 오늘 출범까지",
-    "조원태 회장이 밝힌 통합 출범의 포부",
-    "항공기 230대 보유한 초대형 항공사 규모"
+    "KBO, 부산에 첨단 훈련 센터 짓는다",
+    "부산 기장에 첨단 연구소 설립",
+    "미일 기관 방문해 전문성 검토",
+    "분석 기술로 맞춤형 훈련 지원",
+    "유소년 육성 프로그램 적용 확대"
   ],
-  "caption": "📌 아시아나 품은 대한항공 통합 출범\n항공기 230대의 거대 항공사 탄생\n\n✔️ 6년 만의 인수 마무리, 통합 항공사 출범\n✔️ 2020년 인수 결정부터 오늘 출범까지\n✔️ 조원태 회장이 밝힌 통합 출범의 포부\n✔️ 항공기 230대 보유한 초대형 항공사 규모\n\n💬 메타아재 한마디: 항공기 230대의 거대 항공사가 출범했다\n🗞️ 출처: ETODAY · 2026-12-17\n📷 사진: 4300streetcar / CC BY 4.0 / Wikimedia Commons\n📷 사진: Colin Brown Photography from St Louis, M / CC BY 2.0 / Wikimedia Commons\n📷 사진: jae joon lee / CC BY-SA 4.0 / Wikimedia Commons\n📷 사진: Simply Aviation / CC BY-SA 4.0 / Wikimedia Commons\n📷 사진: mr_t_77 / CC BY-SA 2.0 / Wikimedia Commons\n\n#메타아재 #항공기업 #카드뉴스 #뉴스정리 #대한항공 #아시아나항공",
+  "caption": "📌 KBO, 부산에 첨단 훈련 센터 짓는다\n생체역학 기반 선수 육성 시설 'KBO 넥스트레벨랩' 조성\n\n✔️ 부산 기장에 첨단 연구소 설립\n✔️ 미일 기관 방문해 전문성 검토\n✔️ 분석 기술로 맞춤형 훈련 지원\n✔️ 유소년 육성 프로그램 적용 확대\n\n💬 메타아재 한마디: 과학적 데이터로 한국 야구 미래를 키운다\n🗞️ 출처: 매일경제 · 2026-12-18 / CHOSUNBIZ · 2026-12-17 / 스타뉴스 · 2026-12-17\n📷 사진: 작자 미상 / Public domain / Wikimedia Commons\n\n#메타아재 #스포츠야구 #카드뉴스 #뉴스정리 #KBO #넥스트베이스",
   "reels": {
     "headline": [
-      "대한항공·아시아나 통합",
-      "항공기 230대 초대형 출범"
+      "부산 기장에 짓는다",
+      "KBO 첨단 훈련 센터"
     ],
     "sentences": [
       {
-        "text": "대한항공과 아시아나항공의 통합이 드디어 마무리됐습니다.",
+        "text": "KBO가 일본 넥스트베이스와 손잡고 부산 기장에 생체역학 기반 선수 육성 시설을 구축합니다.",
         "caption": [
-          "대한항공·아시아나 통합",
-          "6년 만에 절차 완료"
+          "부산 기장에 짓는다",
+          "KBO 첨단 훈련 센터"
         ],
         "emotion": "happy",
-        "badge": "6년 1개월"
+        "badge": "부산 기장"
       },
       {
-        "text": "2020년 11월에 인수를 결정한 지 6년 1개월 만인데요.",
+        "text": "지난 17일 KBO가 넥스트베이스와 협약을 체결하고 부산 기장 야구센터 실내에 연구소를 상시 구축하기로 했어요.",
         "caption": [
-          "2020년 11월 인수 결정",
-          "17일 공식 출범 선언"
+          "17일 협약 체결 발표",
+          "실내 연구소 상시 구축"
         ],
         "emotion": "thinking",
-        "badge": "2026년 12월 17일"
+        "badge": "17일 협약"
       },
       {
-        "text": "이 때문에 항공기 230대를 가진 초대형 항공사가 탄생했습니다.",
+        "text": "작년 KBO가 미국과 일본의 전문 기관 운영 방식을 검토한 끝에 지리적 접근성과 투수 육성 특화 조건을 반영했습니다.",
         "caption": [
-          "보유 항공기 약 230대",
-          "거대 항공사 탄생"
-        ],
-        "emotion": "surprised",
-        "badge": "항공기 230대"
-      },
-      {
-        "text": "임직원 2만 8100명과 함께 전 세계 41개국을 연결합니다.",
-        "caption": [
-          "임직원 2만 8100명",
-          "41개국 126개 도시 연결"
-        ],
-        "emotion": "smile",
-        "badge": "41개국 126개 도시"
-      },
-      {
-        "text": "조원태 회장은 글로벌 항공시장의 새 기준을 만들겠다고 밝혔습니다.",
-        "caption": [
-          "조원태 회장 포부",
-          "글로벌 항공시장 새 기준"
+          "미일 전문 기관 검토",
+          "투수 육성 특화 조건"
         ],
         "emotion": "serious",
-        "badge": "퍼스트 무버"
+        "badge": "미·일 전문 기관"
+      },
+      {
+        "text": "앞으로 투구와 타격 동작을 분석해 결과를 개별 맞춤형 훈련에 즉시 적용할 예정입니다.",
+        "caption": [
+          "투구·타격 동작 분석",
+          "맞춤형 훈련 즉시 적용"
+        ],
+        "emotion": "smile",
+        "badge": "맞춤형 훈련"
+      },
+      {
+        "text": "2026년 상반기 육성 프로그램 참가 선수부터 운영을 시작해 대상 선수를 순차적으로 확대합니다.",
+        "caption": [
+          "2026년 상반기 시작",
+          "참가 선수 순차 확대"
+        ],
+        "emotion": "happy",
+        "badge": "2026년 상반기"
       }
     ],
-    "credit": "자료: 머니투데이",
+    "credit": "자료: Maeil Business Newspaper",
     "source": "ai",
     "used_model": "gemini-3.5-flash-lite",
     "backgrounds": [
-      "cards/20261217/draft10_bg1.jpg",
-      "cards/20261217/draft10_bg2.jpg",
-      "cards/20261217/draft10_bg3.jpg"
+      "cards/20261218/draft10_bg1.jpg",
+      "cards/20261218/draft10_bg2.jpg",
+      "cards/20261218/draft10_bg3.jpg"
     ]
   },
   "alt_texts": [
-    "아시아나 품은 대한항공 통합 출범.",
-    "6년 만의 인수 마무리, 통합 항공사 출범. 2020년 11월 아시아나항공 인수 결정 / 인수 결의 6년 1개월 만에 절차 완료 / 17일 통합 대한항공 공식 출범 선언",
-    "2020년 인수 결정부터 오늘 출범까지. 2020년 11월 ▸ 아시아나항공 인수 결의 / 각국 기업결합 심사 거쳐 절차 진행 / 2026년 12월 17일 ▸ 통합 항공사 출범",
-    "조원태 회장이 밝힌 통합 출범의 포부. 조원태 회장 ▸ 글로벌 항공시장 새 기준 제시 / 조원태 회장 ▸ 항공업계 퍼스트 무버로 도약 / 안전과 고객 중심 경영 방침 강조",
-    "항공기 230대 보유한 초대형 항공사 규모. 통합 대한항공의 보유 항공기 약 230대 / 임직원 2만8100명이 새로운 출범 함께 / 전 세계 41개국 126개 도시 연결 예정"
+    "KBO, 부산에 첨단 훈련 센터 짓는다.",
+    "부산 기장에 첨단 연구소 설립. KBO가 17일 넥스트베이스와 협약 체결 발표 / 부산 기장 야구센터 실내에 연구소 상시 구축 / 허구연 총재와 나카오 신이치 CEO 협약식 참석",
+    "미일 기관 방문해 전문성 검토. 작년 ▸ KBO가 미·일 전문 기관 운영 방식 검토 / 다년간 쌓아온 선수 분석과 훈련 전문성 고려 / 지리적 접근성과 투수 육성 특화 조건 반영",
+    "분석 기술로 맞춤형 훈련 지원. KBO ▸ 투구·타격 동작 및 신체 능력 측정 분석 / KBO ▸ 분석 결과를 개별 맞춤형 훈련에 즉시 적용 / 넥스트베이스 ▸ 한국 야구계와 교류 협력 본격 확대",
+    "유소년 육성 프로그램 적용 확대. 내년 상반기 육성 프로그램 참가 선수 대상 운영 / KIA 이의리와 한화 김서현 등 구단 선수 참여 / 향후 훈련 대상 선수를 순차적으로 확대할 예정"
   ],
   "image_paths": [
-    "cards/20261217/draft10_01.png",
-    "cards/20261217/draft10_02.png",
-    "cards/20261217/draft10_03.png",
-    "cards/20261217/draft10_04.png",
-    "cards/20261217/draft10_05.png"
+    "cards/20261218/draft10_01.png",
+    "cards/20261218/draft10_02.png",
+    "cards/20261218/draft10_03.png",
+    "cards/20261218/draft10_04.png",
+    "cards/20261218/draft10_05.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261217/draft10_01.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261217/draft10_02.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261217/draft10_03.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261217/draft10_04.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261217/draft10_05.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261218/draft10_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261218/draft10_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261218/draft10_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261218/draft10_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261218/draft10_05.png"
   ],
-  "created_at": "2026-12-17T11:13:24+09:00"
+  "created_at": "2026-12-18T10:34:13+09:00"
 }

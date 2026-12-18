@@ -1,105 +1,107 @@
 {
   "number": 6,
   "keyword": "수도권 청약",
-  "title": "12월 셋째주 1821가구 청약…수도권 90% 집중",
-  "source": "디지털타임스",
-  "link": "https://www.dt.co.kr/article/12100360",
-  "series_title": "삼성바이오 수주 절벽 현실화, 올해 실적은?",
-  "used_model": "gemini-3.5-flash-lite",
+  "title": "수도권 통근시간 전국 평균 웃돌아…청약·매매시장서 역세권 주목",
+  "source": "로이슈",
+  "link": "https://www.lawissue.co.kr/view.php?ud=20261217153314968467191f6c6e_12",
+  "series_title": "출퇴근만 40분 걸리는 수도권, 역세권 몸값 뛰었다",
+  "used_model": "gemini-3.8-flash",
   "article_count": 3,
-  "article_chars": 8341,
+  "article_chars": 4947,
   "warnings": [
-    "기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요."
+    "1장(표지) 제목이 28자로 길다. 22자 이내로 줄인다.",
+    "2장의 숫자 '1.7'을(를) 기사 원문에서 그대로 찾을 수 없다. 기사 표기대로 고치거나 뺀다.",
+    "5장 comment가 29자로 길다. 25자 이내로 줄인다."
   ],
   "card_titles": [
-    "삼성바이오 수주 절벽 현실화, 올해 실적은?",
-    "올해 공시 수주액 11억4000만달러 기록",
-    "미국 의약품 관세와 노조 파업이 부른 타격",
-    "작년 대비 급감한 수치와 남은 불확실성",
-    "관세 불확실성 해소와 연말 수주 반전 기대"
+    "출퇴근만 40분 걸리는 수도권, 역세권 몸값 뛰었다",
+    "길어진 출퇴근길에 역세권 쏠림 심화",
+    "통근 피로 누적에 대중교통 의존 확대",
+    "통계로 확인된 수도권 출퇴근 현실",
+    "연말 역세권 분양 일정과 입지 점검"
   ],
-  "caption": "📌 삼성바이오 수주 절벽 현실화, 올해 실적은?\n미국 관세 충격으로 신규 수주액이 대폭 감소\n\n✔️ 올해 공시 수주액 11억4000만달러 기록\n✔️ 미국 의약품 관세와 노조 파업이 부른 타격\n✔️ 작년 대비 급감한 수치와 남은 불확실성\n✔️ 관세 불확실성 해소와 연말 수주 반전 기대\n\n💬 메타아재 한마디: 관세 여파를 딛고 연말 반전이 일어날지 지켜보자\n🗞️ 출처: 아시아타임즈 · 2026-12-17\n※ 투자 권유가 아닌 정보 제공 목적입니다\n📷 사진: Rhododendrites / CC BY-SA 3.0 / Wikimedia Commons\n\n#메타아재 #시장실적 #카드뉴스 #뉴스정리 #삼성바이오로직스 #미국",
+  "caption": "📌 출퇴근만 40분 걸리는 수도권, 역세권 몸값 뛰었다\n수도권 이동시간 증가로 역세권 단지 선호 심화\n\n✔️ 길어진 출퇴근길에 역세권 쏠림 심화\n✔️ 통근 피로 누적에 대중교통 의존 확대\n✔️ 통계로 확인된 수도권 출퇴근 현실\n✔️ 연말 역세권 분양 일정과 입지 점검\n\n💬 메타아재 한마디: 통근 시간 40분 시대, 역과의 거리가 집값을 가른다\n🗞️ 출처: 로이슈 · 2026-12-17 / 비건뉴스 · 2026-12-17 / 다이어리포인트 · 2026-12-14\n※ 투자 권유가 아닌 정보 제공 목적입니다\n📷 사진: LERK / CC BY-SA 4.0 / Wikimedia Commons\n📷 사진: Mobius6 / CC BY-SA 4.0 / Wikimedia Commons\n\n#메타아재 #부동산 #카드뉴스 #뉴스정리 #국가데이터처 #한국부동산원",
   "reels": {
     "headline": [
-      "삼성바이오 수주 절벽",
-      "올해 수주액 24% 수준"
+      "수도권 출퇴근 40분 육박",
+      "역세권 아파트 몸값 급등"
     ],
     "sentences": [
       {
-        "text": "삼성바이오로직스의 올해 공시 기준 총 수주액이 대폭 감소했습니다.",
+        "text": "서울의 평균 통근 시간은 40.7분으로 전국 평균을 훌쩍 넘었습니다.",
         "caption": [
-          "삼성바이오로직스",
-          "수주액 대폭 감소"
-        ],
-        "emotion": "serious",
-        "badge": "수주 절벽"
-      },
-      {
-        "text": "미국 무역확장법 232조에 따른 의약품 관세 포고령이 발령됐기 때문인데요.",
-        "caption": [
-          "미국 의약품 관세",
-          "포고령 발령"
+          "서울 통근 40.7분",
+          "전국 평균 웃돌아"
         ],
         "emotion": "thinking",
-        "badge": "관세 충격"
+        "badge": "서울 40.7분"
       },
       {
-        "text": "한국산 특허의약품에 15% 관세가 부과되면서 글로벌 제약사들이 계약을 연기했습니다.",
+        "text": "이 때문에 경기와 인천을 포함한 수도권 전역의 이동 시간이 계속 길어지고 있어요.",
         "caption": [
-          "특허의약품 15% 관세",
-          "계약 연기 발생"
+          "수도권 이동 시간",
+          "계속 길어져"
         ],
         "emotion": "worried",
-        "badge": "관세 15%"
+        "badge": "수도권 장기화"
       },
       {
-        "text": "결국 올해 총 수주액은 지난해 47억6100만달러의 24% 수준인 11억4000만달러를 기록했습니다.",
+        "text": "실제로 성남에서는 역과의 거리에 따라 아파트 가격이 1억 7500만 원이나 차이 납니다.",
         "caption": [
-          "올해 총 11억4000만달러",
-          "작년의 24% 수준"
+          "역세권 따라",
+          "1억 7500만 원 차이"
         ],
-        "emotion": "sad",
-        "badge": "11억4000만달러"
+        "emotion": "surprised",
+        "badge": "1.7억 격차"
       },
       {
-        "text": "다만 증권가에서는 관세 불확실성이 완화되면 계약 협의가 진행될 것으로 보고 있습니다.",
+        "text": "부천 온수역 아파트도 청약 경쟁률이 12.08대 1을 기록하며 마감됐는데요.",
         "caption": [
-          "관세 불확실성 완화",
-          "계약 협의 기대"
+          "부천 온수역 아파트",
+          "12.08대 1 마감"
         ],
         "emotion": "smile",
-        "badge": "향후 전망"
+        "badge": "12.08대 1"
+      },
+      {
+        "text": "결국 출퇴근 피로가 누적되면서 역세권 단지로의 쏠림 현상은 당분간 이어질 전망입니다.",
+        "caption": [
+          "출퇴근 피로 누적에",
+          "역세권 선호 심화"
+        ],
+        "emotion": "serious",
+        "badge": "역세권 쏠림"
       }
     ],
-    "credit": "자료: 디지털타임스",
+    "credit": "자료: 로이슈",
     "source": "ai",
     "used_model": "gemini-3.5-flash-lite",
     "backgrounds": [
-      "cards/20261217/draft06_bg1.jpg",
-      "cards/20261217/draft06_bg2.jpg",
-      "cards/20261217/draft06_bg3.jpg"
+      "cards/20261218/draft06_bg1.jpg",
+      "cards/20261218/draft06_bg2.jpg",
+      "cards/20261218/draft06_bg3.jpg"
     ]
   },
   "alt_texts": [
-    "삼성바이오 수주 절벽 현실화, 올해 실적은?.",
-    "올해 공시 수주액 11억4000만달러 기록. 삼성바이오로직스 올해 공시 계약 총 11건 집계 / 신규 계약은 4건이며 전체 수주액 11억4000만달러 / 나머지 7건은 기존 계약의 금액 증액 등 정정 공시",
-    "미국 의약품 관세와 노조 파업이 부른 타격. 미국 무역확장법 232조 근거 의약품 관세 포고령 발령 / 한국산 특허의약품에 15% 관세 부과되어 비용 재계산 / 글로벌 제약사들이 위탁생산 계약 결정을 연기한 상황",
-    "작년 대비 급감한 수치와 남은 불확실성. 올해 총 수주액은 지난해 47억6100만달러의 24% 수준 / 미국 생산 협정 여부에 따라 고객사별 관세 부담 상이 / 노조 파업과 6공장 착공 지연도 실적 변수로 작용",
-    "관세 불확실성 해소와 연말 수주 반전 기대. 증권가에서는 관세 불확실성 완화로 계약 협의 진행 전망 / 최소구매물량보전 방식으로 고객사 요청 시 금액 증가 가능 / 계약 시점과 6공장 착공 지연 해소가 향후 주가 핵심"
+    "출퇴근만 40분 걸리는 수도권, 역세권 몸값 뛰었다.",
+    "길어진 출퇴근길에 역세권 쏠림 심화. 수도권 전 지역 이동시간이 전국 평균치 웃돌아 / 부천 온수역 아파트 12.08대 1로 청약 마감 / 성남 동일 면적 아파트 역 거리에 1.7억 격차",
+    "통근 피로 누적에 대중교통 의존 확대. 전체 통근자의 12.6% 거주지 밖 타 시도로 이동 / 인천 이동시간 5년간 4.7분 늘어 증가폭 1위 / 서울은 통근자 29.4% 전철 이용해 교통수단 1위",
+    "통계로 확인된 수도권 출퇴근 현실. 서울 통근 시간 40.7분으로 전국 33.1분 상회 / 경기 38.9분·인천 39.7분 소요로 동반 장기화 / 전국 12세 이상 통근 인구 총 2917만명 집계",
+    "연말 역세권 분양 일정과 입지 점검. 성남 남한산성입구역 200m 단지 21일 청약 개시 / 장위동 6호선 인근 81가구 일반분양 공급 예정 / 인천 2호선 검단사거리역 인근 620가구 분양 대기"
   ],
   "image_paths": [
-    "cards/20261217/draft06_01.png",
-    "cards/20261217/draft06_02.png",
-    "cards/20261217/draft06_03.png",
-    "cards/20261217/draft06_04.png",
-    "cards/20261217/draft06_05.png"
+    "cards/20261218/draft06_01.png",
+    "cards/20261218/draft06_02.png",
+    "cards/20261218/draft06_03.png",
+    "cards/20261218/draft06_04.png",
+    "cards/20261218/draft06_05.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261217/draft06_01.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261217/draft06_02.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261217/draft06_03.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261217/draft06_04.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261217/draft06_05.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261218/draft06_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261218/draft06_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261218/draft06_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261218/draft06_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261218/draft06_05.png"
   ],
-  "created_at": "2026-12-17T11:09:20+09:00"
+  "created_at": "2026-12-18T10:28:53+09:00"
 }

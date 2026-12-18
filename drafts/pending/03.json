@@ -4,108 +4,100 @@
   "title": "“매달 나가던 AI 구독료가 0원”… 기차표 예매·서류 발급까지 돕는 ‘모두의 AI’ 사용법",
   "source": "서울신문",
   "link": "https://www.seoul.co.kr/news/policy-info/welfare-support/2026/12/17/20261217500047",
-  "series_title": "구독료 0원 공공 AI 출시",
-  "used_model": "gemini-3.5-flash-lite",
-  "article_count": 1,
-  "article_chars": 2079,
-  "warnings": [
-    "기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요."
-  ],
+  "series_title": "정부 지원에 AI 구독료 0원 시대",
+  "used_model": "gemini-3.8-flash",
+  "article_count": 2,
+  "article_chars": 7042,
+  "warnings": [],
   "card_titles": [
-    "구독료 0원 공공 AI 출시",
-    "소득 기준 없는 대국민 AI 서비스",
-    "최소 2030년까지 이어지는 정부 지원",
-    "기업별 특색을 살린 세 가지 서비스",
-    "해외 AI 대비 90% 성능 확보"
+    "정부 지원에 AI 구독료 0원 시대",
+    "전 국민과 대학생 대상 AI 무료화",
+    "디지털 격차 줄이려 정부 예산 투입",
+    "예산 200억 투입과 높은 대학 수요",
+    "학생 부담 완화와 공공 실생활 전환"
   ],
-  "caption": "📌 구독료 0원 공공 AI 출시\n전 국민 무료 '모두의 AI' 서비스 시작\n\n✔️ 소득 기준 없는 대국민 AI 서비스\n✔️ 최소 2030년까지 이어지는 정부 지원\n✔️ 기업별 특색을 살린 세 가지 서비스\n✔️ 해외 AI 대비 90% 성능 확보\n\n💬 메타아재 한마디: 일상 업무가 한결 편해지겠어\n🗞️ 출처: 스밈뉴스 · 2026-12-17\n📷 사진: Captainmorlypogi1959 / CC BY-SA 4.0 / Wikimedia Commons\n\n#메타아재 #정책IT #카드뉴스 #뉴스정리 #정부 #SK텔레콤",
+  "caption": "📌 정부 지원에 AI 구독료 0원 시대\n전 국민 무료 서비스와 대학생 지원을 시작한다\n\n✔️ 전 국민과 대학생 대상 AI 무료화\n✔️ 디지털 격차 줄이려 정부 예산 투입\n✔️ 예산 200억 투입과 높은 대학 수요\n✔️ 학생 부담 완화와 공공 실생활 전환\n\n💬 메타아재 한마디: 정부 지원으로 매달 나가는 AI 고정지출 감소\n🗞️ 출처: 스밈뉴스 · 2026-12-17 / 위키트리 · 2026-12-06\n📷 사진: Minseong Kim / CC BY-SA 4.0 / Wikimedia Commons\n\n#메타아재 #정책 #카드뉴스 #뉴스정리 #대한민국정부 #교육부",
   "reels": {
     "headline": [
-      "매달 내던 AI 구독료가 0원",
-      "‘모두의 AI’ 전 국민 무료 출시"
+      "매달 내던 AI 구독료",
+      "전 국민·대학생 '0원' 풀린다"
     ],
     "sentences": [
       {
-        "text": "매달 나가던 AI 구독료를 아낄 수 있는 모두의 AI 서비스가 시작됐습니다.",
+        "text": "매달 나가던 AI 구독료를 0원으로 만들어 주는 정부 무료 서비스가 나왔습니다.",
         "caption": [
-          "구독료 0원 공공 AI",
-          "모두의 AI 서비스 시작"
-        ],
-        "emotion": "happy",
-        "badge": "구독료 0원"
-      },
-      {
-        "text": "소득이나 재산 심사 없이 누구나 자유롭게 이용할 수 있어요.",
-        "caption": [
-          "소득 기준 없는",
-          "대국민 AI 서비스"
-        ],
-        "emotion": "smile",
-        "badge": "전 국민 무료"
-      },
-      {
-        "text": "이 때문에 SK텔레콤, KT, 카카오 등 기업별 특색을 살린 세 가지 서비스를 쓸 수 있습니다.",
-        "caption": [
-          "SKT·KT·카카오",
-          "세 가지 맞춤 서비스"
-        ],
-        "emotion": "thinking",
-        "badge": "맞춤 서비스"
-      },
-      {
-        "text": "해외 무료 인공지능 대비 약 90% 수준의 성능을 제공합니다.",
-        "caption": [
-          "해외 AI 대비",
-          "90% 성능 확보"
+          "매달 나가던 AI 구독료",
+          "정부 지원으로 0원 시대"
         ],
         "emotion": "surprised",
-        "badge": "90% 성능"
+        "badge": "AI 구독료 0원"
       },
       {
-        "text": "정부는 2030년까지 국민 접근성 보장을 위한 지원을 유지할 방침입니다.",
+        "text": "정부가 민간 3사와 손잡고 철도 예매부터 서류 발급까지 돕는 '모두의 AI'를 출시했어요.",
         "caption": [
-          "최소 2030년까지",
-          "정부 지원 유지"
+          "민간 3사와 협력 출시",
+          "철도 예매·서류 발급 지원"
+        ],
+        "emotion": "smile",
+        "badge": "모두의 AI"
+      },
+      {
+        "text": "게다가 내년 3월부터는 199억 6000만 원을 들여 대학생 AI 구독료도 지원합니다.",
+        "caption": [
+          "예산 199억 6000만원",
+          "내년 3월 대학생 지원"
+        ],
+        "emotion": "thinking",
+        "badge": "199억 6000만"
+      },
+      {
+        "text": "이 덕분에 대학생들은 4년간 최대 144만 원의 구독 비용을 아낄 수 있게 됐습니다.",
+        "caption": [
+          "대학생 4년 동안",
+          "최대 144만원 절감"
         ],
         "emotion": "happy",
-        "badge": "2030년까지"
+        "badge": "최대 144만원"
+      },
+      {
+        "text": "그런데 특화 기능은 유료화될 수 있고 대학별 초과 비용 확인도 필요해요.",
+        "caption": [
+          "특화 기능 유료화 가능성",
+          "대학별 초과 비용 과제"
+        ],
+        "emotion": "worried",
+        "badge": "주의와 과제"
       }
     ],
     "credit": "자료: 서울신문",
     "source": "ai",
-    "used_model": "gemini-3.5-flash-lite",
+    "used_model": "gemini-3.8-flash",
     "backgrounds": [
-      "cards/20261217/draft03_bg1.jpg",
-      "cards/20261217/draft03_bg2.jpg",
-      "cards/20261217/draft03_bg3.jpg"
-    ],
-    "video_path": "reels/20261217/draft03.mp4",
-    "video_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261217/draft03.mp4",
-    "cover_path": "reels/20261217/draft03_cover.jpg",
-    "cover_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261217/draft03_cover.jpg",
-    "duration": 24.09,
-    "rendered_at": "2026-12-17T12:32:51+09:00"
+      "cards/20261218/draft03_bg1.jpg",
+      "cards/20261218/draft03_bg2.jpg",
+      "cards/20261218/draft03_bg3.jpg"
+    ]
   },
   "alt_texts": [
-    "구독료 0원 공공 AI 출시.",
-    "소득 기준 없는 대국민 AI 서비스. 2026년 12월 15일 전 국민 무료 AI 서비스 시작 / 소득이나 재산 심사 없이 누구나 자유롭게 이용 / 월 구독료와 이용량 제한 없는 공공 성격 서비스",
-    "최소 2030년까지 이어지는 정부 지원. 2026년 12월 15일 오전 10시 정식 서비스 개시 / 2030년까지 국민 접근성 보장을 위한 지원 유지 / 12월 30일까지 국민체험단 운영해 시스템 보완",
-    "기업별 특색을 살린 세 가지 서비스. SK텔레콤 에이닷올은 KTX 예매와 증명서 발급 지원 / KT 이음큐브는 부동산과 금융정보 안내 서비스 제공 / 카카오 톡톡박사는 문서 편집과 공공시설 예약 지원",
-    "해외 AI 대비 90% 성능 확보. 해외 무료 인공지능 대비 약 90% 수준의 성능 제공 / 추가 특화 기능은 향후 유료화될 가능성 열려 있음 / 승차권 구입비 등 실제 결제 비용은 본인 부담"
+    "정부 지원에 AI 구독료 0원 시대.",
+    "전 국민과 대학생 대상 AI 무료화. 정부, 2026년 12월 15일 '모두의 AI' 정식 출시 / 민간 3사 협력해 생활 행정과 예매 업무 지원 / 교육부, 내년 3월부터 대학생 구독 비용 분담 지원",
+    "디지털 격차 줄이려 정부 예산 투입. 지난달 4일 ▸ 전국 대학 대상 구독 지원 수요조사 / 2026년 12월 ▸ 전 국민 대상 공공 AI 정식 서비스 / 내년 1~2월 ▸ 대학 협의체와 AI 업체 공동계약",
+    "예산 200억 투입과 높은 대학 수요. 정부 지원 예산, 미래대응기금에서 199억6000만원 / 참여 희망 대학, 조사 응답 대학 203곳 중 82.3% / 사전 자체 지원, 응답 대학의 71.9%인 146곳",
+    "학생 부담 완화와 공공 실생활 전환. 대학생 4년간 최대 144만원 상당 고정지출 절감 효과 / 철도 예매와 서류 발급 등 민생 행정 편의 증대 / 특화 기능 유료화 가능성과 대학별 초과 비용 확인 과제"
   ],
   "image_paths": [
-    "cards/20261217/draft03_01.png",
-    "cards/20261217/draft03_02.png",
-    "cards/20261217/draft03_03.png",
-    "cards/20261217/draft03_04.png",
-    "cards/20261217/draft03_05.png"
+    "cards/20261218/draft03_01.png",
+    "cards/20261218/draft03_02.png",
+    "cards/20261218/draft03_03.png",
+    "cards/20261218/draft03_04.png",
+    "cards/20261218/draft03_05.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261217/draft03_01.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261217/draft03_02.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261217/draft03_03.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261217/draft03_04.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261217/draft03_05.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261218/draft03_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261218/draft03_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261218/draft03_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261218/draft03_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261218/draft03_05.png"
   ],
-  "created_at": "2026-12-17T11:07:43+09:00"
+  "created_at": "2026-12-18T10:16:48+09:00"
 }

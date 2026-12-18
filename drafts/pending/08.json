@@ -1,96 +1,103 @@
 {
   "number": 8,
   "keyword": "부동산 분양",
-  "title": "“알아보기만 해도 쌓인다”… 미들맨2.0, 분양 앱에 리워드 도입",
-  "source": "전자신문",
-  "link": "https://www.etnews.com/20261208000125",
-  "series_title": "미들맨 2.0 리워드 도입",
-  "used_model": "gemini-3.5-flash-lite",
+  "title": "[분양 포커스] 미술·음악에 건강관리까지 … 일상의 품격을 높이다",
+  "source": "중앙일보",
+  "link": "https://www.joongang.co.kr/article/25488714",
+  "series_title": "안산에 들어서는 예술 특화 아파트",
+  "used_model": "gemini-3.8-flash",
   "article_count": 1,
-  "article_chars": 1050,
-  "warnings": [
-    "기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요."
-  ],
+  "article_chars": 2771,
+  "warnings": [],
   "card_titles": [
-    "미들맨 2.0 리워드 도입",
-    "분양 정보 탐색만 해도 포인트 적립",
-    "고객 소통과 불편 해소에서 시작된 배경",
-    "미들맨 2.0이 거쳐온 성장과 인증 기록",
-    "맞춤형 검색과 양방향 매칭으로 만든 구조"
+    "안산에 들어서는 예술 특화 아파트",
+    "옛 홈플러스 부지에 대단지 분양",
+    "집 고르는 기준, 커뮤니티로 변화",
+    "단지 규모와 분양 혜택 수치들",
+    "전매 제한 기간과 교통망 점검"
   ],
-  "caption": "📌 미들맨 2.0 리워드 도입\n태성에이치에스, 분양 앱 탐색 활동에 포인트 적립\n\n✔️ 분양 정보 탐색만 해도 포인트 적립\n✔️ 고객 소통과 불편 해소에서 시작된 배경\n✔️ 미들맨 2.0이 거쳐온 성장과 인증 기록\n✔️ 맞춤형 검색과 양방향 매칭으로 만든 구조\n\n💬 메타아재 한마디: 내 집 마련 준비 시간이 더 유익해지겠어\n🗞️ 출처: 전자신문 · 2026-12-08\n※ 투자 권유가 아닌 정보 제공 목적입니다\n📷 사진: Ka Kit Pang / CC BY 3.0 / Wikimedia Commons\n📷 사진: TheSanFranRacer / CC BY-SA 4.0 / Wikimedia Commons\n\n#메타아재 #부동산테크 #카드뉴스 #뉴스정리 #태성에이치에스 #이주희과장",
+  "caption": "📌 안산에 들어서는 예술 특화 아파트\nGS건설, 성포동에 1354가구 분양\n\n✔️ 옛 홈플러스 부지에 대단지 분양\n✔️ 집 고르는 기준, 커뮤니티로 변화\n✔️ 단지 규모와 분양 혜택 수치들\n✔️ 전매 제한 기간과 교통망 점검\n\n💬 메타아재 한마디: 단지 내 문화 콘텐츠가 새 경쟁력이네.\n🗞️ 출처: 중앙일보 · 2026-12-18\n※ 투자 권유가 아닌 정보 제공 목적입니다\n📷 사진: Tylim24 / CC BY-SA 4.0 / Wikimedia Commons\n📷 사진: Macdonald, Ivan S; McLean, Robert Craik; / No restrictions / Wikimedia Commons\n\n#메타아재 #부동산 #카드뉴스 #뉴스정리 #GS건설 #가나아트",
   "reels": {
     "headline": [
-      "알아보기만 해도 쌓인다",
-      "미들맨 2.0 리워드 도입"
+      "안산에 1354가구 예술 아파트",
+      "최고 49층·계약금 1000만원"
     ],
     "sentences": [
       {
-        "text": "태성에이치에스가 12월 신축 부동산 분양 플랫폼 미들맨 2.0에 리워드 기능을 도입했습니다.",
+        "text": "GS건설이 안산 성포동 홈플러스 부지에 총 1354가구 단지를 분양합니다.",
         "caption": [
-          "미들맨 2.0 리워드 도입",
-          "정보 확인만 해도 포인트"
+          "안산 성포동 옛 홈플러스 부지",
+          "총 1354가구 분양 시작"
         ],
-        "emotion": "smile",
-        "badge": "미들맨 2.0"
+        "emotion": "surprised",
+        "badge": "1354가구 분양"
       },
       {
-        "text": "정보를 확인하고 상담하는 탐색 활동만 해도 포인트가 적립되는 방식인데요.",
+        "text": "단지 안에 미술관과 교보문고, 헬스케어 공간까지 넣은 예술 특화 아파트예요.",
         "caption": [
-          "탐색 활동만 해도",
-          "포인트가 쌓인다"
+          "가나아트·교보문고 제휴",
+          "단지 안 미술관·도서관"
         ],
         "emotion": "thinking",
-        "badge": "포인트 적립"
+        "badge": "예술 특화 단지"
       },
       {
-        "text": "계약 여부와 상관없이 초기 단계부터 혜택을 받을 수 있게 만들었습니다.",
+        "text": "지상 최고 49층 규모로 지어지며 1차 계약금은 1000만 원 정액제입니다.",
         "caption": [
-          "계약 여부 상관없이",
-          "초기 단계부터 혜택"
+          "지상 최고 49층 스카이라운지",
+          "1차 계약금 1000만원"
         ],
         "emotion": "happy",
-        "badge": "초기 혜택"
+        "badge": "계약금 1000만원"
       },
       {
-        "text": "결국 내 집 마련을 준비하는 시간이 소모적으로 느껴지지 않게 하려는 취지입니다.",
+        "text": "그래서 당첨 6개월 뒤 전매가 가능하고 9월 착공한 GTX-C 호재도 겹쳤어요.",
         "caption": [
-          "소모적으로 느껴지지",
-          "않도록 만든 구조"
+          "당첨 6개월 뒤 전매 가능",
+          "GTX-C노선 본착공 호재"
         ],
         "emotion": "smile",
-        "badge": "맞춤 매칭"
+        "badge": "전매제한 6개월"
+      },
+      {
+        "text": "결국 커뮤니티를 중시하는 최신 주거 트렌드를 담은 대단지가 들어서게 됐습니다.",
+        "caption": [
+          "커뮤니티 특화 콘셉트",
+          "안산에 들어서는 아르뮤제자이"
+        ],
+        "emotion": "smile",
+        "badge": "주거 트렌드"
       }
     ],
-    "credit": "자료: 전자신문",
+    "credit": "자료: 중앙일보",
     "source": "ai",
-    "used_model": "gemini-3.5-flash-lite",
+    "used_model": "gemini-3.8-flash",
     "backgrounds": [
-      "cards/20261217/draft08_bg1.jpg",
-      "cards/20261217/draft08_bg2.jpg",
-      "cards/20261217/draft08_bg3.jpg"
+      "cards/20261218/draft08_bg1.jpg",
+      "cards/20261218/draft08_bg2.jpg",
+      "cards/20261218/draft08_bg3.jpg"
     ]
   },
   "alt_texts": [
-    "미들맨 2.0 리워드 도입.",
-    "분양 정보 탐색만 해도 포인트 적립. 태성에이치에스, 미들맨 2.0 앱 12월 출시 / 정보 확인 및 상담 활동에 포인트 적립 방식 / 계약 여부 상관없이 초기 단계부터 혜택 제공",
-    "고객 소통과 불편 해소에서 시작된 배경. 2016년 설립 후 분양 홈쇼핑 등 관련 사업 전개 / 지난 1년간 전국 분양 현장 순회하며 고객 소통 / 진입장벽 낮추려 탐색 활동을 혜택으로 연결",
-    "미들맨 2.0이 거쳐온 성장과 인증 기록. 1년간 전국 분양 현장 순회하며 수요 파악 / 2016년 회사 설립 이후 디지털 콘텐츠 제작 / 2026년 국토부 우수 부동산서비스 사업자 인증",
-    "맞춤형 검색과 양방향 매칭으로 만든 구조. 희망 지역과 예산 기반 맞춤형 검색 기능 제공 / 주변 신축 분양 현장 실시간 확인 기능 강화 / 희망 조건 부합하는 상담사의 먼저 제안 매칭"
+    "안산에 들어서는 예술 특화 아파트.",
+    "옛 홈플러스 부지에 대단지 분양. GS건설, 안산 성포동에 아르뮤제자이 공급 시작 / 단지명은 예술 ART와 미술관 MUSEE의 결합 / 전용 84·99·104㎡ 중대형 평형 위주 구성",
+    "집 고르는 기준, 커뮤니티로 변화. 소비자 34%, 희망 주택 콘셉트 1위 커뮤니티 선택 / 가나아트 구독 제휴로 로비 공용부 미술품 전시 / 교보문고 작은도서관 및 솔닥 헬스케어 공간 결합",
+    "단지 규모와 분양 혜택 수치들. 총 1354가구 중 아파트 984가구 공급 / 1차 계약금 1000만원 정액제로 초기 자금 완화 / 지상 최고 49층 스카이라운지 및 사운드챔버 배치",
+    "전매 제한 기간과 교통망 점검. 당첨자 발표일 기준 6개월 후 분양권 전매 가능 / 지난 9월 본착공 들어간 수도권 광역급행철도 C노선 / 신안산선 개통 예정 및 초지역 인천발 KTX 호재"
   ],
   "image_paths": [
-    "cards/20261217/draft08_01.png",
-    "cards/20261217/draft08_02.png",
-    "cards/20261217/draft08_03.png",
-    "cards/20261217/draft08_04.png",
-    "cards/20261217/draft08_05.png"
+    "cards/20261218/draft08_01.png",
+    "cards/20261218/draft08_02.png",
+    "cards/20261218/draft08_03.png",
+    "cards/20261218/draft08_04.png",
+    "cards/20261218/draft08_05.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261217/draft08_01.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261217/draft08_02.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261217/draft08_03.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261217/draft08_04.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261217/draft08_05.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261218/draft08_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261218/draft08_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261218/draft08_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261218/draft08_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261218/draft08_05.png"
   ],
-  "created_at": "2026-12-17T11:10:33+09:00"
+  "created_at": "2026-12-18T10:32:05+09:00"
 }

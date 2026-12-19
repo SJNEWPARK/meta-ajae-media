@@ -1,103 +1,105 @@
 {
   "number": 8,
   "keyword": "부동산 분양",
-  "title": "[분양 포커스] 미술·음악에 건강관리까지 … 일상의 품격을 높이다",
-  "source": "중앙일보",
-  "link": "https://www.joongang.co.kr/article/25488714",
-  "series_title": "안산에 들어서는 예술 특화 아파트",
-  "used_model": "gemini-3.8-flash",
-  "article_count": 1,
-  "article_chars": 2771,
-  "warnings": [],
-  "card_titles": [
-    "안산에 들어서는 예술 특화 아파트",
-    "옛 홈플러스 부지에 대단지 분양",
-    "집 고르는 기준, 커뮤니티로 변화",
-    "단지 규모와 분양 혜택 수치들",
-    "전매 제한 기간과 교통망 점검"
+  "title": "[부동산캘린더] 남한산성입구역 한신더휴 아르크엘 등 전국 3천900가구 분양",
+  "source": "연합뉴스 on MSN",
+  "link": "https://www.msn.com/ko-kr/money/topstories/부동산캘린더-남한산성입구역-한신더휴-아르크엘-등-전국-3천900가구-분양/ar-AA2jT3oY",
+  "series_title": "전국 3929가구 청약 시작",
+  "used_model": "gemini-3.5-flash-lite",
+  "article_count": 3,
+  "article_chars": 6594,
+  "warnings": [
+    "기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요."
   ],
-  "caption": "📌 안산에 들어서는 예술 특화 아파트\nGS건설, 성포동에 1354가구 분양\n\n✔️ 옛 홈플러스 부지에 대단지 분양\n✔️ 집 고르는 기준, 커뮤니티로 변화\n✔️ 단지 규모와 분양 혜택 수치들\n✔️ 전매 제한 기간과 교통망 점검\n\n💬 메타아재 한마디: 단지 내 문화 콘텐츠가 새 경쟁력이네.\n🗞️ 출처: 중앙일보 · 2026-12-18\n※ 투자 권유가 아닌 정보 제공 목적입니다\n📷 사진: Tylim24 / CC BY-SA 4.0 / Wikimedia Commons\n📷 사진: Macdonald, Ivan S; McLean, Robert Craik; / No restrictions / Wikimedia Commons\n\n#메타아재 #부동산 #카드뉴스 #뉴스정리 #GS건설 #가나아트",
+  "card_titles": [
+    "전국 3929가구 청약 시작",
+    "전국 3929가구 분양 진행",
+    "역세권 신축 선호 심화",
+    "한신더휴 아르크엘 주요 수치",
+    "교통 호재와 분양 일정 확인"
+  ],
+  "caption": "📌 전국 3929가구 청약 시작\n남한산성입구역 한신더휴 아르크엘 분양\n\n✔️ 전국 3929가구 분양 진행\n✔️ 역세권 신축 선호 심화\n✔️ 한신더휴 아르크엘 주요 수치\n✔️ 교통 호재와 분양 일정 확인\n\n💬 메타아재 한마디: 역세권 입지와 추가 교통 호재를 살피세요.\n🗞️ 출처: 연합뉴스 on MSN · 2026-12-18 / 파이낸셜뉴스 · 2026-12-18\n※ 투자 권유가 아닌 정보 제공 목적입니다\n📷 사진: 분당선M / CC BY 3.0 / Wikimedia Commons\n📷 사진: Hikaru arai / CC BY-SA 4.0 / Wikimedia Commons\n📷 사진: Mobius6 / CC BY-SA 4.0 / Wikimedia Commons\n\n#메타아재 #부동산 #카드뉴스 #뉴스정리 #리얼투데이 #한신공영",
   "reels": {
     "headline": [
-      "안산에 1354가구 예술 아파트",
-      "최고 49층·계약금 1000만원"
+      "전국 3929가구 분양",
+      "남한산성입구역 한신더휴"
     ],
     "sentences": [
       {
-        "text": "GS건설이 안산 성포동 홈플러스 부지에 총 1354가구 단지를 분양합니다.",
+        "text": "이번 주 전국 10개 사업장에서 3929가구의 분양이 시작됩니다.",
         "caption": [
-          "안산 성포동 옛 홈플러스 부지",
-          "총 1354가구 분양 시작"
-        ],
-        "emotion": "surprised",
-        "badge": "1354가구 분양"
-      },
-      {
-        "text": "단지 안에 미술관과 교보문고, 헬스케어 공간까지 넣은 예술 특화 아파트예요.",
-        "caption": [
-          "가나아트·교보문고 제휴",
-          "단지 안 미술관·도서관"
+          "전국 10개 사업장",
+          "3929가구 분양 시작"
         ],
         "emotion": "thinking",
-        "badge": "예술 특화 단지"
+        "badge": "3929가구 분양"
       },
       {
-        "text": "지상 최고 49층 규모로 지어지며 1차 계약금은 1000만 원 정액제입니다.",
+        "text": "특히 22일에는 남한산성입구역 한신더휴 아르크엘 1순위 청약이 진행돼요.",
         "caption": [
-          "지상 최고 49층 스카이라운지",
-          "1차 계약금 1000만원"
+          "22일 1순위 청약",
+          "한신더휴 아르크엘"
+        ],
+        "emotion": "smile",
+        "badge": "22일 청약"
+      },
+      {
+        "text": "총 236세대 중 일반분양은 140가구로 공급됩니다.",
+        "caption": [
+          "총 236세대 규모",
+          "일반분양 140가구"
+        ],
+        "emotion": "thinking",
+        "badge": "일반분양 140가구"
+      },
+      {
+        "text": "단지는 역에서 도보 200m 거리고 잠실역까지 10분대에 갈 수 있어요.",
+        "caption": [
+          "역세권 도보 200m",
+          "잠실역 10분대 이동"
         ],
         "emotion": "happy",
-        "badge": "계약금 1000만원"
+        "badge": "잠실역 10분대"
       },
       {
-        "text": "그래서 당첨 6개월 뒤 전매가 가능하고 9월 착공한 GTX-C 호재도 겹쳤어요.",
+        "text": "여기에 23일에는 평택 힐스테이트 고덕엘리스트 청약도 예정되어 있습니다.",
         "caption": [
-          "당첨 6개월 뒤 전매 가능",
-          "GTX-C노선 본착공 호재"
+          "23일 평택 청약",
+          "고덕엘리스트 진행"
         ],
         "emotion": "smile",
-        "badge": "전매제한 6개월"
-      },
-      {
-        "text": "결국 커뮤니티를 중시하는 최신 주거 트렌드를 담은 대단지가 들어서게 됐습니다.",
-        "caption": [
-          "커뮤니티 특화 콘셉트",
-          "안산에 들어서는 아르뮤제자이"
-        ],
-        "emotion": "smile",
-        "badge": "주거 트렌드"
+        "badge": "평택 고덕엘리스트"
       }
     ],
-    "credit": "자료: 중앙일보",
+    "credit": "자료: 연합뉴스 on MSN",
     "source": "ai",
-    "used_model": "gemini-3.8-flash",
+    "used_model": "gemini-3.5-flash-lite",
     "backgrounds": [
-      "cards/20261218/draft08_bg1.jpg",
-      "cards/20261218/draft08_bg2.jpg",
-      "cards/20261218/draft08_bg3.jpg"
+      "cards/20261219/draft08_bg1.jpg",
+      "cards/20261219/draft08_bg2.jpg",
+      "cards/20261219/draft08_bg3.jpg"
     ]
   },
   "alt_texts": [
-    "안산에 들어서는 예술 특화 아파트.",
-    "옛 홈플러스 부지에 대단지 분양. GS건설, 안산 성포동에 아르뮤제자이 공급 시작 / 단지명은 예술 ART와 미술관 MUSEE의 결합 / 전용 84·99·104㎡ 중대형 평형 위주 구성",
-    "집 고르는 기준, 커뮤니티로 변화. 소비자 34%, 희망 주택 콘셉트 1위 커뮤니티 선택 / 가나아트 구독 제휴로 로비 공용부 미술품 전시 / 교보문고 작은도서관 및 솔닥 헬스케어 공간 결합",
-    "단지 규모와 분양 혜택 수치들. 총 1354가구 중 아파트 984가구 공급 / 1차 계약금 1000만원 정액제로 초기 자금 완화 / 지상 최고 49층 스카이라운지 및 사운드챔버 배치",
-    "전매 제한 기간과 교통망 점검. 당첨자 발표일 기준 6개월 후 분양권 전매 가능 / 지난 9월 본착공 들어간 수도권 광역급행철도 C노선 / 신안산선 개통 예정 및 초지역 인천발 KTX 호재"
+    "전국 3929가구 청약 시작.",
+    "전국 3929가구 분양 진행. 리얼투데이에 따르면 전국 10개 사업장 분양 / 성남과 평택 등 수도권 대규모 단지 청약 예정 / 22일 남한산성입구역 한신더휴 아르크엘 1순위 청약",
+    "역세권 신축 선호 심화. 출퇴근 편리한 지하철 도보 역세권에 청약 통장 집중 / 도심 내 새 아파트 공급 부족으로 소규모 정비사업 활발 / 환승 역세권 입지가 청약 흥행을 이끄는 핵심 요인",
+    "한신더휴 아르크엘 주요 수치. 총 236세대 중 일반분양 140가구 공급 / 남한산성입구역 2번 출구까지 도보 200m 거리 / 남한산성입구역에서 잠실역까지 10분대 이동 가능",
+    "교통 호재와 분양 일정 확인. 내년 6월 목표 산성대로 S-BRT 1단계 공사 진행 / 8호선 모란~판교 연장 사업 예비타당성조사 진행 중 / 23일 평택 힐스테이트 고덕엘리스트 1순위 청약"
   ],
   "image_paths": [
-    "cards/20261218/draft08_01.png",
-    "cards/20261218/draft08_02.png",
-    "cards/20261218/draft08_03.png",
-    "cards/20261218/draft08_04.png",
-    "cards/20261218/draft08_05.png"
+    "cards/20261219/draft08_01.png",
+    "cards/20261219/draft08_02.png",
+    "cards/20261219/draft08_03.png",
+    "cards/20261219/draft08_04.png",
+    "cards/20261219/draft08_05.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261218/draft08_01.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261218/draft08_02.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261218/draft08_03.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261218/draft08_04.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261218/draft08_05.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261219/draft08_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261219/draft08_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261219/draft08_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261219/draft08_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261219/draft08_05.png"
   ],
-  "created_at": "2026-12-18T10:32:05+09:00"
+  "created_at": "2026-12-19T10:18:55+09:00"
 }

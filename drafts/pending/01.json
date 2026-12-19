@@ -1,109 +1,115 @@
 {
   "number": 1,
   "keyword": "경제",
-  "title": "中 “미·중 무역전쟁 휴전 연장 합의” '세계경제 불확실성 해소'",
-  "source": "국민일보 on MSN",
-  "link": "https://www.msn.com/ko-kr/money/경제/中-미-중-무역전쟁-휴전-연장-합의-세계경제-불확실성-해소/ar-AA2jL1K5",
-  "series_title": "미·중 무역전쟁 휴전 추가 연장 합의",
+  "title": "\"102만명 태어난 71년생, 10만명 어디 갔나?\" 55세 동갑내기 92만명[주말의 통계]",
+  "source": "파이낸셜뉴스",
+  "link": "https://www.fnnews.com/section/002008000",
+  "series_title": "사라지던 추억의 버블티, 소비자가 직접 살려냈다",
   "used_model": "gemini-3.8-flash",
-  "article_count": 2,
-  "article_chars": 1755,
-  "warnings": [],
-  "card_titles": [
-    "미·중 무역전쟁 휴전 추가 연장 합의",
-    "1월 만료 앞두고 무역 휴전 추가 연장 합의",
-    "정상회동 뒤 파국 막기 위한 잠정 봉합",
-    "희토류 공급 속도와 반도체 규제 이견",
-    "공급망 불안 완화 속 전략 경쟁은 지속"
+  "article_count": 1,
+  "article_chars": 6204,
+  "warnings": [
+    "1장(표지) 제목이 26자로 길다. 22자 이내로 줄인다.",
+    "1장(표지) subtitle이 33자로 길다. 30자 이내로 줄인다.",
+    "2장 제목이 28자로 길다. 22자 이내로 줄인다.",
+    "2장 bullet '12월 1~15일 동일 점포 매출 전년 동기 대비 100% 증가'이 35자로 길다. 28자 이내로 줄인다.",
+    "3장 제목이 26자로 길다. 22자 이내로 줄인다.",
+    "3장 bullet '2026년 9월 ▸ 대학생 팬 계정 개설로 살리기 운동 점화'이 33자로 길다. 28자 이내로 줄인다.",
+    "3장의 숫자 '2020'을(를) 기사 원문에서 그대로 찾을 수 없다. 기사 표기대로 고치거나 뺀다.",
+    "4장 제목이 26자로 길다. 22자 이내로 줄인다.",
+    "4장 bullet '2496만 회 ▸ 공감 소비 흐름 이끈 이삭토스트 영상 조회수'이 34자로 길다. 28자 이내로 줄인다.",
+    "5장 제목이 26자로 길다. 22자 이내로 줄인다.",
+    "5장 bullet '무리한 출점 자제하며 2027년 제2 전성기 맞이 준비 방침'이 33자로 길다. 28자 이내로 줄인다."
   ],
-  "caption": "📌 미·중 무역전쟁 휴전 추가 연장 합의\n중국 상무부 발표, 1월 종료 앞두고 갈등 재격화 봉합\n\n✔️ 1월 만료 앞두고 무역 휴전 추가 연장 합의\n✔️ 정상회동 뒤 파국 막기 위한 잠정 봉합\n✔️ 희토류 공급 속도와 반도체 규제 이견\n✔️ 공급망 불안 완화 속 전략 경쟁은 지속\n\n💬 메타아재 한마디: 휴전은 늘렸지만 진짜 무기는 숨겨둔 셈이다\n🗞️ 출처: 국민일보 on MSN · 2026.12.17 / 초이스경제 · 2026.12.18\n📷 사진: N509FZ / CC BY-SA 4.0 / Wikimedia Commons\n📷 사진: Renek78 / CC0 / Wikimedia Commons\n📷 사진: Daniel Torok / Public domain / Wikimedia Commons\n📷 사진: Juan Diego Cano / Public domain / Wikimedia Commons\n📷 사진: (top) Cezary p (bottom) MattWade / CC BY-SA 4.0 / Wikimedia Commons\n\n#메타아재 #국제 #카드뉴스 #뉴스정리 #중국상무부 #황링중국상무부대변인",
+  "card_titles": [
+    "사라지던 추억의 버블티, 소비자가 직접 살려냈다",
+    "보름 만에 작년 12월 전체 매출 뛰어넘은 아마스빈",
+    "팬 계정 개설에서 시작된 폐점 매장의 극적 회생",
+    "수치로 입증된 2030 공감 소비 신드롬의 위력",
+    "화제성 기댄 확장 대신 내실 다지며 전성기 준비"
+  ],
+  "caption": "📌 사라지던 추억의 버블티, 소비자가 직접 살려냈다\n2030세대의 자발적 응원으로 아마스빈 매출이 두 배 급증함\n\n✔️ 보름 만에 작년 12월 전체 매출 뛰어넘은 아마스빈\n✔️ 팬 계정 개설에서 시작된 폐점 매장의 극적 회생\n✔️ 수치로 입증된 2030 공감 소비 신드롬의 위력\n✔️ 화제성 기댄 확장 대신 내실 다지며 전성기 준비\n\n💬 메타아재 한마디: 진심 어린 추억이 위기의 브랜드를 다시 일으켰다\n🗞️ 출처: 파이낸셜뉴스 · 2026-12-18\n※ 투자 권유가 아닌 정보 제공 목적입니다\n📷 사진: Oqmilteashop / CC BY-SA 3.0 / Wikimedia Commons\n📷 사진: Instagram / Wikimedia Foundation / Public domain / Wikimedia Commons\n\n#메타아재 #경제 #카드뉴스 #뉴스정리 #아마스빈운영사비케이컴퍼니 #2030소비자",
   "reels": {
     "headline": [
-      "미·중 무역전쟁 휴전 연장",
-      "1월 10일 만료 앞두고 잠정 봉합"
+      "사라지던 버블티의 반전",
+      "소비자가 살린 아마스빈"
     ],
     "sentences": [
       {
-        "text": "미국과 중국이 무역전쟁 휴전을 다시 연장하기로 전격 합의했습니다.",
+        "text": "한때 304곳이던 아마스빈 매장이 경쟁 심화로 104곳까지 줄었습니다.",
         "caption": [
-          "미·중 무역전쟁 휴전",
-          "추가 연장 전격 합의"
-        ],
-        "emotion": "surprised",
-        "badge": "미·중 휴전 연장"
-      },
-      {
-        "text": "당장 내년 1월 10일 종료를 앞두고 갈등이 다시 터질 뻔한 위기를 봉합한 겁니다.",
-        "caption": [
-          "1월 10일 종료 앞두고",
-          "갈등 재격화 잠정 봉합"
-        ],
-        "emotion": "thinking",
-        "badge": "1월 10일 만료"
-      },
-      {
-        "text": "그런데 미국은 희토류 통제 완화에, 중국은 첨단 반도체 규제 완화에 맞서며 충돌했습니다.",
-        "caption": [
-          "희토류 완화 불만과",
-          "첨단 반도체 규제 충돌"
+          "매장 304곳에서",
+          "104곳으로 급감"
         ],
         "emotion": "serious",
-        "badge": "희토류 vs 반도체"
+        "badge": "매장 104곳"
       },
       {
-        "text": "결국 핵심 이견을 남긴 채 후속 소통을 이어가기로 하며 결렬 위기를 방어했습니다.",
+        "text": "그런데 지난 9월 대학생들이 팬 계정을 만들며 살리기 운동을 시작했어요.",
         "caption": [
-          "파국 막기 위한 봉합",
-          "후속 소통 이어갈 계획"
+          "대학생 팬 계정으로",
+          "시작된 살리기 운동"
         ],
         "emotion": "thinking",
-        "badge": "후속 소통 합의"
+        "badge": "팬 계정 개설"
       },
       {
-        "text": "이 때문에 공급망 불안은 낮췄지만 전략적 기술 경쟁의 변수는 여전히 남았습니다.",
+        "text": "이 때문에 12월 상반기 동일 점포 매출이 전년 동기 대비 100% 이상 늘었습니다.",
         "caption": [
-          "공급망 충격은 완화",
-          "기술 경쟁 불씨는 상존"
+          "12월 상반기 매출",
+          "전년비 100% 이상 증가"
         ],
-        "emotion": "worried",
-        "badge": "불확실성 완화"
+        "emotion": "surprised",
+        "badge": "매출 100%↑"
+      },
+      {
+        "text": "결국 폐점을 번복한 경북대점까지 다시 문을 열었습니다.",
+        "caption": [
+          "폐점 번복하고",
+          "다시 문 연 경북대점"
+        ],
+        "emotion": "happy",
+        "badge": "경북대점 재개"
+      },
+      {
+        "text": "본사는 무리한 확장 대신 2027년 제2의 전성기를 준비할 방침입니다.",
+        "caption": [
+          "내실 다지며",
+          "2027년 전성기 준비"
+        ],
+        "emotion": "smile",
+        "badge": "2027년 준비"
       }
     ],
-    "credit": "자료: 국민일보 on MSN",
+    "credit": "자료: 파이낸셜뉴스",
     "source": "ai",
-    "used_model": "gemini-3.8-flash",
+    "used_model": "gemini-3.5-flash-lite",
     "backgrounds": [
-      "cards/20261218/draft01_bg1.jpg",
-      "cards/20261218/draft01_bg2.jpg",
-      "cards/20261218/draft01_bg3.jpg"
-    ],
-    "video_path": "reels/20261218/draft01.mp4",
-    "video_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261218/draft01.mp4",
-    "cover_path": "reels/20261218/draft01_cover.jpg",
-    "cover_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261218/draft01_cover.jpg",
-    "duration": 25.73,
-    "rendered_at": "2026-12-18T11:41:25+09:00"
+      "cards/20261219/draft01_bg1.jpg",
+      "cards/20261219/draft01_bg2.jpg",
+      "cards/20261219/draft01_bg3.jpg"
+    ]
   },
   "alt_texts": [
-    "미·중 무역전쟁 휴전 추가 연장 합의.",
-    "1월 만료 앞두고 무역 휴전 추가 연장 합의. 중국 상무부, 17일 미·중 무역 휴전 합의 발표 / 내년 1월 10일 종료 예정이던 기존 조치 유예 결정 / 쿠알라룸푸르 협의 바탕으로 후속 소통 이어갈 계획",
-    "정상회동 뒤 파국 막기 위한 잠정 봉합. 2025년 ▸ 고율 관세 충돌로 상호 보복 중단 합의 / 2026년 ▸ 마이애미 G20 계기 양국 정상 회동 진행 / 2026년 ▸ 세부 조건 미공개 속 협상 결렬 위기 방어",
-    "희토류 공급 속도와 반도체 규제 이견. 미국 ▸ 중국 희토류 수출 통제 완화 속도에 불만 표출 / 중국 ▸ 미국의 인공지능 첨단 반도체 수출 통제 완화 요구 / 미국 ▸ 안보 우려로 일반 반도체만 확대하고 첨단은 배제",
-    "공급망 불안 완화 속 전략 경쟁은 지속. 글로벌 공급망 불확실성 낮춰 세계경제 충격 완화 / 미국 첨단 반도체 규제 유지로 기술 교역 변수 상존 / 희토류 공급 정상화와 수출 통제 절충점 도출 여부 관건"
+    "사라지던 추억의 버블티, 소비자가 직접 살려냈다.",
+    "보름 만에 작년 12월 전체 매출 뛰어넘은 아마스빈. 12월 1~15일 동일 점포 매출 전년 동기 대비 100% 증가 / 소비자 자발적 방문으로 평일에도 주말 수준 인파 집중 / 점포 주문 폭주로 본사 창고 직접 방문 수령 사태 발생",
+    "팬 계정 개설에서 시작된 폐점 매장의 극적 회생. 2008년 ▸ 부산 서면 1호점으로 출발해 전성기 누림 / 2020년 이후 ▸ 매장 수 304곳에서 104곳으로 급감 / 2026년 9월 ▸ 대학생 팬 계정 개설로 살리기 운동 점화",
+    "수치로 입증된 2030 공감 소비 신드롬의 위력. 150% 이상 ▸ 12월 상반기 배달 매출의 전년비 폭증률 / 7배 ▸ 전월 대비 신규 가맹 개설 문의 급증 규모 / 2496만 회 ▸ 공감 소비 흐름 이끈 이삭토스트 영상 조회수",
+    "화제성 기댄 확장 대신 내실 다지며 전성기 준비. 폐점 번복한 경북대점 재개처럼 위기 점포 기사회생 확산 / 본사는 물류 안정화 위해 배송 차량 추가 투입과 채용 진행 / 무리한 출점 자제하며 2027년 제2 전성기 맞이 준비 방침"
   ],
   "image_paths": [
-    "cards/20261218/draft01_01.png",
-    "cards/20261218/draft01_02.png",
-    "cards/20261218/draft01_03.png",
-    "cards/20261218/draft01_04.png",
-    "cards/20261218/draft01_05.png"
+    "cards/20261219/draft01_01.png",
+    "cards/20261219/draft01_02.png",
+    "cards/20261219/draft01_03.png",
+    "cards/20261219/draft01_04.png",
+    "cards/20261219/draft01_05.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261218/draft01_01.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261218/draft01_02.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261218/draft01_03.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261218/draft01_04.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261218/draft01_05.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261219/draft01_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261219/draft01_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261219/draft01_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261219/draft01_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261219/draft01_05.png"
   ],
-  "created_at": "2026-12-18T10:07:56+09:00"
+  "created_at": "2026-12-19T10:00:50+09:00"
 }

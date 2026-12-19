@@ -1,109 +1,103 @@
 {
   "number": 3,
   "keyword": "AI",
-  "title": "“매달 나가던 AI 구독료가 0원”… 기차표 예매·서류 발급까지 돕는 ‘모두의 AI’ 사용법",
-  "source": "서울신문",
-  "link": "https://www.seoul.co.kr/news/policy-info/welfare-support/2026/12/17/20261217500047",
-  "series_title": "정부 지원에 AI 구독료 0원 시대",
+  "title": "AI가 이끈 수학 혁명…사이언스 선정 '올해의 혁신' 10선",
+  "source": "동아사이언스",
+  "link": "https://www.dongascience.com/ko/news/81478",
+  "series_title": "AI의 수학 난제 정복에 사이언스 혁신 선정",
   "used_model": "gemini-3.8-flash",
-  "article_count": 2,
-  "article_chars": 7042,
+  "article_count": 3,
+  "article_chars": 6875,
   "warnings": [],
   "card_titles": [
-    "정부 지원에 AI 구독료 0원 시대",
-    "전 국민과 대학생 대상 AI 무료화",
-    "디지털 격차 줄이려 정부 예산 투입",
-    "예산 200억 투입과 높은 대학 수요",
-    "학생 부담 완화와 공공 실생활 전환"
+    "AI의 수학 난제 정복에 사이언스 혁신 선정",
+    "167년 묵은 수학 난제까지 AI가 풀어냈다",
+    "올림피아드 입상 거쳐 연구실 점령한 AI",
+    "수학계를 흔들어놓은 AI의 압도적인 수치",
+    "기계의 증명 쏟아져 인간의 검증이 병목"
   ],
-  "caption": "📌 정부 지원에 AI 구독료 0원 시대\n전 국민 무료 서비스와 대학생 지원을 시작한다\n\n✔️ 전 국민과 대학생 대상 AI 무료화\n✔️ 디지털 격차 줄이려 정부 예산 투입\n✔️ 예산 200억 투입과 높은 대학 수요\n✔️ 학생 부담 완화와 공공 실생활 전환\n\n💬 메타아재 한마디: 정부 지원으로 매달 나가는 AI 고정지출 감소\n🗞️ 출처: 스밈뉴스 · 2026-12-17 / 위키트리 · 2026-12-06\n📷 사진: Minseong Kim / CC BY-SA 4.0 / Wikimedia Commons\n\n#메타아재 #정책 #카드뉴스 #뉴스정리 #대한민국정부 #교육부",
+  "caption": "📌 AI의 수학 난제 정복에 사이언스 혁신 선정\n사이언스가 선정한 2026 올해의 혁신\n\n✔️ 167년 묵은 수학 난제까지 AI가 풀어냈다\n✔️ 올림피아드 입상 거쳐 연구실 점령한 AI\n✔️ 수학계를 흔들어놓은 AI의 압도적인 수치\n✔️ 기계의 증명 쏟아져 인간의 검증이 병목\n\n💬 메타아재 한마디: 답 내는 속도보다 검증할 인간의 역량이 시험대다\n🗞️ 출처: 동아사이언스 · 2026-12-18 / 교수신문 · 2026-12-18 / 연합뉴스 · 2026-12-18\n📷 사진: John Michels (editor) / Public domain / Wikimedia Commons\n📷 사진: No machine-readable author provided. Con / CC BY-SA 3.0 / Wikimedia Commons\n📷 사진: Institute for Pure & Applied Mathematics / CC BY 4.0 / Wikimedia Commons\n\n#메타아재 #국제IT #카드뉴스 #뉴스정리 #사이언스 #오픈AI",
   "reels": {
     "headline": [
-      "매달 내던 AI 구독료",
-      "전 국민·대학생 '0원' 풀린다"
+      "167년 난제 푼 AI",
+      "사이언스 올해의 혁신 선정"
     ],
     "sentences": [
       {
-        "text": "매달 나가던 AI 구독료를 0원으로 만들어 주는 정부 무료 서비스가 나왔습니다.",
+        "text": "167년 묵은 리만가설을 AI가 풀어내며 사이언스 올해의 혁신에 선정됐습니다.",
         "caption": [
-          "매달 나가던 AI 구독료",
-          "정부 지원으로 0원 시대"
+          "167년 묵은 리만가설",
+          "AI가 풀어냈다"
         ],
         "emotion": "surprised",
-        "badge": "AI 구독료 0원"
+        "badge": "167년 난제 정복"
       },
       {
-        "text": "정부가 민간 3사와 손잡고 철도 예매부터 서류 발급까지 돕는 '모두의 AI'를 출시했어요.",
+        "text": "이 과정에서 오픈AI는 난제 해결을 위해 에이전트 1만 개를 88시간 동안 가동했어요.",
         "caption": [
-          "민간 3사와 협력 출시",
-          "철도 예매·서류 발급 지원"
-        ],
-        "emotion": "smile",
-        "badge": "모두의 AI"
-      },
-      {
-        "text": "게다가 내년 3월부터는 199억 6000만 원을 들여 대학생 AI 구독료도 지원합니다.",
-        "caption": [
-          "예산 199억 6000만원",
-          "내년 3월 대학생 지원"
+          "오픈AI 난제 해결에",
+          "에이전트 1만개 투입"
         ],
         "emotion": "thinking",
-        "badge": "199억 6000만"
+        "badge": "에이전트 1만개"
       },
       {
-        "text": "이 덕분에 대학생들은 4년간 최대 144만 원의 구독 비용을 아낄 수 있게 됐습니다.",
+        "text": "단 48일 만에 가설을 반박했고 1700만 줄이던 증명 코드도 30만 줄로 줄였습니다.",
         "caption": [
-          "대학생 4년 동안",
-          "최대 144만원 절감"
+          "48일 만에 가설 반박",
+          "코드 30만줄로 압축"
         ],
-        "emotion": "happy",
-        "badge": "최대 144만원"
+        "emotion": "surprised",
+        "badge": "1700만→30만줄"
       },
       {
-        "text": "그런데 특화 기능은 유료화될 수 있고 대학별 초과 비용 확인도 필요해요.",
+        "text": "그런데 하루 722편이나 쏟아지면서 오픈AI 논문 3편이 철회되기도 했습니다.",
         "caption": [
-          "특화 기능 유료화 가능성",
-          "대학별 초과 비용 과제"
+          "하루 722편 쏟아져",
+          "논문 3편 철회 사태"
         ],
         "emotion": "worried",
-        "badge": "주의와 과제"
+        "badge": "논문 3편 철회"
+      },
+      {
+        "text": "결국 기계가 만든 엄청난 증명을 인간이 제대로 검증해낼 수 있는지가 핵심 과제입니다.",
+        "caption": [
+          "기계의 증명 폭주",
+          "인간 검증이 핵심"
+        ],
+        "emotion": "serious",
+        "badge": "인간 검증 과제"
       }
     ],
-    "credit": "자료: 서울신문",
+    "credit": "자료: 동아사이언스",
     "source": "ai",
     "used_model": "gemini-3.8-flash",
     "backgrounds": [
-      "cards/20261218/draft03_bg1.jpg",
-      "cards/20261218/draft03_bg2.jpg",
-      "cards/20261218/draft03_bg3.jpg"
-    ],
-    "video_path": "reels/20261218/draft03.mp4",
-    "video_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261218/draft03.mp4",
-    "cover_path": "reels/20261218/draft03_cover.jpg",
-    "cover_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261218/draft03_cover.jpg",
-    "duration": 26.02,
-    "rendered_at": "2026-12-18T11:44:38+09:00"
+      "cards/20261219/draft03_bg1.jpg",
+      "cards/20261219/draft03_bg2.jpg",
+      "cards/20261219/draft03_bg3.jpg"
+    ]
   },
   "alt_texts": [
-    "정부 지원에 AI 구독료 0원 시대.",
-    "전 국민과 대학생 대상 AI 무료화. 정부, 2026년 12월 15일 '모두의 AI' 정식 출시 / 민간 3사 협력해 생활 행정과 예매 업무 지원 / 교육부, 내년 3월부터 대학생 구독 비용 분담 지원",
-    "디지털 격차 줄이려 정부 예산 투입. 지난달 4일 ▸ 전국 대학 대상 구독 지원 수요조사 / 2026년 12월 ▸ 전 국민 대상 공공 AI 정식 서비스 / 내년 1~2월 ▸ 대학 협의체와 AI 업체 공동계약",
-    "예산 200억 투입과 높은 대학 수요. 정부 지원 예산, 미래대응기금에서 199억6000만원 / 참여 희망 대학, 조사 응답 대학 203곳 중 82.3% / 사전 자체 지원, 응답 대학의 71.9%인 146곳",
-    "학생 부담 완화와 공공 실생활 전환. 대학생 4년간 최대 144만원 상당 고정지출 절감 효과 / 철도 예매와 서류 발급 등 민생 행정 편의 증대 / 특화 기능 유료화 가능성과 대학별 초과 비용 확인 과제"
+    "AI의 수학 난제 정복에 사이언스 혁신 선정.",
+    "167년 묵은 수학 난제까지 AI가 풀어냈다. 사이언스, AI 수학 연구를 올해의 혁신으로 선정 / 앤트로픽 연구진, 11월 20일 리만가설 증명 발표 / 클레이연구소 100만달러 난제 해결 선언까지 등장",
+    "올림피아드 입상 거쳐 연구실 점령한 AI. 2024년 ▸ 딥마인드 AI, 수학올림피아드 은메달 획득 / 2025년 ▸ 자연어로 증명 쓰며 금메달 수준 도달 완료 / 2026년 ▸ 9월 오픈AI 나비에-스토크스 방정식 해결",
+    "수학계를 흔들어놓은 AI의 압도적인 수치. 오픈AI 가동 자원 ▸ 에이전트 1만개와 88시간 투입 / 단기간 성과 ▸ 48일 만에 지수시간 가설 반박 완료 / 검증 코드 축소 ▸ 초기 1700만줄에서 30만줄로",
+    "기계의 증명 쏟아져 인간의 검증이 병목. 오픈AI 논문 3편 철회 등 미검증 오류 위험 잔존 / 대학 연구실과 거대 AI 기업 간 자원 격차 심화 / 앞으로 증명 선별과 논리 검증 제도가 핵심 과제"
   ],
   "image_paths": [
-    "cards/20261218/draft03_01.png",
-    "cards/20261218/draft03_02.png",
-    "cards/20261218/draft03_03.png",
-    "cards/20261218/draft03_04.png",
-    "cards/20261218/draft03_05.png"
+    "cards/20261219/draft03_01.png",
+    "cards/20261219/draft03_02.png",
+    "cards/20261219/draft03_03.png",
+    "cards/20261219/draft03_04.png",
+    "cards/20261219/draft03_05.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261218/draft03_01.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261218/draft03_02.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261218/draft03_03.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261218/draft03_04.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261218/draft03_05.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261219/draft03_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261219/draft03_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261219/draft03_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261219/draft03_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261219/draft03_05.png"
   ],
-  "created_at": "2026-12-18T10:16:48+09:00"
+  "created_at": "2026-12-19T10:05:16+09:00"
 }

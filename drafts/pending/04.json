@@ -2,124 +2,102 @@
   "number": 4,
   "keyword": "AI",
   "title": "[AI 대격변 2026] 답변 넘어 업무 완결까지…AI 에이전트 시대 개막",
-  "source": "IT조선 on MSN",
-  "link": "https://www.msn.com/ko-kr/기술/인공-지능/ai-대격변-2026-답변-넘어-업무-완결까지-ai-에이전트-시대-개막/ar-AA2jNRes",
-  "series_title": "질문 답변을 넘어 업무 완결하는 AI 에이전트 시대",
-  "used_model": "gemini-3.5-flash-lite",
+  "source": "IT 조선 on MSN",
+  "link": "https://www.msn.com/ko-kr/news/other/ai-대격변-2026-답변-넘어-업무-완결까지-ai-에이전트-시대-개막/ar-AA2jNRes",
+  "series_title": "스스로 일 마치는 AI 에이전트",
+  "used_model": "gemini-3.8-flash",
   "article_count": 3,
-  "article_chars": 4330,
-  "warnings": [
-    "기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요.",
-    "1장(표지) 제목이 28자로 길다. 22자 이내로 줄인다.",
-    "2장 제목이 27자로 길다. 22자 이내로 줄인다.",
-    "3장 제목이 28자로 길다. 22자 이내로 줄인다.",
-    "3장 bullet '2023년 ▸ 공공 AI 조달시장에서 내부 문서 검색 중심으로 도입 진행'이 40자로 길다. 28자 이내로 줄인다.",
-    "3장 bullet '2026년 ▸ 카카오 등 34개 기업·기관이 참여하는 '모두의 AI' 개발 추진'이 44자로 길다. 28자 이내로 줄인다.",
-    "3장 bullet '현재 ▸ 베스핀글로벌의 공공 AI 계약금액이 123억원 규모로 확대'이 37자로 길다. 28자 이내로 줄인다.",
-    "3장의 숫자 '2023'을(를) 기사 원문에서 그대로 찾을 수 없다. 기사 표기대로 고치거나 뺀다.",
-    "4장 제목이 25자로 길다. 22자 이내로 줄인다.",
-    "4장 bullet '한국수력원자력 '하이누리' 도입으로 자료 검토 시간 90% 단축'이 35자로 길다. 28자 이내로 줄인다.",
-    "4장 bullet '국민소통플랫폼 '모두의 광장'에서 국민 의견 181만건 처리'이 33자로 길다. 28자 이내로 줄인다.",
-    "4장 bullet '베스핀글로벌이 조달청 디지털전문서비스 AI 부문에서 17건 계약 체결'이 38자로 길다. 28자 이내로 줄인다.",
-    "5장 제목이 28자로 길다. 22자 이내로 줄인다.",
-    "5장 bullet '카카오는 연말 정식 출시를 거쳐 월간 활성 이용자 500만명 달성 목표'이 39자로 길다. 28자 이내로 줄인다.",
-    "5장 bullet '베스핀글로벌은 AI 운영비와 담당자의 수정량을 포함한 비용 평가 강조'이 38자로 길다. 28자 이내로 줄인다.",
-    "5장 bullet '위험도가 높은 대외 발송과 데이터 변경에는 담당자의 승인 절차 유지'이 37자로 길다. 28자 이내로 줄인다.",
-    "5장 comment가 29자로 길다. 25자 이내로 줄인다.",
-    "2장 ajae_line이 23자로 길다. 14자 이내로 줄인다.",
-    "3장 ajae_line이 26자로 길다. 14자 이내로 줄인다.",
-    "4장 ajae_line이 25자로 길다. 14자 이내로 줄인다.",
-    "5장 ajae_line이 25자로 길다. 14자 이내로 줄인다."
-  ],
+  "article_chars": 4564,
+  "warnings": [],
   "card_titles": [
-    "질문 답변을 넘어 업무 완결하는 AI 에이전트 시대",
-    "단순 답변을 넘어 실제 업무를 끝내는 AI로 진화",
-    "검색 중심에서 실행형으로 바뀐 공공·민간 AI 도입",
-    "수치로 확인한 AI 에이전트 도입의 실제 성과",
-    "업무 완료율 중심으로 평가받는 AI 에이전트의 과제"
+    "스스로 일 마치는 AI 에이전트",
+    "단순 답변 넘어 업무 완결로 도약",
+    "분절된 시스템 한계에 맞춘 전환",
+    "수치로 확인하는 변화의 규모",
+    "통제권 설계와 비용 대비 성과가 관건"
   ],
-  "caption": "📌 질문 답변을 넘어 업무 완결하는 AI 에이전트 시대\n카카오와 베스핀글로벌이 이끄는 실행형 AI의 변화\n\n✔️ 단순 답변을 넘어 실제 업무를 끝내는 AI로 진화\n✔️ 검색 중심에서 실행형으로 바뀐 공공·민간 AI 도입\n✔️ 수치로 확인한 AI 에이전트 도입의 실제 성과\n✔️ 업무 완료율 중심으로 평가받는 AI 에이전트의 과제\n\n💬 메타아재 한마디: 기술 성과뿐만 아니라 운영비용과 수정량까지 따져야 해\n🗞️ 출처: IT조선 · 2026-12-17 / 데일리안 · 2026-10-14 / 블로터 · 2026-11-13\n📷 사진: JPxG / Public domain / Wikimedia Commons\n📷 사진: Reforma.imufomot / Public domain / Wikimedia Commons\n\n#메타아재 #기술사회 #카드뉴스 #뉴스정리 #카카오 #베스핀글로벌",
+  "caption": "📌 스스로 일 마치는 AI 에이전트\nAWS와 카카오가 업무 대행 기술을 공개했다\n\n✔️ 단순 답변 넘어 업무 완결로 도약\n✔️ 분절된 시스템 한계에 맞춘 전환\n✔️ 수치로 확인하는 변화의 규모\n✔️ 통제권 설계와 비용 대비 성과가 관건\n\n💬 메타아재 한마디: 브레이크가 확실해야 AI도 빠르게 달린다\n🗞️ 출처: IT 조선 on MSN · 2026.12.18 / 연합뉴스 · 2026.12.02 / 데일리안 · 2026.10.14\n📷 사진: Vitaly Zdanevich / CC0 / Wikimedia Commons\n📷 사진: Coolcaesar / CC BY-SA 4.0 / Wikimedia Commons\n\n#메타아재 #IT기술 #카드뉴스 #뉴스정리 #아마존웹서비스AWS #카카오",
   "reels": {
     "headline": [
-      "답변 넘어 업무 완결까지",
-      "123억 터진 AI 에이전트"
+      "답변 넘어 일 끝낸다",
+      "일상 업무 절반 맡는 AI 에이전트"
     ],
     "sentences": [
       {
-        "text": "이제 AI가 질문 답변을 넘어 직접 예약하고 업무를 끝내기 시작했습니다.",
+        "text": "질문에 답만 하던 AI가 이제 업무를 스스로 끝까지 완결하는 시대로 접어들었습니다.",
         "caption": [
-          "질문 답변 넘어",
-          "직접 업무 끝내는 AI"
+          "질문 답변 넘어서",
+          "스스로 업무 완결"
         ],
         "emotion": "surprised",
-        "badge": "AI 에이전트"
+        "badge": "AI 대격변"
       },
       {
-        "text": "카카오와 베스핀글로벌은 보고서 작성과 행정시스템 조작까지 대신 해줘요.",
+        "text": "AWS는 업무 대행 서비스 퀵을 공개했고, 카카오도 식당 예약까지 마치는 기술을 선보였는데요.",
         "caption": [
-          "보고서 작성부터",
-          "행정 조작까지 척척"
+          "AWS 퀵 공개",
+          "카카오 예약 대행"
         ],
         "emotion": "thinking",
-        "badge": "실행형 AI"
+        "badge": "AWS · 카카오"
       },
       {
-        "text": "한수원은 자료 검토 시간을 90% 줄였고, 국민 의견 181만 건을 처리했습니다.",
+        "text": "AWS 전문가는 일상 업무의 최소 절반 이상을 AI에 위임하게 될 것이라고 밝혔습니다.",
         "caption": [
-          "자료 검토 90% 단축",
-          "의견 181만건 처리"
+          "일상 업무 최소 절반",
+          "AI에 위임 관측"
+        ],
+        "emotion": "thinking",
+        "badge": "업무 50% 위임"
+      },
+      {
+        "text": "이 때문에 카카오는 34개 기관과 협력해 이용자 500만 명과 1인 1에이전트를 노리고 있습니다.",
+        "caption": [
+          "협력 기업 34곳",
+          "목표 500만 명"
         ],
         "emotion": "happy",
-        "badge": "90% 단축"
+        "badge": "34곳 · 500만"
       },
       {
-        "text": "베스핀글로벌은 123억 원 규모 계약을 땄고, 카카오는 이용자 500만 명을 노립니다.",
+        "text": "결국 인간은 고위험 판단과 통제에 집중하고, 실제 업무 완료율이 도입의 관건이 될 전망입니다.",
         "caption": [
-          "123억원 공공 계약",
-          "이용자 500만명 목표"
-        ],
-        "emotion": "smile",
-        "badge": "123억 규모"
-      },
-      {
-        "text": "하지만 대외 발송이나 데이터 변경처럼 위험한 일은 여전히 사람 승인을 거쳐야 해요.",
-        "caption": [
-          "위험한 데이터 변경",
-          "담당자 승인 필수"
+          "인간은 통제자 역할",
+          "업무 완료율이 관건"
         ],
         "emotion": "serious",
-        "badge": "승인 절차"
+        "badge": "통제권 설계"
       }
     ],
-    "credit": "자료: IT조선 on MSN",
+    "credit": "자료: IT 조선 on MSN",
     "source": "ai",
     "used_model": "gemini-3.8-flash",
     "backgrounds": [
-      "cards/20261218/draft04_bg1.jpg",
-      "cards/20261218/draft04_bg2.jpg",
-      "cards/20261218/draft04_bg3.jpg"
+      "cards/20261219/draft04_bg1.jpg",
+      "cards/20261219/draft04_bg2.jpg",
+      "cards/20261219/draft04_bg3.jpg"
     ]
   },
   "alt_texts": [
-    "질문 답변을 넘어 업무 완결하는 AI 에이전트 시대.",
-    "단순 답변을 넘어 실제 업무를 끝내는 AI로 진화. AI가 질문에 답하는 수준을 넘어 직접 계획을 수립 / 카카오는 대화 맥락을 유지하며 예약까지 수행하는 방식 도입 / 공공 부문에서는 보고서 작성과 행정시스템 조작까지 수행",
-    "검색 중심에서 실행형으로 바뀐 공공·민간 AI 도입. 2023년 ▸ 공공 AI 조달시장에서 내부 문서 검색 중심으로 도입 진행 / 2026년 ▸ 카카오 등 34개 기업·기관이 참여하는 '모두의 AI' 개발 추진 / 현재 ▸ 베스핀글로벌의 공공 AI 계약금액이 123억원 규모로 확대",
-    "수치로 확인한 AI 에이전트 도입의 실제 성과. 한국수력원자력 '하이누리' 도입으로 자료 검토 시간 90% 단축 / 국민소통플랫폼 '모두의 광장'에서 국민 의견 181만건 처리 / 베스핀글로벌이 조달청 디지털전문서비스 AI 부문에서 17건 계약 체결",
-    "업무 완료율 중심으로 평가받는 AI 에이전트의 과제. 카카오는 연말 정식 출시를 거쳐 월간 활성 이용자 500만명 달성 목표 / 베스핀글로벌은 AI 운영비와 담당자의 수정량을 포함한 비용 평가 강조 / 위험도가 높은 대외 발송과 데이터 변경에는 담당자의 승인 절차 유지"
+    "스스로 일 마치는 AI 에이전트.",
+    "단순 답변 넘어 업무 완결로 도약. AWS, 라스베이거스서 업무 대행 서비스 퀵 공개 / 카카오, 식당 예약까지 스스로 끝내는 에이전트 개발 / 질문 답변 도구에서 스스로 업무 완결하는 주체로 진화",
+    "분절된 시스템 한계에 맞춘 전환. 과거 ▸ 부서별 분절 시스템 탓에 수작업 취합 한계 / 2026년 ▸ 부서 경계 허무는 업무형 AI 확산 / 2027년 ▸ 개인 맞춤형 1인 1에이전트 단계적 도입",
+    "수치로 확인하는 변화의 규모. 기업 일상 업무의 최소 절반 이상 AI 위임 관측 / 모두의 AI 개발 참여 기업·기관 총 34곳 / 카카오 모두의 AI 정식 출시 목표 이용자 500만명",
+    "통제권 설계와 비용 대비 성과가 관건. 인간은 고위험 판단 집중하고 통제자 역할 수행 / 구형 소프트웨어 대신 생산성 AI로 투자 이동 / 실제 업무 완료율과 투자수익률 확보가 도입 과제"
   ],
   "image_paths": [
-    "cards/20261218/draft04_01.png",
-    "cards/20261218/draft04_02.png",
-    "cards/20261218/draft04_03.png",
-    "cards/20261218/draft04_04.png",
-    "cards/20261218/draft04_05.png"
+    "cards/20261219/draft04_01.png",
+    "cards/20261219/draft04_02.png",
+    "cards/20261219/draft04_03.png",
+    "cards/20261219/draft04_04.png",
+    "cards/20261219/draft04_05.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261218/draft04_01.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261218/draft04_02.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261218/draft04_03.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261218/draft04_04.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261218/draft04_05.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261219/draft04_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261219/draft04_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261219/draft04_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261219/draft04_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261219/draft04_05.png"
   ],
-  "created_at": "2026-12-18T10:19:00+09:00"
+  "created_at": "2026-12-19T10:07:00+09:00"
 }

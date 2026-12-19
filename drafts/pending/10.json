@@ -1,105 +1,105 @@
 {
   "number": 10,
   "keyword": "KBO",
-  "title": "KBO, Japan's Next Base Sign Deal to Build and Operate KBO Training Center",
-  "source": "Maeil Business Newspaper",
-  "link": "https://www.mk.co.kr/en/sports/12237141",
-  "series_title": "KBO, 부산에 첨단 훈련 센터 짓는다",
+  "title": "KBO에서 얼마나 잘했으면… 50홈런 158타점 괴물 타자, 美 언론도 빅리그 복귀 가능성 주목",
+  "source": "OSEN on MSN",
+  "link": "https://www.msn.com/ko-kr/sports/basketball/kbo에서-얼마나-잘했으면-50홈런-158타점-괴물-타자-美-언론도-빅리그-복귀-가능성-주목/ar-AA2jU4KT",
+  "series_title": "디아즈, 만루포로 타점 2위 도약",
   "used_model": "gemini-3.5-flash-lite",
   "article_count": 3,
-  "article_chars": 7369,
+  "article_chars": 2890,
   "warnings": [
     "기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요."
   ],
   "card_titles": [
-    "KBO, 부산에 첨단 훈련 센터 짓는다",
-    "부산 기장에 첨단 연구소 설립",
-    "미일 기관 방문해 전문성 검토",
-    "분석 기술로 맞춤형 훈련 지원",
-    "유소년 육성 프로그램 적용 확대"
+    "디아즈, 만루포로 타점 2위 도약",
+    "키움전 만루홈런으로 15대2 대승 견인",
+    "전년도 부담 털어내고 후반기 반등 성공",
+    "시즌 홈런 21개와 타점 단독 2위 기록",
+    "미국 언론까지 주목하는 빅리그 복귀 시선"
   ],
-  "caption": "📌 KBO, 부산에 첨단 훈련 센터 짓는다\n생체역학 기반 선수 육성 시설 'KBO 넥스트레벨랩' 조성\n\n✔️ 부산 기장에 첨단 연구소 설립\n✔️ 미일 기관 방문해 전문성 검토\n✔️ 분석 기술로 맞춤형 훈련 지원\n✔️ 유소년 육성 프로그램 적용 확대\n\n💬 메타아재 한마디: 과학적 데이터로 한국 야구 미래를 키운다\n🗞️ 출처: 매일경제 · 2026-12-18 / CHOSUNBIZ · 2026-12-17 / 스타뉴스 · 2026-12-17\n📷 사진: 작자 미상 / Public domain / Wikimedia Commons\n\n#메타아재 #스포츠야구 #카드뉴스 #뉴스정리 #KBO #넥스트베이스",
+  "caption": "📌 디아즈, 만루포로 타점 2위 도약\n50홈런 타자의 부활과 빅리그 복귀 가능성\n\n✔️ 키움전 만루홈런으로 15대2 대승 견인\n✔️ 전년도 부담 털어내고 후반기 반등 성공\n✔️ 시즌 홈런 21개와 타점 단독 2위 기록\n✔️ 미국 언론까지 주목하는 빅리그 복귀 시선\n\n💬 메타아재 한마디: 위기를 극복한 괴물 타자의 진가\n🗞️ 출처: OSEN · 2026-12-18 / 머니투데이 · 2026-08-28 / 마이데일리 · 2026-08-04\n📷 사진: Bryan Green / CC BY-SA 2.0 / Wikimedia Commons\n📷 사진: Trainholic / CC BY-SA 4.0 / Wikimedia Commons\n\n#메타아재 #스포츠 #카드뉴스 #뉴스정리 #르윈디아즈 #삼성라이온즈",
   "reels": {
     "headline": [
-      "부산 기장에 짓는다",
-      "KBO 첨단 훈련 센터"
+      "삼성 디아즈 만루포",
+      "타점 2위·미국도 주목"
     ],
     "sentences": [
       {
-        "text": "KBO가 일본 넥스트베이스와 손잡고 부산 기장에 생체역학 기반 선수 육성 시설을 구축합니다.",
+        "text": "삼성 라이온즈의 르윈 디아즈 선수가 키움전에서 시즌 21호 만루홈런을 터뜨렸습니다.",
         "caption": [
-          "부산 기장에 짓는다",
-          "KBO 첨단 훈련 센터"
+          "디아즈 만루홈런 폭발",
+          "키움전 15대2 대승 견인"
         ],
-        "emotion": "happy",
-        "badge": "부산 기장"
+        "emotion": "surprised",
+        "badge": "21호 만루홈런"
       },
       {
-        "text": "지난 17일 KBO가 넥스트베이스와 협약을 체결하고 부산 기장 야구센터 실내에 연구소를 상시 구축하기로 했어요.",
+        "text": "이 홈런은 비거리 130m를 기록하며 팀의 15대2 대승과 4연승을 이끌었어요.",
         "caption": [
-          "17일 협약 체결 발표",
-          "실내 연구소 상시 구축"
+          "비거리 130m 대형 홈런",
+          "팀의 4연승 이끌어"
+        ],
+        "emotion": "happy",
+        "badge": "비거리 130m"
+      },
+      {
+        "text": "지난 시즌 50홈런과 158타점을 기록했던 디아즈는 올해 초 부진으로 7번 타순까지 내려갔습니다.",
+        "caption": [
+          "지난 시즌 50홈런",
+          "올해 초 7번 타순까지"
         ],
         "emotion": "thinking",
-        "badge": "17일 협약"
+        "badge": "50홈런 158타점"
       },
       {
-        "text": "작년 KBO가 미국과 일본의 전문 기관 운영 방식을 검토한 끝에 지리적 접근성과 투수 육성 특화 조건을 반영했습니다.",
+        "text": "하지만 생각을 줄이고 존에 집중하면서 후반기 반등에 성공해 타점 단독 2위에 올랐습니다.",
         "caption": [
-          "미일 전문 기관 검토",
-          "투수 육성 특화 조건"
-        ],
-        "emotion": "serious",
-        "badge": "미·일 전문 기관"
-      },
-      {
-        "text": "앞으로 투구와 타격 동작을 분석해 결과를 개별 맞춤형 훈련에 즉시 적용할 예정입니다.",
-        "caption": [
-          "투구·타격 동작 분석",
-          "맞춤형 훈련 즉시 적용"
+          "후반기 극적인 반등",
+          "타점 단독 2위 도약"
         ],
         "emotion": "smile",
-        "badge": "맞춤형 훈련"
+        "badge": "타점 102점"
       },
       {
-        "text": "2026년 상반기 육성 프로그램 참가 선수부터 운영을 시작해 대상 선수를 순차적으로 확대합니다.",
+        "text": "이런 맹활약 속에 미국 언론에서도 빅리그 복귀 가능성을 주목하고 있습니다.",
         "caption": [
-          "2026년 상반기 시작",
-          "참가 선수 순차 확대"
+          "미국 언론까지 주목",
+          "빅리그 복귀 가능성"
         ],
-        "emotion": "happy",
-        "badge": "2026년 상반기"
+        "emotion": "surprised",
+        "badge": "미국 언론 주목"
       }
     ],
-    "credit": "자료: Maeil Business Newspaper",
+    "credit": "자료: OSEN on MSN",
     "source": "ai",
     "used_model": "gemini-3.5-flash-lite",
     "backgrounds": [
-      "cards/20261218/draft10_bg1.jpg",
-      "cards/20261218/draft10_bg2.jpg",
-      "cards/20261218/draft10_bg3.jpg"
+      "cards/20261219/draft10_bg1.jpg",
+      "cards/20261219/draft10_bg2.jpg",
+      "cards/20261219/draft10_bg3.jpg"
     ]
   },
   "alt_texts": [
-    "KBO, 부산에 첨단 훈련 센터 짓는다.",
-    "부산 기장에 첨단 연구소 설립. KBO가 17일 넥스트베이스와 협약 체결 발표 / 부산 기장 야구센터 실내에 연구소 상시 구축 / 허구연 총재와 나카오 신이치 CEO 협약식 참석",
-    "미일 기관 방문해 전문성 검토. 작년 ▸ KBO가 미·일 전문 기관 운영 방식 검토 / 다년간 쌓아온 선수 분석과 훈련 전문성 고려 / 지리적 접근성과 투수 육성 특화 조건 반영",
-    "분석 기술로 맞춤형 훈련 지원. KBO ▸ 투구·타격 동작 및 신체 능력 측정 분석 / KBO ▸ 분석 결과를 개별 맞춤형 훈련에 즉시 적용 / 넥스트베이스 ▸ 한국 야구계와 교류 협력 본격 확대",
-    "유소년 육성 프로그램 적용 확대. 내년 상반기 육성 프로그램 참가 선수 대상 운영 / KIA 이의리와 한화 김서현 등 구단 선수 참여 / 향후 훈련 대상 선수를 순차적으로 확대할 예정"
+    "디아즈, 만루포로 타점 2위 도약.",
+    "키움전 만루홈런으로 15대2 대승 견인. 28일 키움전 6회초 2사 만루 찬스 / 원종현의 슬라이더를 쳐 비거리 130m 홈런 / 5타수 2안타 5타점으로 팀의 4연승 이끌어",
+    "전년도 부담 털어내고 후반기 반등 성공. 지난 시즌 50홈런 158타점으로 강력한 활약 / 올해 기대치에 주춤하며 7번 타순까지 하락 / 생각을 줄이고 존에 집중해 해결사 본능 증명",
+    "시즌 홈런 21개와 타점 단독 2위 기록. 시즌 21호 홈런으로 장타력 과시 / 102타점으로 힐리어드 밀어내고 타점 2위 / 오스틴 딘과 7타점 차이로 선두 추격",
+    "미국 언론까지 주목하는 빅리그 복귀 시선. 미국 스포팅 뉴스에서 빅리그 복귀 언급 / 박진만 감독의 기대 속 중심타선 맹활약 / 남은 경기 냉정하게 승부 이어갈 전망"
   ],
   "image_paths": [
-    "cards/20261218/draft10_01.png",
-    "cards/20261218/draft10_02.png",
-    "cards/20261218/draft10_03.png",
-    "cards/20261218/draft10_04.png",
-    "cards/20261218/draft10_05.png"
+    "cards/20261219/draft10_01.png",
+    "cards/20261219/draft10_02.png",
+    "cards/20261219/draft10_03.png",
+    "cards/20261219/draft10_04.png",
+    "cards/20261219/draft10_05.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261218/draft10_01.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261218/draft10_02.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261218/draft10_03.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261218/draft10_04.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261218/draft10_05.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261219/draft10_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261219/draft10_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261219/draft10_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261219/draft10_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261219/draft10_05.png"
   ],
-  "created_at": "2026-12-18T10:34:13+09:00"
+  "created_at": "2026-12-19T10:22:44+09:00"
 }

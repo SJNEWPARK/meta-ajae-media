@@ -1,105 +1,105 @@
 {
   "number": 10,
   "keyword": "KBO",
-  "title": "KBO에서 얼마나 잘했으면… 50홈런 158타점 괴물 타자, 美 언론도 빅리그 복귀 가능성 주목",
-  "source": "OSEN on MSN",
-  "link": "https://www.msn.com/ko-kr/sports/basketball/kbo에서-얼마나-잘했으면-50홈런-158타점-괴물-타자-美-언론도-빅리그-복귀-가능성-주목/ar-AA2jU4KT",
-  "series_title": "디아즈, 만루포로 타점 2위 도약",
+  "title": "KBO, 2027년 공인 배트 내년 1월 신청 접수 받는다",
+  "source": "매일경제 on MSN",
+  "link": "https://www.msn.com/ko-kr/news/other/kbo-2027년-공인-배트-내년-1월-신청-접수-받는다/ar-AA2jVSAl",
+  "series_title": "KBO, 2027년 공인 배트 접수 시작",
   "used_model": "gemini-3.5-flash-lite",
   "article_count": 3,
-  "article_chars": 2890,
+  "article_chars": 1590,
   "warnings": [
     "기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요."
   ],
   "card_titles": [
-    "디아즈, 만루포로 타점 2위 도약",
-    "키움전 만루홈런으로 15대2 대승 견인",
-    "전년도 부담 털어내고 후반기 반등 성공",
-    "시즌 홈런 21개와 타점 단독 2위 기록",
-    "미국 언론까지 주목하는 빅리그 복귀 시선"
+    "KBO, 2027년 공인 배트 접수 시작",
+    "내년 1월 4일부터 공인 배트 1차 접수",
+    "단계별 접수 일정과 샘플 제출 방식",
+    "업체 준비 사항과 공식 신청 양식",
+    "강남구 KBO 사무국 접수와 향후 절차"
   ],
-  "caption": "📌 디아즈, 만루포로 타점 2위 도약\n50홈런 타자의 부활과 빅리그 복귀 가능성\n\n✔️ 키움전 만루홈런으로 15대2 대승 견인\n✔️ 전년도 부담 털어내고 후반기 반등 성공\n✔️ 시즌 홈런 21개와 타점 단독 2위 기록\n✔️ 미국 언론까지 주목하는 빅리그 복귀 시선\n\n💬 메타아재 한마디: 위기를 극복한 괴물 타자의 진가\n🗞️ 출처: OSEN · 2026-12-18 / 머니투데이 · 2026-08-28 / 마이데일리 · 2026-08-04\n📷 사진: Bryan Green / CC BY-SA 2.0 / Wikimedia Commons\n📷 사진: Trainholic / CC BY-SA 4.0 / Wikimedia Commons\n\n#메타아재 #스포츠 #카드뉴스 #뉴스정리 #르윈디아즈 #삼성라이온즈",
+  "caption": "📌 KBO, 2027년 공인 배트 접수 시작\n내년 1월 4일부터 단계별 절차 돌입\n\n✔️ 내년 1월 4일부터 공인 배트 1차 접수\n✔️ 단계별 접수 일정과 샘플 제출 방식\n✔️ 업체 준비 사항과 공식 신청 양식\n✔️ 강남구 KBO 사무국 접수와 향후 절차\n\n💬 메타아재 한마디: 1월 4일부터 1차 이메일 접수가 시작된다\n🗞️ 출처: 매일경제 on MSN · 2026-12-19 / 스페셜타임스 · 2026-12-18 / 머니투데이 · 2026-12-18\n📷 사진: Trainholic / CC BY-SA 3.0 / Wikimedia Commons\n📷 사진: The original uploader was Anetode at Eng / CC BY 2.0 / Wikimedia Commons\n\n#메타아재 #스포츠정책 #카드뉴스 #뉴스정리 #KBO한국야구위원회",
   "reels": {
     "headline": [
-      "삼성 디아즈 만루포",
-      "타점 2위·미국도 주목"
+      "KBO 2027 공인 배트",
+      "내년 1월 4일 접수 시작"
     ],
     "sentences": [
       {
-        "text": "삼성 라이온즈의 르윈 디아즈 선수가 키움전에서 시즌 21호 만루홈런을 터뜨렸습니다.",
+        "text": "KBO가 2027년도 공인 배트 신청 접수를 단계별로 진행한다고 밝혔습니다.",
         "caption": [
-          "디아즈 만루홈런 폭발",
-          "키움전 15대2 대승 견인"
-        ],
-        "emotion": "surprised",
-        "badge": "21호 만루홈런"
-      },
-      {
-        "text": "이 홈런은 비거리 130m를 기록하며 팀의 15대2 대승과 4연승을 이끌었어요.",
-        "caption": [
-          "비거리 130m 대형 홈런",
-          "팀의 4연승 이끌어"
-        ],
-        "emotion": "happy",
-        "badge": "비거리 130m"
-      },
-      {
-        "text": "지난 시즌 50홈런과 158타점을 기록했던 디아즈는 올해 초 부진으로 7번 타순까지 내려갔습니다.",
-        "caption": [
-          "지난 시즌 50홈런",
-          "올해 초 7번 타순까지"
+          "KBO 2027 공인 배트",
+          "단계별 접수 진행 발표"
         ],
         "emotion": "thinking",
-        "badge": "50홈런 158타점"
+        "badge": "2027년 배트"
       },
       {
-        "text": "하지만 생각을 줄이고 존에 집중하면서 후반기 반등에 성공해 타점 단독 2위에 올랐습니다.",
+        "text": "승인을 희망하는 업체는 내년 1월 4일부터 이메일로 1차 서류를 제출해야 해요.",
         "caption": [
-          "후반기 극적인 반등",
-          "타점 단독 2위 도약"
+          "내년 1월 4일 시작",
+          "이메일 1차 서류 제출"
+        ],
+        "emotion": "serious",
+        "badge": "1월 4일 시작"
+      },
+      {
+        "text": "1차 이메일 접수는 1월 20일 오후 3시에 마감됩니다.",
+        "caption": [
+          "1월 20일 오후 3시",
+          "1차 이메일 접수 마감"
+        ],
+        "emotion": "serious",
+        "badge": "1월 20일 마감"
+      },
+      {
+        "text": "결국 사전 신청이 완료된 업체를 대상으로 지정된 일시에 샘플 배트 검증이 이뤄집니다.",
+        "caption": [
+          "사전 신청 업체 대상",
+          "샘플 배트 검증 진행"
         ],
         "emotion": "smile",
-        "badge": "타점 102점"
+        "badge": "샘플 검증"
       },
       {
-        "text": "이런 맹활약 속에 미국 언론에서도 빅리그 복귀 가능성을 주목하고 있습니다.",
+        "text": "자세한 양식은 KBO 공식 홈페이지에서 다운로드할 수 있으니 참고하세요.",
         "caption": [
-          "미국 언론까지 주목",
-          "빅리그 복귀 가능성"
+          "공식 홈페이지 확인",
+          "상세 양식 다운로드 가능"
         ],
-        "emotion": "surprised",
-        "badge": "미국 언론 주목"
+        "emotion": "smile",
+        "badge": "공식 홈페이지"
       }
     ],
-    "credit": "자료: OSEN on MSN",
+    "credit": "자료: 매일경제 on MSN",
     "source": "ai",
     "used_model": "gemini-3.5-flash-lite",
     "backgrounds": [
-      "cards/20261219/draft10_bg1.jpg",
-      "cards/20261219/draft10_bg2.jpg",
-      "cards/20261219/draft10_bg3.jpg"
+      "cards/20261220/draft10_bg1.jpg",
+      "cards/20261220/draft10_bg2.jpg",
+      "cards/20261220/draft10_bg3.jpg"
     ]
   },
   "alt_texts": [
-    "디아즈, 만루포로 타점 2위 도약.",
-    "키움전 만루홈런으로 15대2 대승 견인. 28일 키움전 6회초 2사 만루 찬스 / 원종현의 슬라이더를 쳐 비거리 130m 홈런 / 5타수 2안타 5타점으로 팀의 4연승 이끌어",
-    "전년도 부담 털어내고 후반기 반등 성공. 지난 시즌 50홈런 158타점으로 강력한 활약 / 올해 기대치에 주춤하며 7번 타순까지 하락 / 생각을 줄이고 존에 집중해 해결사 본능 증명",
-    "시즌 홈런 21개와 타점 단독 2위 기록. 시즌 21호 홈런으로 장타력 과시 / 102타점으로 힐리어드 밀어내고 타점 2위 / 오스틴 딘과 7타점 차이로 선두 추격",
-    "미국 언론까지 주목하는 빅리그 복귀 시선. 미국 스포팅 뉴스에서 빅리그 복귀 언급 / 박진만 감독의 기대 속 중심타선 맹활약 / 남은 경기 냉정하게 승부 이어갈 전망"
+    "KBO, 2027년 공인 배트 접수 시작.",
+    "내년 1월 4일부터 공인 배트 1차 접수. KBO가 2027년 공인 배트 신청 접수 발표 / 승인 희망 업체는 1월 4일부터 서류 제출 / 공인신청서 등 필요서류를 이메일로 1차 제출",
+    "단계별 접수 일정과 샘플 제출 방식. 1월 20일 오후 3시에 1차 이메일 접수 마감 / 사전 신청 업체를 대상으로 일시 개별 통보 / 안내받은 일시까지 사무국 접수처로 택배 제출",
+    "업체 준비 사항과 공식 신청 양식. 신청 희망 업체는 KBO 공식 홈페이지 방문 / 2027년 배트 공인 신청서 양식 다운로드 가능 / 기타 자세한 사항은 담당 이메일로 문의 접수",
+    "강남구 KBO 사무국 접수와 향후 절차. 서울시 강남구 강남대로 278 KBO 사무국 활용 / 사전 신청 완료된 업체 대상으로 후속 절차 진행 / 지정된 일시까지 샘플 배트 검증 절차 이행 예정"
   ],
   "image_paths": [
-    "cards/20261219/draft10_01.png",
-    "cards/20261219/draft10_02.png",
-    "cards/20261219/draft10_03.png",
-    "cards/20261219/draft10_04.png",
-    "cards/20261219/draft10_05.png"
+    "cards/20261220/draft10_01.png",
+    "cards/20261220/draft10_02.png",
+    "cards/20261220/draft10_03.png",
+    "cards/20261220/draft10_04.png",
+    "cards/20261220/draft10_05.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261219/draft10_01.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261219/draft10_02.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261219/draft10_03.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261219/draft10_04.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261219/draft10_05.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261220/draft10_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261220/draft10_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261220/draft10_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261220/draft10_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261220/draft10_05.png"
   ],
-  "created_at": "2026-12-19T10:22:44+09:00"
+  "created_at": "2026-12-20T09:36:36+09:00"
 }

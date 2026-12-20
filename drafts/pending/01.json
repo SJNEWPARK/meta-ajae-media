@@ -1,121 +1,107 @@
 {
   "number": 1,
   "keyword": "경제",
-  "title": "\"102만명 태어난 71년생, 10만명 어디 갔나?\" 55세 동갑내기 92만명[주말의 통계]",
-  "source": "파이낸셜뉴스",
-  "link": "https://www.fnnews.com/section/002008000",
-  "series_title": "사라지던 추억의 버블티, 소비자가 직접 살려냈다",
+  "title": "日-대만 경제프레임워크협정 체결…단교 후 첫 포괄적 경협문서",
+  "source": "연합뉴스",
+  "link": "https://www.yna.co.kr/view/AKR20261217096600009",
+  "series_title": "단교 후 첫 포괄적 경협 체결",
   "used_model": "gemini-3.8-flash",
-  "article_count": 1,
-  "article_chars": 6204,
+  "article_count": 2,
+  "article_chars": 2485,
   "warnings": [
-    "1장(표지) 제목이 26자로 길다. 22자 이내로 줄인다.",
-    "1장(표지) subtitle이 33자로 길다. 30자 이내로 줄인다.",
-    "2장 제목이 28자로 길다. 22자 이내로 줄인다.",
-    "2장 bullet '12월 1~15일 동일 점포 매출 전년 동기 대비 100% 증가'이 35자로 길다. 28자 이내로 줄인다.",
-    "3장 제목이 26자로 길다. 22자 이내로 줄인다.",
-    "3장 bullet '2026년 9월 ▸ 대학생 팬 계정 개설로 살리기 운동 점화'이 33자로 길다. 28자 이내로 줄인다.",
-    "3장의 숫자 '2020'을(를) 기사 원문에서 그대로 찾을 수 없다. 기사 표기대로 고치거나 뺀다.",
-    "4장 제목이 26자로 길다. 22자 이내로 줄인다.",
-    "4장 bullet '2496만 회 ▸ 공감 소비 흐름 이끈 이삭토스트 영상 조회수'이 34자로 길다. 28자 이내로 줄인다.",
-    "5장 제목이 26자로 길다. 22자 이내로 줄인다.",
-    "5장 bullet '무리한 출점 자제하며 2027년 제2 전성기 맞이 준비 방침'이 33자로 길다. 28자 이내로 줄인다."
+    "3장 bullet '1972년 ▸ 단교 후 양측 교류 창구 설립해 실무 교섭 유지'이 34자로 길다. 28자 이내로 줄인다.",
+    "3장 bullet '2021년 ▸ 대만의 CPTPP 가입 신청 후 중국 반대 직면'이 34자로 길다. 28자 이내로 줄인다.",
+    "3장 bullet '작년 11월 ▸ 일본 총리의 유사시 개입 시사 발언 후 갈등'이 33자로 길다. 28자 이내로 줄인다."
   ],
   "card_titles": [
-    "사라지던 추억의 버블티, 소비자가 직접 살려냈다",
-    "보름 만에 작년 12월 전체 매출 뛰어넘은 아마스빈",
-    "팬 계정 개설에서 시작된 폐점 매장의 극적 회생",
-    "수치로 입증된 2030 공감 소비 신드롬의 위력",
-    "화제성 기댄 확장 대신 내실 다지며 전성기 준비"
+    "단교 후 첫 포괄적 경협 체결",
+    "도쿄서 포괄적 경제협정 서명",
+    "중국 반발 속 돌파구 마련",
+    "숫자로 확인하는 협정 성과",
+    "글로벌 반도체 공급망 재편"
   ],
-  "caption": "📌 사라지던 추억의 버블티, 소비자가 직접 살려냈다\n2030세대의 자발적 응원으로 아마스빈 매출이 두 배 급증함\n\n✔️ 보름 만에 작년 12월 전체 매출 뛰어넘은 아마스빈\n✔️ 팬 계정 개설에서 시작된 폐점 매장의 극적 회생\n✔️ 수치로 입증된 2030 공감 소비 신드롬의 위력\n✔️ 화제성 기댄 확장 대신 내실 다지며 전성기 준비\n\n💬 메타아재 한마디: 진심 어린 추억이 위기의 브랜드를 다시 일으켰다\n🗞️ 출처: 파이낸셜뉴스 · 2026-12-18\n※ 투자 권유가 아닌 정보 제공 목적입니다\n📷 사진: Oqmilteashop / CC BY-SA 3.0 / Wikimedia Commons\n📷 사진: Instagram / Wikimedia Foundation / Public domain / Wikimedia Commons\n\n#메타아재 #경제 #카드뉴스 #뉴스정리 #아마스빈운영사비케이컴퍼니 #2030소비자",
+  "caption": "📌 단교 후 첫 포괄적 경협 체결\n일본과 대만이 경제프레임워크협정을 체결함\n\n✔️ 도쿄서 포괄적 경제협정 서명\n✔️ 중국 반발 속 돌파구 마련\n✔️ 숫자로 확인하는 협정 성과\n✔️ 글로벌 반도체 공급망 재편\n\n💬 메타아재 한마디: 반도체 공급망 밀착이 동북아 정세의 새 변수다.\n🗞️ 출처: 연합뉴스 · 2026-12-17 / 파이낸셜뉴스 · 2026-12-17\n📷 사진: Hogweard / CC BY-SA 3.0 / Wikimedia Commons\n📷 사진: Solomon203 / CC BY-SA 4.0 / Wikimedia Commons\n📷 사진: Immediate source: MOFA/Japanese Embassy  / CC BY 4.0 / Wikimedia Commons\n📷 사진: 毛貓大少爺 / CC BY-SA 2.0 / Wikimedia Commons\n📷 사진: 작자 미상 / CC BY-SA 3.0 / Wikimedia Commons\n\n#메타아재 #국제 #카드뉴스 #뉴스정리 #스미슈조일본대만교류협회회장 #셰창팅대만일본관계협회회장",
   "reels": {
     "headline": [
-      "사라지던 버블티의 반전",
-      "소비자가 살린 아마스빈"
+      "日-대만 1972년 단교 후",
+      "첫 포괄적 경제협정 체결"
     ],
     "sentences": [
       {
-        "text": "한때 304곳이던 아마스빈 매장이 경쟁 심화로 104곳까지 줄었습니다.",
+        "text": "일본과 대만이 1972년 단교 이후 처음으로 포괄적 경제협력 협정을 맺었습니다.",
         "caption": [
-          "매장 304곳에서",
-          "104곳으로 급감"
-        ],
-        "emotion": "serious",
-        "badge": "매장 104곳"
-      },
-      {
-        "text": "그런데 지난 9월 대학생들이 팬 계정을 만들며 살리기 운동을 시작했어요.",
-        "caption": [
-          "대학생 팬 계정으로",
-          "시작된 살리기 운동"
-        ],
-        "emotion": "thinking",
-        "badge": "팬 계정 개설"
-      },
-      {
-        "text": "이 때문에 12월 상반기 동일 점포 매출이 전년 동기 대비 100% 이상 늘었습니다.",
-        "caption": [
-          "12월 상반기 매출",
-          "전년비 100% 이상 증가"
+          "日·대만 1972년 단교 후",
+          "첫 포괄적 경제협정 체결"
         ],
         "emotion": "surprised",
-        "badge": "매출 100%↑"
+        "badge": "1972년 단교 후"
       },
       {
-        "text": "결국 폐점을 번복한 경북대점까지 다시 문을 열었습니다.",
+        "text": "도쿄에서 열린 제50회 회의에서 양측은 EFA를 포함해 총 4개 협정에 서명했어요.",
         "caption": [
-          "폐점 번복하고",
-          "다시 문 연 경북대점"
+          "도쿄 제50회 회의서",
+          "EFA 등 4개 협정 서명"
+        ],
+        "emotion": "thinking",
+        "badge": "50회 · 4개 협정"
+      },
+      {
+        "text": "이 협정으로 디지털 무역 등 5개 우선 분야와 반도체 공급망 협력을 추진합니다.",
+        "caption": [
+          "디지털 무역 등 5개 분야",
+          "반도체 공급망 협력 결합"
         ],
         "emotion": "happy",
-        "badge": "경북대점 재개"
+        "badge": "5개 협력 분야"
       },
       {
-        "text": "본사는 무리한 확장 대신 2027년 제2의 전성기를 준비할 방침입니다.",
+        "text": "대만 측은 세계 경제와 공급망에서 맡은 핵심 역할을 다시 입증했다고 밝혔습니다.",
         "caption": [
-          "내실 다지며",
-          "2027년 전성기 준비"
+          "대만 공급망 핵심 역할",
+          "다시 한번 입증한 성과"
         ],
         "emotion": "smile",
-        "badge": "2027년 준비"
+        "badge": "공급망 핵심 역할"
+      },
+      {
+        "text": "하지만 중국의 하나의 중국 원칙 반발에 따른 외교적 갈등도 주시받고 있어요.",
+        "caption": [
+          "하나의 중국 원칙 반발",
+          "외교적 갈등 주시"
+        ],
+        "emotion": "worried",
+        "badge": "외교 갈등 주시"
       }
     ],
-    "credit": "자료: 파이낸셜뉴스",
+    "credit": "자료: 연합뉴스",
     "source": "ai",
-    "used_model": "gemini-3.5-flash-lite",
+    "used_model": "gemini-3.8-flash",
     "backgrounds": [
-      "cards/20261219/draft01_bg1.jpg",
-      "cards/20261219/draft01_bg2.jpg",
-      "cards/20261219/draft01_bg3.jpg"
-    ],
-    "video_path": "reels/20261219/draft01.mp4",
-    "video_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261219/draft01.mp4",
-    "cover_path": "reels/20261219/draft01_cover.jpg",
-    "cover_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261219/draft01_cover.jpg",
-    "duration": 23.64,
-    "rendered_at": "2026-12-19T11:33:43+09:00"
+      "cards/20261220/draft01_bg1.jpg",
+      "cards/20261220/draft01_bg2.jpg",
+      "cards/20261220/draft01_bg3.jpg"
+    ]
   },
   "alt_texts": [
-    "사라지던 추억의 버블티, 소비자가 직접 살려냈다.",
-    "보름 만에 작년 12월 전체 매출 뛰어넘은 아마스빈. 12월 1~15일 동일 점포 매출 전년 동기 대비 100% 증가 / 소비자 자발적 방문으로 평일에도 주말 수준 인파 집중 / 점포 주문 폭주로 본사 창고 직접 방문 수령 사태 발생",
-    "팬 계정 개설에서 시작된 폐점 매장의 극적 회생. 2008년 ▸ 부산 서면 1호점으로 출발해 전성기 누림 / 2020년 이후 ▸ 매장 수 304곳에서 104곳으로 급감 / 2026년 9월 ▸ 대학생 팬 계정 개설로 살리기 운동 점화",
-    "수치로 입증된 2030 공감 소비 신드롬의 위력. 150% 이상 ▸ 12월 상반기 배달 매출의 전년비 폭증률 / 7배 ▸ 전월 대비 신규 가맹 개설 문의 급증 규모 / 2496만 회 ▸ 공감 소비 흐름 이끈 이삭토스트 영상 조회수",
-    "화제성 기댄 확장 대신 내실 다지며 전성기 준비. 폐점 번복한 경북대점 재개처럼 위기 점포 기사회생 확산 / 본사는 물류 안정화 위해 배송 차량 추가 투입과 채용 진행 / 무리한 출점 자제하며 2027년 제2 전성기 맞이 준비 방침"
+    "단교 후 첫 포괄적 경협 체결.",
+    "도쿄서 포괄적 경제협정 서명. 양측 교류 창구 회장이 도쿄 회의에서 EFA에 공식 서명 / 1972년 양국 단교 이후 서명한 첫 포괄적 경제협력문서 / 디지털 무역과 경제 회복력 등 5개 우선 분야 협력 추진",
+    "중국 반발 속 돌파구 마련. 1972년 ▸ 단교 후 양측 교류 창구 설립해 실무 교섭 유지 / 2021년 ▸ 대만의 CPTPP 가입 신청 후 중국 반대 직면 / 작년 11월 ▸ 일본 총리의 유사시 개입 시사 발언 후 갈등",
+    "숫자로 확인하는 협정 성과. 50회 ▸ 협정을 최종 타결한 무역경제회의의 개최 회차 / 4개 ▸ EFA와 세관 협력 MOU 등 서명한 협정 총수 / 2개 ▸ 협력 시너지를 낼 대만 반도체와 일본 소재 기술",
+    "글로벌 반도체 공급망 재편. 대만의 반도체 제조와 일본의 첨단 소재·장비 기술 결합 / 미국·영국에 이어 일본과의 제도적 경제 협력 연대 구축 / 중국의 '하나의 중국' 원칙 반발에 따른 외교 갈등 주시"
   ],
   "image_paths": [
-    "cards/20261219/draft01_01.png",
-    "cards/20261219/draft01_02.png",
-    "cards/20261219/draft01_03.png",
-    "cards/20261219/draft01_04.png",
-    "cards/20261219/draft01_05.png"
+    "cards/20261220/draft01_01.png",
+    "cards/20261220/draft01_02.png",
+    "cards/20261220/draft01_03.png",
+    "cards/20261220/draft01_04.png",
+    "cards/20261220/draft01_05.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261219/draft01_01.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261219/draft01_02.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261219/draft01_03.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261219/draft01_04.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261219/draft01_05.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261220/draft01_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261220/draft01_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261220/draft01_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261220/draft01_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261220/draft01_05.png"
   ],
-  "created_at": "2026-12-19T10:00:50+09:00"
+  "created_at": "2026-12-20T09:20:13+09:00"
 }

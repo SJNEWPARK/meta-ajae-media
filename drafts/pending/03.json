@@ -76,7 +76,13 @@
       "cards/20261220/draft03_bg1.jpg",
       "cards/20261220/draft03_bg2.jpg",
       "cards/20261220/draft03_bg3.jpg"
-    ]
+    ],
+    "video_path": "reels/20261220/draft03.mp4",
+    "video_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261220/draft03.mp4",
+    "cover_path": "reels/20261220/draft03_cover.jpg",
+    "cover_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261220/draft03_cover.jpg",
+    "duration": 29.01,
+    "rendered_at": "2026-12-20T11:19:54+09:00"
   },
   "alt_texts": [
     "AI가 백년 난제 연달아 풀자.",

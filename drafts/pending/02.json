@@ -80,7 +80,13 @@
       "cards/20261221/draft02_bg1.jpg",
       "cards/20261221/draft02_bg2.jpg",
       "cards/20261221/draft02_bg3.jpg"
-    ]
+    ],
+    "video_path": "reels/20261221/draft02.mp4",
+    "video_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261221/draft02.mp4",
+    "cover_path": "reels/20261221/draft02_cover.jpg",
+    "cover_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261221/draft02_cover.jpg",
+    "duration": 29.08,
+    "rendered_at": "2026-12-21T11:35:08+09:00"
   },
   "alt_texts": [
     "기업 100% \"기술 유출, 경제안보법 필요\".",

@@ -76,7 +76,13 @@
       "cards/20261221/draft01_bg1.jpg",
       "cards/20261221/draft01_bg2.jpg",
       "cards/20261221/draft01_bg3.jpg"
-    ]
+    ],
+    "video_path": "reels/20261221/draft01.mp4",
+    "video_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261221/draft01.mp4",
+    "cover_path": "reels/20261221/draft01_cover.jpg",
+    "cover_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261221/draft01_cover.jpg",
+    "duration": 24.39,
+    "rendered_at": "2026-12-21T11:33:28+09:00"
   },
   "alt_texts": [
     "한국은행 세종 이전 논쟁 격화.",

@@ -1,94 +1,94 @@
 {
   "number": 4,
   "keyword": "AI",
-  "title": "[AI 대격변 2026] 답변 넘어 업무 완결까지…AI 에이전트 시대 개막",
-  "source": "IT 조선 on MSN",
-  "link": "https://www.msn.com/ko-kr/news/other/ai-대격변-2026-답변-넘어-업무-완결까지-ai-에이전트-시대-개막/ar-AA2jNRes",
-  "series_title": "단순 답변서 업무 완결로",
+  "title": "AI 시대, 기업은 ‘열정’보다 ‘꼼꼼함’ 본다…15년 새 달라진 인재상 - 동아일보",
+  "source": "동아일보",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1GUHpsMm52Z1A1eTAyeUxacjdsanl2UWpGZkY4THVNMXpnTHpNdVE2M0dQbzk4ZHNWUnQxRVptR3BhMld3ak5pOW5tNVZLMER2TlpFYlNPSTk4bU5DOE8wSksxMlZ6NU42M29QWVZPYnRldmdWZnfSAWZBVV95cUxOenJ1M3ZHNmI5OTZLc0hYRDhmVXF1dzBWeGZld0RhYnNLYkpvX1UxNkpTV0lka01DR1M0THAzRmZlbmVMQ0puU1l1WFpUSmY4NVRtZzFYZlh1dF9HQ1dnWXFVWVRQWnc?oc=5",
+  "series_title": "대기업 95% 채용 기준 전면 개편",
   "used_model": "gemini-3.8-flash",
   "article_count": 3,
-  "article_chars": 4338,
+  "article_chars": 2688,
   "warnings": [],
   "card_titles": [
-    "단순 답변서 업무 완결로",
-    "질의응답 넘어 실행 주체로",
-    "문서 검색서 직접 실행으로",
-    "수치로 본 에이전트 성과",
-    "업무 여력 확보와 비용 검증"
+    "대기업 95% 채용 기준 전면 개편",
+    "기술보다 사람 잇는 소통 능력 중시",
+    "실무 검증 늘고 학벌 영향력 약화",
+    "채용 시장 흔드는 핵심 수치 셋",
+    "직무 적합성과 적응력 증명 필수"
   ],
-  "caption": "📌 단순 답변서 업무 완결로\n스스로 일 끝내는 AI 에이전트 개막\n\n✔️ 질의응답 넘어 실행 주체로\n✔️ 문서 검색서 직접 실행으로\n✔️ 수치로 본 에이전트 성과\n✔️ 업무 여력 확보와 비용 검증\n\n💬 메타아재 한마디: 답변보다 끝내는 실력이 몸값을 가른다\n🗞️ 출처: IT 조선 · 2026-12-17 / 데일리안 · 2026-10-14 / 블로터 · 2026-11-13\n※ 투자 권유가 아닌 정보 제공 목적입니다\n📷 사진: JPxG / Public domain / Wikimedia Commons\n\n#메타아재 #경제 #카드뉴스 #뉴스정리 #카카오 #베스핀글로벌",
+  "caption": "📌 대기업 95% 채용 기준 전면 개편\nAI 시대 신입 평가 1위는 협업 역량\n\n✔️ 기술보다 사람 잇는 소통 능력 중시\n✔️ 실무 검증 늘고 학벌 영향력 약화\n✔️ 채용 시장 흔드는 핵심 수치 셋\n✔️ 직무 적합성과 적응력 증명 필수\n\n💬 메타아재 한마디: 기계가 일할수록 소통하는 사람이 뜬다\n🗞️ 출처: ZD넷 코리아 · 경기일보 (2026.12.21)\n📷 사진: Qkaz / CC BY-SA 3.0 / Wikimedia Commons\n📷 사진: U.S. Fish and Wildlife Service Headquart / CC BY 2.0 / Wikimedia Commons\n\n#메타아재 #사회 #카드뉴스 #뉴스정리 #사람인 #국내284개기업",
   "reels": {
     "headline": [
-      "AI 에이전트 시대 개막",
-      "질문 넘어 업무 완결까지"
+      "대기업 95% 채용 기준 개편",
+      "신입 평가 1위 '협업 역량'"
     ],
     "sentences": [
       {
-        "text": "인공지능이 질문에 답하는 수준을 넘어 실제 업무를 스스로 완결하는 AI 에이전트 시대로 진화했습니다.",
+        "text": "사람인이 기업 284개사를 조사한 결과 대기업 94.7%가 AI 확산으로 채용 기준을 바꿨습니다.",
         "caption": [
-          "AI 에이전트 시대 개막",
-          "스스로 일 끝내는 AI"
-        ],
-        "emotion": "surprised",
-        "badge": "업무 완결 AI"
-      },
-      {
-        "text": "초기에는 내부 규정 검색에 그쳤지만, 이제는 행정시스템 조작과 예약 실행형으로 진화했어요.",
-        "caption": [
-          "문서 검색에서",
-          "직접 실행으로 진화"
+          "대기업 94.7% 채용 기준 변경",
+          "사람인 284개사 조사"
         ],
         "emotion": "thinking",
-        "badge": "직접 실행"
+        "badge": "대기업 94.7%"
       },
       {
-        "text": "실제로 한국수력원자력은 자료 검토 시간을 90% 단축했고, 베스핀글로벌은 공공 AI 조달 계약 17건을 체결했습니다.",
+        "text": "그런데 AI 시대에 가장 중요한 평가 역량 1위로 의사소통과 협업 능력이 꼽혔습니다.",
         "caption": [
-          "자료 검토 90% 단축",
-          "공공 조달 계약 17건"
+          "중요 평가 역량 1위",
+          "의사소통·협업 능력"
         ],
-        "emotion": "smile",
-        "badge": "90% 단축"
+        "emotion": "surprised",
+        "badge": "협업 52.5%"
       },
       {
-        "text": "카카오는 연말 정식 출시 후 MAU 500만 명 달성을 목표로 로드맵을 추진하고 있어요.",
+        "text": "이 때문에 직무 전문지식 평가와 AI 활용 능력 평가도 함께 강화되고 있어요.",
         "caption": [
-          "MAU 500만 명 목표",
-          "카카오 에이전트 출시"
+          "직무 전문지식 평가 강화",
+          "AI 활용 능력 평가"
         ],
-        "emotion": "happy",
-        "badge": "MAU 500만"
+        "emotion": "serious",
+        "badge": "전문지식 45.1%"
+      },
+      {
+        "text": "결국 출신 대학의 중요성은 낮아지고 대면 심층면접과 실무 과제 검증이 늘어납니다.",
+        "caption": [
+          "출신 대학 중요성 하락",
+          "심층면접·실무 검증 확대"
+        ],
+        "emotion": "worried",
+        "badge": "대학 중요도 ↓"
       }
     ],
-    "credit": "자료: IT 조선 on MSN",
+    "credit": "자료: 동아일보",
     "source": "ai",
     "used_model": "gemini-3.5-flash-lite",
     "backgrounds": [
-      "cards/20261220/draft04_bg1.jpg",
-      "cards/20261220/draft04_bg2.jpg",
-      "cards/20261220/draft04_bg3.jpg"
+      "cards/20261221/draft04_bg1.jpg",
+      "cards/20261221/draft04_bg2.jpg",
+      "cards/20261221/draft04_bg3.jpg"
     ]
   },
   "alt_texts": [
-    "단순 답변서 업무 완결로.",
-    "질의응답 넘어 실행 주체로. 질의응답 도구서 업무 완결 실행체로 진화 / 카카오, 대화 맥락 유지와 예약 대행 개발 / 베스핀글로벌, 공공기관 조달 계약 17건 체결",
-    "문서 검색서 직접 실행으로. 초기 ▸ 내부 규정과 업무 문서 검색에 집중 / 2026년 ▸ 보고서 작성과 행정시스템 조작 요구 / 2027년 ▸ 맞춤형 1인 1에이전트 도입 로드맵 추진",
-    "수치로 본 에이전트 성과. 총 34개사 ▸ 카카오 모두의 AI 참여 기업·기관 / 90% 단축 ▸ 한수원 AI 플랫폼 자료 검토 시간 / 181만건 ▸ 두 달간 소통플랫폼 처리 국민 의견",
-    "업무 여력 확보와 비용 검증. 단순 검색 축소로 전문가 실제 판단 시간 확보 / 작업 단축 외에 GPU 및 모델 사용료 고려 필요 / 카카오 연말 정식 출시 후 MAU 500만명 목표"
+    "대기업 95% 채용 기준 전면 개편.",
+    "기술보다 사람 잇는 소통 능력 중시. 사람인 284개사 대상 채용 조사 발표 / 대기업 94.7% 인재상 변화 응답 확인 / 평가 1위는 52.5% 얻은 소통·협업",
+    "실무 검증 늘고 학벌 영향력 약화. 기업 72.8% AI 활용 평가 도입 진행 / 서류 대신 면접과 실무 과제 검증 확대 / 기업 30.9% 출신 대학 중요도 하락 전망",
+    "채용 시장 흔드는 핵심 수치 셋. 직무 전문지식 평가 비중 45.1% 기록 / 신기술 학습 및 적응력 요구 32.7% 차지 / 기업 46.1% 학교 교육의 인재 양성 부족",
+    "직무 적합성과 적응력 증명 필수. 자기소개서보다 대면 심층면접 비중 상승 / 정량 스펙 대신 AI 검증 문제 해결 요구 / 기업별 맞춤형 실무 평가 전형 확대 추세"
   ],
   "image_paths": [
-    "cards/20261220/draft04_01.png",
-    "cards/20261220/draft04_02.png",
-    "cards/20261220/draft04_03.png",
-    "cards/20261220/draft04_04.png",
-    "cards/20261220/draft04_05.png"
+    "cards/20261221/draft04_01.png",
+    "cards/20261221/draft04_02.png",
+    "cards/20261221/draft04_03.png",
+    "cards/20261221/draft04_04.png",
+    "cards/20261221/draft04_05.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261220/draft04_01.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261220/draft04_02.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261220/draft04_03.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261220/draft04_04.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261220/draft04_05.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261221/draft04_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261221/draft04_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261221/draft04_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261221/draft04_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261221/draft04_05.png"
   ],
-  "created_at": "2026-12-20T09:30:38+09:00"
+  "created_at": "2026-12-21T10:03:48+09:00"
 }

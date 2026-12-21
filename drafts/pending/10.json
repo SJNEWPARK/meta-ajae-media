@@ -1,105 +1,94 @@
 {
   "number": 10,
   "keyword": "KBO",
-  "title": "KBO, 2027년 공인 배트 내년 1월 신청 접수 받는다",
-  "source": "매일경제 on MSN",
-  "link": "https://www.msn.com/ko-kr/news/other/kbo-2027년-공인-배트-내년-1월-신청-접수-받는다/ar-AA2jVSAl",
-  "series_title": "KBO, 2027년 공인 배트 접수 시작",
-  "used_model": "gemini-3.5-flash-lite",
-  "article_count": 3,
-  "article_chars": 1590,
-  "warnings": [
-    "기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요."
-  ],
+  "title": "삼성 164km 새 외인 SNS에 낯익은 이름이 한둘이 아니네…KBO 적응에 든든한 조력자 될까",
+  "source": "미주중앙일보",
+  "link": "https://www.koreadaily.com/article/20261220154025231",
+  "series_title": "삼성 새 외인 마타의 도전",
+  "used_model": "gemini-3.8-flash",
+  "article_count": 1,
+  "article_chars": 2123,
+  "warnings": [],
   "card_titles": [
-    "KBO, 2027년 공인 배트 접수 시작",
-    "내년 1월 4일부터 공인 배트 1차 접수",
-    "단계별 접수 일정과 샘플 제출 방식",
-    "업체 준비 사항과 공식 신청 양식",
-    "강남구 KBO 사무국 접수와 향후 절차"
+    "삼성 새 외인 마타의 도전",
+    "푸른 유니폼 입은 파이어볼러",
+    "빠른 적응 돕는 화려한 인맥",
+    "기록과 수치로 증명한 잠재력",
+    "실력 위에 더한 배움의 자세"
   ],
-  "caption": "📌 KBO, 2027년 공인 배트 접수 시작\n내년 1월 4일부터 단계별 절차 돌입\n\n✔️ 내년 1월 4일부터 공인 배트 1차 접수\n✔️ 단계별 접수 일정과 샘플 제출 방식\n✔️ 업체 준비 사항과 공식 신청 양식\n✔️ 강남구 KBO 사무국 접수와 향후 절차\n\n💬 메타아재 한마디: 1월 4일부터 1차 이메일 접수가 시작된다\n🗞️ 출처: 매일경제 on MSN · 2026-12-19 / 스페셜타임스 · 2026-12-18 / 머니투데이 · 2026-12-18\n📷 사진: Trainholic / CC BY-SA 3.0 / Wikimedia Commons\n📷 사진: The original uploader was Anetode at Eng / CC BY 2.0 / Wikimedia Commons\n\n#메타아재 #스포츠정책 #카드뉴스 #뉴스정리 #KBO한국야구위원회",
+  "caption": "📌 삼성 새 외인 마타의 도전\n164km 강속구 투수가 팀 우승 위해 KBO 입성\n\n✔️ 푸른 유니폼 입은 파이어볼러\n✔️ 빠른 적응 돕는 화려한 인맥\n✔️ 기록과 수치로 증명한 잠재력\n✔️ 실력 위에 더한 배움의 자세\n\n💬 메타아재 한마디: 164km 강속구보다 빛난 성실한 훈련 태도\n🗞️ 출처: 미주중앙일보(OSEN) · 2026-12-20\n📷 사진: Neoalpha / CC0 / Wikimedia Commons\n\n#메타아재 #스포츠 #카드뉴스 #뉴스정리 #브라이언마타 #삼성라이온즈",
   "reels": {
     "headline": [
-      "KBO 2027 공인 배트",
-      "내년 1월 4일 접수 시작"
+      "삼성 164km 새 외인",
+      "KBO 적응 든든할까"
     ],
     "sentences": [
       {
-        "text": "KBO가 2027년도 공인 배트 신청 접수를 단계별로 진행한다고 밝혔습니다.",
+        "text": "최고 구속 164km를 자랑하는 투수 브라이언 마타가 삼성 라이온즈 영입 추진 소식을 알렸습니다.",
         "caption": [
-          "KBO 2027 공인 배트",
-          "단계별 접수 진행 발표"
+          "최고 구속 164km",
+          "삼성 새 외인 영입 추진"
+        ],
+        "emotion": "surprised",
+        "badge": "164km"
+      },
+      {
+        "text": "마타의 SNS 팔로잉에는 전·현직 KBO 외인 투수 5명이 대거 포진해 있어 든든한 조력자가 될 전망입니다.",
+        "caption": [
+          "SNS 팔로잉에",
+          "KBO 외인 5명 포진"
         ],
         "emotion": "thinking",
-        "badge": "2027년 배트"
+        "badge": "5명"
       },
       {
-        "text": "승인을 희망하는 업체는 내년 1월 4일부터 이메일로 1차 서류를 제출해야 해요.",
+        "text": "쿠에바스와 아빌라 등 리그 경험자들과 두터운 친분을 자랑하며, 레예스와 코너를 통해 홈구장 공략 노하우 전수도 기대됩니다.",
         "caption": [
-          "내년 1월 4일 시작",
-          "이메일 1차 서류 제출"
+          "리그 경험자들과",
+          "두터운 친분 자랑"
         ],
         "emotion": "serious",
-        "badge": "1월 4일 시작"
+        "badge": ""
       },
       {
-        "text": "1차 이메일 접수는 1월 20일 오후 3시에 마감됩니다.",
+        "text": "직전 요미우리에서 1시즌을 소화해 아시아 무대 적응을 마쳤고, 팀 우승에 힘이 되겠다는 포부를 밝혔습니다.",
         "caption": [
-          "1월 20일 오후 3시",
-          "1차 이메일 접수 마감"
+          "요미우리 1시즌 소화",
+          "팀 우승 돕겠다는 포부"
         ],
-        "emotion": "serious",
-        "badge": "1월 20일 마감"
-      },
-      {
-        "text": "결국 사전 신청이 완료된 업체를 대상으로 지정된 일시에 샘플 배트 검증이 이뤄집니다.",
-        "caption": [
-          "사전 신청 업체 대상",
-          "샘플 배트 검증 진행"
-        ],
-        "emotion": "smile",
-        "badge": "샘플 검증"
-      },
-      {
-        "text": "자세한 양식은 KBO 공식 홈페이지에서 다운로드할 수 있으니 참고하세요.",
-        "caption": [
-          "공식 홈페이지 확인",
-          "상세 양식 다운로드 가능"
-        ],
-        "emotion": "smile",
-        "badge": "공식 홈페이지"
+        "emotion": "angry",
+        "badge": ""
       }
     ],
-    "credit": "자료: 매일경제 on MSN",
+    "credit": "자료: 미주중앙일보",
     "source": "ai",
     "used_model": "gemini-3.5-flash-lite",
     "backgrounds": [
-      "cards/20261220/draft10_bg1.jpg",
-      "cards/20261220/draft10_bg2.jpg",
-      "cards/20261220/draft10_bg3.jpg"
+      "cards/20261221/draft10_bg1.jpg",
+      "cards/20261221/draft10_bg2.jpg",
+      "cards/20261221/draft10_bg3.jpg"
     ]
   },
   "alt_texts": [
-    "KBO, 2027년 공인 배트 접수 시작.",
-    "내년 1월 4일부터 공인 배트 1차 접수. KBO가 2027년 공인 배트 신청 접수 발표 / 승인 희망 업체는 1월 4일부터 서류 제출 / 공인신청서 등 필요서류를 이메일로 1차 제출",
-    "단계별 접수 일정과 샘플 제출 방식. 1월 20일 오후 3시에 1차 이메일 접수 마감 / 사전 신청 업체를 대상으로 일시 개별 통보 / 안내받은 일시까지 사무국 접수처로 택배 제출",
-    "업체 준비 사항과 공식 신청 양식. 신청 희망 업체는 KBO 공식 홈페이지 방문 / 2027년 배트 공인 신청서 양식 다운로드 가능 / 기타 자세한 사항은 담당 이메일로 문의 접수",
-    "강남구 KBO 사무국 접수와 향후 절차. 서울시 강남구 강남대로 278 KBO 사무국 활용 / 사전 신청 완료된 업체 대상으로 후속 절차 진행 / 지정된 일시까지 샘플 배트 검증 절차 이행 예정"
+    "삼성 새 외인 마타의 도전.",
+    "푸른 유니폼 입은 파이어볼러. 삼성 라이온즈, 새 외인 브라이언 마타 영입 추진 / 산케이 스포츠, 19일 마타의 삼성행 소식 공식 보도 / 라이온즈 TV 통해 팀 우승을 돕겠다는 입단 포부 발표",
+    "빠른 적응 돕는 화려한 인맥. 마타 SNS 팔로잉에 전·현직 KBO 외인 투수 대거 포진 / 쿠에바스와 아빌라 등 리그 경험자들과 두터운 친분 확인 / 삼성 출신 레예스·코너 통해 홈구장 공략 노하우 전수 기대",
+    "기록과 수치로 증명한 잠재력. 최고 구속 164km, 투심과 체인지업 등 구종 보유 / KBO 출신 외인 네트워크 5명, 리그 정보 공유 자산 / 직전 요미우리 1시즌 소화, 아시아 무대 적응 완료",
+    "실력 위에 더한 배움의 자세. 일본 시절 스스로 세트 포지션 요청하며 약점 보완 주력 / 왼손등에 새긴 문신처럼 존중을 앞세운 철저한 직업의식 / 자동 투구 판정 시스템과 한국 타자 파악이 안착의 열쇠"
   ],
   "image_paths": [
-    "cards/20261220/draft10_01.png",
-    "cards/20261220/draft10_02.png",
-    "cards/20261220/draft10_03.png",
-    "cards/20261220/draft10_04.png",
-    "cards/20261220/draft10_05.png"
+    "cards/20261221/draft10_01.png",
+    "cards/20261221/draft10_02.png",
+    "cards/20261221/draft10_03.png",
+    "cards/20261221/draft10_04.png",
+    "cards/20261221/draft10_05.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261220/draft10_01.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261220/draft10_02.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261220/draft10_03.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261220/draft10_04.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261220/draft10_05.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261221/draft10_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261221/draft10_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261221/draft10_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261221/draft10_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261221/draft10_05.png"
   ],
-  "created_at": "2026-12-20T09:36:36+09:00"
+  "created_at": "2026-12-21T10:21:42+09:00"
 }

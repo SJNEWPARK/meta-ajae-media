@@ -1,113 +1,103 @@
 {
   "number": 1,
   "keyword": "경제",
-  "title": "日-대만 경제프레임워크협정 체결…단교 후 첫 포괄적 경협문서",
-  "source": "연합뉴스",
-  "link": "https://www.yna.co.kr/view/AKR20261217096600009",
-  "series_title": "단교 후 첫 포괄적 경협 체결",
+  "title": "세종 경제단체 \"한국은행 세종 이전 논의 환영…적극 추진 필요\"",
+  "source": "연합뉴스 on MSN",
+  "link": "https://www.msn.com/ko-kr/news/other/세종-경제단체-한국은행-세종-이전-논의-환영-적극-추진-필요/ar-AA2jXVId",
+  "series_title": "한국은행 세종 이전 논쟁 격화",
   "used_model": "gemini-3.8-flash",
-  "article_count": 2,
-  "article_chars": 2485,
-  "warnings": [
-    "3장 bullet '1972년 ▸ 단교 후 양측 교류 창구 설립해 실무 교섭 유지'이 34자로 길다. 28자 이내로 줄인다.",
-    "3장 bullet '2021년 ▸ 대만의 CPTPP 가입 신청 후 중국 반대 직면'이 34자로 길다. 28자 이내로 줄인다.",
-    "3장 bullet '작년 11월 ▸ 일본 총리의 유사시 개입 시사 발언 후 갈등'이 33자로 길다. 28자 이내로 줄인다."
-  ],
+  "article_count": 3,
+  "article_chars": 4728,
+  "warnings": [],
   "card_titles": [
-    "단교 후 첫 포괄적 경협 체결",
-    "도쿄서 포괄적 경제협정 서명",
-    "중국 반발 속 돌파구 마련",
-    "숫자로 확인하는 협정 성과",
-    "글로벌 반도체 공급망 재편"
+    "한국은행 세종 이전 논쟁 격화",
+    "세종 단체 환영과 한은 반발 충돌",
+    "공식 제안 이후 사흘 만의 확산",
+    "기득권 사수 비판 vs 독립성 훼손",
+    "정책 공조 기대 속 국책은행 촉각"
   ],
-  "caption": "📌 단교 후 첫 포괄적 경협 체결\n일본과 대만이 경제프레임워크협정을 체결함\n\n✔️ 도쿄서 포괄적 경제협정 서명\n✔️ 중국 반발 속 돌파구 마련\n✔️ 숫자로 확인하는 협정 성과\n✔️ 글로벌 반도체 공급망 재편\n\n💬 메타아재 한마디: 반도체 공급망 밀착이 동북아 정세의 새 변수다.\n🗞️ 출처: 연합뉴스 · 2026-12-17 / 파이낸셜뉴스 · 2026-12-17\n📷 사진: Hogweard / CC BY-SA 3.0 / Wikimedia Commons\n📷 사진: Solomon203 / CC BY-SA 4.0 / Wikimedia Commons\n📷 사진: Immediate source: MOFA/Japanese Embassy  / CC BY 4.0 / Wikimedia Commons\n📷 사진: 毛貓大少爺 / CC BY-SA 2.0 / Wikimedia Commons\n📷 사진: 작자 미상 / CC BY-SA 3.0 / Wikimedia Commons\n\n#메타아재 #국제 #카드뉴스 #뉴스정리 #스미슈조일본대만교류협회회장 #셰창팅대만일본관계협회회장",
+  "caption": "📌 한국은행 세종 이전 논쟁 격화\n지역 환영 속 대통령도 한은 반발 비판\n\n✔️ 세종 단체 환영과 한은 반발 충돌\n✔️ 공식 제안 이후 사흘 만의 확산\n✔️ 기득권 사수 비판 vs 독립성 훼손\n✔️ 정책 공조 기대 속 국책은행 촉각\n\n💬 메타아재 한마디: 균형발전과 금융 독립성 사이 접점이 과제다\n🗞️ 출처: 연합뉴스 · 2026.12.20 / 포쓰저널 · 2026.12.20 / 충청일보 · 2026.12.20\n※ 투자 권유가 아닌 정보 제공 목적입니다\n📷 사진: Mostly1 / Public domain / Wikimedia Commons\n📷 사진: Minseong Kim / CC BY-SA 4.0 / Wikimedia Commons\n📷 사진: *Youngjin / CC BY-SA 3.0 / Wikimedia Commons\n📷 사진: Republic of Korea/플리커 / 대한민국 청와대 / CC BY-SA 4.0 / Wikimedia Commons\n\n#메타아재 #경제 #카드뉴스 #뉴스정리 #한국은행임직원 #이재명대통령",
   "reels": {
     "headline": [
-      "日-대만 1972년 단교 후",
-      "첫 포괄적 경제협정 체결"
+      "한국은행 세종 이전 논란",
+      "지역 환영 속 찬반 충돌"
     ],
     "sentences": [
       {
-        "text": "일본과 대만이 1972년 단교 이후 처음으로 포괄적 경제협력 협정을 맺었습니다.",
+        "text": "한국은행의 세종 이전을 두고 지역 환영과 내부 반발이 거세게 맞붙었습니다.",
         "caption": [
-          "日·대만 1972년 단교 후",
-          "첫 포괄적 경제협정 체결"
+          "한은 세종 이전 두고",
+          "찬반 논란 격화"
         ],
         "emotion": "surprised",
-        "badge": "1972년 단교 후"
+        "badge": "한은 이전 논쟁"
       },
       {
-        "text": "도쿄에서 열린 제50회 회의에서 양측은 EFA를 포함해 총 4개 협정에 서명했어요.",
+        "text": "세종시와 경제단체는 지난 18일부터 환영 입장을 잇따라 밝혔는데요.",
         "caption": [
-          "도쿄 제50회 회의서",
-          "EFA 등 4개 협정 서명"
+          "세종시·경제단체",
+          "이전 적극 환영"
         ],
         "emotion": "thinking",
-        "badge": "50회 · 4개 협정"
+        "badge": "18일부터 발표"
       },
       {
-        "text": "이 협정으로 디지털 무역 등 5개 우선 분야와 반도체 공급망 협력을 추진합니다.",
+        "text": "그런데 한은 임직원들은 업무 효율 저하와 금융안정 저하를 이유로 강하게 반발했습니다.",
         "caption": [
-          "디지털 무역 등 5개 분야",
-          "반도체 공급망 협력 결합"
-        ],
-        "emotion": "happy",
-        "badge": "5개 협력 분야"
-      },
-      {
-        "text": "대만 측은 세계 경제와 공급망에서 맡은 핵심 역할을 다시 입증했다고 밝혔습니다.",
-        "caption": [
-          "대만 공급망 핵심 역할",
-          "다시 한번 입증한 성과"
-        ],
-        "emotion": "smile",
-        "badge": "공급망 핵심 역할"
-      },
-      {
-        "text": "하지만 중국의 하나의 중국 원칙 반발에 따른 외교적 갈등도 주시받고 있어요.",
-        "caption": [
-          "하나의 중국 원칙 반발",
-          "외교적 갈등 주시"
+          "한은 내부선 반발",
+          "업무 효율 우려"
         ],
         "emotion": "worried",
-        "badge": "외교 갈등 주시"
+        "badge": "임직원 반발"
+      },
+      {
+        "text": "이에 이재명 대통령은 대구나 세종서 독립적 업무가 안 되냐며 반박에 나섰습니다.",
+        "caption": [
+          "대통령 직접 반박",
+          "독립 업무 반문"
+        ],
+        "emotion": "serious",
+        "badge": "대통령 SNS 반박"
+      },
+      {
+        "text": "결국 국책은행 연쇄 이전 가능성 속에 구체적인 일정은 미확정 상태로 남았습니다.",
+        "caption": [
+          "국책은행 이전 촉각",
+          "구체 일정은 미확정"
+        ],
+        "emotion": "thinking",
+        "badge": "일정 미확정"
       }
     ],
-    "credit": "자료: 연합뉴스",
+    "credit": "자료: 연합뉴스 on MSN",
     "source": "ai",
     "used_model": "gemini-3.8-flash",
     "backgrounds": [
-      "cards/20261220/draft01_bg1.jpg",
-      "cards/20261220/draft01_bg2.jpg",
-      "cards/20261220/draft01_bg3.jpg"
-    ],
-    "video_path": "reels/20261220/draft01.mp4",
-    "video_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261220/draft01.mp4",
-    "cover_path": "reels/20261220/draft01_cover.jpg",
-    "cover_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261220/draft01_cover.jpg",
-    "duration": 26.22,
-    "rendered_at": "2026-12-20T11:17:50+09:00"
+      "cards/20261221/draft01_bg1.jpg",
+      "cards/20261221/draft01_bg2.jpg",
+      "cards/20261221/draft01_bg3.jpg"
+    ]
   },
   "alt_texts": [
-    "단교 후 첫 포괄적 경협 체결.",
-    "도쿄서 포괄적 경제협정 서명. 양측 교류 창구 회장이 도쿄 회의에서 EFA에 공식 서명 / 1972년 양국 단교 이후 서명한 첫 포괄적 경제협력문서 / 디지털 무역과 경제 회복력 등 5개 우선 분야 협력 추진",
-    "중국 반발 속 돌파구 마련. 1972년 ▸ 단교 후 양측 교류 창구 설립해 실무 교섭 유지 / 2021년 ▸ 대만의 CPTPP 가입 신청 후 중국 반대 직면 / 작년 11월 ▸ 일본 총리의 유사시 개입 시사 발언 후 갈등",
-    "숫자로 확인하는 협정 성과. 50회 ▸ 협정을 최종 타결한 무역경제회의의 개최 회차 / 4개 ▸ EFA와 세관 협력 MOU 등 서명한 협정 총수 / 2개 ▸ 협력 시너지를 낼 대만 반도체와 일본 소재 기술",
-    "글로벌 반도체 공급망 재편. 대만의 반도체 제조와 일본의 첨단 소재·장비 기술 결합 / 미국·영국에 이어 일본과의 제도적 경제 협력 연대 구축 / 중국의 '하나의 중국' 원칙 반발에 따른 외교 갈등 주시"
+    "한국은행 세종 이전 논쟁 격화.",
+    "세종 단체 환영과 한은 반발 충돌. 세종상공회의소, 20일 한은 이전 환영 성명 발표 / 한은 임직원, 업무 효율 저하 이유로 반발 격화 / 이재명 대통령, SNS로 한은 반대 논리 직접 반박",
+    "공식 제안 이후 사흘 만의 확산. 18일 ▸ 세종시, 한은 이전 필요성 공식 발표 / 19일 ▸ 세종 여성경제계의 이전 촉구 입장문 발표 / 20일 ▸ 시민단체 가세로 기득권 비판 성명 연쇄",
+    "기득권 사수 비판 vs 독립성 훼손. 이재명 ▸ 대구나 세종서 독립 업무 못하나 반문 / 대책위 ▸ 미확정 상태서 집단행동은 기득권 사수 / 한은 측 ▸ 막대한 비용 발생과 금융안정 저하 우려",
+    "정책 공조 기대 속 국책은행 촉각. 재정경제부·금융위와 통화정책 공조 체계 기대 / 산업은행·수출입은행 등 국책은행 연쇄 이전 촉각 / 한은의 구체적 이전 지역과 일정은 미확정 상태"
   ],
   "image_paths": [
-    "cards/20261220/draft01_01.png",
-    "cards/20261220/draft01_02.png",
-    "cards/20261220/draft01_03.png",
-    "cards/20261220/draft01_04.png",
-    "cards/20261220/draft01_05.png"
+    "cards/20261221/draft01_01.png",
+    "cards/20261221/draft01_02.png",
+    "cards/20261221/draft01_03.png",
+    "cards/20261221/draft01_04.png",
+    "cards/20261221/draft01_05.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261220/draft01_01.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261220/draft01_02.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261220/draft01_03.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261220/draft01_04.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261220/draft01_05.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261221/draft01_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261221/draft01_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261221/draft01_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261221/draft01_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261221/draft01_05.png"
   ],
-  "created_at": "2026-12-20T09:20:13+09:00"
+  "created_at": "2026-12-21T09:52:55+09:00"
 }

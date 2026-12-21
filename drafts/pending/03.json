@@ -4,106 +4,102 @@
   "title": "AI가 이끈 수학 혁명…사이언스 선정 '올해의 혁신' 10선",
   "source": "동아사이언스",
   "link": "https://www.dongascience.com/ko/news/81478",
-  "series_title": "AI가 백년 난제 연달아 풀자",
-  "used_model": "gemini-3.8-flash",
+  "series_title": "AI가 이끈 수학 혁명, 올해의 혁신 선정",
+  "used_model": "gemini-3.5-flash-lite",
   "article_count": 2,
   "article_chars": 3673,
-  "warnings": [],
-  "card_titles": [
-    "AI가 백년 난제 연달아 풀자",
-    "48일 만에 수학 난제 잇단 돌파",
-    "올림피아드에서 난제로 급진전",
-    "연구 혁신 환호와 파괴 비판 대립",
-    "증명 검증 숙제와 타 분야 확산"
+  "warnings": [
+    "기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요."
   ],
-  "caption": "📌 AI가 백년 난제 연달아 풀자\n사이언스가 올해의 혁신으로 공식 선정\n\n✔️ 48일 만에 수학 난제 잇단 돌파\n✔️ 올림피아드에서 난제로 급진전\n✔️ 연구 혁신 환호와 파괴 비판 대립\n✔️ 증명 검증 숙제와 타 분야 확산\n\n💬 메타아재 한마디: 답 내는 속도를 인간의 이해가 못 쫓아간다\n🗞️ 출처: 동아사이언스 · 2026-12-18 / 동아사이언스 · 2026-12-20\n📷 사진: 작자 미상 / Public domain / Wikimedia Commons\n📷 사진: The wub / CC BY-SA 4.0 / Wikimedia Commons\n\n#메타아재 #과학 #카드뉴스 #뉴스정리 #사이언스 #오픈AI",
+  "card_titles": [
+    "AI가 이끈 수학 혁명, 올해의 혁신 선정",
+    "밀레니엄 난제까지 푼 인공지능",
+    "불과 48일 만에 쏟아진 수학 논문",
+    "AI가 쓴 논문과 동원된 에이전트 수",
+    "검증 속도 앞지른 AI의 증명 생산"
+  ],
+  "caption": "📌 AI가 이끈 수학 혁명, 올해의 혁신 선정\n수백 년간 풀지 못한 수학 난제, AI가 증명하다\n\n✔️ 밀레니엄 난제까지 푼 인공지능\n✔️ 불과 48일 만에 쏟아진 수학 논문\n✔️ AI가 쓴 논문과 동원된 에이전트 수\n✔️ 검증 속도 앞지른 AI의 증명 생산\n\n💬 메타아재 한마디: AI가 연 수학 2.0 시대, 검증이 핵심이네\n🗞️ 출처: 동아사이언스 · 2026-12-18 / 2026-12-20\n📷 사진: John Michels (editor) / Public domain / Wikimedia Commons\n📷 사진: 작자 미상 / Public domain / Wikimedia Commons\n📷 사진: HaeB / CC BY-SA 4.0 / Wikimedia Commons\n📷 사진: Christopher Michel / CC BY 4.0 / Wikimedia Commons\n\n#메타아재 #과학IT #카드뉴스 #뉴스정리 #사이언스 #오픈AI",
   "reels": {
     "headline": [
-      "AI가 100년 난제 풀자",
+      "100만불 난제 푼 AI",
       "사이언스 '올해의 혁신' 선정"
     ],
     "sentences": [
       {
-        "text": "국제학술지 사이언스가 AI의 수학 연구 혁신을 올해 최고의 혁신으로 선정했습니다.",
+        "text": "AI가 수백 년 된 수학 난제를 풀어 사이언스 올해의 혁신에 뽑혔습니다.",
         "caption": [
-          "AI 수학 연구 혁신",
+          "수학 난제 풀어낸 AI",
           "사이언스 '올해의 혁신'"
         ],
         "emotion": "surprised",
-        "badge": "사이언스 선정"
+        "badge": "올해의 혁신"
       },
       {
-        "text": "오픈AI가 나비에-스토크스 방정식을 푼 데 이어, 167년 된 리만가설 증명까지 48일 만에 쏟아졌는데요.",
+        "text": "오픈AI와 앤트로픽이 리만가설 등 밀레니엄 난제를 잇달아 해결했어요.",
         "caption": [
-          "167년 된 리만가설까지",
-          "48일 만에 잇단 해결"
+          "오픈AI·앤트로픽",
+          "밀레니엄 난제 잇단 해결"
         ],
         "emotion": "thinking",
-        "badge": "48일의 기적"
+        "badge": "리만가설 해결"
       },
       {
-        "text": "오픈AI는 에이전트 1만 개를 돌려 논문 원고 722편을 한 번에 공개하기도 했습니다.",
+        "text": "오픈AI는 에이전트 1만 개를 88시간 돌려 하루 만에 논문 722편을 냈습니다.",
         "caption": [
-          "AI 에이전트 1만 개",
-          "논문 722편 공개"
+          "AI 1만 개 88시간 가동",
+          "하루 논문 722편 공개"
         ],
         "emotion": "surprised",
-        "badge": "논문 722편"
+        "badge": "1만개·722편"
       },
       {
-        "text": "하지만 공개 하루 만에 원고 3편이 철회되며 인간의 검증 한계가 드러나기도 했습니다.",
+        "text": "리만가설 증명 코드만 1700만 줄에 달해 검증에 큰 시간이 걸리고 있어요.",
         "caption": [
-          "하루 만에 3편 철회",
-          "검증 한계 드러나"
+          "처음 코드만 1700만 줄",
+          "검증에 긴 시간 소요"
         ],
         "emotion": "worried",
-        "badge": "논문 철회"
+        "badge": "1700만 줄"
       },
       {
-        "text": "결국 테런스 타오 교수가 수학 2.0이라 환호한 반면, 수학계를 파괴한다는 비판도 거세지고 있습니다.",
+        "text": "결국 쏟아지는 증명을 사람이 어떻게 선별하고 이해할지가 새 과제로 떠올랐습니다.",
         "caption": [
-          "새로운 '수학 2.0'인가",
-          "수학계 파괴인가"
+          "쏟아지는 증명 이해할",
+          "새로운 능력이 대두"
         ],
         "emotion": "serious",
-        "badge": "수학 2.0"
+        "badge": "수학계의 과제"
       }
     ],
     "credit": "자료: 동아사이언스",
     "source": "ai",
     "used_model": "gemini-3.8-flash",
     "backgrounds": [
-      "cards/20261220/draft03_bg1.jpg",
-      "cards/20261220/draft03_bg2.jpg",
-      "cards/20261220/draft03_bg3.jpg"
-    ],
-    "video_path": "reels/20261220/draft03.mp4",
-    "video_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261220/draft03.mp4",
-    "cover_path": "reels/20261220/draft03_cover.jpg",
-    "cover_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261220/draft03_cover.jpg",
-    "duration": 29.01,
-    "rendered_at": "2026-12-20T11:19:54+09:00"
+      "cards/20261221/draft03_bg1.jpg",
+      "cards/20261221/draft03_bg2.jpg",
+      "cards/20261221/draft03_bg3.jpg"
+    ]
   },
   "alt_texts": [
-    "AI가 백년 난제 연달아 풀자.",
-    "48일 만에 수학 난제 잇단 돌파. 사이언스, 17일(현지시간) AI를 혁신 선정 / 오픈AI, 9월 나비에-스토크스 방정식 해결 발표 / 앤트로픽 알푀게, 167년 된 리만가설 증명 제시",
-    "올림피아드에서 난제로 급진전. 2024년 ▸ 딥마인드 올림피아드 은메달 달성 / 지난해 ▸ 자연어로 증명 쓰며 금메달 도달 / 2026년 ▸ 1만 개 에이전트로 난제 증명 도출",
-    "연구 혁신 환호와 파괴 비판 대립. 테런스 타오 ▸ 새로운 수학 2.0 시대 진입 / 트리스탄 벅마스터 ▸ 수학계를 파괴하고 있다 / 멜라니 우드 ▸ AI 결과물 이해할 일 막대하다",
-    "증명 검증 숙제와 타 분야 확산. 1700만 줄 코드를 30만 줄로 줄여 해독 착수 / 하루 만에 원고 3편 철회되며 검증 한계 노출 / 수학의 컴퓨터 검증 토대로 타 과학 분야 확산"
+    "AI가 이끈 수학 혁명, 올해의 혁신 선정.",
+    "밀레니엄 난제까지 푼 인공지능. 사이언스는 17일 AI 수학 연구를 올해의 혁신으로 선정 / 오픈AI는 100만달러 상금 난제를 해결했다고 발표 / 앤트로픽 소속 레벤트 알포게는 리만가설을 증명",
+    "불과 48일 만에 쏟아진 수학 논문. 딥마인드 AI는 국제수학올림피아드 은메달을 기록 / 자연어로 수학적 증명을 작성하며 금메달에 도달 / 올해 9월부터 단 48일 동안 난제 증명이 쏟아짐",
+    "AI가 쓴 논문과 동원된 에이전트 수. 오픈AI가 하루 만에 공개한 수학 논문은 722편 / 나비에-스토크스 해결에 에이전트 1만개를 동원 / 에이전트 가동에 소요된 시간은 총 88시간임",
+    "검증 속도 앞지른 AI의 증명 생산. 리만가설 증명에 사용된 처음 코드는 1700만줄임 / 검증을 거치며 30만줄로 줄었으나 이해에 시간 소요 / 새로운 증명을 선별하고 이해하는 능력이 대두됨"
   ],
   "image_paths": [
-    "cards/20261220/draft03_01.png",
-    "cards/20261220/draft03_02.png",
-    "cards/20261220/draft03_03.png",
-    "cards/20261220/draft03_04.png",
-    "cards/20261220/draft03_05.png"
+    "cards/20261221/draft03_01.png",
+    "cards/20261221/draft03_02.png",
+    "cards/20261221/draft03_03.png",
+    "cards/20261221/draft03_04.png",
+    "cards/20261221/draft03_05.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261220/draft03_01.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261220/draft03_02.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261220/draft03_03.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261220/draft03_04.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261220/draft03_05.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261221/draft03_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261221/draft03_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261221/draft03_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261221/draft03_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261221/draft03_05.png"
   ],
-  "created_at": "2026-12-20T09:25:21+09:00"
+  "created_at": "2026-12-21T10:00:49+09:00"
 }

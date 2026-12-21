@@ -20,332 +20,149 @@
 
 ---
 
-## 오늘의 카드뉴스 (2026-12-20 11:19 기준)
+## 오늘의 카드뉴스 (2026-12-21 10:21 기준)
 
 **초안 10개**가 올리기를 기다리고 있습니다. 올린 초안은 이 목록에서 사라지고, 올리지 않은 초안은 다음 초안이 만들어질 때 바뀝니다.
 
-### 1. [경제] 단교 후 첫 포괄적 경협 체결
+### 1. [경제] 한국은행 세종 이전 논쟁 격화
 
-- 기사: [日-대만 경제프레임워크협정 체결…단교 후 첫 포괄적 경협문서](https://www.yna.co.kr/view/AKR20261217096600009) · 연합뉴스
-- 작성 모델: `gemini-3.8-flash` · 기사 2건 / 본문 2485자
-- ⚠️ 확인 필요 3건: 3장 bullet '1972년 ▸ 단교 후 양측 교류 창구 설립해 실무 교섭 유지'이 34자로 길다. 28자 / 3장 bullet '2021년 ▸ 대만의 CPTPP 가입 신청 후 중국 반대 직면'이 34자로 길다. 28자 / 3장 bullet '작년 11월 ▸ 일본 총리의 유사시 개입 시사 발언 후 갈등'이 33자로 길다. 28자 
+- 기사: [세종 경제단체 "한국은행 세종 이전 논의 환영…적극 추진 필요"](https://www.msn.com/ko-kr/news/other/세종-경제단체-한국은행-세종-이전-논의-환영-적극-추진-필요/ar-AA2jXVId) · 연합뉴스 on MSN
+- 작성 모델: `gemini-3.8-flash` · 기사 3건 / 본문 4728자
 
 <p>
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261220/draft01_01.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261220/draft01_02.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261220/draft01_03.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261220/draft01_04.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261220/draft01_05.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261221/draft01_01.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261221/draft01_02.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261221/draft01_03.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261221/draft01_04.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261221/draft01_05.png" width="150">
 </p>
 
-▶ [릴스 26초 영상 보기](https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261220/draft01.mp4) <img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261220/draft01_cover.jpg" width="110">
+▶ 릴스 대본 준비됨 (영상은 아직 안 만듦 — Actions → **릴스 만들기**)
 
 <details><summary>장별 제목 보기</summary>
 
 | 장 | 제목 |
 | --- | --- |
-| 1 | 단교 후 첫 포괄적 경협 체결 |
-| 2 | 도쿄서 포괄적 경제협정 서명 |
-| 3 | 중국 반발 속 돌파구 마련 |
-| 4 | 숫자로 확인하는 협정 성과 |
-| 5 | 글로벌 반도체 공급망 재편 |
+| 1 | 한국은행 세종 이전 논쟁 격화 |
+| 2 | 세종 단체 환영과 한은 반발 충돌 |
+| 3 | 공식 제안 이후 사흘 만의 확산 |
+| 4 | 기득권 사수 비판 vs 독립성 훼손 |
+| 5 | 정책 공조 기대 속 국책은행 촉각 |
 
 </details>
 
 <details><summary>🎬 릴스 대본 보기</summary>
 
-- 헤드라인: 日-대만 1972년 단교 후 / 첫 포괄적 경제협정 체결
-- 1. 일본과 대만이 1972년 단교 이후 처음으로 포괄적 경제협력 협정을 맺었습니다.  _(자막: 日·대만 1972년 단교 후 / 첫 포괄적 경제협정 체결 · 표정: `surprised`)_
-- 2. 도쿄에서 열린 제50회 회의에서 양측은 EFA를 포함해 총 4개 협정에 서명했어요.  _(자막: 도쿄 제50회 회의서 / EFA 등 4개 협정 서명 · 표정: `thinking`)_
-- 3. 이 협정으로 디지털 무역 등 5개 우선 분야와 반도체 공급망 협력을 추진합니다.  _(자막: 디지털 무역 등 5개 분야 / 반도체 공급망 협력 결합 · 표정: `happy`)_
-- 4. 대만 측은 세계 경제와 공급망에서 맡은 핵심 역할을 다시 입증했다고 밝혔습니다.  _(자막: 대만 공급망 핵심 역할 / 다시 한번 입증한 성과 · 표정: `smile`)_
-- 5. 하지만 중국의 하나의 중국 원칙 반발에 따른 외교적 갈등도 주시받고 있어요.  _(자막: 하나의 중국 원칙 반발 / 외교적 갈등 주시 · 표정: `worried`)_
+- 헤드라인: 한국은행 세종 이전 논란 / 지역 환영 속 찬반 충돌
+- 1. 한국은행의 세종 이전을 두고 지역 환영과 내부 반발이 거세게 맞붙었습니다.  _(자막: 한은 세종 이전 두고 / 찬반 논란 격화 · 표정: `surprised`)_
+- 2. 세종시와 경제단체는 지난 18일부터 환영 입장을 잇따라 밝혔는데요.  _(자막: 세종시·경제단체 / 이전 적극 환영 · 표정: `thinking`)_
+- 3. 그런데 한은 임직원들은 업무 효율 저하와 금융안정 저하를 이유로 강하게 반발했습니다.  _(자막: 한은 내부선 반발 / 업무 효율 우려 · 표정: `worried`)_
+- 4. 이에 이재명 대통령은 대구나 세종서 독립적 업무가 안 되냐며 반박에 나섰습니다.  _(자막: 대통령 직접 반박 / 독립 업무 반문 · 표정: `serious`)_
+- 5. 결국 국책은행 연쇄 이전 가능성 속에 구체적인 일정은 미확정 상태로 남았습니다.  _(자막: 국책은행 이전 촉각 / 구체 일정은 미확정 · 표정: `thinking`)_
 
 </details>
 
 <details><summary>인스타 글(캡션) 보기</summary>
 
 ```
-📌 단교 후 첫 포괄적 경협 체결
-일본과 대만이 경제프레임워크협정을 체결함
+📌 한국은행 세종 이전 논쟁 격화
+지역 환영 속 대통령도 한은 반발 비판
 
-✔️ 도쿄서 포괄적 경제협정 서명
-✔️ 중국 반발 속 돌파구 마련
-✔️ 숫자로 확인하는 협정 성과
-✔️ 글로벌 반도체 공급망 재편
+✔️ 세종 단체 환영과 한은 반발 충돌
+✔️ 공식 제안 이후 사흘 만의 확산
+✔️ 기득권 사수 비판 vs 독립성 훼손
+✔️ 정책 공조 기대 속 국책은행 촉각
 
-💬 메타아재 한마디: 반도체 공급망 밀착이 동북아 정세의 새 변수다.
-🗞️ 출처: 연합뉴스 · 2026-12-17 / 파이낸셜뉴스 · 2026-12-17
-📷 사진: Hogweard / CC BY-SA 3.0 / Wikimedia Commons
-📷 사진: Solomon203 / CC BY-SA 4.0 / Wikimedia Commons
-📷 사진: Immediate source: MOFA/Japanese Embassy  / CC BY 4.0 / Wikimedia Commons
-📷 사진: 毛貓大少爺 / CC BY-SA 2.0 / Wikimedia Commons
-📷 사진: 작자 미상 / CC BY-SA 3.0 / Wikimedia Commons
-
-#메타아재 #국제 #카드뉴스 #뉴스정리 #스미슈조일본대만교류협회회장 #셰창팅대만일본관계협회회장
-```
-
-</details>
-
----
-
-### 2. [경제] 기름값 31주 연속 하락세
-
-- 기사: [전국 휘발유값 31주째 하락…서울 5주 연속 1800원대](https://www.msn.com/ko-kr/news/other/전국-휘발유값-31주째-하락-서울-5주-연속-1800원대/ar-AA2jUwun) · 파이낸셜뉴스 on MSN
-- 작성 모델: `gemini-3.8-flash` · 기사 3건 / 본문 3118자
-
-<p>
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261220/draft02_01.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261220/draft02_02.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261220/draft02_03.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261220/draft02_04.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261220/draft02_05.png" width="150">
-</p>
-
-▶ [릴스 20초 영상 보기](https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261220/draft02.mp4) <img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261220/draft02_cover.jpg" width="110">
-
-<details><summary>장별 제목 보기</summary>
-
-| 장 | 제목 |
-| --- | --- |
-| 1 | 기름값 31주 연속 하락세 |
-| 2 | 주유소 기름값 31주째 내림세 |
-| 3 | 수요 둔화 우려에 국제유가 급락 |
-| 4 | 국내외 석유 가격 주요 지표 |
-| 5 | 국제유가 2~3주 시차 반영 예정 |
-
-</details>
-
-<details><summary>🎬 릴스 대본 보기</summary>
-
-- 헤드라인: 전국 휘발유값 31주 하락 / 서울 5주 연속 1800원대
-- 1. 전국 주유소 휘발유 가격이 31주째 하락세를 보이고 있습니다.  _(자막: 전국 주유소 휘발유 가격 / 31주째 하락세 기록 · 표정: `thinking`)_
-- 2. 12월 셋째 주 기준으로 리터당 1833.5원을 기록했어요.  _(자막: 12월 셋째 주 기준 / 리터당 1833.5원 · 표정: `smile`)_
-- 3. 서울은 전주보다 24.8원 내리며 5주 연속 1800원대를 유지하고 있습니다.  _(자막: 서울 휘발유 가격 / 5주 연속 1800원대 · 표정: `smile`)_
-- 4. 수요 둔화 우려로 기준 원유인 두바이유가 배럴당 80.0달러로 하락했기 때문입니다.  _(자막: 수요 둔화 우려 / 두바이유 80달러 하락 · 표정: `serious`)_
-
-</details>
-
-<details><summary>인스타 글(캡션) 보기</summary>
-
-```
-📌 기름값 31주 연속 하락세
-전국 휘발유 ℓ당 1833.5원으로 31주째 내림세
-
-✔️ 주유소 기름값 31주째 내림세
-✔️ 수요 둔화 우려에 국제유가 급락
-✔️ 국내외 석유 가격 주요 지표
-✔️ 국제유가 2~3주 시차 반영 예정
-
-💬 메타아재 한마디: 국제유가 급락세 덕에 주유비 부담이 한숨 덜었다
-🗞️ 출처: 한국석유공사 오피넷 · 2026-12-19 / 연합뉴스 · 2026-12-19
+💬 메타아재 한마디: 균형발전과 금융 독립성 사이 접점이 과제다
+🗞️ 출처: 연합뉴스 · 2026.12.20 / 포쓰저널 · 2026.12.20 / 충청일보 · 2026.12.20
 ※ 투자 권유가 아닌 정보 제공 목적입니다
-📷 사진: HappyMidnight / CC BY-SA 3.0 / Wikimedia Commons
+📷 사진: Mostly1 / Public domain / Wikimedia Commons
+📷 사진: Minseong Kim / CC BY-SA 4.0 / Wikimedia Commons
+📷 사진: *Youngjin / CC BY-SA 3.0 / Wikimedia Commons
+📷 사진: Republic of Korea/플리커 / 대한민국 청와대 / CC BY-SA 4.0 / Wikimedia Commons
 
-#메타아재 #경제 #카드뉴스 #뉴스정리 #한국석유공사 #OPEC
+#메타아재 #경제 #카드뉴스 #뉴스정리 #한국은행임직원 #이재명대통령
 ```
 
 </details>
 
 ---
 
-### 3. [AI] AI가 백년 난제 연달아 풀자
+### 2. [경제] 기업 100% "기술 유출, 경제안보법 필요"
+
+- 기사: [기업들 "핵심기술 해외유출에 경제안보 차원 법체계 마련해야"](https://www.yna.co.kr/view/AKR20261220019100003) · 연합뉴스
+- 작성 모델: `gemini-3.5-flash-lite` · 기사 2건 / 본문 3263자
+- ⚠️ 확인 필요 3건: 기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요. / 1장(표지) 제목이 25자로 길다. 22자 이내로 줄인다. / 3장에 금지 표현 '심각한'이 있다. 이 뉴스의 구체적인 사실로 바꾼다.
+
+<p>
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261221/draft02_01.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261221/draft02_02.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261221/draft02_03.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261221/draft02_04.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261221/draft02_05.png" width="150">
+</p>
+
+▶ 릴스 대본 준비됨 (영상은 아직 안 만듦 — Actions → **릴스 만들기**)
+
+<details><summary>장별 제목 보기</summary>
+
+| 장 | 제목 |
+| --- | --- |
+| 1 | 기업 100% "기술 유출, 경제안보법 필요" |
+| 2 | 핵심기술 해외유출에 경제안보 법체계 요구 |
+| 3 | 솜방망이 처벌과 심각한 경영 타격 때문 |
+| 4 | 경쟁사 개발 기간 3년 단축과 국회 계류 |
+| 5 | 국가 경제 경쟁력 지킬 보호체계 정비 시급 |
+
+</details>
+
+<details><summary>🎬 릴스 대본 보기</summary>
+
+- 헤드라인: 기업 100% 한목소리 / "기술유출, 안보법으로 처벌하라"
+- 1. 주요 기업 보안 담당자 전원이 기술 유출을 경제안보 차원에서 다뤄야 한다고 요구했습니다.  _(자막: 주요 기업 100% / "기술 유출에 안보법 필요" · 표정: `surprised`)_
+- 2. 유출 시 경영 타격이 심각한데도, 평균 형량은 고작 1년 8개월에 불과했기 때문입니다.  _(자막: 영업비밀 해외유출 / 평균 형량은 단 1년 8개월 · 표정: `angry`)_
+- 3. 게다가 징역형의 48.8%가 집행유예였고, 경쟁사 개발은 3년 이상 단축된다고 답했습니다.  _(자막: 징역형 48.8% 집행유예 / 경쟁사 개발 3년 단축 · 표정: `worried`)_
+- 4. 미국과 대만은 간첩죄로 다루지만, 한국 국회에선 처벌 강화 법안이 아직 계류 중입니다.  _(자막: 해외는 간첩죄로 처벌 / 처벌 강화 법안은 국회 계류 · 표정: `serious`)_
+- 5. 수십 년간 개발한 국가 핵심기술을 지키기 위해, 강력한 보호체계 정비가 필요해 보입니다.  _(자막: 수십 년 개발한 핵심기술 / 국가 보호체계 정비 시급 · 표정: `thinking`)_
+
+</details>
+
+<details><summary>인스타 글(캡션) 보기</summary>
+
+```
+📌 기업 100% "기술 유출, 경제안보법 필요"
+경총, 주요 기업 보안 담당자 인식조사 발표
+
+✔️ 핵심기술 해외유출에 경제안보 법체계 요구
+✔️ 솜방망이 처벌과 심각한 경영 타격 때문
+✔️ 경쟁사 개발 기간 3년 단축과 국회 계류
+✔️ 국가 경제 경쟁력 지킬 보호체계 정비 시급
+
+💬 메타아재 한마디: 수십 년 투자한 기술, 이제 안보 범죄로 다뤄야
+🗞️ 출처: 연합뉴스 · 2026-12-20 / 파이낸셜신문 · 2026-12-20
+※ 투자 권유가 아닌 정보 제공 목적입니다
+📷 사진: Women's International Democratic Federat / Public domain / Wikimedia Commons
+📷 사진: Archives New Zealand from New Zealand / CC BY-SA 2.0 / Wikimedia Commons
+
+#메타아재 #사회경제 #카드뉴스 #뉴스정리 #한국경영자총협회
+```
+
+</details>
+
+---
+
+### 3. [AI] AI가 이끈 수학 혁명, 올해의 혁신 선정
 
 - 기사: [AI가 이끈 수학 혁명…사이언스 선정 '올해의 혁신' 10선](https://www.dongascience.com/ko/news/81478) · 동아사이언스
-- 작성 모델: `gemini-3.8-flash` · 기사 2건 / 본문 3673자
-
-<p>
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261220/draft03_01.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261220/draft03_02.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261220/draft03_03.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261220/draft03_04.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261220/draft03_05.png" width="150">
-</p>
-
-▶ [릴스 29초 영상 보기](https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261220/draft03.mp4) <img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261220/draft03_cover.jpg" width="110">
-
-<details><summary>장별 제목 보기</summary>
-
-| 장 | 제목 |
-| --- | --- |
-| 1 | AI가 백년 난제 연달아 풀자 |
-| 2 | 48일 만에 수학 난제 잇단 돌파 |
-| 3 | 올림피아드에서 난제로 급진전 |
-| 4 | 연구 혁신 환호와 파괴 비판 대립 |
-| 5 | 증명 검증 숙제와 타 분야 확산 |
-
-</details>
-
-<details><summary>🎬 릴스 대본 보기</summary>
-
-- 헤드라인: AI가 100년 난제 풀자 / 사이언스 '올해의 혁신' 선정
-- 1. 국제학술지 사이언스가 AI의 수학 연구 혁신을 올해 최고의 혁신으로 선정했습니다.  _(자막: AI 수학 연구 혁신 / 사이언스 '올해의 혁신' · 표정: `surprised`)_
-- 2. 오픈AI가 나비에-스토크스 방정식을 푼 데 이어, 167년 된 리만가설 증명까지 48일 만에 쏟아졌는데요.  _(자막: 167년 된 리만가설까지 / 48일 만에 잇단 해결 · 표정: `thinking`)_
-- 3. 오픈AI는 에이전트 1만 개를 돌려 논문 원고 722편을 한 번에 공개하기도 했습니다.  _(자막: AI 에이전트 1만 개 / 논문 722편 공개 · 표정: `surprised`)_
-- 4. 하지만 공개 하루 만에 원고 3편이 철회되며 인간의 검증 한계가 드러나기도 했습니다.  _(자막: 하루 만에 3편 철회 / 검증 한계 드러나 · 표정: `worried`)_
-- 5. 결국 테런스 타오 교수가 수학 2.0이라 환호한 반면, 수학계를 파괴한다는 비판도 거세지고 있습니다.  _(자막: 새로운 '수학 2.0'인가 / 수학계 파괴인가 · 표정: `serious`)_
-
-</details>
-
-<details><summary>인스타 글(캡션) 보기</summary>
-
-```
-📌 AI가 백년 난제 연달아 풀자
-사이언스가 올해의 혁신으로 공식 선정
-
-✔️ 48일 만에 수학 난제 잇단 돌파
-✔️ 올림피아드에서 난제로 급진전
-✔️ 연구 혁신 환호와 파괴 비판 대립
-✔️ 증명 검증 숙제와 타 분야 확산
-
-💬 메타아재 한마디: 답 내는 속도를 인간의 이해가 못 쫓아간다
-🗞️ 출처: 동아사이언스 · 2026-12-18 / 동아사이언스 · 2026-12-20
-📷 사진: 작자 미상 / Public domain / Wikimedia Commons
-📷 사진: The wub / CC BY-SA 4.0 / Wikimedia Commons
-
-#메타아재 #과학 #카드뉴스 #뉴스정리 #사이언스 #오픈AI
-```
-
-</details>
-
----
-
-### 4. [AI] 단순 답변서 업무 완결로
-
-- 기사: [[AI 대격변 2026] 답변 넘어 업무 완결까지…AI 에이전트 시대 개막](https://www.msn.com/ko-kr/news/other/ai-대격변-2026-답변-넘어-업무-완결까지-ai-에이전트-시대-개막/ar-AA2jNRes) · IT 조선 on MSN
-- 작성 모델: `gemini-3.8-flash` · 기사 3건 / 본문 4338자
-
-<p>
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261220/draft04_01.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261220/draft04_02.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261220/draft04_03.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261220/draft04_04.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261220/draft04_05.png" width="150">
-</p>
-
-▶ 릴스 대본 준비됨 (영상은 아직 안 만듦 — Actions → **릴스 만들기**)
-
-<details><summary>장별 제목 보기</summary>
-
-| 장 | 제목 |
-| --- | --- |
-| 1 | 단순 답변서 업무 완결로 |
-| 2 | 질의응답 넘어 실행 주체로 |
-| 3 | 문서 검색서 직접 실행으로 |
-| 4 | 수치로 본 에이전트 성과 |
-| 5 | 업무 여력 확보와 비용 검증 |
-
-</details>
-
-<details><summary>🎬 릴스 대본 보기</summary>
-
-- 헤드라인: AI 에이전트 시대 개막 / 질문 넘어 업무 완결까지
-- 1. 인공지능이 질문에 답하는 수준을 넘어 실제 업무를 스스로 완결하는 AI 에이전트 시대로 진화했습니다.  _(자막: AI 에이전트 시대 개막 / 스스로 일 끝내는 AI · 표정: `surprised`)_
-- 2. 초기에는 내부 규정 검색에 그쳤지만, 이제는 행정시스템 조작과 예약 실행형으로 진화했어요.  _(자막: 문서 검색에서 / 직접 실행으로 진화 · 표정: `thinking`)_
-- 3. 실제로 한국수력원자력은 자료 검토 시간을 90% 단축했고, 베스핀글로벌은 공공 AI 조달 계약 17건을 체결했습니다.  _(자막: 자료 검토 90% 단축 / 공공 조달 계약 17건 · 표정: `smile`)_
-- 4. 카카오는 연말 정식 출시 후 MAU 500만 명 달성을 목표로 로드맵을 추진하고 있어요.  _(자막: MAU 500만 명 목표 / 카카오 에이전트 출시 · 표정: `happy`)_
-
-</details>
-
-<details><summary>인스타 글(캡션) 보기</summary>
-
-```
-📌 단순 답변서 업무 완결로
-스스로 일 끝내는 AI 에이전트 개막
-
-✔️ 질의응답 넘어 실행 주체로
-✔️ 문서 검색서 직접 실행으로
-✔️ 수치로 본 에이전트 성과
-✔️ 업무 여력 확보와 비용 검증
-
-💬 메타아재 한마디: 답변보다 끝내는 실력이 몸값을 가른다
-🗞️ 출처: IT 조선 · 2026-12-17 / 데일리안 · 2026-10-14 / 블로터 · 2026-11-13
-※ 투자 권유가 아닌 정보 제공 목적입니다
-📷 사진: JPxG / Public domain / Wikimedia Commons
-
-#메타아재 #경제 #카드뉴스 #뉴스정리 #카카오 #베스핀글로벌
-```
-
-</details>
-
----
-
-### 5. [수도권 청약] 수도권 청약시장도 얼어붙었다
-
-- 기사: [수도권 청약시장도 식었다…경기 2대 1 붕괴·서울 31개월 만에 최저](https://www.etoday.co.kr/news/view/2662620) · 이투데이
-- 작성 모델: `gemini-3.1-flash-lite` · 기사 3건 / 본문 9821자
-- ⚠️ 확인 필요 1건: 기본 모델이 붐벼서 gemini-3.1-flash-lite(으)로 대신 작성했어요.
-
-<p>
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261220/draft05_01.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261220/draft05_02.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261220/draft05_03.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261220/draft05_04.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261220/draft05_05.png" width="150">
-</p>
-
-▶ 릴스 대본 준비됨 (영상은 아직 안 만듦 — Actions → **릴스 만들기**)
-
-<details><summary>장별 제목 보기</summary>
-
-| 장 | 제목 |
-| --- | --- |
-| 1 | 수도권 청약시장도 얼어붙었다 |
-| 2 | 수도권 청약 경쟁률 일제히 하락 |
-| 3 | 청약시장 침체, 왜 이어질까 |
-| 4 | 숫자로 보는 청약시장 현주소 |
-| 5 | 내년 초까지 이어질 관망 흐름 |
-
-</details>
-
-<details><summary>🎬 릴스 대본 보기</summary>
-
-- 헤드라인: 경기 1.65대 1 역대 최저 / 수도권 청약시장도 무너졌다
-- 1. 뜨겁던 수도권 청약 시장마저 빠르게 얼어붙고 있습니다.  _(자막: 수도권 청약 시장 / 급격한 냉각 흐름 · 표정: `surprised`)_
-- 2. 경기 경쟁률이 1.65대 1로 역대 최저를 찍었고 서울도 31개월 만에 최저치입니다.  _(자막: 경기 1.65대 1 역대 최저 / 서울도 31개월만 최저 · 표정: `serious`)_
-- 3. 기준금리가 세 차례나 오르면서 늘어난 이자 부담 탓에 수요가 대거 이탈했는데요.  _(자막: 금리 3차례 인상 여파 / 이자 부담에 수요 이탈 · 표정: `thinking`)_
-- 4. 이 때문에 지난달 전국 분양 단지 열 곳 중 여섯 곳이 1순위 미달을 기록했습니다.  _(자막: 11월 분양 단지 58.6% / 1순위 모집 인원 미달 · 표정: `worried`)_
-- 5. 추가 금리 인상 가능성까지 겹치면서 관망세는 내년 초까지 이어질 것으로 보입니다.  _(자막: 금리 추가 인상 우려 / 내년 초까지 관망세 · 표정: `serious`)_
-
-</details>
-
-<details><summary>인스타 글(캡션) 보기</summary>
-
-```
-📌 수도권 청약시장도 얼어붙었다
-경기 경쟁률 역대 최저, 서울은 31개월 만에 최저치 기록
-
-✔️ 수도권 청약 경쟁률 일제히 하락
-✔️ 청약시장 침체, 왜 이어질까
-✔️ 숫자로 보는 청약시장 현주소
-✔️ 내년 초까지 이어질 관망 흐름
-
-💬 메타아재 한마디: 금리 여파로 수도권 청약 열기도 한풀 꺾였습니다.
-🗞️ 출처: ETODAY · 2026-12-18
-※ 투자 권유가 아닌 정보 제공 목적입니다
-📷 사진: TheSanFranRacer / CC BY-SA 4.0 / Wikimedia Commons
-📷 사진: 문형중 / CC BY-SA 4.0 / Wikimedia Commons
-📷 사진: Mostly1 / Public domain / Wikimedia Commons
-
-#메타아재 #부동산 #카드뉴스 #뉴스정리 #리얼하우스 #국토교통부
-```
-
-</details>
-
----
-
-### 6. [수도권 청약] 공급 늘었는데 청약은 반토막
-
-- 기사: [[부동산진단] 공급 늘고 청약 줄고…2026년 수도권 분양시장 ‘엇박자’](https://www.tfmedia.co.kr/news/article.html?no=209670) · 조세금융신문
-- 작성 모델: `gemini-3.5-flash-lite` · 기사 3건 / 본문 11957자
+- 작성 모델: `gemini-3.5-flash-lite` · 기사 2건 / 본문 3673자
 - ⚠️ 확인 필요 1건: 기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요.
 
 <p>
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261220/draft06_01.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261220/draft06_02.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261220/draft06_03.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261220/draft06_04.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261220/draft06_05.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261221/draft03_01.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261221/draft03_02.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261221/draft03_03.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261221/draft03_04.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261221/draft03_05.png" width="150">
 </p>
 
 ▶ 릴스 대본 준비됨 (영상은 아직 안 만듦 — Actions → **릴스 만들기**)
@@ -354,61 +171,247 @@
 
 | 장 | 제목 |
 | --- | --- |
-| 1 | 공급 늘었는데 청약은 반토막 |
-| 2 | 물량 12% 늘고 신청은 33% 급감 |
-| 3 | 분양가 상승과 대출 규제의 여파 |
-| 4 | 수도권 청약시장의 핵심 지표 3가지 |
-| 5 | 내년 분양시장을 좌우할 핵심 변수 |
+| 1 | AI가 이끈 수학 혁명, 올해의 혁신 선정 |
+| 2 | 밀레니엄 난제까지 푼 인공지능 |
+| 3 | 불과 48일 만에 쏟아진 수학 논문 |
+| 4 | AI가 쓴 논문과 동원된 에이전트 수 |
+| 5 | 검증 속도 앞지른 AI의 증명 생산 |
 
 </details>
 
 <details><summary>🎬 릴스 대본 보기</summary>
 
-- 헤드라인: 공급 늘어도 청약 급감 / 2026 수도권 분양시장 '엇박자'
-- 1. 올해 수도권 아파트 공급은 늘었는데 청약 신청은 33%나 급감했습니다.  _(자막: 공급 늘었지만 / 청약 신청 33% 급감 · 표정: `surprised`)_
-- 2. 분양가가 크게 오른 데다 대출 규제까지 겹치면서 자금 부담이 커진 탓입니다.  _(자막: 분양가 상승·대출 규제 / 초기 자금 부담 가중 · 표정: `thinking`)_
-- 3. 실제로 수도권 일반공급은 4만 4509가구였지만 1순위 접수는 28만여 건에 그쳤습니다.  _(자막: 일반공급 4만 4509가구 / 1순위 접수 28만여 건 · 표정: `serious`)_
-- 4. 이 때문에 평균 경쟁률은 6.31대 1로 떨어졌지만 특정 단지는 천 대 일을 넘겼습니다.  _(자막: 평균 경쟁률 6.31대 1 / 서초 최고 1099대 1 · 표정: `surprised`)_
-- 5. 결국 공사비 상승과 대출 여건에 따라 단지별 쏠림 현상은 더 뚜렷해질 전망입니다.  _(자막: 금리·공사비 변수 / 단지별 쏠림 심화 · 표정: `worried`)_
+- 헤드라인: 100만불 난제 푼 AI / 사이언스 '올해의 혁신' 선정
+- 1. AI가 수백 년 된 수학 난제를 풀어 사이언스 올해의 혁신에 뽑혔습니다.  _(자막: 수학 난제 풀어낸 AI / 사이언스 '올해의 혁신' · 표정: `surprised`)_
+- 2. 오픈AI와 앤트로픽이 리만가설 등 밀레니엄 난제를 잇달아 해결했어요.  _(자막: 오픈AI·앤트로픽 / 밀레니엄 난제 잇단 해결 · 표정: `thinking`)_
+- 3. 오픈AI는 에이전트 1만 개를 88시간 돌려 하루 만에 논문 722편을 냈습니다.  _(자막: AI 1만 개 88시간 가동 / 하루 논문 722편 공개 · 표정: `surprised`)_
+- 4. 리만가설 증명 코드만 1700만 줄에 달해 검증에 큰 시간이 걸리고 있어요.  _(자막: 처음 코드만 1700만 줄 / 검증에 긴 시간 소요 · 표정: `worried`)_
+- 5. 결국 쏟아지는 증명을 사람이 어떻게 선별하고 이해할지가 새 과제로 떠올랐습니다.  _(자막: 쏟아지는 증명 이해할 / 새로운 능력이 대두 · 표정: `serious`)_
 
 </details>
 
 <details><summary>인스타 글(캡션) 보기</summary>
 
 ```
-📌 공급 늘었는데 청약은 반토막
-2026년 수도권 청약시장 엇박자의 진실
+📌 AI가 이끈 수학 혁명, 올해의 혁신 선정
+수백 년간 풀지 못한 수학 난제, AI가 증명하다
 
-✔️ 물량 12% 늘고 신청은 33% 급감
-✔️ 분양가 상승과 대출 규제의 여파
-✔️ 수도권 청약시장의 핵심 지표 3가지
-✔️ 내년 분양시장을 좌우할 핵심 변수
+✔️ 밀레니엄 난제까지 푼 인공지능
+✔️ 불과 48일 만에 쏟아진 수학 논문
+✔️ AI가 쓴 논문과 동원된 에이전트 수
+✔️ 검증 속도 앞지른 AI의 증명 생산
 
-💬 메타아재 한마디: 입지와 자금 조달이 청약 성적을 가른다
+💬 메타아재 한마디: AI가 연 수학 2.0 시대, 검증이 핵심이네
+🗞️ 출처: 동아사이언스 · 2026-12-18 / 2026-12-20
+📷 사진: John Michels (editor) / Public domain / Wikimedia Commons
+📷 사진: 작자 미상 / Public domain / Wikimedia Commons
+📷 사진: HaeB / CC BY-SA 4.0 / Wikimedia Commons
+📷 사진: Christopher Michel / CC BY 4.0 / Wikimedia Commons
+
+#메타아재 #과학IT #카드뉴스 #뉴스정리 #사이언스 #오픈AI
+```
+
+</details>
+
+---
+
+### 4. [AI] 대기업 95% 채용 기준 전면 개편
+
+- 기사: [AI 시대, 기업은 ‘열정’보다 ‘꼼꼼함’ 본다…15년 새 달라진 인재상 - 동아일보](https://news.google.com/rss/articles/CBMidkFVX3lxTE1GUHpsMm52Z1A1eTAyeUxacjdsanl2UWpGZkY4THVNMXpnTHpNdVE2M0dQbzk4ZHNWUnQxRVptR3BhMld3ak5pOW5tNVZLMER2TlpFYlNPSTk4bU5DOE8wSksxMlZ6NU42M29QWVZPYnRldmdWZnfSAWZBVV95cUxOenJ1M3ZHNmI5OTZLc0hYRDhmVXF1dzBWeGZld0RhYnNLYkpvX1UxNkpTV0lka01DR1M0THAzRmZlbmVMQ0puU1l1WFpUSmY4NVRtZzFYZlh1dF9HQ1dnWXFVWVRQWnc?oc=5) · 동아일보
+- 작성 모델: `gemini-3.8-flash` · 기사 3건 / 본문 2688자
+
+<p>
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261221/draft04_01.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261221/draft04_02.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261221/draft04_03.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261221/draft04_04.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261221/draft04_05.png" width="150">
+</p>
+
+▶ 릴스 대본 준비됨 (영상은 아직 안 만듦 — Actions → **릴스 만들기**)
+
+<details><summary>장별 제목 보기</summary>
+
+| 장 | 제목 |
+| --- | --- |
+| 1 | 대기업 95% 채용 기준 전면 개편 |
+| 2 | 기술보다 사람 잇는 소통 능력 중시 |
+| 3 | 실무 검증 늘고 학벌 영향력 약화 |
+| 4 | 채용 시장 흔드는 핵심 수치 셋 |
+| 5 | 직무 적합성과 적응력 증명 필수 |
+
+</details>
+
+<details><summary>🎬 릴스 대본 보기</summary>
+
+- 헤드라인: 대기업 95% 채용 기준 개편 / 신입 평가 1위 '협업 역량'
+- 1. 사람인이 기업 284개사를 조사한 결과 대기업 94.7%가 AI 확산으로 채용 기준을 바꿨습니다.  _(자막: 대기업 94.7% 채용 기준 변경 / 사람인 284개사 조사 · 표정: `thinking`)_
+- 2. 그런데 AI 시대에 가장 중요한 평가 역량 1위로 의사소통과 협업 능력이 꼽혔습니다.  _(자막: 중요 평가 역량 1위 / 의사소통·협업 능력 · 표정: `surprised`)_
+- 3. 이 때문에 직무 전문지식 평가와 AI 활용 능력 평가도 함께 강화되고 있어요.  _(자막: 직무 전문지식 평가 강화 / AI 활용 능력 평가 · 표정: `serious`)_
+- 4. 결국 출신 대학의 중요성은 낮아지고 대면 심층면접과 실무 과제 검증이 늘어납니다.  _(자막: 출신 대학 중요성 하락 / 심층면접·실무 검증 확대 · 표정: `worried`)_
+
+</details>
+
+<details><summary>인스타 글(캡션) 보기</summary>
+
+```
+📌 대기업 95% 채용 기준 전면 개편
+AI 시대 신입 평가 1위는 협업 역량
+
+✔️ 기술보다 사람 잇는 소통 능력 중시
+✔️ 실무 검증 늘고 학벌 영향력 약화
+✔️ 채용 시장 흔드는 핵심 수치 셋
+✔️ 직무 적합성과 적응력 증명 필수
+
+💬 메타아재 한마디: 기계가 일할수록 소통하는 사람이 뜬다
+🗞️ 출처: ZD넷 코리아 · 경기일보 (2026.12.21)
+📷 사진: Qkaz / CC BY-SA 3.0 / Wikimedia Commons
+📷 사진: U.S. Fish and Wildlife Service Headquart / CC BY 2.0 / Wikimedia Commons
+
+#메타아재 #사회 #카드뉴스 #뉴스정리 #사람인 #국내284개기업
+```
+
+</details>
+
+---
+
+### 5. [수도권 청약] 공급은 늘었는데 청약은 반토막
+
+- 기사: [[부동산진단] 공급 늘고 청약 줄고…2026년 수도권 분양시장 ‘엇박자’](https://www.tfmedia.co.kr/news/article.html?no=209670) · 조세금융신문
+- 작성 모델: `gemini-3.5-flash-lite` · 기사 3건 / 본문 11927자
+- ⚠️ 확인 필요 1건: 기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요.
+
+<p>
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261221/draft05_01.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261221/draft05_02.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261221/draft05_03.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261221/draft05_04.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261221/draft05_05.png" width="150">
+</p>
+
+▶ 릴스 대본 준비됨 (영상은 아직 안 만듦 — Actions → **릴스 만들기**)
+
+<details><summary>장별 제목 보기</summary>
+
+| 장 | 제목 |
+| --- | --- |
+| 1 | 공급은 늘었는데 청약은 반토막 |
+| 2 | 수도권 물량 늘고 청약은 급감 |
+| 3 | 강남권 공급 급감과 자금 부담 |
+| 4 | 지역별로 엇갈린 청약 성적표 |
+| 5 | 자금 중심 시장으로 바뀐 분양 |
+
+</details>
+
+<details><summary>🎬 릴스 대본 보기</summary>
+
+- 헤드라인: 공급 늘었는데 청약 반토막 / 2026 수도권 분양시장 엇박자
+- 1. 올해 수도권 아파트 공급은 12% 늘었는데 청약 신청은 33%나 급감했습니다.  _(자막: 수도권 공급 12% 증가 / 1순위 청약은 33% 급감 · 표정: `surprised`)_
+- 2. 치솟은 분양가와 대출 규제 때문에 청약자들의 자금 마련 부담이 크게 커진 탓입니다.  _(자막: 분양가 상승·대출 규제 / 자금 조달 압박 심화 · 표정: `worried`)_
+- 3. 이 때문에 서울 1순위 청약자는 15만 5890명으로 1년 만에 절반 수준으로 줄었습니다.  _(자막: 서울 청약자 15만 5890명 / 4년 만에 최저치 기록 · 표정: `serious`)_
+- 4. 그런데도 서초구 아크로 드 서초는 1099대 1을 기록해 상위 단지 쏠림은 더 심해졌어요.  _(자막: 아크로 드 서초 1099대 1 / 상위 10곳에 44.7% 쏠림 · 표정: `thinking`)_
+- 5. 결국 당첨보다 대출과 상환 능력을 따지는 철저한 자금 중심 시장으로 변한 겁니다.  _(자막: 단순 당첨보다 상환 능력 / 자금 중심 분양시장 재편 · 표정: `serious`)_
+
+</details>
+
+<details><summary>인스타 글(캡션) 보기</summary>
+
+```
+📌 공급은 늘었는데 청약은 반토막
+2026년 수도권 분양시장의 엇박자
+
+✔️ 수도권 물량 늘고 청약은 급감
+✔️ 강남권 공급 급감과 자금 부담
+✔️ 지역별로 엇갈린 청약 성적표
+✔️ 자금 중심 시장으로 바뀐 분양
+
+💬 메타아재 한마디: 철저한 셈법이 필요한 자금 중심 시장.
 🗞️ 출처: 조세금융신문 · 2026-12-11 / 서울신문 · 2026-10-06 / ETODAY · 2026-11-15
 ※ 투자 권유가 아닌 정보 제공 목적입니다
 📷 사진: TheSanFranRacer / CC BY-SA 4.0 / Wikimedia Commons
-📷 사진: Whiteghost.ink / CC BY-SA 4.0 / Wikimedia Commons
+📷 사진: 안우석 / CC BY-SA 3.0 / Wikimedia Commons
 
-#메타아재 #부동산시장 #카드뉴스 #뉴스정리 #직방 #리얼투데이
+#메타아재 #부동산 #카드뉴스 #뉴스정리 #직방 #한국부동산원
 ```
 
 </details>
 
 ---
 
-### 7. [수도권 청약] 수도권 청약 한파 속 분양가는 역대 최고
+### 6. [수도권 청약] 경기 2대 1 붕괴와 서울 최저치
+
+- 기사: [수도권 청약시장도 식었다…경기 2대 1 붕괴·서울 31개월 만에 최저](https://www.etoday.co.kr/news/view/2662620) · 이투데이
+- 작성 모델: `gemini-3.8-flash` · 기사 3건 / 본문 9182자
+
+<p>
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261221/draft06_01.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261221/draft06_02.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261221/draft06_03.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261221/draft06_04.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261221/draft06_05.png" width="150">
+</p>
+
+▶ 릴스 대본 준비됨 (영상은 아직 안 만듦 — Actions → **릴스 만들기**)
+
+<details><summary>장별 제목 보기</summary>
+
+| 장 | 제목 |
+| --- | --- |
+| 1 | 경기 2대 1 붕괴와 서울 최저치 |
+| 2 | 청약 한파에 수도권마저 직격탄 |
+| 3 | 금리 인상과 집값 둔화의 충격 |
+| 4 | 청약 접수 85.9% 증발의 현실 |
+| 5 | 금리 추가 인상과 관망세 흐름 |
+
+</details>
+
+<details><summary>🎬 릴스 대본 보기</summary>
+
+- 헤드라인: 경기 1.65대 1 역대 최저 / 수도권 청약마저 얼어붙었다
+- 1. 뜨겁던 수도권 청약 시장마저 급격히 얼어붙고 있습니다.  _(자막: 수도권 청약 시장도 / 급격히 얼어붙는 중 · 표정: `surprised`)_
+- 2. 올해 기준금리가 세 차례 오르고 집값 상승세가 둔화된 탓인데요.  _(자막: 기준금리 3차례 인상에 / 집값 상승세도 둔화 · 표정: `thinking`)_
+- 3. 11월 경기 청약 경쟁률은 1.65대 1로 역대 최저, 서울도 31개월 만에 최저치입니다.  _(자막: 경기 1.65대 1 역대 최저 / 서울도 31개월 만에 최저 · 표정: `serious`)_
+- 4. 전국 청약 접수가 85.9%나 줄면서 29곳 중 17곳이 1순위 미달 났습니다.  _(자막: 전국 청약 접수 85.9% 급감 / 29곳 중 17곳 미달 · 표정: `worried`)_
+- 5. 금리 추가 인상 우려까지 겹쳐 관망세가 내년 초까지 이어질 전망입니다.  _(자막: 추가 금리 인상 우려에 / 내년 초까지 관망세 · 표정: `thinking`)_
+
+</details>
+
+<details><summary>인스타 글(캡션) 보기</summary>
+
+```
+📌 경기 2대 1 붕괴와 서울 최저치
+수도권 아파트 청약 시장도 급격히 얼어붙었다
+
+✔️ 청약 한파에 수도권마저 직격탄
+✔️ 금리 인상과 집값 둔화의 충격
+✔️ 청약 접수 85.9% 증발의 현실
+✔️ 금리 추가 인상과 관망세 흐름
+
+💬 메타아재 한마디: 고금리 부담에 수도권 청약 불패도 옛말이 됐다
+🗞️ 출처: ETODAY · 2026-12-18 / M이코노미뉴스 · 2026-12-18 / 더팩트 · 2026-12-18
+※ 투자 권유가 아닌 정보 제공 목적입니다
+📷 사진: 문형중 / CC BY-SA 4.0 / Wikimedia Commons
+📷 사진: Mostly1 / Public domain / Wikimedia Commons
+📷 사진: Minseong Kim / CC BY-SA 4.0 / Wikimedia Commons
+
+#메타아재 #부동산 #카드뉴스 #뉴스정리 #리얼하우스 #한국부동산원
+```
+
+</details>
+
+---
+
+### 7. [수도권 청약] 수도권 청약마저 얼어붙어
 
 - 기사: [수도권도 청약 한파…경기 역대 최저·서울 31개월 만에 최저](https://news.tf.co.kr/read/economy/2402682.htm) · 더팩트
-- 작성 모델: `gemini-3.5-flash-lite` · 기사 3건 / 본문 10993자
-- ⚠️ 확인 필요 1건: 기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요.
+- 작성 모델: `gemini-3.8-flash` · 기사 3건 / 본문 11038자
 
 <p>
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261220/draft07_01.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261220/draft07_02.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261220/draft07_03.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261220/draft07_04.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261220/draft07_05.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261221/draft07_01.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261221/draft07_02.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261221/draft07_03.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261221/draft07_04.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261221/draft07_05.png" width="150">
 </p>
 
 ▶ 릴스 대본 준비됨 (영상은 아직 안 만듦 — Actions → **릴스 만들기**)
@@ -417,61 +420,63 @@
 
 | 장 | 제목 |
 | --- | --- |
-| 1 | 수도권 청약 한파 속 분양가는 역대 최고 |
-| 2 | 전국 청약 17개월째 한 자릿수 침체 |
-| 3 | 경기 2대 1 무너지고 서울마저 뚝 떨어져 |
-| 4 | 수도권 식었는데 전국 분양가는 최고치 |
-| 5 | 청약보다 관망 택하는 흐름 내년 초까지 |
+| 1 | 수도권 청약마저 얼어붙어 |
+| 2 | 청약 접수 85% 급감해 한파 |
+| 3 | 금리 인상과 집값 둔화에 관망 |
+| 4 | 수도권과 지방 청약 지표 급락 |
+| 5 | 관망 흐름 속 확인해야 할 변수 |
 
 </details>
 
 <details><summary>🎬 릴스 대본 보기</summary>
 
-- 헤드라인: 수도권도 청약 한파 / 경기 2대 1 무너졌다
-- 1. 11월 전국 1순위 청약 경쟁률이 5.21대 1을 기록했어요.  _(자막: 11월 청약 경쟁률 / 5.21대 1 기록 · 표정: `thinking`)_
-- 2. 이 때문에 전국 청약 경쟁률은 17개월 연속 한 자릿수에 머물렀습니다.  _(자막: 17개월 연속 / 한 자릿수 침체 · 표정: `serious`)_
-- 3. 특히 경기 지역은 1.65대 1로 역대 최저를 경신했고 서울마저 뚝 떨어졌어요.  _(자막: 경기 청약 1.65대 1 / 역대 최저 경신 · 표정: `worried`)_
-- 4. 결국 10월 말 기준 전국 미분양 주택은 6만7412가구에 달했습니다.  _(자막: 전국 미분양 주택 / 6만7412가구 · 표정: `serious`)_
-- 5. 그런데도 11월 전국 민간 아파트 분양가는 ㎡당 877만 원으로 역대 최고치를 기록했습니다.  _(자막: ㎡당 평균 분양가 / 역대 최고 877만 원 · 표정: `surprised`)_
+- 헤드라인: 경기 1.65대 1 역대 최저 / 수도권 청약마저 얼어붙었다
+- 1. 수도권 청약 시장마저 얼어붙으면서 경기도 청약 경쟁률이 2대 1 밑으로 떨어졌습니다.  _(자막: 수도권 청약 한파 / 경기 2대 1 붕괴 · 표정: `surprised`)_
+- 2. 올해 기준금리가 세 차례 오르고 집값 상승세도 꺾이자 이자 부담에 관망세가 번진 겁니다.  _(자막: 금리 세 차례 인상 / 이자 부담에 관망세 · 표정: `thinking`)_
+- 3. 결국 지난달 청약 접수가 85.9%나 급감했고 전국 29곳 중 17곳이 미달했습니다.  _(자막: 청약 접수 85.9% 급감 / 분양 단지 58.6% 미달 · 표정: `worried`)_
+- 4. 서울 경쟁률도 31개월 만에 최저치를 기록했고 전국 미분양은 6만 7천 가구를 넘겼습니다.  _(자막: 서울 31개월만 최저 / 전국 미분양 6만7412가구 · 표정: `serious`)_
+- 5. 추가 금리 인상 우려까지 겹치면서 이런 청약 시장 관망세는 내년 초까지 이어질 전망입니다.  _(자막: 금리 추가 인상 우려 / 관망세 내년 초까지 · 표정: `worried`)_
 
 </details>
 
 <details><summary>인스타 글(캡션) 보기</summary>
 
 ```
-📌 수도권 청약 한파 속 분양가는 역대 최고
-전국 10곳 중 6곳 미달인데 분양가는 왜?
+📌 수도권 청약마저 얼어붙어
+경기 2대 1 붕괴하고 서울도 31개월 만에 최저 기록
 
-✔️ 전국 청약 17개월째 한 자릿수 침체
-✔️ 경기 2대 1 무너지고 서울마저 뚝 떨어져
-✔️ 수도권 식었는데 전국 분양가는 최고치
-✔️ 청약보다 관망 택하는 흐름 내년 초까지
+✔️ 청약 접수 85% 급감해 한파
+✔️ 금리 인상과 집값 둔화에 관망
+✔️ 수도권과 지방 청약 지표 급락
+✔️ 관망 흐름 속 확인해야 할 변수
 
-💬 메타아재 한마디: 금리 인상과 고분양가에 청약시장 냉각
-🗞️ 출처: 더팩트 · 2026-12-18 / ETODAY · 2026-12-18 / 이비엔 · 2026-12-10
+💬 메타아재 한마디: 고분양가와 금리 부담에 청약 통장도 멈췄다
+🗞️ 출처: 더팩트 · 2026-12-18 / ETODAY · 2026-12-18 / EBN · 2026-12-10
 ※ 투자 권유가 아닌 정보 제공 목적입니다
-📷 사진: TheSanFranRacer / CC BY-SA 4.0 / Wikimedia Commons
-📷 사진: Brian242 / Public domain / Wikimedia Commons
+📷 사진: Tdorante10 / CC BY-SA 4.0 / Wikimedia Commons
+📷 사진: Mostly1 / Public domain / Wikimedia Commons
+📷 사진: 문형중 / CC BY-SA 4.0 / Wikimedia Commons
+📷 사진: Minseong Kim / CC BY-SA 4.0 / Wikimedia Commons
 
-#메타아재 #부동산경제 #카드뉴스 #뉴스정리 #리얼하우스 #국토교통부
+#메타아재 #부동산 #카드뉴스 #뉴스정리 #리얼하우스 #한국부동산원청약홈
 ```
 
 </details>
 
 ---
 
-### 8. [부동산 분양] 역세권 소규모 단지 분양 돌입
+### 8. [부동산 분양] 수도권·부산 등 전국 청약 일정 돌입
 
 - 기사: [[부동산캘린더] 남한산성입구역 한신더휴 아르크엘 등 전국 3천900가구 분양](https://www.yna.co.kr/view/AKR20261218152500003) · 연합뉴스
-- 작성 모델: `gemini-3.8-flash` · 기사 3건 / 본문 4851자
-- ⚠️ 확인 필요 1건: 4장의 숫자 '3,929'을(를) 기사 원문에서 그대로 찾을 수 없다. 기사 표기대로 고치거나 뺀다.
+- 작성 모델: `gemini-3.8-flash` · 기사 3건 / 본문 6345자
+- ⚠️ 확인 필요 1건: 4장의 숫자 '2122'을(를) 기사 원문에서 그대로 찾을 수 없다. 기사 표기대로 고치거나 뺀다.
 
 <p>
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261220/draft08_01.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261220/draft08_02.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261220/draft08_03.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261220/draft08_04.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261220/draft08_05.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261221/draft08_01.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261221/draft08_02.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261221/draft08_03.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261221/draft08_04.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261221/draft08_05.png" width="150">
 </p>
 
 ▶ 릴스 대본 준비됨 (영상은 아직 안 만듦 — Actions → **릴스 만들기**)
@@ -480,124 +485,59 @@
 
 | 장 | 제목 |
 | --- | --- |
-| 1 | 역세권 소규모 단지 분양 돌입 |
-| 2 | 성남 원도심 140가구 일반분양 |
-| 3 | 출퇴근 수요 몰려 도심 소단지 선전 |
-| 4 | 경쟁률과 개발 규모로 본 분양 지표 |
-| 5 | 투기과열 규제와 순위별 청약 일정 |
+| 1 | 수도권·부산 등 전국 청약 일정 돌입 |
+| 2 | 12월 넷째 주 전국 3929가구 공급 |
+| 3 | 연말 청약과 도시 정비 일정 맞물려 |
+| 4 | 수도권과 신도시에 집중된 공급 물량 |
+| 5 | 교통망과 배후 산단 갖춘 단지 공급 |
 
 </details>
 
 <details><summary>🎬 릴스 대본 보기</summary>
 
-- 헤드라인: 전국 3929가구 청약 돌입 / 남한산성입구역 한신더휴 분양
-- 1. 이번 주 전국에서 총 3천929가구의 청약 접수가 시작됐습니다.  _(자막: 전국 3,929가구 / 청약 접수 시작 · 표정: `surprised`)_
-- 2. 그중 성남 원도심에서는 140가구 일반분양에 나선 남한산성입구역 한신더휴 아르크엘이 주목받고 있어요.  _(자막: 성남 원도심 역세권 / 일반분양 140가구 · 표정: `thinking`)_
-- 3. 지하철 8호선 역 출구에서 약 200m 거리에 위치한 초역세권 단지인데요.  _(자막: 8호선 역 출구 / 약 200m 거리 · 표정: `smile`)_
-- 4. 이 때문에 출퇴근 수요가 몰리면서 도심 소단지 청약이 선전하고 있습니다.  _(자막: 출퇴근 수요 집중 / 소단지 청약 선전 · 표정: `happy`)_
-- 5. 21일 특별공급을 시작으로 22일 1순위 해당지역 청약이 진행됩니다.  _(자막: 21일 특별공급 / 22일 1순위 접수 · 표정: `serious`)_
+- 헤드라인: 12월 넷째 주 전국 / 3929가구 청약 시작
+- 1. 12월 넷째 주 전국 10개 사업장에서 아파트 청약 접수가 시작됐습니다.  _(자막: 전국 10곳 사업장 / 3929가구 공급 · 표정: `surprised`)_
+- 2. 이번 공급 물량은 총 3929가구로 수도권과 신도시에 집중됐어요.  _(자막: 수도권·신도시 중심 / 알짜 물량 집중 · 표정: `thinking`)_
+- 3. 특히 경기 지역은 3개 단지에서 2265가구가 분양될 예정입니다.  _(자막: 경기 지역 3개 단지 / 2265가구 분양 · 표정: `smile`)_
+- 4. 22일에는 남한산성입구역 한신더휴 아르크엘 등의 1순위 접수가 진행돼요.  _(자막: 22일 1순위 접수 / 한신더휴 아르크엘 · 표정: `happy`)_
 
 </details>
 
 <details><summary>인스타 글(캡션) 보기</summary>
 
 ```
-📌 역세권 소규모 단지 분양 돌입
-한신공영이 성남 원도심 140가구 일반분양에 나선다
+📌 수도권·부산 등 전국 청약 일정 돌입
+12월 넷째 주 10개 사업장 공급 시작
 
-✔️ 성남 원도심 140가구 일반분양
-✔️ 출퇴근 수요 몰려 도심 소단지 선전
-✔️ 경쟁률과 개발 규모로 본 분양 지표
-✔️ 투기과열 규제와 순위별 청약 일정
+✔️ 12월 넷째 주 전국 3929가구 공급
+✔️ 연말 청약과 도시 정비 일정 맞물려
+✔️ 수도권과 신도시에 집중된 공급 물량
+✔️ 교통망과 배후 산단 갖춘 단지 공급
 
-💬 메타아재 한마디: 도보 역세권이어도 청약 세부 조건 확인 필수
-🗞️ 출처: 연합뉴스 · 2026.12.19 / 파이낸셜뉴스 · 2026.12.18 / 한국금융신문 · 2026.12.11
+💬 메타아재 한마디: 교통망과 배후 산단 입지가 연말 분양 가른다
+🗞️ 출처: 연합뉴스 · 2026-12-19 / 서울경제 · 2026-12-20 / ETODAY · 2026-12-19
 ※ 투자 권유가 아닌 정보 제공 목적입니다
-📷 사진: 분당선M / CC BY 3.0 / Wikimedia Commons
-📷 사진: zheng2088 (Pixabay User) / CC0 / Wikimedia Commons
+📷 사진: Tdorante10 / CC BY-SA 4.0 / Wikimedia Commons
 
-#메타아재 #부동산 #카드뉴스 #뉴스정리 #한신공영 #리얼투데이
+#메타아재 #부동산 #카드뉴스 #뉴스정리 #리얼투데이 #한신공영
 ```
 
 </details>
 
 ---
 
-### 9. [부동산 분양] 분양 정보 찾으면 포인트 적립
+### 9. [부동산 분양] 알아보기만 해도 쌓이는 분양 앱
 
 - 기사: [“알아보기만 해도 쌓인다”… 미들맨2.0, 분양 앱에 리워드 도입](https://www.etnews.com/20261208000125) · 전자신문
-- 작성 모델: `gemini-3.8-flash` · 기사 1건 / 본문 1050자
-
-<p>
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261220/draft09_01.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261220/draft09_02.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261220/draft09_03.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261220/draft09_04.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261220/draft09_05.png" width="150">
-</p>
-
-▶ 릴스 대본 준비됨 (영상은 아직 안 만듦 — Actions → **릴스 만들기**)
-
-<details><summary>장별 제목 보기</summary>
-
-| 장 | 제목 |
-| --- | --- |
-| 1 | 분양 정보 찾으면 포인트 적립 |
-| 2 | 분양 앱에 리워드 기능 전면 도입 |
-| 3 | 기존 분양 시장의 높은 문턱 개선 |
-| 4 | 수치로 확인하는 미들맨 새 단장 |
-| 5 | 내 집 마련 준비 시간의 혜택 전환 |
-
-</details>
-
-<details><summary>🎬 릴스 대본 보기</summary>
-
-- 헤드라인: 알아보기만 해도 쌓인다 / 분양 앱 '미들맨 2.0'
-- 1. 태성에이치에스가 12월 분양 앱 미들맨 2.0을 출시합니다.  _(자막: 12월 미들맨 2.0 출시 / 분양 앱 리워드 도입 · 표정: `smile`)_
-- 2. 현장 정보와 상담 활동에 따라 포인트를 적립해 주는데요.  _(자막: 정보 탐색과 상담에 따라 / 포인트가 적립됩니다 · 표정: `thinking`)_
-- 3. 분양 계약 여부와 상관없이 서비스 내에서 쓸 수 있습니다.  _(자막: 계약 여부와 상관없이 / 서비스 내에서 사용 · 표정: `happy`)_
-- 4. 발품 파는 고객 부담을 줄이려 새 방식을 마련했다고 해요.  _(자막: 발품 파는 고객 부담을 / 줄이기 위한 새 방식 · 표정: `smile`)_
-
-</details>
-
-<details><summary>인스타 글(캡션) 보기</summary>
-
-```
-📌 분양 정보 찾으면 포인트 적립
-태성에이치에스가 미들맨 2.0 앱을 12월 출시한다
-
-✔️ 분양 앱에 리워드 기능 전면 도입
-✔️ 기존 분양 시장의 높은 문턱 개선
-✔️ 수치로 확인하는 미들맨 새 단장
-✔️ 내 집 마련 준비 시간의 혜택 전환
-
-💬 메타아재 한마디: 발품 파는 탐색 시간도 이제는 보상이 된다
-🗞️ 출처: 전자신문 · 2026-12-08
-※ 투자 권유가 아닌 정보 제공 목적입니다
-📷 사진: Captainmorlypogi1959 / CC BY-SA 4.0 / Wikimedia Commons
-📷 사진: Tdorante10 / CC BY-SA 4.0 / Wikimedia Commons
-📷 사진: Minseong Kim / CC BY-SA 4.0 / Wikimedia Commons
-📷 사진: Brian242 / Public domain / Wikimedia Commons
-
-#메타아재 #부동산 #카드뉴스 #뉴스정리 #주식회사태성에이치에스 #이주희전략기획팀과장
-```
-
-</details>
-
----
-
-### 10. [KBO] KBO, 2027년 공인 배트 접수 시작
-
-- 기사: [KBO, 2027년 공인 배트 내년 1월 신청 접수 받는다](https://www.msn.com/ko-kr/news/other/kbo-2027년-공인-배트-내년-1월-신청-접수-받는다/ar-AA2jVSAl) · 매일경제 on MSN
-- 작성 모델: `gemini-3.5-flash-lite` · 기사 3건 / 본문 1590자
+- 작성 모델: `gemini-3.5-flash-lite` · 기사 1건 / 본문 1050자
 - ⚠️ 확인 필요 1건: 기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요.
 
 <p>
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261220/draft10_01.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261220/draft10_02.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261220/draft10_03.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261220/draft10_04.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261220/draft10_05.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261221/draft09_01.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261221/draft09_02.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261221/draft09_03.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261221/draft09_04.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261221/draft09_05.png" width="150">
 </p>
 
 ▶ 릴스 대본 준비됨 (영상은 아직 안 만듦 — Actions → **릴스 만들기**)
@@ -606,42 +546,102 @@
 
 | 장 | 제목 |
 | --- | --- |
-| 1 | KBO, 2027년 공인 배트 접수 시작 |
-| 2 | 내년 1월 4일부터 공인 배트 1차 접수 |
-| 3 | 단계별 접수 일정과 샘플 제출 방식 |
-| 4 | 업체 준비 사항과 공식 신청 양식 |
-| 5 | 강남구 KBO 사무국 접수와 향후 절차 |
+| 1 | 알아보기만 해도 쌓이는 분양 앱 |
+| 2 | 미들맨 2.0 앱에 포인트 리워드 기능 탑재 |
+| 3 | 전국 현장 순회로 파악한 탐색 과정의 부담 |
+| 4 | 맞춤형 검색 강화와 태성에이치에스의 전략 |
+| 5 | 우수 사업자 인증 속 무료 서비스 |
 
 </details>
 
 <details><summary>🎬 릴스 대본 보기</summary>
 
-- 헤드라인: KBO 2027 공인 배트 / 내년 1월 4일 접수 시작
-- 1. KBO가 2027년도 공인 배트 신청 접수를 단계별로 진행한다고 밝혔습니다.  _(자막: KBO 2027 공인 배트 / 단계별 접수 진행 발표 · 표정: `thinking`)_
-- 2. 승인을 희망하는 업체는 내년 1월 4일부터 이메일로 1차 서류를 제출해야 해요.  _(자막: 내년 1월 4일 시작 / 이메일 1차 서류 제출 · 표정: `serious`)_
-- 3. 1차 이메일 접수는 1월 20일 오후 3시에 마감됩니다.  _(자막: 1월 20일 오후 3시 / 1차 이메일 접수 마감 · 표정: `serious`)_
-- 4. 결국 사전 신청이 완료된 업체를 대상으로 지정된 일시에 샘플 배트 검증이 이뤄집니다.  _(자막: 사전 신청 업체 대상 / 샘플 배트 검증 진행 · 표정: `smile`)_
-- 5. 자세한 양식은 KBO 공식 홈페이지에서 다운로드할 수 있으니 참고하세요.  _(자막: 공식 홈페이지 확인 / 상세 양식 다운로드 가능 · 표정: `smile`)_
+- 헤드라인: 알아보기만 해도 쌓인다 / 분양 앱 미들맨 2.0 출시
+- 1. 태성에이치에스가 12월 신축 분양 앱인 미들맨 2.0에 포인트 리워드를 도입합니다.  _(자막: 분양 앱 미들맨 2.0 / 포인트 리워드 도입 · 표정: `happy`)_
+- 2. 정보 탐색과 상담 활동에 따라 포인트가 적립되는 방식인데요.  _(자막: 정보 탐색과 상담에 / 포인트 적립 혜택 · 표정: `thinking`)_
+- 3. 실제 계약 여부와 관계없이 초기 단계부터 혜택을 받을 수 있습니다.  _(자막: 계약 여부 상관없이 / 초기부터 혜택 제공 · 표정: `smile`)_
+- 4. 그래서 묻고 비교하는 활동이 보상으로 돌아오는 구조를 만들었다고 해요.  _(자막: 비교하는 활동이 / 보상으로 돌아오는 구조 · 표정: `thinking`)_
+- 5. 국토교통부 우수 부동산서비스 사업자 인증을 받은 서비스를 무료로 이용할 수 있습니다.  _(자막: 우수 부동산서비스 인증 / 일반 고객 무료 이용 · 표정: `smile`)_
 
 </details>
 
 <details><summary>인스타 글(캡션) 보기</summary>
 
 ```
-📌 KBO, 2027년 공인 배트 접수 시작
-내년 1월 4일부터 단계별 절차 돌입
+📌 알아보기만 해도 쌓이는 분양 앱
+태성에이치에스 신축 분양 플랫폼 미들맨 2.0 출시
 
-✔️ 내년 1월 4일부터 공인 배트 1차 접수
-✔️ 단계별 접수 일정과 샘플 제출 방식
-✔️ 업체 준비 사항과 공식 신청 양식
-✔️ 강남구 KBO 사무국 접수와 향후 절차
+✔️ 미들맨 2.0 앱에 포인트 리워드 기능 탑재
+✔️ 전국 현장 순회로 파악한 탐색 과정의 부담
+✔️ 맞춤형 검색 강화와 태성에이치에스의 전략
+✔️ 우수 사업자 인증 속 무료 서비스
 
-💬 메타아재 한마디: 1월 4일부터 1차 이메일 접수가 시작된다
-🗞️ 출처: 매일경제 on MSN · 2026-12-19 / 스페셜타임스 · 2026-12-18 / 머니투데이 · 2026-12-18
-📷 사진: Trainholic / CC BY-SA 3.0 / Wikimedia Commons
-📷 사진: The original uploader was Anetode at Eng / CC BY 2.0 / Wikimedia Commons
+💬 메타아재 한마디: 발품 파는 시간이 소모적이지 않게 바뀐다
+🗞️ 출처: 전자신문 · 2026-12-08
+※ 투자 권유가 아닌 정보 제공 목적입니다
+📷 사진: Ka Kit Pang / CC BY 3.0 / Wikimedia Commons
+📷 사진: Brian242 / Public domain / Wikimedia Commons
 
-#메타아재 #스포츠정책 #카드뉴스 #뉴스정리 #KBO한국야구위원회
+#메타아재 #부동산플랫폼 #카드뉴스 #뉴스정리 #태성에이치에스 #이주희과장
+```
+
+</details>
+
+---
+
+### 10. [KBO] 삼성 새 외인 마타의 도전
+
+- 기사: [삼성 164km 새 외인 SNS에 낯익은 이름이 한둘이 아니네…KBO 적응에 든든한 조력자 될까](https://www.koreadaily.com/article/20261220154025231) · 미주중앙일보
+- 작성 모델: `gemini-3.8-flash` · 기사 1건 / 본문 2123자
+
+<p>
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261221/draft10_01.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261221/draft10_02.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261221/draft10_03.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261221/draft10_04.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261221/draft10_05.png" width="150">
+</p>
+
+▶ 릴스 대본 준비됨 (영상은 아직 안 만듦 — Actions → **릴스 만들기**)
+
+<details><summary>장별 제목 보기</summary>
+
+| 장 | 제목 |
+| --- | --- |
+| 1 | 삼성 새 외인 마타의 도전 |
+| 2 | 푸른 유니폼 입은 파이어볼러 |
+| 3 | 빠른 적응 돕는 화려한 인맥 |
+| 4 | 기록과 수치로 증명한 잠재력 |
+| 5 | 실력 위에 더한 배움의 자세 |
+
+</details>
+
+<details><summary>🎬 릴스 대본 보기</summary>
+
+- 헤드라인: 삼성 164km 새 외인 / KBO 적응 든든할까
+- 1. 최고 구속 164km를 자랑하는 투수 브라이언 마타가 삼성 라이온즈 영입 추진 소식을 알렸습니다.  _(자막: 최고 구속 164km / 삼성 새 외인 영입 추진 · 표정: `surprised`)_
+- 2. 마타의 SNS 팔로잉에는 전·현직 KBO 외인 투수 5명이 대거 포진해 있어 든든한 조력자가 될 전망입니다.  _(자막: SNS 팔로잉에 / KBO 외인 5명 포진 · 표정: `thinking`)_
+- 3. 쿠에바스와 아빌라 등 리그 경험자들과 두터운 친분을 자랑하며, 레예스와 코너를 통해 홈구장 공략 노하우 전수도 기대됩니다.  _(자막: 리그 경험자들과 / 두터운 친분 자랑 · 표정: `serious`)_
+- 4. 직전 요미우리에서 1시즌을 소화해 아시아 무대 적응을 마쳤고, 팀 우승에 힘이 되겠다는 포부를 밝혔습니다.  _(자막: 요미우리 1시즌 소화 / 팀 우승 돕겠다는 포부 · 표정: `angry`)_
+
+</details>
+
+<details><summary>인스타 글(캡션) 보기</summary>
+
+```
+📌 삼성 새 외인 마타의 도전
+164km 강속구 투수가 팀 우승 위해 KBO 입성
+
+✔️ 푸른 유니폼 입은 파이어볼러
+✔️ 빠른 적응 돕는 화려한 인맥
+✔️ 기록과 수치로 증명한 잠재력
+✔️ 실력 위에 더한 배움의 자세
+
+💬 메타아재 한마디: 164km 강속구보다 빛난 성실한 훈련 태도
+🗞️ 출처: 미주중앙일보(OSEN) · 2026-12-20
+📷 사진: Neoalpha / CC0 / Wikimedia Commons
+
+#메타아재 #스포츠 #카드뉴스 #뉴스정리 #브라이언마타 #삼성라이온즈
 ```
 
 </details>

@@ -1,105 +1,103 @@
 {
   "number": 6,
   "keyword": "수도권 청약",
-  "title": "[부동산진단] 공급 늘고 청약 줄고…2026년 수도권 분양시장 ‘엇박자’",
-  "source": "조세금융신문",
-  "link": "https://www.tfmedia.co.kr/news/article.html?no=209670",
-  "series_title": "공급 늘었는데 청약은 반토막",
-  "used_model": "gemini-3.5-flash-lite",
+  "title": "수도권 청약시장도 식었다…경기 2대 1 붕괴·서울 31개월 만에 최저",
+  "source": "이투데이",
+  "link": "https://www.etoday.co.kr/news/view/2662620",
+  "series_title": "경기 2대 1 붕괴와 서울 최저치",
+  "used_model": "gemini-3.8-flash",
   "article_count": 3,
-  "article_chars": 11957,
-  "warnings": [
-    "기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요."
-  ],
+  "article_chars": 9182,
+  "warnings": [],
   "card_titles": [
-    "공급 늘었는데 청약은 반토막",
-    "물량 12% 늘고 신청은 33% 급감",
-    "분양가 상승과 대출 규제의 여파",
-    "수도권 청약시장의 핵심 지표 3가지",
-    "내년 분양시장을 좌우할 핵심 변수"
+    "경기 2대 1 붕괴와 서울 최저치",
+    "청약 한파에 수도권마저 직격탄",
+    "금리 인상과 집값 둔화의 충격",
+    "청약 접수 85.9% 증발의 현실",
+    "금리 추가 인상과 관망세 흐름"
   ],
-  "caption": "📌 공급 늘었는데 청약은 반토막\n2026년 수도권 청약시장 엇박자의 진실\n\n✔️ 물량 12% 늘고 신청은 33% 급감\n✔️ 분양가 상승과 대출 규제의 여파\n✔️ 수도권 청약시장의 핵심 지표 3가지\n✔️ 내년 분양시장을 좌우할 핵심 변수\n\n💬 메타아재 한마디: 입지와 자금 조달이 청약 성적을 가른다\n🗞️ 출처: 조세금융신문 · 2026-12-11 / 서울신문 · 2026-10-06 / ETODAY · 2026-11-15\n※ 투자 권유가 아닌 정보 제공 목적입니다\n📷 사진: TheSanFranRacer / CC BY-SA 4.0 / Wikimedia Commons\n📷 사진: Whiteghost.ink / CC BY-SA 4.0 / Wikimedia Commons\n\n#메타아재 #부동산시장 #카드뉴스 #뉴스정리 #직방 #리얼투데이",
+  "caption": "📌 경기 2대 1 붕괴와 서울 최저치\n수도권 아파트 청약 시장도 급격히 얼어붙었다\n\n✔️ 청약 한파에 수도권마저 직격탄\n✔️ 금리 인상과 집값 둔화의 충격\n✔️ 청약 접수 85.9% 증발의 현실\n✔️ 금리 추가 인상과 관망세 흐름\n\n💬 메타아재 한마디: 고금리 부담에 수도권 청약 불패도 옛말이 됐다\n🗞️ 출처: ETODAY · 2026-12-18 / M이코노미뉴스 · 2026-12-18 / 더팩트 · 2026-12-18\n※ 투자 권유가 아닌 정보 제공 목적입니다\n📷 사진: 문형중 / CC BY-SA 4.0 / Wikimedia Commons\n📷 사진: Mostly1 / Public domain / Wikimedia Commons\n📷 사진: Minseong Kim / CC BY-SA 4.0 / Wikimedia Commons\n\n#메타아재 #부동산 #카드뉴스 #뉴스정리 #리얼하우스 #한국부동산원",
   "reels": {
     "headline": [
-      "공급 늘어도 청약 급감",
-      "2026 수도권 분양시장 '엇박자'"
+      "경기 1.65대 1 역대 최저",
+      "수도권 청약마저 얼어붙었다"
     ],
     "sentences": [
       {
-        "text": "올해 수도권 아파트 공급은 늘었는데 청약 신청은 33%나 급감했습니다.",
+        "text": "뜨겁던 수도권 청약 시장마저 급격히 얼어붙고 있습니다.",
         "caption": [
-          "공급 늘었지만",
-          "청약 신청 33% 급감"
+          "수도권 청약 시장도",
+          "급격히 얼어붙는 중"
         ],
         "emotion": "surprised",
-        "badge": "공급↑ 청약↓"
+        "badge": "수도권 한파"
       },
       {
-        "text": "분양가가 크게 오른 데다 대출 규제까지 겹치면서 자금 부담이 커진 탓입니다.",
+        "text": "올해 기준금리가 세 차례 오르고 집값 상승세가 둔화된 탓인데요.",
         "caption": [
-          "분양가 상승·대출 규제",
-          "초기 자금 부담 가중"
+          "기준금리 3차례 인상에",
+          "집값 상승세도 둔화"
         ],
         "emotion": "thinking",
-        "badge": "자금 부담"
+        "badge": "이자 부담 폭증"
       },
       {
-        "text": "실제로 수도권 일반공급은 4만 4509가구였지만 1순위 접수는 28만여 건에 그쳤습니다.",
+        "text": "11월 경기 청약 경쟁률은 1.65대 1로 역대 최저, 서울도 31개월 만에 최저치입니다.",
         "caption": [
-          "일반공급 4만 4509가구",
-          "1순위 접수 28만여 건"
+          "경기 1.65대 1 역대 최저",
+          "서울도 31개월 만에 최저"
         ],
         "emotion": "serious",
-        "badge": "28만 687건"
+        "badge": "경기 1.65대 1"
       },
       {
-        "text": "이 때문에 평균 경쟁률은 6.31대 1로 떨어졌지만 특정 단지는 천 대 일을 넘겼습니다.",
+        "text": "전국 청약 접수가 85.9%나 줄면서 29곳 중 17곳이 1순위 미달 났습니다.",
         "caption": [
-          "평균 경쟁률 6.31대 1",
-          "서초 최고 1099대 1"
-        ],
-        "emotion": "surprised",
-        "badge": "청약 양극화"
-      },
-      {
-        "text": "결국 공사비 상승과 대출 여건에 따라 단지별 쏠림 현상은 더 뚜렷해질 전망입니다.",
-        "caption": [
-          "금리·공사비 변수",
-          "단지별 쏠림 심화"
+          "전국 청약 접수 85.9% 급감",
+          "29곳 중 17곳 미달"
         ],
         "emotion": "worried",
-        "badge": "시장 점검"
+        "badge": "접수 85.9%↓"
+      },
+      {
+        "text": "금리 추가 인상 우려까지 겹쳐 관망세가 내년 초까지 이어질 전망입니다.",
+        "caption": [
+          "추가 금리 인상 우려에",
+          "내년 초까지 관망세"
+        ],
+        "emotion": "thinking",
+        "badge": "내년 초 관망"
       }
     ],
-    "credit": "자료: 조세금융신문",
+    "credit": "자료: 이투데이",
     "source": "ai",
     "used_model": "gemini-3.8-flash",
     "backgrounds": [
-      "cards/20261220/draft06_bg1.jpg",
-      "cards/20261220/draft06_bg2.jpg",
-      "cards/20261220/draft06_bg3.jpg"
+      "cards/20261221/draft06_bg1.jpg",
+      "cards/20261221/draft06_bg2.jpg",
+      "cards/20261221/draft06_bg3.jpg"
     ]
   },
   "alt_texts": [
-    "공급 늘었는데 청약은 반토막.",
-    "물량 12% 늘고 신청은 33% 급감. 수도권 일반공급 4만 4509가구로 증가 / 1순위 청약 접수는 28만여 건으로 감소 / 평균 경쟁률은 10.54대 1에서 하락",
-    "분양가 상승과 대출 규제의 여파. 분양가 상승으로 초기 자금 부담 가중 / 대출 규제로 중도금 및 잔금 조달 제약 / 강남 3구 일반분양 물량 88.8% 급감",
-    "수도권 청약시장의 핵심 지표 3가지. 서울 1순위 청약 신청자 15만 5890명 / 수도권 1순위 미달률 45.42%로 개선 / 서초구 아크로 드 서초 1099대 1 기록",
-    "내년 분양시장을 좌우할 핵심 변수. 금리와 대출 규제에 따른 자금 여건 주시 / 공사비 상승이 반영될 분양가격 확인 / 3기 신도시 등 공급 일정과 입지 점검"
+    "경기 2대 1 붕괴와 서울 최저치.",
+    "청약 한파에 수도권마저 직격탄. 리얼하우스, 18일 청약홈 분석 자료 공식 발표 / 11월 경기 청약 경쟁률 1.65대 1로 역대 최저 / 서울도 69.02대 1로 31개월 만에 최저 수준",
+    "금리 인상과 집값 둔화의 충격. 올해 기준금리 세 차례 인상으로 금융비용 폭증 / 서울 아파트 매매가 상승세 둔화로 기대감 위축 / 입주 때까지 대출 이자 감당할 단지 급감세 원인",
+    "청약 접수 85.9% 증발의 현실. 11월 전국 1순위 청약 접수 2만4590건으로 급감 / 전국 분양 단지 29곳 중 17곳이 1순위 미달 사태 / 10월 말 기준 전국 미분양 주택은 6만7412가구 기록",
+    "금리 추가 인상과 관망세 흐름. 기준금리 추가 인상 가능성 거론에 따른 변동성 / 실수요자 관망세로 내년 초까지 청약 부진 전망 / 충남 1만1307가구 등 지방 미분양 누적 추이 확인"
   ],
   "image_paths": [
-    "cards/20261220/draft06_01.png",
-    "cards/20261220/draft06_02.png",
-    "cards/20261220/draft06_03.png",
-    "cards/20261220/draft06_04.png",
-    "cards/20261220/draft06_05.png"
+    "cards/20261221/draft06_01.png",
+    "cards/20261221/draft06_02.png",
+    "cards/20261221/draft06_03.png",
+    "cards/20261221/draft06_04.png",
+    "cards/20261221/draft06_05.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261220/draft06_01.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261220/draft06_02.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261220/draft06_03.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261220/draft06_04.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261220/draft06_05.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261221/draft06_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261221/draft06_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261221/draft06_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261221/draft06_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261221/draft06_05.png"
   ],
-  "created_at": "2026-12-20T09:33:37+09:00"
+  "created_at": "2026-12-21T10:10:07+09:00"
 }

@@ -1,100 +1,107 @@
 {
   "number": 2,
   "keyword": "경제",
-  "title": "전국 휘발유값 31주째 하락…서울 5주 연속 1800원대",
-  "source": "파이낸셜뉴스 on MSN",
-  "link": "https://www.msn.com/ko-kr/news/other/전국-휘발유값-31주째-하락-서울-5주-연속-1800원대/ar-AA2jUwun",
-  "series_title": "기름값 31주 연속 하락세",
-  "used_model": "gemini-3.8-flash",
-  "article_count": 3,
-  "article_chars": 3118,
-  "warnings": [],
-  "card_titles": [
-    "기름값 31주 연속 하락세",
-    "주유소 기름값 31주째 내림세",
-    "수요 둔화 우려에 국제유가 급락",
-    "국내외 석유 가격 주요 지표",
-    "국제유가 2~3주 시차 반영 예정"
+  "title": "기업들 \"핵심기술 해외유출에 경제안보 차원 법체계 마련해야\"",
+  "source": "연합뉴스",
+  "link": "https://www.yna.co.kr/view/AKR20261220019100003",
+  "series_title": "기업 100% \"기술 유출, 경제안보법 필요\"",
+  "used_model": "gemini-3.5-flash-lite",
+  "article_count": 2,
+  "article_chars": 3263,
+  "warnings": [
+    "기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요.",
+    "1장(표지) 제목이 25자로 길다. 22자 이내로 줄인다.",
+    "3장에 금지 표현 '심각한'이 있다. 이 뉴스의 구체적인 사실로 바꾼다."
   ],
-  "caption": "📌 기름값 31주 연속 하락세\n전국 휘발유 ℓ당 1833.5원으로 31주째 내림세\n\n✔️ 주유소 기름값 31주째 내림세\n✔️ 수요 둔화 우려에 국제유가 급락\n✔️ 국내외 석유 가격 주요 지표\n✔️ 국제유가 2~3주 시차 반영 예정\n\n💬 메타아재 한마디: 국제유가 급락세 덕에 주유비 부담이 한숨 덜었다\n🗞️ 출처: 한국석유공사 오피넷 · 2026-12-19 / 연합뉴스 · 2026-12-19\n※ 투자 권유가 아닌 정보 제공 목적입니다\n📷 사진: HappyMidnight / CC BY-SA 3.0 / Wikimedia Commons\n\n#메타아재 #경제 #카드뉴스 #뉴스정리 #한국석유공사 #OPEC",
+  "card_titles": [
+    "기업 100% \"기술 유출, 경제안보법 필요\"",
+    "핵심기술 해외유출에 경제안보 법체계 요구",
+    "솜방망이 처벌과 심각한 경영 타격 때문",
+    "경쟁사 개발 기간 3년 단축과 국회 계류",
+    "국가 경제 경쟁력 지킬 보호체계 정비 시급"
+  ],
+  "caption": "📌 기업 100% \"기술 유출, 경제안보법 필요\"\n경총, 주요 기업 보안 담당자 인식조사 발표\n\n✔️ 핵심기술 해외유출에 경제안보 법체계 요구\n✔️ 솜방망이 처벌과 심각한 경영 타격 때문\n✔️ 경쟁사 개발 기간 3년 단축과 국회 계류\n✔️ 국가 경제 경쟁력 지킬 보호체계 정비 시급\n\n💬 메타아재 한마디: 수십 년 투자한 기술, 이제 안보 범죄로 다뤄야\n🗞️ 출처: 연합뉴스 · 2026-12-20 / 파이낸셜신문 · 2026-12-20\n※ 투자 권유가 아닌 정보 제공 목적입니다\n📷 사진: Women's International Democratic Federat / Public domain / Wikimedia Commons\n📷 사진: Archives New Zealand from New Zealand / CC BY-SA 2.0 / Wikimedia Commons\n\n#메타아재 #사회경제 #카드뉴스 #뉴스정리 #한국경영자총협회",
   "reels": {
     "headline": [
-      "전국 휘발유값 31주 하락",
-      "서울 5주 연속 1800원대"
+      "기업 100% 한목소리",
+      "\"기술유출, 안보법으로 처벌하라\""
     ],
     "sentences": [
       {
-        "text": "전국 주유소 휘발유 가격이 31주째 하락세를 보이고 있습니다.",
+        "text": "주요 기업 보안 담당자 전원이 기술 유출을 경제안보 차원에서 다뤄야 한다고 요구했습니다.",
         "caption": [
-          "전국 주유소 휘발유 가격",
-          "31주째 하락세 기록"
+          "주요 기업 100%",
+          "\"기술 유출에 안보법 필요\""
         ],
-        "emotion": "thinking",
-        "badge": "31주 연속 하락"
+        "emotion": "surprised",
+        "badge": "기업 전원 찬성"
       },
       {
-        "text": "12월 셋째 주 기준으로 리터당 1833.5원을 기록했어요.",
+        "text": "유출 시 경영 타격이 심각한데도, 평균 형량은 고작 1년 8개월에 불과했기 때문입니다.",
         "caption": [
-          "12월 셋째 주 기준",
-          "리터당 1833.5원"
+          "영업비밀 해외유출",
+          "평균 형량은 단 1년 8개월"
         ],
-        "emotion": "smile",
-        "badge": "ℓ당 1833.5원"
+        "emotion": "angry",
+        "badge": "평균 1년 8개월"
       },
       {
-        "text": "서울은 전주보다 24.8원 내리며 5주 연속 1800원대를 유지하고 있습니다.",
+        "text": "게다가 징역형의 48.8%가 집행유예였고, 경쟁사 개발은 3년 이상 단축된다고 답했습니다.",
         "caption": [
-          "서울 휘발유 가격",
-          "5주 연속 1800원대"
+          "징역형 48.8% 집행유예",
+          "경쟁사 개발 3년 단축"
         ],
-        "emotion": "smile",
-        "badge": "서울 5주째 1800원대"
+        "emotion": "worried",
+        "badge": "48.8% 집행유예"
       },
       {
-        "text": "수요 둔화 우려로 기준 원유인 두바이유가 배럴당 80.0달러로 하락했기 때문입니다.",
+        "text": "미국과 대만은 간첩죄로 다루지만, 한국 국회에선 처벌 강화 법안이 아직 계류 중입니다.",
         "caption": [
-          "수요 둔화 우려",
-          "두바이유 80달러 하락"
+          "해외는 간첩죄로 처벌",
+          "처벌 강화 법안은 국회 계류"
         ],
         "emotion": "serious",
-        "badge": "두바이유 80.0달러"
+        "badge": "처벌 강화 계류"
+      },
+      {
+        "text": "수십 년간 개발한 국가 핵심기술을 지키기 위해, 강력한 보호체계 정비가 필요해 보입니다.",
+        "caption": [
+          "수십 년 개발한 핵심기술",
+          "국가 보호체계 정비 시급"
+        ],
+        "emotion": "thinking",
+        "badge": "보호체계 시급"
       }
     ],
-    "credit": "자료: 파이낸셜뉴스 on MSN",
+    "credit": "자료: 연합뉴스",
     "source": "ai",
-    "used_model": "gemini-3.5-flash-lite",
+    "used_model": "gemini-3.8-flash",
     "backgrounds": [
-      "cards/20261220/draft02_bg1.jpg",
-      "cards/20261220/draft02_bg2.jpg",
-      "cards/20261220/draft02_bg3.jpg"
-    ],
-    "video_path": "reels/20261220/draft02.mp4",
-    "video_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261220/draft02.mp4",
-    "cover_path": "reels/20261220/draft02_cover.jpg",
-    "cover_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261220/draft02_cover.jpg",
-    "duration": 19.68,
-    "rendered_at": "2026-12-20T11:18:40+09:00"
+      "cards/20261221/draft02_bg1.jpg",
+      "cards/20261221/draft02_bg2.jpg",
+      "cards/20261221/draft02_bg3.jpg"
+    ]
   },
   "alt_texts": [
-    "기름값 31주 연속 하락세.",
-    "주유소 기름값 31주째 내림세. 12월 셋째 주 휘발유 ℓ당 1833.5원 기록 / 서울 휘발유 전주 대비 24.8원 하락 / 전국 경유 평균 가격도 ℓ당 1824.2원 기록",
-    "수요 둔화 우려에 국제유가 급락. OPEC 석유 수요 증가 폭 전망치 하향 조정 / 중국의 원유 정제처리량 감소로 수요 둔화 / 기준 원유인 두바이유 배럴당 80.0달러로 하락",
-    "국내외 석유 가격 주요 지표. 국제 휘발유 가격 배럴당 93.0달러 집계 / 자가상표 휘발유 가격 ℓ당 1822.6원으로 최저 / 정부 13차 최고가격 ℓ당 60원 내린 1724원",
-    "국제유가 2~3주 시차 반영 예정. 국제유가 변동은 2~3주 뒤 국내 주유소 반영 / 12일부터 2주간 석유 최고가격제 유지 중 / 중국의 정제처리량 추이가 향후 핵심 변수"
+    "기업 100% \"기술 유출, 경제안보법 필요\".",
+    "핵심기술 해외유출에 경제안보 법체계 요구. 경총이 주요 기업 34개사 보안 담당자 조사 실시 / 응답자 전원이 경제안보 차원 법체계 신설을 요구 / 응답자의 96.3%가 현행보다 처벌 수준 강화 주장",
+    "솜방망이 처벌과 심각한 경영 타격 때문. 영업비밀 해외유출 평균 선고 형량은 1년 8개월 / 징역형 선고 41명 중 절반인 48.8%가 집행유예 / 응답자의 83.3%가 기술 유출로 경영 타격 지적",
+    "경쟁사 개발 기간 3년 단축과 국회 계류. 해외 경쟁사 개발 기간 3년 이상 단축 응답 61.1% / 미·중·대만은 간첩 행위로 규정해 국가안보로 처벌 / 국회에 산업스파이법 등 처벌 강화 법안 계류 중",
+    "국가 경제 경쟁력 지킬 보호체계 정비 시급. 수십 년간 개발한 핵심기술 보호는 국가 경쟁력 유지 / 외국법인을 위한 기술유출까지 안보 범죄로 처벌 추진 / 해외 경쟁사로의 기술 유출 막을 보호체계 정비 필요"
   ],
   "image_paths": [
-    "cards/20261220/draft02_01.png",
-    "cards/20261220/draft02_02.png",
-    "cards/20261220/draft02_03.png",
-    "cards/20261220/draft02_04.png",
-    "cards/20261220/draft02_05.png"
+    "cards/20261221/draft02_01.png",
+    "cards/20261221/draft02_02.png",
+    "cards/20261221/draft02_03.png",
+    "cards/20261221/draft02_04.png",
+    "cards/20261221/draft02_05.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261220/draft02_01.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261220/draft02_02.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261220/draft02_03.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261220/draft02_04.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261220/draft02_05.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261221/draft02_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261221/draft02_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261221/draft02_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261221/draft02_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261221/draft02_05.png"
   ],
-  "created_at": "2026-12-20T09:22:08+09:00"
+  "created_at": "2026-12-21T09:57:02+09:00"
 }

@@ -69,7 +69,13 @@
       "cards/20261222/draft02_bg1.jpg",
       "cards/20261222/draft02_bg2.jpg",
       "cards/20261222/draft02_bg3.jpg"
-    ]
+    ],
+    "video_path": "reels/20261222/draft02.mp4",
+    "video_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261222/draft02.mp4",
+    "cover_path": "reels/20261222/draft02_cover.jpg",
+    "cover_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261222/draft02_cover.jpg",
+    "duration": 17.78,
+    "rendered_at": "2026-12-22T13:08:42+09:00"
   },
   "alt_texts": [
     "격차 줄이려 50조 푼다.",

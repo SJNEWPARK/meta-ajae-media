@@ -76,7 +76,13 @@
       "cards/20261222/draft01_bg1.jpg",
       "cards/20261222/draft01_bg2.jpg",
       "cards/20261222/draft01_bg3.jpg"
-    ]
+    ],
+    "video_path": "reels/20261222/draft01.mp4",
+    "video_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261222/draft01.mp4",
+    "cover_path": "reels/20261222/draft01_cover.jpg",
+    "cover_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261222/draft01_cover.jpg",
+    "duration": 21.04,
+    "rendered_at": "2026-12-22T13:07:52+09:00"
   },
   "alt_texts": [
     "일자리 239만명에 11.5조 푼다.",

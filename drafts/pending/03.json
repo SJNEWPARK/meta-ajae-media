@@ -1,111 +1,96 @@
 {
   "number": 3,
   "keyword": "AI",
-  "title": "AI가 이끈 수학 혁명…사이언스 선정 '올해의 혁신' 10선",
-  "source": "동아사이언스",
-  "link": "https://www.dongascience.com/ko/news/81478",
-  "series_title": "AI가 이끈 수학 혁명, 올해의 혁신 선정",
+  "title": "검사했더니 \"AI 확률 96%\"…'브레인 악셀' 폭로 또 나왔다",
+  "source": "한국경제",
+  "link": "https://www.hankyung.com/article/202612211638H",
+  "series_title": "이진우 저서, AI 확률 96% 논란",
   "used_model": "gemini-3.5-flash-lite",
-  "article_count": 2,
-  "article_chars": 3673,
+  "article_count": 1,
+  "article_chars": 2548,
   "warnings": [
     "기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요."
   ],
   "card_titles": [
-    "AI가 이끈 수학 혁명, 올해의 혁신 선정",
-    "밀레니엄 난제까지 푼 인공지능",
-    "불과 48일 만에 쏟아진 수학 논문",
-    "AI가 쓴 논문과 동원된 에이전트 수",
-    "검증 속도 앞지른 AI의 증명 생산"
+    "이진우 저서, AI 확률 96% 논란",
+    "저서 AI 판별 결과 96% 공개",
+    "출판업계 증언 이어지며 신뢰성 논란 확산",
+    "제작 비용과 재고로 드러난 출판 피해",
+    "구매자 환불 항의와 손해배상 소송으로 번져"
   ],
-  "caption": "📌 AI가 이끈 수학 혁명, 올해의 혁신 선정\n수백 년간 풀지 못한 수학 난제, AI가 증명하다\n\n✔️ 밀레니엄 난제까지 푼 인공지능\n✔️ 불과 48일 만에 쏟아진 수학 논문\n✔️ AI가 쓴 논문과 동원된 에이전트 수\n✔️ 검증 속도 앞지른 AI의 증명 생산\n\n💬 메타아재 한마디: AI가 연 수학 2.0 시대, 검증이 핵심이네\n🗞️ 출처: 동아사이언스 · 2026-12-18 / 2026-12-20\n📷 사진: John Michels (editor) / Public domain / Wikimedia Commons\n📷 사진: 작자 미상 / Public domain / Wikimedia Commons\n📷 사진: HaeB / CC BY-SA 4.0 / Wikimedia Commons\n📷 사진: Christopher Michel / CC BY 4.0 / Wikimedia Commons\n\n#메타아재 #과학IT #카드뉴스 #뉴스정리 #사이언스 #오픈AI",
+  "caption": "📌 이진우 저서, AI 확률 96% 논란\n'브레인 악셀' 집필 과정과 출판업계 피해 폭로\n\n✔️ 저서 AI 판별 결과 96% 공개\n✔️ 출판업계 증언 이어지며 신뢰성 논란 확산\n✔️ 제작 비용과 재고로 드러난 출판 피해\n✔️ 구매자 환불 항의와 손해배상 소송으로 번져\n\n💬 메타아재 한마디: 철저한 검증 없는 베스트셀러의 씁쓸한 뒷모습.\n🗞️ 출처: 한국경제 · 2026-12-21\n📷 사진: S h y numis / CC BY-SA 4.0 / Wikimedia Commons\n📷 사진: NYC Wanderer (Kevin Eng) / CC BY-SA 2.0 / Wikimedia Commons\n📷 사진: Archives New Zealand from New Zealand / CC BY-SA 2.0 / Wikimedia Commons\n\n#메타아재 #사회이슈 #카드뉴스 #뉴스정리 #고故이진우 #SBS",
   "reels": {
     "headline": [
-      "100만불 난제 푼 AI",
-      "사이언스 '올해의 혁신' 선정"
+      "저서 검사했더니 AI 96%",
+      "'브레인 악셀' 폭로 확산"
     ],
     "sentences": [
       {
-        "text": "AI가 수백 년 된 수학 난제를 풀어 사이언스 올해의 혁신에 뽑혔습니다.",
+        "text": "법학적성시험 만점자 이진우 씨의 저서 '브레인 악셀'을 AI로 검사했더니 전문 생성 확률이 96%로 나타났습니다.",
         "caption": [
-          "수학 난제 풀어낸 AI",
-          "사이언스 '올해의 혁신'"
+          "이진우 저서 검사 결과",
+          "AI 확률 96% 나타나"
         ],
         "emotion": "surprised",
-        "badge": "올해의 혁신"
+        "badge": "AI 확률 96%"
       },
       {
-        "text": "오픈AI와 앤트로픽이 리만가설 등 밀레니엄 난제를 잇달아 해결했어요.",
+        "text": "특히 독자 질문 문답 부분은 AI 확률이 100%로 확인되면서 집필 과정에 대한 신뢰성 논란이 커지고 있어요.",
         "caption": [
-          "오픈AI·앤트로픽",
-          "밀레니엄 난제 잇단 해결"
+          "문답 부분은 100%",
+          "신뢰성 논란 확산"
         ],
         "emotion": "thinking",
-        "badge": "리만가설 해결"
+        "badge": "문답 100%"
       },
       {
-        "text": "오픈AI는 에이전트 1만 개를 88시간 돌려 하루 만에 논문 722편을 냈습니다.",
+        "text": "결국 출간 한 달도 안 되어 개정판 제작이 추진됐고, 출판업계 관계자들의 제작 비용 미수와 재고 손실 폭로도 이어졌습니다.",
         "caption": [
-          "AI 1만 개 88시간 가동",
-          "하루 논문 722편 공개"
+          "한 달 만에 개정판",
+          "출판업계 피해 폭로"
         ],
-        "emotion": "surprised",
-        "badge": "1만개·722편"
+        "emotion": "angry",
+        "badge": "2400만원 피해"
       },
       {
-        "text": "리만가설 증명 코드만 1700만 줄에 달해 검증에 큰 시간이 걸리고 있어요.",
+        "text": "이 때문에 온라인 서점에서는 구매자들의 환불 항의가 잇따르고 일부 독자들은 소송까지 나섰습니다.",
         "caption": [
-          "처음 코드만 1700만 줄",
-          "검증에 긴 시간 소요"
+          "구매자 환불 항의",
+          "손해배상 소송까지"
         ],
         "emotion": "worried",
-        "badge": "1700만 줄"
-      },
-      {
-        "text": "결국 쏟아지는 증명을 사람이 어떻게 선별하고 이해할지가 새 과제로 떠올랐습니다.",
-        "caption": [
-          "쏟아지는 증명 이해할",
-          "새로운 능력이 대두"
-        ],
-        "emotion": "serious",
-        "badge": "수학계의 과제"
+        "badge": "환불 및 소송"
       }
     ],
-    "credit": "자료: 동아사이언스",
+    "credit": "자료: 한국경제",
     "source": "ai",
-    "used_model": "gemini-3.8-flash",
+    "used_model": "gemini-3.5-flash-lite",
     "backgrounds": [
-      "cards/20261221/draft03_bg1.jpg",
-      "cards/20261221/draft03_bg2.jpg",
-      "cards/20261221/draft03_bg3.jpg"
-    ],
-    "video_path": "reels/20261221/draft03.mp4",
-    "video_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261221/draft03.mp4",
-    "cover_path": "reels/20261221/draft03_cover.jpg",
-    "cover_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261221/draft03_cover.jpg",
-    "duration": 23.61,
-    "rendered_at": "2026-12-21T11:36:31+09:00"
+      "cards/20261222/draft03_bg1.jpg",
+      "cards/20261222/draft03_bg2.jpg",
+      "cards/20261222/draft03_bg3.jpg"
+    ]
   },
   "alt_texts": [
-    "AI가 이끈 수학 혁명, 올해의 혁신 선정.",
-    "밀레니엄 난제까지 푼 인공지능. 사이언스는 17일 AI 수학 연구를 올해의 혁신으로 선정 / 오픈AI는 100만달러 상금 난제를 해결했다고 발표 / 앤트로픽 소속 레벤트 알포게는 리만가설을 증명",
-    "불과 48일 만에 쏟아진 수학 논문. 딥마인드 AI는 국제수학올림피아드 은메달을 기록 / 자연어로 수학적 증명을 작성하며 금메달에 도달 / 올해 9월부터 단 48일 동안 난제 증명이 쏟아짐",
-    "AI가 쓴 논문과 동원된 에이전트 수. 오픈AI가 하루 만에 공개한 수학 논문은 722편 / 나비에-스토크스 해결에 에이전트 1만개를 동원 / 에이전트 가동에 소요된 시간은 총 88시간임",
-    "검증 속도 앞지른 AI의 증명 생산. 리만가설 증명에 사용된 처음 코드는 1700만줄임 / 검증을 거치며 30만줄로 줄었으나 이해에 시간 소요 / 새로운 증명을 선별하고 이해하는 능력이 대두됨"
+    "이진우 저서, AI 확률 96% 논란.",
+    "저서 AI 판별 결과 96% 공개. 법학적성시험 만점자 이진우의 저서가 조명됨 / AI 검사 프로그램에서 전문 96% 결과가 나옴 / 독자 질문 문답 부분은 AI 확률 100%로 확인됨",
+    "출판업계 증언 이어지며 신뢰성 논란 확산. 9월 베스트셀러 오른 뒤 시험 부정행위 의혹 제기 / 출판업계 관계자가 AI 문체 수정을 요구받음 / 출간 한 달도 안 되어 개정판 제작이 추진됨",
+    "제작 비용과 재고로 드러난 출판 피해. 박유정 교수가 AI 단어 연속성과 확률 높음을 설명 / 출판사 관계자가 2만부 제작 비용 2400만원 못 받음 / 또 다른 관계자가 남은 재고 1000부 손실을 토로함",
+    "구매자 환불 항의와 손해배상 소송으로 번져. 온라인 서점에서 구매자들의 환불 항의가 잇따름 / 일부 독자들이 저서 신뢰성 문제로 소송에 나섬 / 수능 공개 검증 무산 후 사망 사건까지 이어짐"
   ],
   "image_paths": [
-    "cards/20261221/draft03_01.png",
-    "cards/20261221/draft03_02.png",
-    "cards/20261221/draft03_03.png",
-    "cards/20261221/draft03_04.png",
-    "cards/20261221/draft03_05.png"
+    "cards/20261222/draft03_01.png",
+    "cards/20261222/draft03_02.png",
+    "cards/20261222/draft03_03.png",
+    "cards/20261222/draft03_04.png",
+    "cards/20261222/draft03_05.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261221/draft03_01.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261221/draft03_02.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261221/draft03_03.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261221/draft03_04.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261221/draft03_05.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261222/draft03_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261222/draft03_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261222/draft03_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261222/draft03_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261222/draft03_05.png"
   ],
-  "created_at": "2026-12-21T10:00:49+09:00"
+  "created_at": "2026-12-22T12:05:12+09:00"
 }

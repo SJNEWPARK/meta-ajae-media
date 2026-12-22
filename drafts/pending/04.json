@@ -1,94 +1,103 @@
 {
   "number": 4,
   "keyword": "AI",
-  "title": "AI 시대, 기업은 ‘열정’보다 ‘꼼꼼함’ 본다…15년 새 달라진 인재상 - 동아일보",
-  "source": "동아일보",
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1GUHpsMm52Z1A1eTAyeUxacjdsanl2UWpGZkY4THVNMXpnTHpNdVE2M0dQbzk4ZHNWUnQxRVptR3BhMld3ak5pOW5tNVZLMER2TlpFYlNPSTk4bU5DOE8wSksxMlZ6NU42M29QWVZPYnRldmdWZnfSAWZBVV95cUxOenJ1M3ZHNmI5OTZLc0hYRDhmVXF1dzBWeGZld0RhYnNLYkpvX1UxNkpTV0lka01DR1M0THAzRmZlbmVMQ0puU1l1WFpUSmY4NVRtZzFYZlh1dF9HQ1dnWXFVWVRQWnc?oc=5",
-  "series_title": "대기업 95% 채용 기준 전면 개편",
+  "title": "[단독] 고대 기말고사도 AI 부정행위 의혹…'164명'에 소명 요구",
+  "source": "뉴스1",
+  "link": "https://www.news1.kr/society/incident-accident/6393929",
+  "series_title": "고대 기말 AI 부정행위 적발",
   "used_model": "gemini-3.8-flash",
   "article_count": 3,
-  "article_chars": 2688,
+  "article_chars": 3193,
   "warnings": [],
   "card_titles": [
-    "대기업 95% 채용 기준 전면 개편",
-    "기술보다 사람 잇는 소통 능력 중시",
-    "실무 검증 늘고 학벌 영향력 약화",
-    "채용 시장 흔드는 핵심 수치 셋",
-    "직무 적합성과 적응력 증명 필수"
+    "고대 기말 AI 부정행위 적발",
+    "비대면 시험서 대규모 적발",
+    "시험부터 자백까지의 전말",
+    "촉박한 통보 둘러싼 충돌",
+    "남은 과제와 후속 절차"
   ],
-  "caption": "📌 대기업 95% 채용 기준 전면 개편\nAI 시대 신입 평가 1위는 협업 역량\n\n✔️ 기술보다 사람 잇는 소통 능력 중시\n✔️ 실무 검증 늘고 학벌 영향력 약화\n✔️ 채용 시장 흔드는 핵심 수치 셋\n✔️ 직무 적합성과 적응력 증명 필수\n\n💬 메타아재 한마디: 기계가 일할수록 소통하는 사람이 뜬다\n🗞️ 출처: ZD넷 코리아 · 경기일보 (2026.12.21)\n📷 사진: Qkaz / CC BY-SA 3.0 / Wikimedia Commons\n📷 사진: U.S. Fish and Wildlife Service Headquart / CC BY 2.0 / Wikimedia Commons\n\n#메타아재 #사회 #카드뉴스 #뉴스정리 #사람인 #국내284개기업",
+  "caption": "📌 고대 기말 AI 부정행위 적발\n함정 문항으로 의심자 164명을 추려내 소명을 요구했습니다\n\n✔️ 비대면 시험서 대규모 적발\n✔️ 시험부터 자백까지의 전말\n✔️ 촉박한 통보 둘러싼 충돌\n✔️ 남은 과제와 후속 절차\n\n💬 메타아재 한마디: 비대면 시험의 허점과 AI 평가 한계 드러나\n🗞️ 출처: 뉴스1 · 2026.12.21 / 파이낸셜뉴스 · 2026.12.21 / 연합뉴스TV · 2026.12.22\n📷 사진: Ksiom / CC BY-SA 3.0 / Wikimedia Commons\n📷 사진: JPxG / Public domain / Wikimedia Commons\n📷 사진: Kit from Pittsburgh, USA / CC BY 2.0 / Wikimedia Commons\n\n#메타아재 #사회 #카드뉴스 #뉴스정리 #고려대학교교양과목교수진 #기말고사수강생956명",
   "reels": {
     "headline": [
-      "대기업 95% 채용 기준 개편",
-      "신입 평가 1위 '협업 역량'"
+      "고려대 기말 '함정 문항'",
+      "AI 부정행위 120명 자백했다"
     ],
     "sentences": [
       {
-        "text": "사람인이 기업 284개사를 조사한 결과 대기업 94.7%가 AI 확산으로 채용 기준을 바꿨습니다.",
+        "text": "고려대 비대면 기말고사에서 대규모 AI 부정행위 의혹이 터졌습니다.",
         "caption": [
-          "대기업 94.7% 채용 기준 변경",
-          "사람인 284개사 조사"
-        ],
-        "emotion": "thinking",
-        "badge": "대기업 94.7%"
-      },
-      {
-        "text": "그런데 AI 시대에 가장 중요한 평가 역량 1위로 의사소통과 협업 능력이 꼽혔습니다.",
-        "caption": [
-          "중요 평가 역량 1위",
-          "의사소통·협업 능력"
+          "고대 비대면 기말서",
+          "대규모 AI 부정 의혹"
         ],
         "emotion": "surprised",
-        "badge": "협업 52.5%"
+        "badge": "고려대 기말고사"
       },
       {
-        "text": "이 때문에 직무 전문지식 평가와 AI 활용 능력 평가도 함께 강화되고 있어요.",
+        "text": "교수가 강의 범위 밖 함정 문항을 내서 AI를 쓴 학생들을 낚아챈 건데요.",
         "caption": [
-          "직무 전문지식 평가 강화",
-          "AI 활용 능력 평가"
+          "범위 밖 함정 문항 출제",
+          "AI 쓴 학생들 스크리닝"
+        ],
+        "emotion": "thinking",
+        "badge": "함정 문항 출제"
+      },
+      {
+        "text": "응시자 956명 중 164명이 적발됐고, 결국 120명이 AI 사용을 인정했습니다.",
+        "caption": [
+          "956명 중 164명 적발",
+          "120명 AI 사용 자백"
         ],
         "emotion": "serious",
-        "badge": "전문지식 45.1%"
+        "badge": "120명 자백"
       },
       {
-        "text": "결국 출신 대학의 중요성은 낮아지고 대면 심층면접과 실무 과제 검증이 늘어납니다.",
+        "text": "그러자 시험 이틀 전 통보와 무분별한 선정을 두고 학생들의 비판도 쏟아졌어요.",
         "caption": [
-          "출신 대학 중요성 하락",
-          "심층면접·실무 검증 확대"
+          "시험 이틀 전 통보에",
+          "학생들 거센 비판 제기"
         ],
         "emotion": "worried",
-        "badge": "대학 중요도 ↓"
+        "badge": "선정 방식 논란"
+      },
+      {
+        "text": "결국 남은 의심자 44명에 대한 추가 소명 절차가 계속 진행될 예정입니다.",
+        "caption": [
+          "부정 인정자 감점 산정",
+          "남은 44명 추가 소명"
+        ],
+        "emotion": "serious",
+        "badge": "44명 추가 소명"
       }
     ],
-    "credit": "자료: 동아일보",
+    "credit": "자료: 뉴스1",
     "source": "ai",
-    "used_model": "gemini-3.5-flash-lite",
+    "used_model": "gemini-3.8-flash",
     "backgrounds": [
-      "cards/20261221/draft04_bg1.jpg",
-      "cards/20261221/draft04_bg2.jpg",
-      "cards/20261221/draft04_bg3.jpg"
+      "cards/20261222/draft04_bg1.jpg",
+      "cards/20261222/draft04_bg2.jpg",
+      "cards/20261222/draft04_bg3.jpg"
     ]
   },
   "alt_texts": [
-    "대기업 95% 채용 기준 전면 개편.",
-    "기술보다 사람 잇는 소통 능력 중시. 사람인 284개사 대상 채용 조사 발표 / 대기업 94.7% 인재상 변화 응답 확인 / 평가 1위는 52.5% 얻은 소통·협업",
-    "실무 검증 늘고 학벌 영향력 약화. 기업 72.8% AI 활용 평가 도입 진행 / 서류 대신 면접과 실무 과제 검증 확대 / 기업 30.9% 출신 대학 중요도 하락 전망",
-    "채용 시장 흔드는 핵심 수치 셋. 직무 전문지식 평가 비중 45.1% 기록 / 신기술 학습 및 적응력 요구 32.7% 차지 / 기업 46.1% 학교 교육의 인재 양성 부족",
-    "직무 적합성과 적응력 증명 필수. 자기소개서보다 대면 심층면접 비중 상승 / 정량 스펙 대신 AI 검증 문제 해결 요구 / 기업별 맞춤형 실무 평가 전형 확대 추세"
+    "고대 기말 AI 부정행위 적발.",
+    "비대면 시험서 대규모 적발. 고려대 교양과목 기말고사서 AI 부정행위 의혹 발생 / 전체 응시자 956명 중 164명에 구술시험 요구 통보 / 면담 결과 의심 대상 중 120명이 AI 사용 공식 인정",
+    "시험부터 자백까지의 전말. 2026년 12월 17일 ▸ 범위 밖 함정 문항 출제 / 2026년 12월 19일 ▸ 의심자에 구술시험 통보 / 2026년 12월 21일 ▸ 운초우선교육관서 면담 및 시험",
+    "촉박한 통보 둘러싼 충돌. 교수 측 ▸ 미인정 시 학생상벌위 회부 등 학칙 대응 방침 / 학생 측 ▸ 시험 이틀 전 통보와 무분별한 선정 방식 비판 / 교수 측 ▸ 스크리닝 완벽하지 못해 무고했다면 사과 표명",
+    "남은 과제와 후속 절차. 부정 인정한 학생은 준수자 최저점 기준으로 점수 산정 / 남은 의심자 44명 대상 부정행위 확인 추가 소명 진행 / 비대면 대학 시험의 AI 부정행위 판별 절차 개선 검토"
   ],
   "image_paths": [
-    "cards/20261221/draft04_01.png",
-    "cards/20261221/draft04_02.png",
-    "cards/20261221/draft04_03.png",
-    "cards/20261221/draft04_04.png",
-    "cards/20261221/draft04_05.png"
+    "cards/20261222/draft04_01.png",
+    "cards/20261222/draft04_02.png",
+    "cards/20261222/draft04_03.png",
+    "cards/20261222/draft04_04.png",
+    "cards/20261222/draft04_05.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261221/draft04_01.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261221/draft04_02.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261221/draft04_03.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261221/draft04_04.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261221/draft04_05.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261222/draft04_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261222/draft04_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261222/draft04_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261222/draft04_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261222/draft04_05.png"
   ],
-  "created_at": "2026-12-21T10:03:48+09:00"
+  "created_at": "2026-12-22T12:06:41+09:00"
 }

@@ -1,105 +1,106 @@
 {
   "number": 9,
   "keyword": "부동산 분양",
-  "title": "“알아보기만 해도 쌓인다”… 미들맨2.0, 분양 앱에 리워드 도입",
-  "source": "전자신문",
-  "link": "https://www.etnews.com/20261208000125",
-  "series_title": "알아보기만 해도 쌓이는 분양 앱",
+  "title": "[분양 포커스] 미술·음악에 건강관리까지 … 일상의 품격을 높이다",
+  "source": "중앙일보",
+  "link": "https://www.joongang.co.kr/article/25488714",
+  "series_title": "안산에 미술관 품은 아파트 온다",
   "used_model": "gemini-3.5-flash-lite",
   "article_count": 1,
-  "article_chars": 1050,
+  "article_chars": 2771,
   "warnings": [
-    "기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요."
+    "기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요.",
+    "'6개'이(가) 2장과 5장에 반복된다. 한 장에만 쓰고 다른 장은 새 정보로 바꾼다."
   ],
   "card_titles": [
-    "알아보기만 해도 쌓이는 분양 앱",
-    "미들맨 2.0 앱에 포인트 리워드 기능 탑재",
-    "전국 현장 순회로 파악한 탐색 과정의 부담",
-    "맞춤형 검색 강화와 태성에이치에스의 전략",
-    "우수 사업자 인증 속 무료 서비스"
+    "안산에 미술관 품은 아파트 온다",
+    "1354가구 규모 대단지 분양 시작",
+    "커뮤니티 갖춘 주택이 트렌드 1위",
+    "가나아트 협업과 헬스케어 도입",
+    "계약금 1차 1000만원으로 부담 낮춰"
   ],
-  "caption": "📌 알아보기만 해도 쌓이는 분양 앱\n태성에이치에스 신축 분양 플랫폼 미들맨 2.0 출시\n\n✔️ 미들맨 2.0 앱에 포인트 리워드 기능 탑재\n✔️ 전국 현장 순회로 파악한 탐색 과정의 부담\n✔️ 맞춤형 검색 강화와 태성에이치에스의 전략\n✔️ 우수 사업자 인증 속 무료 서비스\n\n💬 메타아재 한마디: 발품 파는 시간이 소모적이지 않게 바뀐다\n🗞️ 출처: 전자신문 · 2026-12-08\n※ 투자 권유가 아닌 정보 제공 목적입니다\n📷 사진: Ka Kit Pang / CC BY 3.0 / Wikimedia Commons\n📷 사진: Brian242 / Public domain / Wikimedia Commons\n\n#메타아재 #부동산플랫폼 #카드뉴스 #뉴스정리 #태성에이치에스 #이주희과장",
+  "caption": "📌 안산에 미술관 품은 아파트 온다\nGS건설, 문화·건강 특화 '아르뮤제자이' 분양\n\n✔️ 1354가구 규모 대단지 분양 시작\n✔️ 커뮤니티 갖춘 주택이 트렌드 1위\n✔️ 가나아트 협업과 헬스케어 도입\n✔️ 계약금 1차 1000만원으로 부담 낮춰\n\n💬 메타아재 한마디: 계약금 부담 낮춘 4세대 특화 단지\n🗞️ 출처: 중앙일보 · 2026-12-18\n※ 투자 권유가 아닌 정보 제공 목적입니다\n📷 사진: Gloyacks / CC BY-SA 3.0 / Wikimedia Commons\n\n#메타아재 #부동산 #카드뉴스 #뉴스정리 #GS건설 #한국갤럽조사연구소",
   "reels": {
     "headline": [
-      "알아보기만 해도 쌓인다",
-      "분양 앱 미들맨 2.0 출시"
+      "안산에 미술관 품은 아파트",
+      "아르뮤제자이 분양 시작"
     ],
     "sentences": [
       {
-        "text": "태성에이치에스가 12월 신축 분양 앱인 미들맨 2.0에 포인트 리워드를 도입합니다.",
+        "text": "GS건설이 안산시 성포동에 미술과 건강 특화 단지인 아르뮤제자이를 분양하고 있습니다.",
         "caption": [
-          "분양 앱 미들맨 2.0",
-          "포인트 리워드 도입"
+          "안산 성포동 대단지",
+          "아르뮤제자이 분양"
+        ],
+        "emotion": "smile",
+        "badge": "총 1354가구"
+      },
+      {
+        "text": "최근 다양한 커뮤니티를 선호하는 트렌드에 맞춰 단지 안에서 문화생활을 누릴 수 있는데요.",
+        "caption": [
+          "커뮤니티 주택 선호",
+          "트렌드 반영"
+        ],
+        "emotion": "thinking",
+        "badge": "선호도 34%"
+      },
+      {
+        "text": "가나아트 협업 미술품 구독과 교보문고 북큐레이션, 솔닥 웰니스 건강관리까지 제공됩니다.",
+        "caption": [
+          "미술품 구독과 헬스케어",
+          "특화 콘텐트 도입"
         ],
         "emotion": "happy",
-        "badge": "미들맨 2.0"
+        "badge": "문화·건강 특화"
       },
       {
-        "text": "정보 탐색과 상담 활동에 따라 포인트가 적립되는 방식인데요.",
+        "text": "아파트 984가구와 오피스텔 370실 등 총 1354가구 규모로 지하 6층에서 지상 49층으로 지어집니다.",
         "caption": [
-          "정보 탐색과 상담에",
-          "포인트 적립 혜택"
+          "지하 6층 지상 49층",
+          "6개 동 대단지"
         ],
-        "emotion": "thinking",
-        "badge": "포인트 적립"
+        "emotion": "surprised",
+        "badge": "최고 49층"
       },
       {
-        "text": "실제 계약 여부와 관계없이 초기 단계부터 혜택을 받을 수 있습니다.",
+        "text": "계약금 1차 1000만 원 정액제와 발코니 확장 무상 혜택으로 부담을 낮췄습니다.",
         "caption": [
-          "계약 여부 상관없이",
-          "초기부터 혜택 제공"
-        ],
-        "emotion": "smile",
-        "badge": "초기 혜택"
-      },
-      {
-        "text": "그래서 묻고 비교하는 활동이 보상으로 돌아오는 구조를 만들었다고 해요.",
-        "caption": [
-          "비교하는 활동이",
-          "보상으로 돌아오는 구조"
-        ],
-        "emotion": "thinking",
-        "badge": "양방향 매칭"
-      },
-      {
-        "text": "국토교통부 우수 부동산서비스 사업자 인증을 받은 서비스를 무료로 이용할 수 있습니다.",
-        "caption": [
-          "우수 부동산서비스 인증",
-          "일반 고객 무료 이용"
+          "계약금 1차 1000만 원",
+          "발코니 확장 무상"
         ],
         "emotion": "smile",
-        "badge": "무료 이용"
+        "badge": "부담 낮춘 조건"
       }
     ],
-    "credit": "자료: 전자신문",
+    "credit": "자료: 중앙일보",
     "source": "ai",
     "used_model": "gemini-3.5-flash-lite",
     "backgrounds": [
-      "cards/20261221/draft09_bg1.jpg",
-      "cards/20261221/draft09_bg2.jpg",
-      "cards/20261221/draft09_bg3.jpg"
+      "cards/20261222/draft09_bg1.jpg",
+      "cards/20261222/draft09_bg2.jpg",
+      "cards/20261222/draft09_bg3.jpg"
     ]
   },
   "alt_texts": [
-    "알아보기만 해도 쌓이는 분양 앱.",
-    "미들맨 2.0 앱에 포인트 리워드 기능 탑재. 주식회사 태성에이치에스 12월 신축 분양 앱 출시 / 정보 탐색과 상담 활동에 따른 포인트 적립 도입 / 실제 계약 여부와 관계없이 초기 단계부터 혜택",
-    "전국 현장 순회로 파악한 탐색 과정의 부담. 2016년 설립된 태성에이치에스 분양 사업 전개 / 지난 1년간 전국 분양 현장을 순회하며 고객 소통 / 정보 탐색 과정에서 느끼는 진입장벽 낮추기 목적",
-    "맞춤형 검색 강화와 태성에이치에스의 전략. 희망 지역과 예산 기반 맞춤형 검색 기능 제공 / 상담사의 먼저 제안하는 양방향 매칭 기능 적용 / 이주희 과장 묻고 비교하는 활동이 돌아오는 구조 강조",
-    "우수 사업자 인증 속 무료 서비스. 2026년 국토교통부 우수 부동산서비스 사업자 인증 획득 / 미들맨 2.0 앱을 통해 일반 고객 무료 이용 제공 / 적립된 포인트는 서비스 내에서 사용 가능 예정"
+    "안산에 미술관 품은 아파트 온다.",
+    "1354가구 규모 대단지 분양 시작. GS건설, 안산시 성포동에 아르뮤제자이 조성 / 아파트 984가구와 오피스텔 370실로 구성 / 지하 6층에서 지상 49층, 6개 동 규모로 건설",
+    "커뮤니티 갖춘 주택이 트렌드 1위. 입지와 브랜드 상향 평준화로 선택 기준 변화 / 한국갤럽조사, 커뮤니티 주택 선호도 34% 기록 / 운동 시설 넘어 문화와 헬스케어로 경쟁 심화",
+    "가나아트 협업과 헬스케어 도입. 가나아트 참여로 공용부 미술품 구독 서비스 제공 / 교보문고 북큐레이션 적용한 작은도서관 조성 / 솔닥 연계 웰니스 공간에서 건강관리 서비스 제공",
+    "계약금 1차 1000만원으로 부담 낮춰. 아파트 계약금 1차 1000만원 정액제 적용 / 중도금 이자 후불제와 발코니 확장 무상 제공 / 당첨자 발표일로부터 6개월 후 전매제한 적용"
   ],
   "image_paths": [
-    "cards/20261221/draft09_01.png",
-    "cards/20261221/draft09_02.png",
-    "cards/20261221/draft09_03.png",
-    "cards/20261221/draft09_04.png",
-    "cards/20261221/draft09_05.png"
+    "cards/20261222/draft09_01.png",
+    "cards/20261222/draft09_02.png",
+    "cards/20261222/draft09_03.png",
+    "cards/20261222/draft09_04.png",
+    "cards/20261222/draft09_05.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261221/draft09_01.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261221/draft09_02.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261221/draft09_03.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261221/draft09_04.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261221/draft09_05.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261222/draft09_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261222/draft09_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261222/draft09_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261222/draft09_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261222/draft09_05.png"
   ],
-  "created_at": "2026-12-21T10:20:10+09:00"
+  "created_at": "2026-12-22T12:12:30+09:00"
 }

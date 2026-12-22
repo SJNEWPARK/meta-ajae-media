@@ -1,94 +1,96 @@
 {
   "number": 10,
   "keyword": "KBO",
-  "title": "삼성 164km 새 외인 SNS에 낯익은 이름이 한둘이 아니네…KBO 적응에 든든한 조력자 될까",
-  "source": "미주중앙일보",
-  "link": "https://www.koreadaily.com/article/20261220154025231",
-  "series_title": "삼성 새 외인 마타의 도전",
-  "used_model": "gemini-3.8-flash",
-  "article_count": 1,
-  "article_chars": 2123,
-  "warnings": [],
-  "card_titles": [
-    "삼성 새 외인 마타의 도전",
-    "푸른 유니폼 입은 파이어볼러",
-    "빠른 적응 돕는 화려한 인맥",
-    "기록과 수치로 증명한 잠재력",
-    "실력 위에 더한 배움의 자세"
+  "title": "[오피셜] 키움, MLB 출신 선수 국내 복귀설 일축 \"검토한 바 없고 KBO와 논의도 없었다\"",
+  "source": "머니투데이",
+  "link": "https://www.mt.co.kr/sports/2026/12/21/2026122119274241293",
+  "series_title": "키움, 빅리거 복귀설 일축",
+  "used_model": "gemini-3.5-flash-lite",
+  "article_count": 3,
+  "article_chars": 7110,
+  "warnings": [
+    "기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요."
   ],
-  "caption": "📌 삼성 새 외인 마타의 도전\n164km 강속구 투수가 팀 우승 위해 KBO 입성\n\n✔️ 푸른 유니폼 입은 파이어볼러\n✔️ 빠른 적응 돕는 화려한 인맥\n✔️ 기록과 수치로 증명한 잠재력\n✔️ 실력 위에 더한 배움의 자세\n\n💬 메타아재 한마디: 164km 강속구보다 빛난 성실한 훈련 태도\n🗞️ 출처: 미주중앙일보(OSEN) · 2026-12-20\n📷 사진: Neoalpha / CC0 / Wikimedia Commons\n\n#메타아재 #스포츠 #카드뉴스 #뉴스정리 #브라이언마타 #삼성라이온즈",
+  "card_titles": [
+    "키움, 빅리거 복귀설 일축",
+    "키움 출신 메이저리거 복귀설 전면 부인",
+    "MLB 직장폐쇄 장기화가 부른 억측",
+    "현실적 장벽과 구단의 전력 보강 집중",
+    "해외파 복귀 해프닝 일단락과 팀 정비"
+  ],
+  "caption": "📌 키움, 빅리거 복귀설 일축\nMLB 직장폐쇄 여파 속 복귀설에 선 그은 키움\n\n✔️ 키움 출신 메이저리거 복귀설 전면 부인\n✔️ MLB 직장폐쇄 장기화가 부른 억측\n✔️ 현실적 장벽과 구단의 전력 보강 집중\n✔️ 해외파 복귀 해프닝 일단락과 팀 정비\n\n💬 메타아재 한마디: 외부 변수 대신 자체 전력 강화로 승부를 본다\n🗞️ 출처: 머니투데이 · 2026-12-21 / 뉴스핌 · 2026-12-22\n\n#메타아재 #스포츠 #카드뉴스 #뉴스정리 #키움히어로즈 #이정후",
   "reels": {
     "headline": [
-      "삼성 164km 새 외인",
-      "KBO 적응 든든할까"
+      "키움, 빅리거 복귀설 일축",
+      "검토한 바 전혀 없다"
     ],
     "sentences": [
       {
-        "text": "최고 구속 164km를 자랑하는 투수 브라이언 마타가 삼성 라이온즈 영입 추진 소식을 알렸습니다.",
+        "text": "메이저리그 직장폐쇄 여파로 키움 출신 빅리거들의 복귀설이 돌았습니다.",
         "caption": [
-          "최고 구속 164km",
-          "삼성 새 외인 영입 추진"
-        ],
-        "emotion": "surprised",
-        "badge": "164km"
-      },
-      {
-        "text": "마타의 SNS 팔로잉에는 전·현직 KBO 외인 투수 5명이 대거 포진해 있어 든든한 조력자가 될 전망입니다.",
-        "caption": [
-          "SNS 팔로잉에",
-          "KBO 외인 5명 포진"
+          "메이저리그 직장폐쇄",
+          "빅리거 복귀설 돌았다"
         ],
         "emotion": "thinking",
-        "badge": "5명"
+        "badge": "직장폐쇄 여파"
       },
       {
-        "text": "쿠에바스와 아빌라 등 리그 경험자들과 두터운 친분을 자랑하며, 레예스와 코너를 통해 홈구장 공략 노하우 전수도 기대됩니다.",
+        "text": "이정후와 김하성 등 4인방의 국내 유턴설에 키움이 선을 그었습니다.",
         "caption": [
-          "리그 경험자들과",
-          "두터운 친분 자랑"
+          "이정후·김하성 등",
+          "4인방 국내 유턴설"
         ],
         "emotion": "serious",
-        "badge": ""
+        "badge": "키움 출신 4인방"
       },
       {
-        "text": "직전 요미우리에서 1시즌을 소화해 아시아 무대 적응을 마쳤고, 팀 우승에 힘이 되겠다는 포부를 밝혔습니다.",
+        "text": "지난 21일 공식 입장을 통해 복귀설을 전면 부인했는데요.",
         "caption": [
-          "요미우리 1시즌 소화",
-          "팀 우승 돕겠다는 포부"
+          "21일 공식 입장 발표",
+          "복귀설 전면 부인"
         ],
-        "emotion": "angry",
-        "badge": ""
+        "emotion": "serious",
+        "badge": "12월 21일"
+      },
+      {
+        "text": "KBO와 관련 논의를 한 적도 없다고 밝혔습니다.",
+        "caption": [
+          "KBO와 논의 없어",
+          "복귀설 해프닝 일단락"
+        ],
+        "emotion": "smile",
+        "badge": "논의 사실 없음"
       }
     ],
-    "credit": "자료: 미주중앙일보",
+    "credit": "자료: 머니투데이",
     "source": "ai",
     "used_model": "gemini-3.5-flash-lite",
     "backgrounds": [
-      "cards/20261221/draft10_bg1.jpg",
-      "cards/20261221/draft10_bg2.jpg",
-      "cards/20261221/draft10_bg3.jpg"
+      "cards/20261222/draft10_bg1.jpg",
+      "cards/20261222/draft10_bg2.jpg",
+      "cards/20261222/draft10_bg3.jpg"
     ]
   },
   "alt_texts": [
-    "삼성 새 외인 마타의 도전.",
-    "푸른 유니폼 입은 파이어볼러. 삼성 라이온즈, 새 외인 브라이언 마타 영입 추진 / 산케이 스포츠, 19일 마타의 삼성행 소식 공식 보도 / 라이온즈 TV 통해 팀 우승을 돕겠다는 입단 포부 발표",
-    "빠른 적응 돕는 화려한 인맥. 마타 SNS 팔로잉에 전·현직 KBO 외인 투수 대거 포진 / 쿠에바스와 아빌라 등 리그 경험자들과 두터운 친분 확인 / 삼성 출신 레예스·코너 통해 홈구장 공략 노하우 전수 기대",
-    "기록과 수치로 증명한 잠재력. 최고 구속 164km, 투심과 체인지업 등 구종 보유 / KBO 출신 외인 네트워크 5명, 리그 정보 공유 자산 / 직전 요미우리 1시즌 소화, 아시아 무대 적응 완료",
-    "실력 위에 더한 배움의 자세. 일본 시절 스스로 세트 포지션 요청하며 약점 보완 주력 / 왼손등에 새긴 문신처럼 존중을 앞세운 철저한 직업의식 / 자동 투구 판정 시스템과 한국 타자 파악이 안착의 열쇠"
+    "키움, 빅리거 복귀설 일축.",
+    "키움 출신 메이저리거 복귀설 전면 부인. 키움, 21일 공식 입장 통해 복귀설 부인 / 이정후·김하성 등 4인방 국내 유턴설 일축 / KBO와도 관련 논의를 한 바 없다고 밝힘",
+    "MLB 직장폐쇄 장기화가 부른 억측. 2026-12-02 ▸ 샐러리캡 갈등으로 직장폐쇄 / 2027시즌 개막 연기 가능성에 타 리그 대두 / 멕시코리그 특별 엔트리 승인이 파문 확산",
+    "현실적 장벽과 구단의 전력 보강 집중. KBO 규약상 단기 아르바이트식 계약은 불가 / 부상 시 잔여 연봉 보전과 보험 처리의 난관 / 키움은 FA 김호령 영입 등 자체 전력 보강 매진",
+    "해외파 복귀 해프닝 일단락과 팀 정비. 외부 변수 기대를 지우고 자체 전력 보강에 사활 / 최하위 탈출을 위한 선수단 개편 작업 계속 진행 / 메이저리거들의 한시적 국내 복귀 가능성은 소멸"
   ],
   "image_paths": [
-    "cards/20261221/draft10_01.png",
-    "cards/20261221/draft10_02.png",
-    "cards/20261221/draft10_03.png",
-    "cards/20261221/draft10_04.png",
-    "cards/20261221/draft10_05.png"
+    "cards/20261222/draft10_01.png",
+    "cards/20261222/draft10_02.png",
+    "cards/20261222/draft10_03.png",
+    "cards/20261222/draft10_04.png",
+    "cards/20261222/draft10_05.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261221/draft10_01.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261221/draft10_02.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261221/draft10_03.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261221/draft10_04.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261221/draft10_05.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261222/draft10_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261222/draft10_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261222/draft10_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261222/draft10_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261222/draft10_05.png"
   ],
-  "created_at": "2026-12-21T10:21:42+09:00"
+  "created_at": "2026-12-22T12:13:10+09:00"
 }

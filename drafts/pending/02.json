@@ -1,113 +1,96 @@
 {
   "number": 2,
   "keyword": "경제",
-  "title": "기업들 \"핵심기술 해외유출에 경제안보 차원 법체계 마련해야\"",
-  "source": "연합뉴스",
-  "link": "https://www.yna.co.kr/view/AKR20261220019100003",
-  "series_title": "기업 100% \"기술 유출, 경제안보법 필요\"",
-  "used_model": "gemini-3.5-flash-lite",
-  "article_count": 2,
-  "article_chars": 3263,
+  "title": "정부, 공적 주택 30조 등 K양극화 완화에 내년 50조 투입···경제성장률 3.9% 전망",
+  "source": "경향신문",
+  "link": "https://www.khan.co.kr/article/202612221039001",
+  "series_title": "격차 줄이려 50조 푼다",
+  "used_model": "gemini-3.8-flash",
+  "article_count": 3,
+  "article_chars": 9779,
   "warnings": [
-    "기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요.",
-    "1장(표지) 제목이 25자로 길다. 22자 이내로 줄인다.",
-    "3장에 금지 표현 '심각한'이 있다. 이 뉴스의 구체적인 사실로 바꾼다."
+    "3장 bullet '2027년 전망 ▸ 성장률 3.9% 속 계층 격차 확대 진단'이 33자로 길다. 28자 이내로 줄인다."
   ],
   "card_titles": [
-    "기업 100% \"기술 유출, 경제안보법 필요\"",
-    "핵심기술 해외유출에 경제안보 법체계 요구",
-    "솜방망이 처벌과 심각한 경영 타격 때문",
-    "경쟁사 개발 기간 3년 단축과 국회 계류",
-    "국가 경제 경쟁력 지킬 보호체계 정비 시급"
+    "격차 줄이려 50조 푼다",
+    "민생 3대 분야 50조 투입",
+    "수출 호조에도 내수 부진",
+    "수치로 드러난 주거 대책",
+    "전월세 완화와 집행 과제"
   ],
-  "caption": "📌 기업 100% \"기술 유출, 경제안보법 필요\"\n경총, 주요 기업 보안 담당자 인식조사 발표\n\n✔️ 핵심기술 해외유출에 경제안보 법체계 요구\n✔️ 솜방망이 처벌과 심각한 경영 타격 때문\n✔️ 경쟁사 개발 기간 3년 단축과 국회 계류\n✔️ 국가 경제 경쟁력 지킬 보호체계 정비 시급\n\n💬 메타아재 한마디: 수십 년 투자한 기술, 이제 안보 범죄로 다뤄야\n🗞️ 출처: 연합뉴스 · 2026-12-20 / 파이낸셜신문 · 2026-12-20\n※ 투자 권유가 아닌 정보 제공 목적입니다\n📷 사진: Women's International Democratic Federat / Public domain / Wikimedia Commons\n📷 사진: Archives New Zealand from New Zealand / CC BY-SA 2.0 / Wikimedia Commons\n\n#메타아재 #사회경제 #카드뉴스 #뉴스정리 #한국경영자총협회",
+  "caption": "📌 격차 줄이려 50조 푼다\n정부, 3대 민생 프로젝트로 양극화 완화 발표\n\n✔️ 민생 3대 분야 50조 투입\n✔️ 수출 호조에도 내수 부진\n✔️ 수치로 드러난 주거 대책\n✔️ 전월세 완화와 집행 과제\n\n💬 메타아재 한마디: 재정 투입이 현장 착공과 입주로 이어져야 한다\n🗞️ 출처: 경향신문 · 2026-12-22 / 디지털타임스 · 2026-12-22 / 뉴스핌 · 2026-12-22\n※ 투자 권유가 아닌 정보 제공 목적입니다\n📷 사진: Unknown author Unknown author / Public domain / Wikimedia Commons\n📷 사진: Christian140 / CC BY-SA 3.0 / Wikimedia Commons\n📷 사진: Mostly1 / Public domain / Wikimedia Commons\n\n#메타아재 #경제 #카드뉴스 #뉴스정리 #정부 #국무회의",
   "reels": {
     "headline": [
-      "기업 100% 한목소리",
-      "\"기술유출, 안보법으로 처벌하라\""
+      "양극화 완화에 50조 투입",
+      "공적 주택 30조 예산 편성"
     ],
     "sentences": [
       {
-        "text": "주요 기업 보안 담당자 전원이 기술 유출을 경제안보 차원에서 다뤄야 한다고 요구했습니다.",
+        "text": "정부가 양극화를 완화하기 위해 내년에 50조 원을 투입합니다.",
         "caption": [
-          "주요 기업 100%",
-          "\"기술 유출에 안보법 필요\""
+          "정부, 양극화 완화 위해",
+          "내년 50조 원 투입"
         ],
         "emotion": "surprised",
-        "badge": "기업 전원 찬성"
+        "badge": "내년 50조 원"
       },
       {
-        "text": "유출 시 경영 타격이 심각한데도, 평균 형량은 고작 1년 8개월에 불과했기 때문입니다.",
+        "text": "일자리와 금융, 주거 분야에 올해보다 16조 원이 증액됐습니다.",
         "caption": [
-          "영업비밀 해외유출",
-          "평균 형량은 단 1년 8개월"
-        ],
-        "emotion": "angry",
-        "badge": "평균 1년 8개월"
-      },
-      {
-        "text": "게다가 징역형의 48.8%가 집행유예였고, 경쟁사 개발은 3년 이상 단축된다고 답했습니다.",
-        "caption": [
-          "징역형 48.8% 집행유예",
-          "경쟁사 개발 3년 단축"
-        ],
-        "emotion": "worried",
-        "badge": "48.8% 집행유예"
-      },
-      {
-        "text": "미국과 대만은 간첩죄로 다루지만, 한국 국회에선 처벌 강화 법안이 아직 계류 중입니다.",
-        "caption": [
-          "해외는 간첩죄로 처벌",
-          "처벌 강화 법안은 국회 계류"
-        ],
-        "emotion": "serious",
-        "badge": "처벌 강화 계류"
-      },
-      {
-        "text": "수십 년간 개발한 국가 핵심기술을 지키기 위해, 강력한 보호체계 정비가 필요해 보입니다.",
-        "caption": [
-          "수십 년 개발한 핵심기술",
-          "국가 보호체계 정비 시급"
+          "일자리·금융·주거 분야",
+          "올해보다 16조 원 증액"
         ],
         "emotion": "thinking",
-        "badge": "보호체계 시급"
+        "badge": "16조 원 증액"
+      },
+      {
+        "text": "이 중에서 공적주택 물량 확보에만 30조 5000억 원이 투입됩니다.",
+        "caption": [
+          "공적주택 물량 확보에",
+          "30조 5000억 원 투입"
+        ],
+        "emotion": "serious",
+        "badge": "30조 5000억 원"
+      },
+      {
+        "text": "결국 내년에 전국 공적주택 21만 8000호가 공급될 예정입니다.",
+        "caption": [
+          "내년 전국 공적주택",
+          "21만 8000호 공급"
+        ],
+        "emotion": "smile",
+        "badge": "21만 8000호"
       }
     ],
-    "credit": "자료: 연합뉴스",
+    "credit": "자료: 경향신문",
     "source": "ai",
-    "used_model": "gemini-3.8-flash",
+    "used_model": "gemini-3.5-flash-lite",
     "backgrounds": [
-      "cards/20261221/draft02_bg1.jpg",
-      "cards/20261221/draft02_bg2.jpg",
-      "cards/20261221/draft02_bg3.jpg"
-    ],
-    "video_path": "reels/20261221/draft02.mp4",
-    "video_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261221/draft02.mp4",
-    "cover_path": "reels/20261221/draft02_cover.jpg",
-    "cover_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261221/draft02_cover.jpg",
-    "duration": 29.08,
-    "rendered_at": "2026-12-21T11:35:08+09:00"
+      "cards/20261222/draft02_bg1.jpg",
+      "cards/20261222/draft02_bg2.jpg",
+      "cards/20261222/draft02_bg3.jpg"
+    ]
   },
   "alt_texts": [
-    "기업 100% \"기술 유출, 경제안보법 필요\".",
-    "핵심기술 해외유출에 경제안보 법체계 요구. 경총이 주요 기업 34개사 보안 담당자 조사 실시 / 응답자 전원이 경제안보 차원 법체계 신설을 요구 / 응답자의 96.3%가 현행보다 처벌 수준 강화 주장",
-    "솜방망이 처벌과 심각한 경영 타격 때문. 영업비밀 해외유출 평균 선고 형량은 1년 8개월 / 징역형 선고 41명 중 절반인 48.8%가 집행유예 / 응답자의 83.3%가 기술 유출로 경영 타격 지적",
-    "경쟁사 개발 기간 3년 단축과 국회 계류. 해외 경쟁사 개발 기간 3년 이상 단축 응답 61.1% / 미·중·대만은 간첩 행위로 규정해 국가안보로 처벌 / 국회에 산업스파이법 등 처벌 강화 법안 계류 중",
-    "국가 경제 경쟁력 지킬 보호체계 정비 시급. 수십 년간 개발한 핵심기술 보호는 국가 경쟁력 유지 / 외국법인을 위한 기술유출까지 안보 범죄로 처벌 추진 / 해외 경쟁사로의 기술 유출 막을 보호체계 정비 필요"
+    "격차 줄이려 50조 푼다.",
+    "민생 3대 분야 50조 투입. 정부, 22일 경제정책방향 국무회의 보고 완료 / 일자리·금융·주거에 올해보다 16조원 증액 투입 / 양극화 완화 위해 국민 700만명 대상 지원 착수",
+    "수출 호조에도 내수 부진. 2026년 9월 ▸ 공적주택 주거안정플랜 먼저 수립 / 2026년 12월 ▸ 반도체 호황 속 골목상권 침체 지속 / 2027년 전망 ▸ 성장률 3.9% 속 계층 격차 확대 진단",
+    "수치로 드러난 주거 대책. 공적주택 물량 확보 예산에 총 30조5000억원 편성 / 내년 공급 목표 물량은 전국 공적주택 21만8000호 / 보편임대 입주 자격 기준은 기준 중위소득 200% 이하",
+    "전월세 완화와 집행 과제. 소득 1026만원 맞벌이 부부도 공공임대 청약 가능 / 수도권 전세대출 보증금 상한 4억원으로 상향 조정 / 예산 조달과 실제 공공주택 착공 여부 지속 점검 필요"
   ],
   "image_paths": [
-    "cards/20261221/draft02_01.png",
-    "cards/20261221/draft02_02.png",
-    "cards/20261221/draft02_03.png",
-    "cards/20261221/draft02_04.png",
-    "cards/20261221/draft02_05.png"
+    "cards/20261222/draft02_01.png",
+    "cards/20261222/draft02_02.png",
+    "cards/20261222/draft02_03.png",
+    "cards/20261222/draft02_04.png",
+    "cards/20261222/draft02_05.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261221/draft02_01.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261221/draft02_02.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261221/draft02_03.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261221/draft02_04.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261221/draft02_05.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261222/draft02_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261222/draft02_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261222/draft02_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261222/draft02_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261222/draft02_05.png"
   ],
-  "created_at": "2026-12-21T09:57:02+09:00"
+  "created_at": "2026-12-22T12:00:30+09:00"
 }

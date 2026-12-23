@@ -80,7 +80,13 @@
       "cards/20261223/draft03_bg1.jpg",
       "cards/20261223/draft03_bg2.jpg",
       "cards/20261223/draft03_bg3.jpg"
-    ]
+    ],
+    "video_path": "reels/20261223/draft03.mp4",
+    "video_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261223/draft03.mp4",
+    "cover_path": "reels/20261223/draft03_cover.jpg",
+    "cover_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261223/draft03_cover.jpg",
+    "duration": 24.9,
+    "rendered_at": "2026-12-23T12:37:25+09:00"
   },
   "alt_texts": [
     "안보협상 물꼬 튼 이재명, 통상압박 안고 귀국.",

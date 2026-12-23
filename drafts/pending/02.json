@@ -78,7 +78,13 @@
     "backgrounds": [
       "cards/20261223/draft02_bg1.jpg",
       "cards/20261223/draft02_bg2.jpg"
-    ]
+    ],
+    "video_path": "reels/20261223/draft02.mp4",
+    "video_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261223/draft02.mp4",
+    "cover_path": "reels/20261223/draft02_cover.jpg",
+    "cover_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261223/draft02_cover.jpg",
+    "duration": 29.88,
+    "rendered_at": "2026-12-23T12:36:29+09:00"
   },
   "alt_texts": [
     "성장률 3.9%와 민생 50조.",

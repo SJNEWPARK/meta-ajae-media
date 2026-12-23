@@ -1,106 +1,99 @@
 {
   "number": 7,
   "keyword": "수도권 청약",
-  "title": "수도권 청약시장도 식었다…경기 2대 1 붕괴·서울 31개월 만에 최저",
-  "source": "이투데이",
-  "link": "https://www.etoday.co.kr/news/view/2662620",
-  "series_title": "수도권 청약 2대 1 붕괴",
-  "used_model": "gemini-3.5-flash-lite",
+  "title": "수도권도 청약 한파…경기 역대 최저·서울 31개월 만에 최저",
+  "source": "더팩트",
+  "link": "https://news.tf.co.kr/read/economy/2402682.htm",
+  "series_title": "수도권 청약 시장 한파, 경기·서울 경쟁률 동반 추",
+  "used_model": "gemini-3.1-flash-lite",
   "article_count": 3,
-  "article_chars": 9163,
+  "article_chars": 11049,
   "warnings": [
-    "기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요.",
-    "4장 bullet '경기 11월 경쟁률 1.65대 1로 역대 최초 2대 1 하회'이 33자로 길다. 28자 이내로 줄인다."
+    "기본 모델이 붐벼서 gemini-3.1-flash-lite(으)로 대신 작성했어요.",
+    "1장(표지) 제목이 29자로 길다. 22자 이내로 줄인다.",
+    "3장 제목이 26자로 길다. 22자 이내로 줄인다.",
+    "5장 comment가 29자로 길다. 25자 이내로 줄인다."
   ],
   "card_titles": [
-    "수도권 청약 2대 1 붕괴",
-    "전국 아파트 10곳 중 6곳 미달",
-    "금리 인상과 집값 둔화의 여파",
-    "수도권마저 찬바람 부는 청약시장",
-    "내년 초까지 관망세 이어질 전망"
+    "수도권 청약 시장 한파, 경기·서울 경쟁률 동반 추락",
+    "청약 경쟁률 17개월째 한 자릿수",
+    "경기 2대 1 붕괴, 서울은 31개월 만에 최저",
+    "미분양 6만 가구 돌파, 쌓이는 재고",
+    "내년 초까지 이어질 청약 시장 관망세"
   ],
-  "caption": "📌 수도권 청약 2대 1 붕괴\n경기 역대 최저·서울 31개월 만에 최저 기록\n\n✔️ 전국 아파트 10곳 중 6곳 미달\n✔️ 금리 인상과 집값 둔화의 여파\n✔️ 수도권마저 찬바람 부는 청약시장\n✔️ 내년 초까지 관망세 이어질 전망\n\n💬 메타아재 한마디: 금리 부담 커지면서 청약보다 관망이 대세네\n🗞️ 출처: ETODAY · 2026-12-18 / M이코노미뉴스 · 2026-12-18 / 더팩트 · 2026-12-18\n※ 투자 권유가 아닌 정보 제공 목적입니다\n📷 사진: TheSanFranRacer / CC BY-SA 4.0 / Wikimedia Commons\n\n#메타아재 #부동산 #카드뉴스 #뉴스정리 #리얼하우스 #한국부동산원",
+  "caption": "📌 수도권 청약 시장 한파, 경기·서울 경쟁률 동반 추락\n전국 단지 10곳 중 6곳 미달, 미분양도 증가\n\n✔️ 청약 경쟁률 17개월째 한 자릿수\n✔️ 경기 2대 1 붕괴, 서울은 31개월 만에 최저\n✔️ 미분양 6만 가구 돌파, 쌓이는 재고\n✔️ 내년 초까지 이어질 청약 시장 관망세\n\n💬 메타아재 한마디: 금리와 분양가 부담에 청약 시장 냉각기가 길어집니다.\n🗞️ 출처: 더팩트 · 2026-12-18 / 이비엔 · 2026-12-10\n※ 투자 권유가 아닌 정보 제공 목적입니다\n📷 사진: TheSanFranRacer / CC BY-SA 4.0 / Wikimedia Commons\n📷 사진: 문형중 / CC BY-SA 4.0 / Wikimedia Commons\n📷 사진: Whiteghost.ink / CC BY-SA 4.0 / Wikimedia Commons\n📷 사진: Wikideas1 / CC0 / Wikimedia Commons\n\n#메타아재 #부동산 #카드뉴스 #뉴스정리 #리얼하우스 #국토교통부",
   "reels": {
     "headline": [
-      "수도권 청약 2대 1 붕괴",
-      "전국 아파트 10곳 중 6곳 미달"
+      "수도권도 덮친 청약 한파",
+      "경기·서울 경쟁률 동반 추락"
     ],
     "sentences": [
       {
-        "text": "11월 전국 아파트 1순위 평균 경쟁률이 5.21대 1을 기록했습니다.",
+        "text": "요즘 수도권 청약 시장 분위기가 심상치 않습니다. 전국 아파트 10곳 중 6곳이 미달을 기록하며 청약 한파가 거세지고 있어요.",
         "caption": [
-          "11월 전국 청약 경쟁률",
-          "5.21대 1 기록"
+          "전국 청약 한파",
+          "10곳 중 6곳 미달"
         ],
-        "emotion": "serious",
-        "badge": "5.21대 1"
-      },
-      {
-        "text": "결국 전체 단지 중 58.6%가 1순위 모집을 채우지 못했어요.",
-        "caption": [
-          "10곳 중 6곳 미달",
-          "58.6%가 미달"
-        ],
-        "emotion": "worried",
+        "emotion": "surprised",
         "badge": "58.6% 미달"
       },
       {
-        "text": "특히 경기는 1.65대 1로 역대 최초로 2대 1이 무너졌습니다.",
+        "text": "특히 경기도는 1.65대 1로 역대 최저치를 찍었고, 서울마저 31개월 만에 가장 낮은 경쟁률을 보였습니다.",
         "caption": [
-          "경기 지역 경쟁률 1.65대 1",
-          "역대 최초 2대 1 붕괴"
+          "경기 역대 최저",
+          "서울 31개월 만에 최저"
         ],
-        "emotion": "surprised",
+        "emotion": "thinking",
         "badge": "경기 1.65대 1"
       },
       {
-        "text": "서울 역시 69.02대 1로 31개월 만에 가장 낮은 수치를 보였어요.",
+        "text": "전국 미분양 주택도 6만 7천 가구를 넘어섰는데요. 높은 공사비와 금리 부담 때문에 수요자들이 관망세를 택한 결과입니다.",
         "caption": [
-          "서울 경쟁률 69.02대 1",
-          "31개월 만에 최저"
+          "미분양 6만 가구 돌파",
+          "이자 부담에 관망세"
         ],
-        "emotion": "thinking",
-        "badge": "서울 31개월 최저"
+        "emotion": "worried",
+        "badge": "6만 7412가구"
       },
       {
-        "text": "금리 인상 여파로 수도권 청약시장의 침체는 내년 초까지 이어질 전망입니다.",
+        "text": "전문가들은 금리 인상 가능성까지 겹쳐서, 이런 신중한 흐름이 내년 초까지는 계속될 것으로 내다보고 있습니다.",
         "caption": [
-          "수도권 청약 한파",
-          "내년 초까지 관망세"
+          "내년 초까지 관망세",
+          "금리 인상 가능성"
         ],
         "emotion": "serious",
-        "badge": "관망세 지속"
+        "badge": "내년 초까지"
       }
     ],
-    "credit": "자료: 이투데이",
+    "credit": "자료: 더팩트",
     "source": "ai",
-    "used_model": "gemini-3.5-flash-lite",
+    "used_model": "gemini-3.1-flash-lite",
     "backgrounds": [
-      "cards/20261222/draft07_bg1.jpg",
-      "cards/20261222/draft07_bg2.jpg",
-      "cards/20261222/draft07_bg3.jpg"
+      "cards/20261223/draft07_bg1.jpg",
+      "cards/20261223/draft07_bg2.jpg",
+      "cards/20261223/draft07_bg3.jpg"
     ]
   },
   "alt_texts": [
-    "수도권 청약 2대 1 붕괴.",
-    "전국 아파트 10곳 중 6곳 미달. 11월 전국 1순위 평균 청약 경쟁률 5.21대 1 기록 / 전국 29개 단지 중 58.6%가 1순위 모집 가구 미달 / 전국 1순위 청약 접수 건수 전월 대비 85.9% 급감",
-    "금리 인상과 집값 둔화의 여파. 2021년 이후 17개월 연속 청약 경쟁률 한 자릿수 지속 / 2026년 기준금리 세 차례 인상으로 금융비용 가중 / 서울 집값 상승세 둔화로 청약 대기 수요 위축",
-    "수도권마저 찬바람 부는 청약시장. 경기 11월 경쟁률 1.65대 1로 역대 최초 2대 1 하회 / 서울 11월 경쟁률 69.02대 1로 31개월 만에 최저 / 10월 말 전국 미분양 주택 6만7412가구로 증가세",
-    "내년 초까지 관망세 이어질 전망. 입주 때까지 이자를 감당할 만한 단지 수도권도 감소 / 추가 금리 인상 가능성으로 실수요자 진입 신중 / 수도권 청약시장 침체와 관망세가 내년 초까지 지속"
+    "수도권 청약 시장 한파, 경기·서울 경쟁률 동반 추락.",
+    "청약 경쟁률 17개월째 한 자릿수. 11월 전국 민간 아파트 1순위 경쟁률 5.21대 1 기록 / 전국 분양 단지 29곳 중 17곳이 1순위 청약 미달 / 1000가구 이상 대단지 4곳 중 3곳도 청약 미달",
+    "경기 2대 1 붕괴, 서울은 31개월 만에 최저. 경기 청약 경쟁률 1.65대 1로 조사 이래 최저치 / 서울 청약 경쟁률 69.02대 1로 31개월 만에 최저 / 입주 시 이자 부담으로 수도권마저 관망세 확산",
+    "미분양 6만 가구 돌파, 쌓이는 재고. 10월 말 전국 미분양 주택 6만7412가구로 증가 / 충남 미분양 1만1307가구로 8년 9개월 만에 최대 / 공사비와 금리 인상으로 분양가 안정은 어려운 상황",
+    "내년 초까지 이어질 청약 시장 관망세. 금리 추가 인상 가능성에 청약 수요 위축 지속 전망 / 지방 고분양가 단지 소화 여부가 향후 공급 변수 / 이자 부담 고려한 실수요자의 신중한 접근 필요"
   ],
   "image_paths": [
-    "cards/20261222/draft07_01.png",
-    "cards/20261222/draft07_02.png",
-    "cards/20261222/draft07_03.png",
-    "cards/20261222/draft07_04.png",
-    "cards/20261222/draft07_05.png"
+    "cards/20261223/draft07_01.png",
+    "cards/20261223/draft07_02.png",
+    "cards/20261223/draft07_03.png",
+    "cards/20261223/draft07_04.png",
+    "cards/20261223/draft07_05.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261222/draft07_01.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261222/draft07_02.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261222/draft07_03.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261222/draft07_04.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261222/draft07_05.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261223/draft07_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261223/draft07_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261223/draft07_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261223/draft07_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261223/draft07_05.png"
   ],
-  "created_at": "2026-12-22T12:10:38+09:00"
+  "created_at": "2026-12-23T11:32:17+09:00"
 }

@@ -1,96 +1,105 @@
 {
   "number": 10,
   "keyword": "KBO",
-  "title": "[오피셜] 키움, MLB 출신 선수 국내 복귀설 일축 \"검토한 바 없고 KBO와 논의도 없었다\"",
+  "title": "'제주서 서울로, 울산서 부부가 함께' KBO 심판학교의 뜨거운 겨울, 62세 야구팬은 왜 영하 1℃ 강추위에도 운동장으로 향했나",
   "source": "머니투데이",
-  "link": "https://www.mt.co.kr/sports/2026/12/21/2026122119274241293",
-  "series_title": "키움, 빅리거 복귀설 일축",
+  "link": "https://www.mt.co.kr/sports/2026/12/22/2026122210445318027",
+  "series_title": "영하 1도 강추위 속 열린 KBO 심판학교",
   "used_model": "gemini-3.5-flash-lite",
-  "article_count": 3,
-  "article_chars": 7110,
+  "article_count": 1,
+  "article_chars": 3024,
   "warnings": [
     "기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요."
   ],
   "card_titles": [
-    "키움, 빅리거 복귀설 일축",
-    "키움 출신 메이저리거 복귀설 전면 부인",
-    "MLB 직장폐쇄 장기화가 부른 억측",
-    "현실적 장벽과 구단의 전력 보강 집중",
-    "해외파 복귀 해프닝 일단락과 팀 정비"
+    "영하 1도 강추위 속 열린 KBO 심판학교",
+    "제17기 KBO 심판학교 교육 현장 공개",
+    "2009년부터 이어져 온 심판 인력 양성",
+    "현업 심판과 수강생이 전하는 심판학교의 가치",
+    "새로 신설되는 보수교육과 향후 일정"
   ],
-  "caption": "📌 키움, 빅리거 복귀설 일축\nMLB 직장폐쇄 여파 속 복귀설에 선 그은 키움\n\n✔️ 키움 출신 메이저리거 복귀설 전면 부인\n✔️ MLB 직장폐쇄 장기화가 부른 억측\n✔️ 현실적 장벽과 구단의 전력 보강 집중\n✔️ 해외파 복귀 해프닝 일단락과 팀 정비\n\n💬 메타아재 한마디: 외부 변수 대신 자체 전력 강화로 승부를 본다\n🗞️ 출처: 머니투데이 · 2026-12-21 / 뉴스핌 · 2026-12-22\n\n#메타아재 #스포츠 #카드뉴스 #뉴스정리 #키움히어로즈 #이정후",
+  "caption": "📌 영하 1도 강추위 속 열린 KBO 심판학교\n선수 출신부터 62세 야구팬까지 모인 교육 현장\n\n✔️ 제17기 KBO 심판학교 교육 현장 공개\n✔️ 2009년부터 이어져 온 심판 인력 양성\n✔️ 현업 심판과 수강생이 전하는 심판학교의 가치\n✔️ 새로 신설되는 보수교육과 향후 일정\n\n💬 메타아재 한마디: 내년 신설되는 보수교육으로 판정 정확도가 높아지겠네\n🗞️ 출처: 머니투데이 · 2026-12-22\n\n#메타아재 #스포츠 #카드뉴스 #뉴스정리 #KBO #명지전문대학",
   "reels": {
     "headline": [
-      "키움, 빅리거 복귀설 일축",
-      "검토한 바 전혀 없다"
+      "영하 1도 강추위 속",
+      "열린 KBO 심판학교"
     ],
     "sentences": [
       {
-        "text": "메이저리그 직장폐쇄 여파로 키움 출신 빅리거들의 복귀설이 돌았습니다.",
+        "text": "명지전문대학에서 제17기 KBO 야구심판 양성 과정 교육이 열렸습니다.",
         "caption": [
-          "메이저리그 직장폐쇄",
-          "빅리거 복귀설 돌았다"
-        ],
-        "emotion": "thinking",
-        "badge": "직장폐쇄 여파"
-      },
-      {
-        "text": "이정후와 김하성 등 4인방의 국내 유턴설에 키움이 선을 그었습니다.",
-        "caption": [
-          "이정후·김하성 등",
-          "4인방 국내 유턴설"
-        ],
-        "emotion": "serious",
-        "badge": "키움 출신 4인방"
-      },
-      {
-        "text": "지난 21일 공식 입장을 통해 복귀설을 전면 부인했는데요.",
-        "caption": [
-          "21일 공식 입장 발표",
-          "복귀설 전면 부인"
-        ],
-        "emotion": "serious",
-        "badge": "12월 21일"
-      },
-      {
-        "text": "KBO와 관련 논의를 한 적도 없다고 밝혔습니다.",
-        "caption": [
-          "KBO와 논의 없어",
-          "복귀설 해프닝 일단락"
+          "제17기 KBO 심판학교",
+          "교육 현장 공개"
         ],
         "emotion": "smile",
-        "badge": "논의 사실 없음"
+        "badge": "제17기 심판학교"
+      },
+      {
+        "text": "1964년생 최고령자 수강생부터 선수 출신까지 뜨거운 열정을 보였는데요.",
+        "caption": [
+          "1964년생 최고령자부터",
+          "다양한 수강생 참여"
+        ],
+        "emotion": "thinking",
+        "badge": "1964년생 참여"
+      },
+      {
+        "text": "일반과정은 기본 동작과 2심제를 숙달하고 전문과정은 실기 시험을 치렀습니다.",
+        "caption": [
+          "기본 동작과 2심제 숙달",
+          "실기 시험 진행"
+        ],
+        "emotion": "serious",
+        "badge": "실기 시험"
+      },
+      {
+        "text": "2009년부터 이어져 온 이 교육은 현역 심판들이 후배를 양성하고 있습니다.",
+        "caption": [
+          "2009년부터 운영",
+          "현역 심판들의 후배 양성"
+        ],
+        "emotion": "happy",
+        "badge": "2009년 시작"
+      },
+      {
+        "text": "결국 KBO는 규칙 숙지를 위해 내년 1월 보수교육을 신설할 예정입니다.",
+        "caption": [
+          "내년 1월 보수교육 신설",
+          "100명 대상 첫 교육"
+        ],
+        "emotion": "smile",
+        "badge": "보수교육 신설"
       }
     ],
     "credit": "자료: 머니투데이",
     "source": "ai",
     "used_model": "gemini-3.5-flash-lite",
     "backgrounds": [
-      "cards/20261222/draft10_bg1.jpg",
-      "cards/20261222/draft10_bg2.jpg",
-      "cards/20261222/draft10_bg3.jpg"
+      "cards/20261223/draft10_bg1.jpg",
+      "cards/20261223/draft10_bg2.jpg",
+      "cards/20261223/draft10_bg3.jpg"
     ]
   },
   "alt_texts": [
-    "키움, 빅리거 복귀설 일축.",
-    "키움 출신 메이저리거 복귀설 전면 부인. 키움, 21일 공식 입장 통해 복귀설 부인 / 이정후·김하성 등 4인방 국내 유턴설 일축 / KBO와도 관련 논의를 한 바 없다고 밝힘",
-    "MLB 직장폐쇄 장기화가 부른 억측. 2026-12-02 ▸ 샐러리캡 갈등으로 직장폐쇄 / 2027시즌 개막 연기 가능성에 타 리그 대두 / 멕시코리그 특별 엔트리 승인이 파문 확산",
-    "현실적 장벽과 구단의 전력 보강 집중. KBO 규약상 단기 아르바이트식 계약은 불가 / 부상 시 잔여 연봉 보전과 보험 처리의 난관 / 키움은 FA 김호령 영입 등 자체 전력 보강 매진",
-    "해외파 복귀 해프닝 일단락과 팀 정비. 외부 변수 기대를 지우고 자체 전력 보강에 사활 / 최하위 탈출을 위한 선수단 개편 작업 계속 진행 / 메이저리거들의 한시적 국내 복귀 가능성은 소멸"
+    "영하 1도 강추위 속 열린 KBO 심판학교.",
+    "제17기 KBO 심판학교 교육 현장 공개. 19일 명지전문대학에서 17기 심판 양성 과정 진행 / 일반과정 수강생들은 심판 기본 동작과 2심제 숙달 / 전문과정 수강생들은 판정 능력 평가받는 실기 시험 치름",
+    "2009년부터 이어져 온 심판 인력 양성. 2009년 공동 운영 시작 / 1964년생 최고령자 등 다양하게 참여 / 현역 심판들의 후배 양성",
+    "현업 심판과 수강생이 전하는 심판학교의 가치. 김상우 씨 ▸ 규칙을 체계적으로 배워 도움 / 권소라 씨 ▸ 현역에게 직접 배우는 곳 / 문승훈 교장 ▸ 꾸준히 부족함을 채우는 과정",
+    "새로 신설되는 보수교육과 향후 일정. KBO는 야구 규칙 숙지를 위해 보수교육 신설 / 내년 1월 서울·부산서 100명 대상 첫 교육 / 교육 종료 후 현역 심판들 스프링캠프 파견"
   ],
   "image_paths": [
-    "cards/20261222/draft10_01.png",
-    "cards/20261222/draft10_02.png",
-    "cards/20261222/draft10_03.png",
-    "cards/20261222/draft10_04.png",
-    "cards/20261222/draft10_05.png"
+    "cards/20261223/draft10_01.png",
+    "cards/20261223/draft10_02.png",
+    "cards/20261223/draft10_03.png",
+    "cards/20261223/draft10_04.png",
+    "cards/20261223/draft10_05.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261222/draft10_01.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261222/draft10_02.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261222/draft10_03.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261222/draft10_04.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261222/draft10_05.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261223/draft10_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261223/draft10_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261223/draft10_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261223/draft10_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261223/draft10_05.png"
   ],
-  "created_at": "2026-12-22T12:13:10+09:00"
+  "created_at": "2026-12-23T11:39:58+09:00"
 }

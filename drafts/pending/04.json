@@ -1,103 +1,97 @@
 {
   "number": 4,
   "keyword": "AI",
-  "title": "[단독] 고대 기말고사도 AI 부정행위 의혹…'164명'에 소명 요구",
-  "source": "뉴스1",
-  "link": "https://www.news1.kr/society/incident-accident/6393929",
-  "series_title": "고대 기말 AI 부정행위 적발",
-  "used_model": "gemini-3.8-flash",
+  "title": "AI, 똑똑할수록 멀어진다",
+  "source": "서울신문 on MSN",
+  "link": "https://www.msn.com/ko-kr/money/topstories/ai-똑똑할수록-멀어진다/ar-AA2k7Iw3",
+  "series_title": "AI 투자 열풍, 금리 인하 발목 잡나",
+  "used_model": "gemini-3.1-flash-lite",
   "article_count": 3,
-  "article_chars": 3193,
-  "warnings": [],
-  "card_titles": [
-    "고대 기말 AI 부정행위 적발",
-    "비대면 시험서 대규모 적발",
-    "시험부터 자백까지의 전말",
-    "촉박한 통보 둘러싼 충돌",
-    "남은 과제와 후속 절차"
+  "article_chars": 9987,
+  "warnings": [
+    "기본 모델이 붐벼서 gemini-3.1-flash-lite(으)로 대신 작성했어요.",
+    "5장 comment가 30자로 길다. 25자 이내로 줄인다."
   ],
-  "caption": "📌 고대 기말 AI 부정행위 적발\n함정 문항으로 의심자 164명을 추려내 소명을 요구했습니다\n\n✔️ 비대면 시험서 대규모 적발\n✔️ 시험부터 자백까지의 전말\n✔️ 촉박한 통보 둘러싼 충돌\n✔️ 남은 과제와 후속 절차\n\n💬 메타아재 한마디: 비대면 시험의 허점과 AI 평가 한계 드러나\n🗞️ 출처: 뉴스1 · 2026.12.21 / 파이낸셜뉴스 · 2026.12.21 / 연합뉴스TV · 2026.12.22\n📷 사진: Ksiom / CC BY-SA 3.0 / Wikimedia Commons\n📷 사진: JPxG / Public domain / Wikimedia Commons\n📷 사진: Kit from Pittsburgh, USA / CC BY 2.0 / Wikimedia Commons\n\n#메타아재 #사회 #카드뉴스 #뉴스정리 #고려대학교교양과목교수진 #기말고사수강생956명",
+  "card_titles": [
+    "AI 투자 열풍, 금리 인하 발목 잡나",
+    "AI 인프라 투자, 물가 상승의 주범?",
+    "왜 지금 물가 상승 압력이 커질까",
+    "데이터센터가 삼킬 전력과 자금",
+    "연준의 태도와 물가 지표 확인"
+  ],
+  "caption": "📌 AI 투자 열풍, 금리 인하 발목 잡나\n빅테크의 막대한 인프라 지출이 불러온 인플레이션 압력\n\n✔️ AI 인프라 투자, 물가 상승의 주범?\n✔️ 왜 지금 물가 상승 압력이 커질까\n✔️ 데이터센터가 삼킬 전력과 자금\n✔️ 연준의 태도와 물가 지표 확인\n\n💬 메타아재 한마디: AI 초기 비용이 물가에 미칠 영향을 지켜봐야 합니다.\n🗞️ 출처: 뉴시스 · 2026-06-02\n※ 투자 권유가 아닌 정보 제공 목적입니다\n📷 사진: IMarcoHerrera / CC BY-SA 4.0 / Wikimedia Commons\n📷 사진: Nimal udayanga 12 / CC BY-SA 4.0 / Wikimedia Commons\n\n#메타아재 #경제 #카드뉴스 #뉴스정리 #토르스텐슬록 #아폴로글로벌매니지먼트",
   "reels": {
     "headline": [
-      "고려대 기말 '함정 문항'",
-      "AI 부정행위 120명 자백했다"
+      "AI 투자 열풍이",
+      "금리 인하 발목 잡는다"
     ],
     "sentences": [
       {
-        "text": "고려대 비대면 기말고사에서 대규모 AI 부정행위 의혹이 터졌습니다.",
+        "text": "빅테크의 막대한 AI 인프라 지출이 물가 상승을 자극하고 있습니다.",
         "caption": [
-          "고대 비대면 기말서",
-          "대규모 AI 부정 의혹"
-        ],
-        "emotion": "surprised",
-        "badge": "고려대 기말고사"
-      },
-      {
-        "text": "교수가 강의 범위 밖 함정 문항을 내서 AI를 쓴 학생들을 낚아챈 건데요.",
-        "caption": [
-          "범위 밖 함정 문항 출제",
-          "AI 쓴 학생들 스크리닝"
+          "AI 인프라 지출",
+          "물가 상승 자극"
         ],
         "emotion": "thinking",
-        "badge": "함정 문항 출제"
+        "badge": "AI 투자 열풍"
       },
       {
-        "text": "응시자 956명 중 164명이 적발됐고, 결국 120명이 AI 사용을 인정했습니다.",
+        "text": "아폴로 글로벌 매니지먼트에 따르면 올해 주요 기술기업의 AI 자본지출은 최대 7250억달러에 이릅니다.",
         "caption": [
-          "956명 중 164명 적발",
-          "120명 AI 사용 자백"
+          "올해 AI 자본지출",
+          "최대 7250억달러"
         ],
         "emotion": "serious",
-        "badge": "120명 자백"
+        "badge": "7250억달러"
       },
       {
-        "text": "그러자 시험 이틀 전 통보와 무분별한 선정을 두고 학생들의 비판도 쏟아졌어요.",
+        "text": "이 때문에 데이터센터 확충과 전력망 수요가 늘어나면서 비용 상승을 부추기는 중입니다.",
         "caption": [
-          "시험 이틀 전 통보에",
-          "학생들 거센 비판 제기"
+          "데이터센터 확충",
+          "전력망 수요 급증"
         ],
         "emotion": "worried",
-        "badge": "선정 방식 논란"
+        "badge": "전력 수요 확대"
       },
       {
-        "text": "결국 남은 의심자 44명에 대한 추가 소명 절차가 계속 진행될 예정입니다.",
+        "text": "결국 생산성 개선보다 단기적 비용이 먼저 나타나며 연준의 금리 인하 경로를 복잡하게 만들고 있어요.",
         "caption": [
-          "부정 인정자 감점 산정",
-          "남은 44명 추가 소명"
+          "단기적 비용 상승",
+          "금리 인하 복잡"
         ],
         "emotion": "serious",
-        "badge": "44명 추가 소명"
+        "badge": "연준 금리"
       }
     ],
-    "credit": "자료: 뉴스1",
+    "credit": "자료: 서울신문 on MSN",
     "source": "ai",
-    "used_model": "gemini-3.8-flash",
+    "used_model": "gemini-3.5-flash-lite",
     "backgrounds": [
-      "cards/20261222/draft04_bg1.jpg",
-      "cards/20261222/draft04_bg2.jpg",
-      "cards/20261222/draft04_bg3.jpg"
+      "cards/20261223/draft04_bg1.jpg",
+      "cards/20261223/draft04_bg2.jpg",
+      "cards/20261223/draft04_bg3.jpg"
     ]
   },
   "alt_texts": [
-    "고대 기말 AI 부정행위 적발.",
-    "비대면 시험서 대규모 적발. 고려대 교양과목 기말고사서 AI 부정행위 의혹 발생 / 전체 응시자 956명 중 164명에 구술시험 요구 통보 / 면담 결과 의심 대상 중 120명이 AI 사용 공식 인정",
-    "시험부터 자백까지의 전말. 2026년 12월 17일 ▸ 범위 밖 함정 문항 출제 / 2026년 12월 19일 ▸ 의심자에 구술시험 통보 / 2026년 12월 21일 ▸ 운초우선교육관서 면담 및 시험",
-    "촉박한 통보 둘러싼 충돌. 교수 측 ▸ 미인정 시 학생상벌위 회부 등 학칙 대응 방침 / 학생 측 ▸ 시험 이틀 전 통보와 무분별한 선정 방식 비판 / 교수 측 ▸ 스크리닝 완벽하지 못해 무고했다면 사과 표명",
-    "남은 과제와 후속 절차. 부정 인정한 학생은 준수자 최저점 기준으로 점수 산정 / 남은 의심자 44명 대상 부정행위 확인 추가 소명 진행 / 비대면 대학 시험의 AI 부정행위 판별 절차 개선 검토"
+    "AI 투자 열풍, 금리 인하 발목 잡나.",
+    "AI 인프라 투자, 물가 상승의 주범?. AI 열풍이 연준의 금리 인하 경로를 복잡하게 만듦 / 데이터센터와 반도체 등 대규모 투자가 물가 자극 / 아폴로 글로벌 매니지먼트가 분석한 새로운 변수",
+    "왜 지금 물가 상승 압력이 커질까. 빅테크 기업들의 올해 AI 자본지출 최대 7250억달러 / 데이터센터 확충으로 인한 전력망과 발전 설비 수요 / 반도체와 건설 인력 부족이 비용 상승을 부추기는 중",
+    "데이터센터가 삼킬 전력과 자금. 미국 전력 수요 중 데이터센터 비중 5%에서 10%로 확대 / 2031년까지 AI 인프라에 투입될 비용 7조6000억달러 / 생산성 개선보다 단기적 비용 상승이 먼저 나타나는 상황",
+    "연준의 태도와 물가 지표 확인. AI 생산성 효과가 실제 경제 지표로 확인되는지 관찰 / 1월 말 FOMC 회의에서 나올 연준의 금리 정책 확인 / 반도체와 전력 등 AI 관련 인프라 비용 추이 주시"
   ],
   "image_paths": [
-    "cards/20261222/draft04_01.png",
-    "cards/20261222/draft04_02.png",
-    "cards/20261222/draft04_03.png",
-    "cards/20261222/draft04_04.png",
-    "cards/20261222/draft04_05.png"
+    "cards/20261223/draft04_01.png",
+    "cards/20261223/draft04_02.png",
+    "cards/20261223/draft04_03.png",
+    "cards/20261223/draft04_04.png",
+    "cards/20261223/draft04_05.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261222/draft04_01.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261222/draft04_02.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261222/draft04_03.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261222/draft04_04.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261222/draft04_05.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261223/draft04_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261223/draft04_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261223/draft04_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261223/draft04_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261223/draft04_05.png"
   ],
-  "created_at": "2026-12-22T12:06:41+09:00"
+  "created_at": "2026-12-23T11:21:40+09:00"
 }

@@ -1,102 +1,105 @@
 {
   "number": 2,
   "keyword": "경제",
-  "title": "정부, 공적 주택 30조 등 K양극화 완화에 내년 50조 투입···경제성장률 3.9% 전망",
-  "source": "경향신문",
-  "link": "https://www.khan.co.kr/article/202612221039001",
-  "series_title": "격차 줄이려 50조 푼다",
-  "used_model": "gemini-3.8-flash",
+  "title": "李 “경제 대전환”… 3대 민생에 50조",
+  "source": "디지털타임스 on MSN",
+  "link": "https://www.msn.com/ko-kr/money/경제/李-경제-대전환-3대-민생-50조-푼다/ar-AA2k6kWz",
+  "series_title": "성장률 3.9%와 민생 50조",
+  "used_model": "gemini-3.5-flash-lite",
   "article_count": 3,
-  "article_chars": 9779,
+  "article_chars": 6453,
   "warnings": [
-    "3장 bullet '2027년 전망 ▸ 성장률 3.9% 속 계층 격차 확대 진단'이 33자로 길다. 28자 이내로 줄인다."
+    "기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요.",
+    "'3.9%'이(가) 2장과 4장에 반복된다. 한 장에만 쓰고 다른 장은 새 정보로 바꾼다."
   ],
   "card_titles": [
-    "격차 줄이려 50조 푼다",
-    "민생 3대 분야 50조 투입",
-    "수출 호조에도 내수 부진",
-    "수치로 드러난 주거 대책",
-    "전월세 완화와 집행 과제"
+    "성장률 3.9%와 민생 50조",
+    "경제정책방향 국무회의 보고",
+    "양극화 완화와 체감 민생 전환 배경",
+    "주요 기관별 내년 경제성장률 전망 비교",
+    "민생 수혜 규모와 앞으로의 과제"
   ],
-  "caption": "📌 격차 줄이려 50조 푼다\n정부, 3대 민생 프로젝트로 양극화 완화 발표\n\n✔️ 민생 3대 분야 50조 투입\n✔️ 수출 호조에도 내수 부진\n✔️ 수치로 드러난 주거 대책\n✔️ 전월세 완화와 집행 과제\n\n💬 메타아재 한마디: 재정 투입이 현장 착공과 입주로 이어져야 한다\n🗞️ 출처: 경향신문 · 2026-12-22 / 디지털타임스 · 2026-12-22 / 뉴스핌 · 2026-12-22\n※ 투자 권유가 아닌 정보 제공 목적입니다\n📷 사진: Unknown author Unknown author / Public domain / Wikimedia Commons\n📷 사진: Christian140 / CC BY-SA 3.0 / Wikimedia Commons\n📷 사진: Mostly1 / Public domain / Wikimedia Commons\n\n#메타아재 #경제 #카드뉴스 #뉴스정리 #정부 #국무회의",
+  "caption": "📌 성장률 3.9%와 민생 50조\n정부의 2027년 경제정책방향 발표\n\n✔️ 경제정책방향 국무회의 보고\n✔️ 양극화 완화와 체감 민생 전환 배경\n✔️ 주요 기관별 내년 경제성장률 전망 비교\n✔️ 민생 수혜 규모와 앞으로의 과제\n\n💬 메타아재 한마디: 700만명에게 온기가 제대로 닿기를 바란다\n🗞️ 출처: 디지털타임스 · 2026-12-22 / 파이낸셜뉴스 · 2026-12-22 / 서울경제 · 2026-12-23\n※ 투자 권유가 아닌 정보 제공 목적입니다\n📷 사진: Mostly1 / Public domain / Wikimedia Commons\n\n#메타아재 #경제정책 #카드뉴스 #뉴스정리 #정부",
   "reels": {
     "headline": [
-      "양극화 완화에 50조 투입",
-      "공적 주택 30조 예산 편성"
+      "내년 경제성장률 3.9% 전망",
+      "3대 민생에 50조 원 투입"
     ],
     "sentences": [
       {
-        "text": "정부가 양극화를 완화하기 위해 내년에 50조 원을 투입합니다.",
+        "text": "정부가 내년 경제성장률을 3.9%로 전망하고 22일 경제정책방향을 국무회의에 보고했습니다.",
         "caption": [
-          "정부, 양극화 완화 위해",
-          "내년 50조 원 투입"
-        ],
-        "emotion": "surprised",
-        "badge": "내년 50조 원"
-      },
-      {
-        "text": "일자리와 금융, 주거 분야에 올해보다 16조 원이 증액됐습니다.",
-        "caption": [
-          "일자리·금융·주거 분야",
-          "올해보다 16조 원 증액"
+          "내년 경제성장률 3.9% 전망",
+          "22일 국무회의 보고"
         ],
         "emotion": "thinking",
-        "badge": "16조 원 증액"
+        "badge": "성장률 3.9%"
       },
       {
-        "text": "이 중에서 공적주택 물량 확보에만 30조 5000억 원이 투입됩니다.",
+        "text": "IT와 비IT 간 회복 속도 차이로 양극화가 발생하자, 체감 민생 중심으로 국정 패러다임을 전환했는데요.",
         "caption": [
-          "공적주택 물량 확보에",
-          "30조 5000억 원 투입"
+          "회복 속도 차이로 양극화",
+          "체감 민생으로 전환"
         ],
         "emotion": "serious",
-        "badge": "30조 5000억 원"
+        "badge": "양극화 완화"
       },
       {
-        "text": "결국 내년에 전국 공적주택 21만 8000호가 공급될 예정입니다.",
+        "text": "결국 성장의 온기를 전하기 위해 3대 민생 프로젝트에 무려 50조 원이 투입됩니다.",
         "caption": [
-          "내년 전국 공적주택",
-          "21만 8000호 공급"
+          "성장의 온기 전달",
+          "3대 민생에 50조 투입"
+        ],
+        "emotion": "happy",
+        "badge": "50조 원 투입"
+      },
+      {
+        "text": "이로 인해 일자리와 금융 및 주거 분야에서 약 700만 명이 혜택을 받을 것으로 보입니다.",
+        "caption": [
+          "일자리·금융·주거 분야",
+          "약 700만 명 혜택"
         ],
         "emotion": "smile",
-        "badge": "21만 8000호"
+        "badge": "700만 명 혜택"
+      },
+      {
+        "text": "또한 지역사랑상품권 발행 규모도 32조 6000억 원으로 확대될 예정입니다.",
+        "caption": [
+          "지역사랑상품권 발행",
+          "32조 6000억 원으로 확대"
+        ],
+        "emotion": "smile",
+        "badge": "32조 6000억 원"
       }
     ],
-    "credit": "자료: 경향신문",
+    "credit": "자료: 디지털타임스 on MSN",
     "source": "ai",
     "used_model": "gemini-3.5-flash-lite",
     "backgrounds": [
-      "cards/20261222/draft02_bg1.jpg",
-      "cards/20261222/draft02_bg2.jpg",
-      "cards/20261222/draft02_bg3.jpg"
-    ],
-    "video_path": "reels/20261222/draft02.mp4",
-    "video_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261222/draft02.mp4",
-    "cover_path": "reels/20261222/draft02_cover.jpg",
-    "cover_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261222/draft02_cover.jpg",
-    "duration": 17.78,
-    "rendered_at": "2026-12-22T13:08:42+09:00"
+      "cards/20261223/draft02_bg1.jpg",
+      "cards/20261223/draft02_bg2.jpg"
+    ]
   },
   "alt_texts": [
-    "격차 줄이려 50조 푼다.",
-    "민생 3대 분야 50조 투입. 정부, 22일 경제정책방향 국무회의 보고 완료 / 일자리·금융·주거에 올해보다 16조원 증액 투입 / 양극화 완화 위해 국민 700만명 대상 지원 착수",
-    "수출 호조에도 내수 부진. 2026년 9월 ▸ 공적주택 주거안정플랜 먼저 수립 / 2026년 12월 ▸ 반도체 호황 속 골목상권 침체 지속 / 2027년 전망 ▸ 성장률 3.9% 속 계층 격차 확대 진단",
-    "수치로 드러난 주거 대책. 공적주택 물량 확보 예산에 총 30조5000억원 편성 / 내년 공급 목표 물량은 전국 공적주택 21만8000호 / 보편임대 입주 자격 기준은 기준 중위소득 200% 이하",
-    "전월세 완화와 집행 과제. 소득 1026만원 맞벌이 부부도 공공임대 청약 가능 / 수도권 전세대출 보증금 상한 4억원으로 상향 조정 / 예산 조달과 실제 공공주택 착공 여부 지속 점검 필요"
+    "성장률 3.9%와 민생 50조.",
+    "경제정책방향 국무회의 보고. 정부의 22일 경제정책방향 국무회의 보고 / 수출과 투자 호조로 내년 경제성장률 3.9%로 전망 / 성장의 온기를 전할 민생 프로젝트에 50조원 투입",
+    "양극화 완화와 체감 민생 전환 배경. 22일 경제부총리의 정책방향 보고로 시작 / IT와 비IT 간 회복 속도 차이 발생 / 대통령의 체감 민생 중심 패러다임 전환 지시",
+    "주요 기관별 내년 경제성장률 전망 비교. 한국은행의 내년 경제성장률 4.1% 전망 / 정부와 KDI의 3.9%로 전망치 일치 / IMF 3.3% 및 OECD 3.1%로 전망",
+    "민생 수혜 규모와 앞으로의 과제. 일자리와 금융 및 주거 분야 약 700만명 혜택 / 지역사랑상품권 32조6000억원으로 발행 확대 / AI 불확실성 대비 비상계획 점검·보완으로 마감"
   ],
   "image_paths": [
-    "cards/20261222/draft02_01.png",
-    "cards/20261222/draft02_02.png",
-    "cards/20261222/draft02_03.png",
-    "cards/20261222/draft02_04.png",
-    "cards/20261222/draft02_05.png"
+    "cards/20261223/draft02_01.png",
+    "cards/20261223/draft02_02.png",
+    "cards/20261223/draft02_03.png",
+    "cards/20261223/draft02_04.png",
+    "cards/20261223/draft02_05.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261222/draft02_01.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261222/draft02_02.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261222/draft02_03.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261222/draft02_04.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261222/draft02_05.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261223/draft02_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261223/draft02_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261223/draft02_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261223/draft02_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261223/draft02_05.png"
   ],
-  "created_at": "2026-12-22T12:00:30+09:00"
+  "created_at": "2026-12-23T11:06:50+09:00"
 }

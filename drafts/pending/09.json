@@ -1,106 +1,105 @@
 {
   "number": 9,
   "keyword": "부동산 분양",
-  "title": "[분양 포커스] 미술·음악에 건강관리까지 … 일상의 품격을 높이다",
-  "source": "중앙일보",
-  "link": "https://www.joongang.co.kr/article/25488714",
-  "series_title": "안산에 미술관 품은 아파트 온다",
+  "title": "[부동산캘린더] 내주 서울 경희궁 에피트 등 전국서 6천295가구 분양",
+  "source": "연합뉴스",
+  "link": "https://www.yna.co.kr/view/AKR20261120124100003",
+  "series_title": "경희궁 에피트 청약 시작",
   "used_model": "gemini-3.5-flash-lite",
-  "article_count": 1,
-  "article_chars": 2771,
+  "article_count": 3,
+  "article_chars": 4898,
   "warnings": [
-    "기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요.",
-    "'6개'이(가) 2장과 5장에 반복된다. 한 장에만 쓰고 다른 장은 새 정보로 바꾼다."
+    "기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요."
   ],
   "card_titles": [
-    "안산에 미술관 품은 아파트 온다",
-    "1354가구 규모 대단지 분양 시작",
-    "커뮤니티 갖춘 주택이 트렌드 1위",
-    "가나아트 협업과 헬스케어 도입",
-    "계약금 1차 1000만원으로 부담 낮춰"
+    "경희궁 에피트 청약 시작",
+    "26일 경희궁 에피트 1순위 청약 진행",
+    "돈의문 재개발 마지막 장식하는 2구역",
+    "도심 직주근접과 소규모 프라이빗 강조",
+    "전국 청약 물량 급증 속 도심 신축 주목"
   ],
-  "caption": "📌 안산에 미술관 품은 아파트 온다\nGS건설, 문화·건강 특화 '아르뮤제자이' 분양\n\n✔️ 1354가구 규모 대단지 분양 시작\n✔️ 커뮤니티 갖춘 주택이 트렌드 1위\n✔️ 가나아트 협업과 헬스케어 도입\n✔️ 계약금 1차 1000만원으로 부담 낮춰\n\n💬 메타아재 한마디: 계약금 부담 낮춘 4세대 특화 단지\n🗞️ 출처: 중앙일보 · 2026-12-18\n※ 투자 권유가 아닌 정보 제공 목적입니다\n📷 사진: Gloyacks / CC BY-SA 3.0 / Wikimedia Commons\n\n#메타아재 #부동산 #카드뉴스 #뉴스정리 #GS건설 #한국갤럽조사연구소",
+  "caption": "📌 경희궁 에피트 청약 시작\n종로 도심 신축 분양 진행\n\n✔️ 26일 경희궁 에피트 1순위 청약 진행\n✔️ 돈의문 재개발 마지막 장식하는 2구역\n✔️ 도심 직주근접과 소규모 프라이빗 강조\n✔️ 전국 청약 물량 급증 속 도심 신축 주목\n\n💬 메타아재 한마디: 도심 4대문 안 신축 희소성이 포인트!\n🗞️ 출처: 연합뉴스 · 2026-11-21 / 한국금융신문 · 2026-10-23\n※ 투자 권유가 아닌 정보 제공 목적입니다\n📷 사진: travel oriented / CC BY-SA 2.0 / Wikimedia Commons\n📷 사진: Photobraphed by Underwood. / Public domain / Wikimedia Commons\n📷 사진: 분당선M / CC BY-SA 3.0 / Wikimedia Commons\n\n#메타아재 #부동산 #카드뉴스 #뉴스정리 #HL디앤아이한라 #한국투자부동산신탁",
   "reels": {
     "headline": [
-      "안산에 미술관 품은 아파트",
-      "아르뮤제자이 분양 시작"
+      "전국 6295가구 분양",
+      "경희궁 에피트 26일 청약"
     ],
     "sentences": [
       {
-        "text": "GS건설이 안산시 성포동에 미술과 건강 특화 단지인 아르뮤제자이를 분양하고 있습니다.",
+        "text": "다음 주 전국에서 총 6천295가구의 분양 물량이 쏟아집니다.",
         "caption": [
-          "안산 성포동 대단지",
-          "아르뮤제자이 분양"
-        ],
-        "emotion": "smile",
-        "badge": "총 1354가구"
-      },
-      {
-        "text": "최근 다양한 커뮤니티를 선호하는 트렌드에 맞춰 단지 안에서 문화생활을 누릴 수 있는데요.",
-        "caption": [
-          "커뮤니티 주택 선호",
-          "트렌드 반영"
-        ],
-        "emotion": "thinking",
-        "badge": "선호도 34%"
-      },
-      {
-        "text": "가나아트 협업 미술품 구독과 교보문고 북큐레이션, 솔닥 웰니스 건강관리까지 제공됩니다.",
-        "caption": [
-          "미술품 구독과 헬스케어",
-          "특화 콘텐트 도입"
+          "전국 6천295가구 공급",
+          "전주 대비 3.7배 증가"
         ],
         "emotion": "happy",
-        "badge": "문화·건강 특화"
+        "badge": "6천295가구 공급"
       },
       {
-        "text": "아파트 984가구와 오피스텔 370실 등 총 1354가구 규모로 지하 6층에서 지상 49층으로 지어집니다.",
+        "text": "특히 서울 종로구 돈의문2구역에서는 경희궁 에피트가 공급을 시작해요.",
         "caption": [
-          "지하 6층 지상 49층",
-          "6개 동 대단지"
-        ],
-        "emotion": "surprised",
-        "badge": "최고 49층"
-      },
-      {
-        "text": "계약금 1차 1000만 원 정액제와 발코니 확장 무상 혜택으로 부담을 낮췄습니다.",
-        "caption": [
-          "계약금 1차 1000만 원",
-          "발코니 확장 무상"
+          "돈의문2구역 신축 분양",
+          "경희궁 에피트 청약"
         ],
         "emotion": "smile",
-        "badge": "부담 낮춘 조건"
+        "badge": "경희궁 에피트"
+      },
+      {
+        "text": "오는 26일에 1순위 청약을 진행하며 총 228가구 중 134가구를 일반분양합니다.",
+        "caption": [
+          "26일 1순위 청약",
+          "일반분양 134가구"
+        ],
+        "emotion": "thinking",
+        "badge": "26일 1순위 청약"
+      },
+      {
+        "text": "지하철 5호선 서대문역과 3호선 독립문역이 인접해 도심 직주근접을 갖추고 있어요.",
+        "caption": [
+          "서대문역·독립문역 인접",
+          "도심 직주근접 단지"
+        ],
+        "emotion": "smile",
+        "badge": "역세권 단지"
+      },
+      {
+        "text": "이 때문에 서울 4대문 안 신축 희소성이 계속 이어질지 주목됩니다.",
+        "caption": [
+          "서울 4대문 안 신축",
+          "희소성 유지될까"
+        ],
+        "emotion": "thinking",
+        "badge": "4대문 안 신축"
       }
     ],
-    "credit": "자료: 중앙일보",
+    "credit": "자료: 연합뉴스",
     "source": "ai",
     "used_model": "gemini-3.5-flash-lite",
     "backgrounds": [
-      "cards/20261222/draft09_bg1.jpg",
-      "cards/20261222/draft09_bg2.jpg",
-      "cards/20261222/draft09_bg3.jpg"
+      "cards/20261223/draft09_bg1.jpg",
+      "cards/20261223/draft09_bg2.jpg",
+      "cards/20261223/draft09_bg3.jpg"
     ]
   },
   "alt_texts": [
-    "안산에 미술관 품은 아파트 온다.",
-    "1354가구 규모 대단지 분양 시작. GS건설, 안산시 성포동에 아르뮤제자이 조성 / 아파트 984가구와 오피스텔 370실로 구성 / 지하 6층에서 지상 49층, 6개 동 규모로 건설",
-    "커뮤니티 갖춘 주택이 트렌드 1위. 입지와 브랜드 상향 평준화로 선택 기준 변화 / 한국갤럽조사, 커뮤니티 주택 선호도 34% 기록 / 운동 시설 넘어 문화와 헬스케어로 경쟁 심화",
-    "가나아트 협업과 헬스케어 도입. 가나아트 참여로 공용부 미술품 구독 서비스 제공 / 교보문고 북큐레이션 적용한 작은도서관 조성 / 솔닥 연계 웰니스 공간에서 건강관리 서비스 제공",
-    "계약금 1차 1000만원으로 부담 낮춰. 아파트 계약금 1차 1000만원 정액제 적용 / 중도금 이자 후불제와 발코니 확장 무상 제공 / 당첨자 발표일로부터 6개월 후 전매제한 적용"
+    "경희궁 에피트 청약 시작.",
+    "26일 경희궁 에피트 1순위 청약 진행. HL디앤아이한라가 돈의문2구역에서 분양 실시 / 지하 6층에서 지상 21층 규모로 2개 동 조성 / 총 228가구 중 134가구가 일반분양 물량",
+    "돈의문 재개발 마지막 장식하는 2구역. 2017년 1구역에 2533가구 경희궁자이 입주 / 3구역에는 NH농협타워 조성이 이미 완료됨 / 사이 2구역에 에피트 공급으로 사업 마무리",
+    "도심 직주근접과 소규모 프라이빗 강조. 지하철 5호선 서대문역과 3호선 독립문역 인접 / 서대문역에서 단지까지 지하보행통로 연결 예정 / 전용면적 39부터 84제곱미터까지 구성됨",
+    "전국 청약 물량 급증 속 도심 신축 주목. 11월 넷째 주 전국 물량 전주 대비 3.7배 늘어남 / 전국 15곳에서 총 6천295가구 공급 일정 진행 / 서울 4대문 안 신축 희소성 유지될지 주목"
   ],
   "image_paths": [
-    "cards/20261222/draft09_01.png",
-    "cards/20261222/draft09_02.png",
-    "cards/20261222/draft09_03.png",
-    "cards/20261222/draft09_04.png",
-    "cards/20261222/draft09_05.png"
+    "cards/20261223/draft09_01.png",
+    "cards/20261223/draft09_02.png",
+    "cards/20261223/draft09_03.png",
+    "cards/20261223/draft09_04.png",
+    "cards/20261223/draft09_05.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261222/draft09_01.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261222/draft09_02.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261222/draft09_03.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261222/draft09_04.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261222/draft09_05.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261223/draft09_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261223/draft09_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261223/draft09_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261223/draft09_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261223/draft09_05.png"
   ],
-  "created_at": "2026-12-22T12:12:30+09:00"
+  "created_at": "2026-12-23T11:37:23+09:00"
 }

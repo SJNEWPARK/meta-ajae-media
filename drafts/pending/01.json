@@ -1,109 +1,105 @@
 {
   "number": 1,
   "keyword": "경제",
-  "title": "[2027 경제정책] 11.5조 투입해 239만명 이상 일자리·훈련 지원",
-  "source": "연합뉴스",
-  "link": "https://www.yna.co.kr/view/AKR20261220056400002",
-  "series_title": "일자리 239만명에 11.5조 푼다",
-  "used_model": "gemini-3.8-flash",
-  "article_count": 3,
-  "article_chars": 7433,
-  "warnings": [],
-  "card_titles": [
-    "일자리 239만명에 11.5조 푼다",
-    "고용 지원 대상 50만명 늘린다",
-    "수출 호조에도 식어버린 고용 시장",
-    "취약계층과 청년에 쏠린 재정 지원",
-    "비수도권 청년에 장려금 1800만원"
+  "title": "김춘식(전 서울경제 광고국장)씨 별세",
+  "source": "디지털타임스",
+  "link": "https://www.dt.co.kr/",
+  "series_title": "공공기관 174곳 지방 이전",
+  "used_model": "gemini-3.5-flash-lite",
+  "article_count": 2,
+  "article_chars": 6598,
+  "warnings": [
+    "기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요."
   ],
-  "caption": "📌 일자리 239만명에 11.5조 푼다\n정부, 2027년 경제정책 발표\n\n✔️ 고용 지원 대상 50만명 늘린다\n✔️ 수출 호조에도 식어버린 고용 시장\n✔️ 취약계층과 청년에 쏠린 재정 지원\n✔️ 비수도권 청년에 장려금 1800만원\n\n💬 메타아재 한마디: 재정 투입이 민간 양질의 일자리로 이어져야 한다\n🗞️ 출처: 연합뉴스 · 2026.12.22 / 파이낸셜뉴스 · 2026.12.22 / 디지털타임스 · 2026.12.22\n※ 투자 권유가 아닌 정보 제공 목적입니다\n📷 사진: *Youngjin / CC BY-SA 3.0 / Wikimedia Commons\n📷 사진: Christian140 / CC BY-SA 3.0 / Wikimedia Commons\n📷 사진: Minseong Kim / CC BY-SA 4.0 / Wikimedia Commons\n\n#메타아재 #경제 #카드뉴스 #뉴스정리 #정부 #재정경제부",
+  "card_titles": [
+    "공공기관 174곳 지방 이전",
+    "공공기관 174곳 지방 이전 확정",
+    "행정기관 이전 후속 조치 단행",
+    "이전 대상 기관들의 거센 반발",
+    "내년 하반기 이전 착수와 과제"
+  ],
+  "caption": "📌 공공기관 174곳 지방 이전\n한국은행은 세종으로, 코트라는 부산으로 이동\n\n✔️ 공공기관 174곳 지방 이전 확정\n✔️ 행정기관 이전 후속 조치 단행\n✔️ 이전 대상 기관들의 거센 반발\n✔️ 내년 하반기 이전 착수와 과제\n\n💬 메타아재 한마디: 내년 대규모 이전 파장을 지켜봐야겠어.\n🗞️ 출처: 디지털타임스 · 2026-12-23\n📷 사진: Republic of Korea / CC BY-SA 2.0 / Wikimedia Commons\n📷 사진: Minseong Kim / CC BY-SA 4.0 / Wikimedia Commons\n\n#메타아재 #사회정책 #카드뉴스 #뉴스정리 #정부 #한국은행노동조합",
   "reels": {
     "headline": [
-      "일자리 239만명에",
-      "11.5조 푼다"
+      "공공기관 174곳 지방 이전",
+      "한은·코트라 등 3만5천명 이동"
     ],
     "sentences": [
       {
-        "text": "정부가 내년에 일자리 예산으로 11조5천억원을 투입하기로 했습니다.",
+        "text": "정부가 수도권 공공기관 174곳의 2차 지방 이전을 전격 확정했습니다.",
         "caption": [
-          "내년 일자리 예산",
-          "11조5천억원 투입"
-        ],
-        "emotion": "serious",
-        "badge": "11조5천억원"
-      },
-      {
-        "text": "수출은 좋아졌지만 고용 시장이 식어버렸기 때문인데요.",
-        "caption": [
-          "수출은 호조인데",
-          "식어버린 고용 시장"
-        ],
-        "emotion": "thinking",
-        "badge": "고용 부진"
-      },
-      {
-        "text": "올해보다 50만명 이상 늘어난 239만명이 지원을 받게 됩니다.",
-        "caption": [
-          "지원 대상 239만명",
-          "올해보다 50만명↑"
+          "수도권 공공기관 174곳",
+          "지방 이전 계획 확정"
         ],
         "emotion": "surprised",
-        "badge": "239만명 지원"
+        "badge": "174곳 확정"
       },
       {
-        "text": "공공 150만명과 민간 89만명 이상으로 편성이 됐습니다.",
+        "text": "1차 이전 후 7년 만의 발표로, 한국은행은 세종, 코트라는 부산으로 갑니다.",
         "caption": [
-          "공공 150만명",
-          "민간 89만명 이상"
+          "7년 만의 2차 이전 발표",
+          "한은 세종·코트라 부산"
         ],
-        "emotion": "smile",
-        "badge": "공공·민간 편성"
+        "emotion": "thinking",
+        "badge": "7년 만에 추진"
       },
       {
-        "text": "결국 청년과 취약계층 중심의 맞춤형 지원이 대폭 강화될 전망입니다.",
+        "text": "이 때문에 내년 하반기부터 공공기관 종사자 약 3만5000명이 이동합니다.",
         "caption": [
-          "청년·취약계층",
-          "맞춤형 지원 강화"
+          "내년 하반기부터 이동",
+          "종사자 약 3만5000명"
         ],
-        "emotion": "happy",
-        "badge": "취약계층 집중"
+        "emotion": "serious",
+        "badge": "3만5000명 이동"
+      },
+      {
+        "text": "그런데 한은 노조와 농협 노조는 독립성 훼손이라며 총력 투쟁을 예고했습니다.",
+        "caption": [
+          "한은·농협 노조 반발",
+          "독립성 훼손 총력 투쟁"
+        ],
+        "emotion": "angry",
+        "badge": "노조 총력 투쟁"
+      },
+      {
+        "text": "정부는 이주수당과 주택 지원을 내걸었지만 이전 갈등은 계속 이어질 전망입니다.",
+        "caption": [
+          "이주수당·주택 지원 대책",
+          "이전 둘러싼 갈등 지속"
+        ],
+        "emotion": "worried",
+        "badge": "지원책과 과제"
       }
     ],
-    "credit": "자료: 연합뉴스",
+    "credit": "자료: 디지털타임스",
     "source": "ai",
-    "used_model": "gemini-3.5-flash-lite",
+    "used_model": "gemini-3.8-flash",
     "backgrounds": [
-      "cards/20261222/draft01_bg1.jpg",
-      "cards/20261222/draft01_bg2.jpg",
-      "cards/20261222/draft01_bg3.jpg"
-    ],
-    "video_path": "reels/20261222/draft01.mp4",
-    "video_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261222/draft01.mp4",
-    "cover_path": "reels/20261222/draft01_cover.jpg",
-    "cover_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261222/draft01_cover.jpg",
-    "duration": 21.04,
-    "rendered_at": "2026-12-22T13:07:52+09:00"
+      "cards/20261223/draft01_bg1.jpg",
+      "cards/20261223/draft01_bg2.jpg",
+      "cards/20261223/draft01_bg3.jpg"
+    ]
   },
   "alt_texts": [
-    "일자리 239만명에 11.5조 푼다.",
-    "고용 지원 대상 50만명 늘린다. 정부, 내년 일자리 예산으로 11조5천억원 투입 / 올해보다 50만명 이상 늘어난 239만명 지원 / 공공 150만명과 민간 89만명 이상으로 편성",
-    "수출 호조에도 식어버린 고용 시장. 2026년 7월 ▸ 성장률 3.0%, 취업자 15만명 전망 / 2026년 11월 ▸ 청년 고용률 43.7%로 하락세 기록 / 2026년 12월 ▸ 취업자 전망 12만명 하향",
-    "취약계층과 청년에 쏠린 재정 지원. 130만명 - 노인 일자리 규모로 올해보다 대폭 확대 / 79만명 이상 - 청년층 맞춤형 취업 단계별 지원 대상 / 최대 1000만원 - 취약계층 5년간 국민역량계좌 지원안",
-    "비수도권 청년에 장려금 1800만원. 지방 중소기업 취업 청년 장려금 최대 1800만원 인상 / 공공기관 청년 신규 채용 목표 상향안 내년 1월 공개 / 국민역량계좌제 지원 대상과 금액은 내년 상반기 확정"
+    "공공기관 174곳 지방 이전.",
+    "공공기관 174곳 지방 이전 확정. 정부가 수도권 공공기관 174곳의 지방 이전을 추진 / 1차 이전에 이어 7년 만에 2차 이전 계획이 공식 발표됨 / 종사자 약 3만5000명이 내년 하반기부터 지방으로 이동",
+    "행정기관 이전 후속 조치 단행. 2026-10 ▸ 수도권 중앙행정기관 44곳 이전 확정 / 2026-12-23 ▸ 정부, 관계부처 합동브리핑 개최 / 2026-12-23 ▸ 제2차 지방 이전 계획 최종 발표",
+    "이전 대상 기관들의 거센 반발. 정부 ▸ 지역별 산업 연계성 고려해 이전 확정 / 한국은행 노조 ▸ 세종 이전은 독립성 훼손이라며 반발 / 농협지부 노조 ▸ 농협중앙회 전북 이전을 강하게 규탄",
+    "내년 하반기 이전 착수와 과제. 내년 하반기부터 공공기관 이전에 착수해 순차적 이동 / 이전 직원에게는 이주수당 및 주택·교육 지원 / 한은·농협 노조의 총력 투쟁 대응 속 후폭풍 지속"
   ],
   "image_paths": [
-    "cards/20261222/draft01_01.png",
-    "cards/20261222/draft01_02.png",
-    "cards/20261222/draft01_03.png",
-    "cards/20261222/draft01_04.png",
-    "cards/20261222/draft01_05.png"
+    "cards/20261223/draft01_01.png",
+    "cards/20261223/draft01_02.png",
+    "cards/20261223/draft01_03.png",
+    "cards/20261223/draft01_04.png",
+    "cards/20261223/draft01_05.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261222/draft01_01.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261222/draft01_02.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261222/draft01_03.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261222/draft01_04.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261222/draft01_05.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261223/draft01_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261223/draft01_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261223/draft01_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261223/draft01_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261223/draft01_05.png"
   ],
-  "created_at": "2026-12-22T11:58:56+09:00"
+  "created_at": "2026-12-23T10:57:41+09:00"
 }

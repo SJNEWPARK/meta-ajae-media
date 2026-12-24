@@ -1,105 +1,105 @@
 {
   "number": 9,
   "keyword": "부동산 분양",
-  "title": "[부동산캘린더] 내주 서울 경희궁 에피트 등 전국서 6천295가구 분양",
-  "source": "연합뉴스",
-  "link": "https://www.yna.co.kr/view/AKR20261120124100003",
-  "series_title": "경희궁 에피트 청약 시작",
+  "title": "[부동산 특집] 전 가구 남향 역세권… 잔여 선착순 분양",
+  "source": "세계일보 on MSN",
+  "link": "https://www.msn.com/ko-kr/news/other/부동산-특집-전-가구-남향-역세권-잔여-선착순-분양/ar-AA2kbIA6",
+  "series_title": "한화포레나 지제역 선착순 분양",
   "used_model": "gemini-3.5-flash-lite",
-  "article_count": 3,
-  "article_chars": 4898,
+  "article_count": 2,
+  "article_chars": 2477,
   "warnings": [
     "기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요."
   ],
   "card_titles": [
-    "경희궁 에피트 청약 시작",
-    "26일 경희궁 에피트 1순위 청약 진행",
-    "돈의문 재개발 마지막 장식하는 2구역",
-    "도심 직주근접과 소규모 프라이빗 강조",
-    "전국 청약 물량 급증 속 도심 신축 주목"
+    "한화포레나 지제역 선착순 분양",
+    "지하 2층 최고 27층 12개동",
+    "삼성전자와 철도 5개 노선 호재",
+    "총 1098가구 규모와 입주 시점",
+    "천장형 충전기와 홈닉 등 특화 설비"
   ],
-  "caption": "📌 경희궁 에피트 청약 시작\n종로 도심 신축 분양 진행\n\n✔️ 26일 경희궁 에피트 1순위 청약 진행\n✔️ 돈의문 재개발 마지막 장식하는 2구역\n✔️ 도심 직주근접과 소규모 프라이빗 강조\n✔️ 전국 청약 물량 급증 속 도심 신축 주목\n\n💬 메타아재 한마디: 도심 4대문 안 신축 희소성이 포인트!\n🗞️ 출처: 연합뉴스 · 2026-11-21 / 한국금융신문 · 2026-10-23\n※ 투자 권유가 아닌 정보 제공 목적입니다\n📷 사진: travel oriented / CC BY-SA 2.0 / Wikimedia Commons\n📷 사진: Photobraphed by Underwood. / Public domain / Wikimedia Commons\n📷 사진: 분당선M / CC BY-SA 3.0 / Wikimedia Commons\n\n#메타아재 #부동산 #카드뉴스 #뉴스정리 #HL디앤아이한라 #한국투자부동산신탁",
+  "caption": "📌 한화포레나 지제역 선착순 분양\n총 1098가구 대단지, 평택지제역세권에 들어선다\n\n✔️ 지하 2층 최고 27층 12개동\n✔️ 삼성전자와 철도 5개 노선 호재\n✔️ 총 1098가구 규모와 입주 시점\n✔️ 천장형 충전기와 홈닉 등 특화 설비\n\n💬 메타아재 한마디: 평택 최상급 생활권에 대단지가 들어선다\n🗞️ 출처: 세계일보 · 2026-12-23 / 경인일보 · 2026-12-22\n※ 투자 권유가 아닌 정보 제공 목적입니다\n📷 사진: William Stairs, Son, and Morrow / Public domain / Wikimedia Commons\n\n#메타아재 #부동산 #카드뉴스 #뉴스정리 #한화건설부문 #주한화건설부문장영기분양소장",
   "reels": {
     "headline": [
-      "전국 6295가구 분양",
-      "경희궁 에피트 26일 청약"
+      "한화포레나 지제역",
+      "잔여 가구 선착순 분양"
     ],
     "sentences": [
       {
-        "text": "다음 주 전국에서 총 6천295가구의 분양 물량이 쏟아집니다.",
+        "text": "한화 건설부문이 경기 평택시 세교동에 들어서는 한화포레나 지제역 잔여 가구 선착순 분양을 진행합니다.",
         "caption": [
-          "전국 6천295가구 공급",
-          "전주 대비 3.7배 증가"
+          "한화포레나 지제역",
+          "잔여 가구 선착순 분양"
         ],
         "emotion": "happy",
-        "badge": "6천295가구 공급"
+        "badge": "1098가구 대단지"
       },
       {
-        "text": "특히 서울 종로구 돈의문2구역에서는 경희궁 에피트가 공급을 시작해요.",
+        "text": "이번 단지는 지하 2층부터 최고 27층, 12개동 총 1098가구 규모로 조성됩니다.",
         "caption": [
-          "돈의문2구역 신축 분양",
-          "경희궁 에피트 청약"
-        ],
-        "emotion": "smile",
-        "badge": "경희궁 에피트"
-      },
-      {
-        "text": "오는 26일에 1순위 청약을 진행하며 총 228가구 중 134가구를 일반분양합니다.",
-        "caption": [
-          "26일 1순위 청약",
-          "일반분양 134가구"
+          "지하 2층 최고 27층",
+          "총 1098가구 규모"
         ],
         "emotion": "thinking",
-        "badge": "26일 1순위 청약"
+        "badge": "최고 27층"
       },
       {
-        "text": "지하철 5호선 서대문역과 3호선 독립문역이 인접해 도심 직주근접을 갖추고 있어요.",
+        "text": "특히 전용면적 84㎡가 전체의 80% 이상을 차지하며, 2029년 말 입주 예정입니다.",
         "caption": [
-          "서대문역·독립문역 인접",
-          "도심 직주근접 단지"
+          "전용 84㎡가 80% 이상",
+          "2029년 말 입주 예정"
         ],
         "emotion": "smile",
-        "badge": "역세권 단지"
+        "badge": "전용 84㎡"
       },
       {
-        "text": "이 때문에 서울 4대문 안 신축 희소성이 계속 이어질지 주목됩니다.",
+        "text": "단지 반경 5㎞ 이내에 삼성전자 평택캠퍼스가 있고 평택지제역에서 철도 5개 노선을 이용할 수 있습니다.",
         "caption": [
-          "서울 4대문 안 신축",
-          "희소성 유지될까"
+          "삼성전자 평택캠퍼스",
+          "철도 5개 노선 이용"
         ],
-        "emotion": "thinking",
-        "badge": "4대문 안 신축"
+        "emotion": "happy",
+        "badge": "철도 5개 노선"
+      },
+      {
+        "text": "이 때문에 경기 남부 수요자들의 관심이 집중되고 있습니다.",
+        "caption": [
+          "경기 남부 수요자들의",
+          "관심 집중"
+        ],
+        "emotion": "smile",
+        "badge": "선착순 계약"
       }
     ],
-    "credit": "자료: 연합뉴스",
+    "credit": "자료: 세계일보 on MSN",
     "source": "ai",
     "used_model": "gemini-3.5-flash-lite",
     "backgrounds": [
-      "cards/20261223/draft09_bg1.jpg",
-      "cards/20261223/draft09_bg2.jpg",
-      "cards/20261223/draft09_bg3.jpg"
+      "cards/20261224/draft09_bg1.jpg",
+      "cards/20261224/draft09_bg2.jpg",
+      "cards/20261224/draft09_bg3.jpg"
     ]
   },
   "alt_texts": [
-    "경희궁 에피트 청약 시작.",
-    "26일 경희궁 에피트 1순위 청약 진행. HL디앤아이한라가 돈의문2구역에서 분양 실시 / 지하 6층에서 지상 21층 규모로 2개 동 조성 / 총 228가구 중 134가구가 일반분양 물량",
-    "돈의문 재개발 마지막 장식하는 2구역. 2017년 1구역에 2533가구 경희궁자이 입주 / 3구역에는 NH농협타워 조성이 이미 완료됨 / 사이 2구역에 에피트 공급으로 사업 마무리",
-    "도심 직주근접과 소규모 프라이빗 강조. 지하철 5호선 서대문역과 3호선 독립문역 인접 / 서대문역에서 단지까지 지하보행통로 연결 예정 / 전용면적 39부터 84제곱미터까지 구성됨",
-    "전국 청약 물량 급증 속 도심 신축 주목. 11월 넷째 주 전국 물량 전주 대비 3.7배 늘어남 / 전국 15곳에서 총 6천295가구 공급 일정 진행 / 서울 4대문 안 신축 희소성 유지될지 주목"
+    "한화포레나 지제역 선착순 분양.",
+    "지하 2층 최고 27층 12개동. 한화 건설부문이 평택 세교동 잔여 가구 분양 중 / 전용면적 84㎡와 116㎡로 총 1098가구 대단지 / 전용면적 84㎡가 전체의 80% 이상을 차지",
+    "삼성전자와 철도 5개 노선 호재. 삼성전자 평택캠퍼스가 반경 5㎞ 이내에 위치 / 평택지제역에서 전철 1호선과 KTX 이용 가능 / GTX-A와 C노선 및 수원발 KTX 연장 추진",
+    "총 1098가구 규모와 입주 시점. 총 1098가구 규모로 지하 2층과 최고 27층 조성 / 전용 84㎡A 타입이 전체 세대 중 가장 많은 452가구 / 2029년 말 입주 예정으로 선착순 동호수 지정 계약",
+    "천장형 충전기와 홈닉 등 특화 설비. 천장형 전기차 충전 시스템 EV에어스테이션 설치 / 삼성물산 홈 플랫폼 홈닉과 순환형 구조 도입 / 동탄과 수원 등 경기 남부 수요자의 관심 집중"
   ],
   "image_paths": [
-    "cards/20261223/draft09_01.png",
-    "cards/20261223/draft09_02.png",
-    "cards/20261223/draft09_03.png",
-    "cards/20261223/draft09_04.png",
-    "cards/20261223/draft09_05.png"
+    "cards/20261224/draft09_01.png",
+    "cards/20261224/draft09_02.png",
+    "cards/20261224/draft09_03.png",
+    "cards/20261224/draft09_04.png",
+    "cards/20261224/draft09_05.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261223/draft09_01.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261223/draft09_02.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261223/draft09_03.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261223/draft09_04.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261223/draft09_05.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261224/draft09_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261224/draft09_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261224/draft09_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261224/draft09_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261224/draft09_05.png"
   ],
-  "created_at": "2026-12-23T11:37:23+09:00"
+  "created_at": "2026-12-24T11:19:48+09:00"
 }

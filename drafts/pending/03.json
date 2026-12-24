@@ -1,113 +1,105 @@
 {
   "number": 3,
   "keyword": "AI",
-  "title": "안보협상 물꼬 튼 李, 통상압박 안고 귀국",
-  "source": "전자신문 on MSN",
-  "link": "https://www.msn.com/ko-kr/news/other/안보협상-물꼬-튼-李-통상압박-안고-귀국/ar-AA2jXZmL",
-  "series_title": "안보협상 물꼬 튼 이재명, 통상압박 안고 귀국",
+  "title": "국민이 직접 AI 개발…4개월간 프로젝트 2만5천여건 탄생",
+  "source": "연합뉴스",
+  "link": "https://www.yna.co.kr/view/AKR20261222171100017",
+  "series_title": "국민이 직접 만든 AI 서비스",
   "used_model": "gemini-3.5-flash-lite",
-  "article_count": 2,
-  "article_chars": 5560,
+  "article_count": 3,
+  "article_chars": 5738,
   "warnings": [
-    "기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요.",
-    "1장(표지) 제목이 25자로 길다. 22자 이내로 줄인다.",
-    "2장 제목이 25자로 길다. 22자 이내로 줄인다."
+    "기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요."
   ],
   "card_titles": [
-    "안보협상 물꼬 튼 이재명, 통상압박 안고 귀국",
-    "한미 정상회담으로 1년 지체된 안보 협상 재개",
-    "핵잠 협의 끌어냈지만 커진 무역적자 압박",
-    "대미 투자 확대 맞섰으나 추가 양보 우려",
-    "취임 후 첫 20대 지지율, 돌파구 찾을까"
+    "국민이 직접 만든 AI 서비스",
+    "출범 4개월 만에 71만명이 찾았다",
+    "20·30대 주도로 일어난 AI 열풍",
+    "사회문제 해결 나선 국민 개발자",
+    "내년에는 라운지 20곳으로 확대"
   ],
-  "caption": "📌 안보협상 물꼬 튼 이재명, 통상압박 안고 귀국\n5박 9일 순방 마치고 돌아온 청와대의 셈법은\n\n✔️ 한미 정상회담으로 1년 지체된 안보 협상 재개\n✔️ 핵잠 협의 끌어냈지만 커진 무역적자 압박\n✔️ 대미 투자 확대 맞섰으나 추가 양보 우려\n✔️ 취임 후 첫 20대 지지율, 돌파구 찾을까\n\n💬 메타아재 한마디: 외교 성과와 별개로 국내 지지율 반등이 시급하다\n🗞️ 출처: 아시아경제 · 2026-12-21 / 전자신문 · 2026-12-22\n📷 사진: Republic of Korea/플리커 / 대한민국 청와대 / CC BY-SA 4.0 / Wikimedia Commons\n📷 사진: Jud McCranie / CC BY-SA 4.0 / Wikimedia Commons\n📷 사진: Daniel Torok / Public domain / Wikimedia Commons\n📷 사진: (top) Cezary p (bottom) MattWade / CC BY-SA 4.0 / Wikimedia Commons\n\n#메타아재 #외교정치 #카드뉴스 #뉴스정리 #이재명대통령 #도널드트럼프미국대통령",
+  "caption": "📌 국민이 직접 만든 AI 서비스\n4개월 만에 2만 5천 건 돌파\n\n✔️ 출범 4개월 만에 71만명이 찾았다\n✔️ 20·30대 주도로 일어난 AI 열풍\n✔️ 사회문제 해결 나선 국민 개발자\n✔️ 내년에는 라운지 20곳으로 확대\n\n💬 메타아재 한마디: 국민 손으로 만드는 AI 혁신이 시작됐다\n🗞️ 출처: 연합뉴스 · 2026-12-23 / 디지털투데이 · 2026-12-23\n\n#메타아재 #정부정책 #카드뉴스 #뉴스정리 #과학기술정보통신부 #배경훈부총리겸과기정통부장관",
   "reels": {
     "headline": [
-      "안보협상 물꼬 튼 李",
-      "통상압박 안고 귀국"
+      "국민이 직접 만든 AI",
+      "4개월간 2만5천건 돌파"
     ],
     "sentences": [
       {
-        "text": "이재명 대통령이 5박 9일 순방을 마치고 21일 귀국했습니다.",
+        "text": "과기정통부가 개최한 모두의 AI 성과보고회에서 4개월 만에 2만 5천 건이 넘는 개발 프로젝트가 탄생했습니다.",
         "caption": [
-          "5박 9일 순방 마치고",
-          "21일 귀국"
-        ],
-        "emotion": "thinking",
-        "badge": "5박 9일"
-      },
-      {
-        "text": "트럼프 대통령과 네 번째 정상회담을 열고 핵잠 건조 협의 속도에 합의했는데요.",
-        "caption": [
-          "네 번째 정상회담",
-          "핵잠 건조 협의 합의"
+          "모두의 AI 성과보고회 개최",
+          "4개월 만에 2만 5천 건 돌파"
         ],
         "emotion": "surprised",
-        "badge": "핵잠 건조 협의"
+        "badge": "2만 5519개"
       },
       {
-        "text": "하지만 트럼프가 900억달러의 무역적자를 언급하며 통상 압박을 거세게 키웠습니다.",
+        "text": "온·오프라인 플랫폼 방문이 71만 5천 건을 기록했고, 온라인 실험실 가입자 중 57.7%가 20·30대였습니다.",
         "caption": [
-          "무역적자 900억달러",
-          "통상 압박 가중"
+          "플랫폼 방문 71만 5천 건",
+          "20·30대 가입자 57.7%"
         ],
-        "emotion": "serious",
-        "badge": "900억달러"
+        "emotion": "thinking",
+        "badge": "71만 5천건"
       },
       {
-        "text": "결국 대미 투자 확대 등으로 맞섰으나 추가 양보 우려라는 딜레마에 직면했습니다.",
+        "text": "이 과정에서 지원받은 229개 중 절반이 넘는 50.7%가 사회문제 해결에 나섰습니다.",
         "caption": [
-          "대미 투자 확대 맞섰으나",
-          "추가 양보 딜레마 직면"
+          "사회문제 해결에 나선",
+          "국민 개발자들"
         ],
-        "emotion": "worried",
-        "badge": "추가 양보 우려"
+        "emotion": "smile",
+        "badge": "50.7%"
       },
       {
-        "text": "이와 함께 리얼미터 조사에서 취임 후 첫 20대 지지율인 29.3%를 기록했습니다.",
+        "text": "체육시설 예약을 돕는 팀과 사칭 위험을 알리는 팀 등이 대상을 받았습니다.",
         "caption": [
-          "취임 후 첫 20대 지지율",
-          "29.3% 기록"
+          "체육시설 예약 챙겨드림 팀",
+          "사칭 위험 알린 안심렌즈 팀"
         ],
-        "emotion": "serious",
-        "badge": "29.3%"
+        "emotion": "happy",
+        "badge": "대상 수상"
+      },
+      {
+        "text": "정부는 내년에 우수 프로젝트 10개 팀에 총 1억원을 지원하고 라운지를 20곳으로 확대할 예정입니다.",
+        "caption": [
+          "우수 프로젝트 10개 팀 지원",
+          "라운지 20곳으로 확대"
+        ],
+        "emotion": "smile",
+        "badge": "라운지 20곳"
       }
     ],
-    "credit": "자료: 전자신문 on MSN",
+    "credit": "자료: 연합뉴스",
     "source": "ai",
     "used_model": "gemini-3.5-flash-lite",
     "backgrounds": [
-      "cards/20261223/draft03_bg1.jpg",
-      "cards/20261223/draft03_bg2.jpg",
-      "cards/20261223/draft03_bg3.jpg"
-    ],
-    "video_path": "reels/20261223/draft03.mp4",
-    "video_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261223/draft03.mp4",
-    "cover_path": "reels/20261223/draft03_cover.jpg",
-    "cover_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261223/draft03_cover.jpg",
-    "duration": 24.9,
-    "rendered_at": "2026-12-23T12:37:25+09:00"
+      "cards/20261224/draft03_bg1.jpg",
+      "cards/20261224/draft03_bg2.jpg",
+      "cards/20261224/draft03_bg3.jpg"
+    ]
   },
   "alt_texts": [
-    "안보협상 물꼬 튼 이재명, 통상압박 안고 귀국.",
-    "한미 정상회담으로 1년 지체된 안보 협상 재개. 이재명 대통령, 5박 9일 순방 마치고 21일 귀국 / 플로리다 마라라고에서 트럼프와 네 번째 정상회담 / 핵잠 건조 및 우라늄 농축·재처리 협의 속도 합의",
-    "핵잠 협의 끌어냈지만 커진 무역적자 압박. 2026년 10월 경주 정상회담 이후 안보 합의 이행 추진 / 트럼프, 대한국 무역적자 900억달러 언급하며 압박 / 주한미군 철수 가능성 거론하며 통상·안보 패키지 요구",
-    "대미 투자 확대 맞섰으나 추가 양보 우려. 한국, 반도체 대미 투자 및 미국산 에너지 구매 확대 제시 / 미국, 무역흑자 증가 시 안보 현안 연계 추가 양보 요구 / 기존 투자 약속 이행에도 통상·안보 연계 딜레마 직면",
-    "취임 후 첫 20대 지지율, 돌파구 찾을까. 리얼미터 조사, 지지율 29.3%로 3.9%포인트 하락 / 인사 논란과 조희대 대법원장 탄핵 소송 여파 겹쳐 / 내년 경제정책방향과 민생 성과로 국정 동력 회복 과제"
+    "국민이 직접 만든 AI 서비스.",
+    "출범 4개월 만에 71만명이 찾았다. 과기정통부가 모두의 AI 성과보고회 개최 / 온·오프라인 플랫폼 방문 71만 5천건 기록 / 이용자가 시작한 개발 프로젝트 2만 5519개",
+    "20·30대 주도로 일어난 AI 열풍. 2026년 8월, AI 성장사다리 프로젝트 출범 / 온라인 실험실 가입자 중 57.7%가 20·30대 / 일상 언어로 코딩하는 바이브코딩 환경 제공",
+    "사회문제 해결 나선 국민 개발자. 지원받은 229개 중 50.7%가 사회문제 해결 / 체육시설 예약 돕는 챙겨드림 팀 대상 수상 / 사칭 위험 알리는 안심렌즈 최우수상 수상",
+    "내년에는 라운지 20곳으로 확대. 우수 프로젝트 10개 팀에 총 1억원 지원 / 모두의 AI 라운지를 5곳에서 20곳으로 확대 / 스마트폰 바이브코딩 환경으로 개편 추진"
   ],
   "image_paths": [
-    "cards/20261223/draft03_01.png",
-    "cards/20261223/draft03_02.png",
-    "cards/20261223/draft03_03.png",
-    "cards/20261223/draft03_04.png",
-    "cards/20261223/draft03_05.png"
+    "cards/20261224/draft03_01.png",
+    "cards/20261224/draft03_02.png",
+    "cards/20261224/draft03_03.png",
+    "cards/20261224/draft03_04.png",
+    "cards/20261224/draft03_05.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261223/draft03_01.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261223/draft03_02.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261223/draft03_03.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261223/draft03_04.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261223/draft03_05.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261224/draft03_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261224/draft03_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261224/draft03_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261224/draft03_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261224/draft03_05.png"
   ],
-  "created_at": "2026-12-23T11:13:15+09:00"
+  "created_at": "2026-12-24T11:05:37+09:00"
 }

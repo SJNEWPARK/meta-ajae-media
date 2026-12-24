@@ -1,105 +1,96 @@
 {
   "number": 10,
   "keyword": "KBO",
-  "title": "'제주서 서울로, 울산서 부부가 함께' KBO 심판학교의 뜨거운 겨울, 62세 야구팬은 왜 영하 1℃ 강추위에도 운동장으로 향했나",
+  "title": "제주도에 전지훈련장 들어서나? KBO 허구연 총재, 위성곤 도지사와 인프라 확충 논의",
   "source": "머니투데이",
-  "link": "https://www.mt.co.kr/sports/2026/12/22/2026122210445318027",
-  "series_title": "영하 1도 강추위 속 열린 KBO 심판학교",
+  "link": "https://www.mt.co.kr/sports/2026/12/24/202612241031774587O",
+  "series_title": "제주도 전지훈련장 추진",
   "used_model": "gemini-3.5-flash-lite",
-  "article_count": 1,
-  "article_chars": 3024,
+  "article_count": 3,
+  "article_chars": 2025,
   "warnings": [
     "기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요."
   ],
   "card_titles": [
-    "영하 1도 강추위 속 열린 KBO 심판학교",
-    "제17기 KBO 심판학교 교육 현장 공개",
-    "2009년부터 이어져 온 심판 인력 양성",
-    "현업 심판과 수강생이 전하는 심판학교의 가치",
-    "새로 신설되는 보수교육과 향후 일정"
+    "제주도 전지훈련장 추진",
+    "제주 오라·강창학야구장 현장 점검",
+    "야구 인프라 확충 본격 추진 배경",
+    "제주 야구 인프라 협력 핵심 수치",
+    "제주 야구 저변 확대와 향후 과제"
   ],
-  "caption": "📌 영하 1도 강추위 속 열린 KBO 심판학교\n선수 출신부터 62세 야구팬까지 모인 교육 현장\n\n✔️ 제17기 KBO 심판학교 교육 현장 공개\n✔️ 2009년부터 이어져 온 심판 인력 양성\n✔️ 현업 심판과 수강생이 전하는 심판학교의 가치\n✔️ 새로 신설되는 보수교육과 향후 일정\n\n💬 메타아재 한마디: 내년 신설되는 보수교육으로 판정 정확도가 높아지겠네\n🗞️ 출처: 머니투데이 · 2026-12-22\n\n#메타아재 #스포츠 #카드뉴스 #뉴스정리 #KBO #명지전문대학",
+  "caption": "📌 제주도 전지훈련장 추진\nKBO 허구연 총재, 위성곤 제주도지사와 야구 인프라 논의\n\n✔️ 제주 오라·강창학야구장 현장 점검\n✔️ 야구 인프라 확충 본격 추진 배경\n✔️ 제주 야구 인프라 협력 핵심 수치\n✔️ 제주 야구 저변 확대와 향후 과제\n\n💬 메타아재 한마디: 실내야구장 생기면 전지훈련 성지 되겠네\n🗞️ 출처: 머니투데이 · 2026-12-24 / OSEN · 2026-12-24 / 스페셜타임스 · 2026-12-24\n📷 사진: Trainholic / CC BY-SA 4.0 / Wikimedia Commons\n\n#메타아재 #스포츠 #카드뉴스 #뉴스정리 #KBO #허구연",
   "reels": {
     "headline": [
-      "영하 1도 강추위 속",
-      "열린 KBO 심판학교"
+      "제주도 전지훈련장 추진",
+      "KBO 허구연·위성곤 면담"
     ],
     "sentences": [
       {
-        "text": "명지전문대학에서 제17기 KBO 야구심판 양성 과정 교육이 열렸습니다.",
+        "text": "KBO 허구연 총재가 위성곤 제주도지사와 만나 야구 인프라 확충을 논의했습니다.",
         "caption": [
-          "제17기 KBO 심판학교",
-          "교육 현장 공개"
-        ],
-        "emotion": "smile",
-        "badge": "제17기 심판학교"
-      },
-      {
-        "text": "1964년생 최고령자 수강생부터 선수 출신까지 뜨거운 열정을 보였는데요.",
-        "caption": [
-          "1964년생 최고령자부터",
-          "다양한 수강생 참여"
+          "KBO 허구연 총재와",
+          "제주도지사 면담"
         ],
         "emotion": "thinking",
-        "badge": "1964년생 참여"
+        "badge": "인프라 확충"
       },
       {
-        "text": "일반과정은 기본 동작과 2심제를 숙달하고 전문과정은 실기 시험을 치렀습니다.",
+        "text": "지난 23일 두 사람은 제주 오라야구장과 서귀포 강창학야구장 시설을 직접 점검했어요.",
         "caption": [
-          "기본 동작과 2심제 숙달",
-          "실기 시험 진행"
+          "오라·강창학야구장",
+          "시설 현장 점검"
         ],
         "emotion": "serious",
-        "badge": "실기 시험"
+        "badge": "시설 점검"
       },
       {
-        "text": "2009년부터 이어져 온 이 교육은 현역 심판들이 후배를 양성하고 있습니다.",
+        "text": "이 자리를 통해 2026년 실내야구장과 전지훈련장 구축 계획을 발표했습니다.",
         "caption": [
-          "2009년부터 운영",
-          "현역 심판들의 후배 양성"
-        ],
-        "emotion": "happy",
-        "badge": "2009년 시작"
-      },
-      {
-        "text": "결국 KBO는 규칙 숙지를 위해 내년 1월 보수교육을 신설할 예정입니다.",
-        "caption": [
-          "내년 1월 보수교육 신설",
-          "100명 대상 첫 교육"
+          "2026년 실내야구장",
+          "전지훈련장 구축 계획"
         ],
         "emotion": "smile",
-        "badge": "보수교육 신설"
+        "badge": "2026년 계획"
+      },
+      {
+        "text": "결국 지방자치단체와의 협력으로 제주 지역 야구 저변이 크게 확대될 전망입니다.",
+        "caption": [
+          "지자체 협력으로",
+          "야구 저변 확대"
+        ],
+        "emotion": "happy",
+        "badge": "저변 확대"
       }
     ],
     "credit": "자료: 머니투데이",
     "source": "ai",
     "used_model": "gemini-3.5-flash-lite",
     "backgrounds": [
-      "cards/20261223/draft10_bg1.jpg",
-      "cards/20261223/draft10_bg2.jpg",
-      "cards/20261223/draft10_bg3.jpg"
+      "cards/20261224/draft10_bg1.jpg",
+      "cards/20261224/draft10_bg2.jpg",
+      "cards/20261224/draft10_bg3.jpg"
     ]
   },
   "alt_texts": [
-    "영하 1도 강추위 속 열린 KBO 심판학교.",
-    "제17기 KBO 심판학교 교육 현장 공개. 19일 명지전문대학에서 17기 심판 양성 과정 진행 / 일반과정 수강생들은 심판 기본 동작과 2심제 숙달 / 전문과정 수강생들은 판정 능력 평가받는 실기 시험 치름",
-    "2009년부터 이어져 온 심판 인력 양성. 2009년 공동 운영 시작 / 1964년생 최고령자 등 다양하게 참여 / 현역 심판들의 후배 양성",
-    "현업 심판과 수강생이 전하는 심판학교의 가치. 김상우 씨 ▸ 규칙을 체계적으로 배워 도움 / 권소라 씨 ▸ 현역에게 직접 배우는 곳 / 문승훈 교장 ▸ 꾸준히 부족함을 채우는 과정",
-    "새로 신설되는 보수교육과 향후 일정. KBO는 야구 규칙 숙지를 위해 보수교육 신설 / 내년 1월 서울·부산서 100명 대상 첫 교육 / 교육 종료 후 현역 심판들 스프링캠프 파견"
+    "제주도 전지훈련장 추진.",
+    "제주 오라·강창학야구장 현장 점검. 허구연 KBO 총재가 23일 위성곤 제주도지사와 면담 / 제주 오라야구장과 서귀포 강창학야구장 시설 점검 / 실내야구장을 포함한 전지훈련장 조성 방안 논의",
+    "야구 인프라 확충 본격 추진 배경. 2026년 12월 23일 KBO와 제주특별자치도 면담 진행 / 지방자치단체 협력을 통한 지역 야구 인프라 확충 / 제주도 야구 발전을 위한 협력 방안 본격 모색",
+    "제주 야구 인프라 협력 핵심 수치. 2026년 실내 야구장 및 전지훈련장 구축 계획 발표 / 2매의 KBO 허구연 총재와 위성곤 제주도지사 면담 사진 / 23일 실시된 KBO 총재와 제주도지사의 현장 면담 일정",
+    "제주 야구 저변 확대와 향후 과제. 실내야구장 조성을 통한 제주 지역 야구 인프라 확충 / 전지훈련 유치를 통한 제주도 야구 활성화 기대 / 추후 양측 실무진 협의를 통한 세부 계획 구체화"
   ],
   "image_paths": [
-    "cards/20261223/draft10_01.png",
-    "cards/20261223/draft10_02.png",
-    "cards/20261223/draft10_03.png",
-    "cards/20261223/draft10_04.png",
-    "cards/20261223/draft10_05.png"
+    "cards/20261224/draft10_01.png",
+    "cards/20261224/draft10_02.png",
+    "cards/20261224/draft10_03.png",
+    "cards/20261224/draft10_04.png",
+    "cards/20261224/draft10_05.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261223/draft10_01.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261223/draft10_02.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261223/draft10_03.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261223/draft10_04.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261223/draft10_05.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261224/draft10_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261224/draft10_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261224/draft10_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261224/draft10_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261224/draft10_05.png"
   ],
-  "created_at": "2026-12-23T11:39:58+09:00"
+  "created_at": "2026-12-24T11:20:22+09:00"
 }

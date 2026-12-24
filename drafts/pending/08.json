@@ -1,96 +1,105 @@
 {
   "number": 8,
   "keyword": "부동산 분양",
-  "title": "[부동산캘린더] 남한산성입구역 한신더휴 아르크엘 등 전국 3천900가구 분양",
-  "source": "연합뉴스 on MSN",
-  "link": "https://www.msn.com/ko-kr/news/other/부동산캘린더-남한산성입구역-한신더휴-아르크엘-등-전국-3천900가구-분양/ar-AA2jT3oY",
-  "series_title": "한신공영, 남한산성입구역 아르크엘 청약 돌입",
+  "title": "한국부동산마케팅협회, 분양대행 교육 수료증 진위 확인 서비스 도입",
+  "source": "파이낸셜뉴스 on MSN",
+  "link": "https://www.msn.com/ko-kr/news/other/한국부동산마케팅협회-분양대행-교육-수료증-진위-확인-서비스-도입/ar-AA2kanYM",
+  "series_title": "수료증 위조에 온라인 진위 확인 도입",
   "used_model": "gemini-3.5-flash-lite",
   "article_count": 3,
-  "article_chars": 3702,
+  "article_chars": 1615,
   "warnings": [
     "기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요."
   ],
   "card_titles": [
-    "한신공영, 남한산성입구역 아르크엘 청약 돌입",
-    "금광동 아르크엘 140가구 분양",
-    "21일 특공 시작 청약 일정",
-    "투기과열지구 성남시 1순위 요건",
-    "역세권 입지와 금광동 정비사업"
+    "수료증 위조에 온라인 진위 확인 도입",
+    "AI 수료증 위조 속출에 진위 확인 개설",
+    "주택법 개정 교육과 미교육자 우려",
+    "위조 수료증 적발 시 강력한 처벌",
+    "로그인 없는 검증으로 불법 차단"
   ],
-  "caption": "📌 한신공영, 남한산성입구역 아르크엘 청약 돌입\n전국 3,929가구 청약 중 성남 일반분양 140가구 공급\n\n✔️ 금광동 아르크엘 140가구 분양\n✔️ 21일 특공 시작 청약 일정\n✔️ 투기과열지구 성남시 1순위 요건\n✔️ 역세권 입지와 금광동 정비사업\n\n💬 메타아재 한마디: 금광동 일대 정비사업으로 주거환경 대변화 기대\n🗞️ 출처: 연합뉴스 · 2026-12-18 / 매일경제 · 2026-12-21\n※ 투자 권유가 아닌 정보 제공 목적입니다\n📷 사진: 분당선M / CC BY 3.0 / Wikimedia Commons\n\n#메타아재 #부동산 #카드뉴스 #뉴스정리 #한신공영 #리얼투데이",
+  "caption": "📌 수료증 위조에 온라인 진위 확인 도입\nAI 위조 수료증 기승에 한국부동산마케팅협회 대응\n\n✔️ AI 수료증 위조 속출에 진위 확인 개설\n✔️ 주택법 개정 교육과 미교육자 우려\n✔️ 위조 수료증 적발 시 강력한 처벌\n✔️ 로그인 없는 검증으로 불법 차단\n\n💬 메타아재 한마디: 로그인 없이 바로 확인하니 위조가 사라지겠네.\n🗞️ 출처: 파이낸셜뉴스 · 2026-12-22 / 서울경제 · 2026-12-23 / 건설타임즈 · 2026-12-23\n※ 투자 권유가 아닌 정보 제공 목적입니다\n\n#메타아재 #사회정책 #카드뉴스 #뉴스정리 #한국부동산마케팅협회 #사업주체",
   "reels": {
     "headline": [
-      "남한산성입구역 아르크엘 청약",
-      "전국 3천900가구 분양 시작해요"
+      "AI로 분양대행 수료증 위조",
+      "온라인 진위 확인 서비스 도입"
     ],
     "sentences": [
       {
-        "text": "12월 넷째 주 전국에서 총 3천929가구의 청약이 시작됐습니다.",
+        "text": "최근 AI로 위조된 분양대행자 법정교육 수료증이 기승을 부리고 있습니다.",
         "caption": [
-          "전국 3천929가구 청약",
-          "12월 넷째 주 분양 시작"
-        ],
-        "emotion": "surprised",
-        "badge": "3,929가구 청약"
-      },
-      {
-        "text": "한신공영이 경기 성남시 금광동에 아르크엘 일반분양 140가구를 공급해요.",
-        "caption": [
-          "성남 금광동 아르크엘",
-          "일반분양 140가구 공급"
-        ],
-        "emotion": "thinking",
-        "badge": "일반분양 140가구"
-      },
-      {
-        "text": "지난 21일 특별공급을 시작으로 22일 1순위 해당지역 청약을 진행합니다.",
-        "caption": [
-          "21일 특별공급 시작",
-          "22일 1순위 청약 접수"
+          "AI 위조 수료증 기승",
+          "진위 확인 서비스 도입"
         ],
         "emotion": "serious",
-        "badge": "청약 일정"
+        "badge": "AI 수료증 위조"
       },
       {
-        "text": "결국 오는 31일 당첨자가 발표되고 내년 1월 정당계약에 돌입해요.",
+        "text": "이 때문에 한국부동산마케팅협회가 온라인 진위 확인 페이지를 새롭게 열었습니다.",
         "caption": [
-          "오는 31일 당첨자 발표",
-          "내년 1월 정당계약"
+          "한국부동산마케팅협회",
+          "온라인 진위 확인 개설"
+        ],
+        "emotion": "thinking",
+        "badge": "진위 확인 페이지"
+      },
+      {
+        "text": "올해 교육을 마친 수료자는 총 1110명으로 줄었는데, 위조본 검증 요청이 잇따르고 있어요.",
+        "caption": [
+          "올해 수료자 1110명",
+          "위조본 검증 요청 잇따라"
+        ],
+        "emotion": "worried",
+        "badge": "수료자 1110명"
+      },
+      {
+        "text": "만약 수료증을 위조하면 5년 이하 징역을 받고, 자격 미달자를 위탁하면 2000만 원의 벌금이 부과됩니다.",
+        "caption": [
+          "수료증 위조 5년 이하 징역",
+          "미달자 위탁 2천만 원 벌금"
+        ],
+        "emotion": "angry",
+        "badge": "징역 5년 · 벌금 2천"
+      },
+      {
+        "text": "로그인 없이 번호와 이름만으로 즉시 확인할 수 있으니 현장의 불법을 철저히 차단합니다.",
+        "caption": [
+          "로그인 없이 바로 확인",
+          "미교육 인력 현장 차단"
         ],
         "emotion": "smile",
-        "badge": "12월 31일 발표"
+        "badge": "번호·이름 조회"
       }
     ],
-    "credit": "자료: 연합뉴스 on MSN",
+    "credit": "자료: 파이낸셜뉴스 on MSN",
     "source": "ai",
     "used_model": "gemini-3.5-flash-lite",
     "backgrounds": [
-      "cards/20261223/draft08_bg1.jpg",
-      "cards/20261223/draft08_bg2.jpg",
-      "cards/20261223/draft08_bg3.jpg"
+      "cards/20261224/draft08_bg1.jpg",
+      "cards/20261224/draft08_bg2.jpg",
+      "cards/20261224/draft08_bg3.jpg"
     ]
   },
   "alt_texts": [
-    "한신공영, 남한산성입구역 아르크엘 청약 돌입.",
-    "금광동 아르크엘 140가구 분양. 12월 넷째 주 전국 10곳에서 3,929가구 청약 진행 / 한신공영이 경기 성남시 금광동에 아르크엘 공급 / 전 236가구 중 전용 15~104㎡ 140가구 일반분양",
-    "21일 특공 시작 청약 일정. 2026-12-21 ▸ 특별공급 시작으로 청약 일정 돌입 / 2026-12-22 ▸ 1순위 해당지역 청약 접수 진행 / 2026-12-31 ▸ 당첨자 발표와 내년 1월 정당계약",
-    "투기과열지구 성남시 1순위 요건. 수도권 만 19세 이상 세대주 대상 1순위 청약 자격 / 청약통장 가입 24개월 및 지역별 예치금 요건 충족 / 성남시 2년 이상 계속 거주자에게 우선 공급 적용",
-    "역세권 입지와 금광동 정비사업. 지하철 8호선 남한산성입구역 도보 이용 가능한 환경 / 산성대로 S-BRT 1단계 2027년 준공 목표 / 금광동 10개 구역 정비사업 완료 시 4,500가구 변화"
+    "수료증 위조에 온라인 진위 확인 도입.",
+    "AI 수료증 위조 속출에 진위 확인 개설. 한국부동산마케팅협회는 수료증 진위 확인 페이지를 개설함 / AI로 위조된 분양대행자 법정교육 수료증이 잇따라 적발됨 / 사업주체들이 현장에서 제출받은 위조본 검증을 협회에 요청함",
+    "주택법 개정 교육과 미교육자 우려. 2019년 주택법 개정으로 법정교육이 도입됨 / 모집공고일 전 1년 이내 전문교육을 받아야 함 / 올해 교육 수료자는 1110명으로 감소함",
+    "위조 수료증 적발 시 강력한 처벌. 수료증 위조 시 5년 이하 징역 적용 / 자격 미달자 위탁 시 2000만 원 벌금 / 관리 의무 위반 시 1000만 원 과태료",
+    "로그인 없는 검증으로 불법 차단. 로그인 없이 수료증 진위 확인 페이지 이용 / 번호와 이름으로 자격을 즉시 확인할 수 있음 / 미교육 인력 현장 투입을 막고 투명성 제고"
   ],
   "image_paths": [
-    "cards/20261223/draft08_01.png",
-    "cards/20261223/draft08_02.png",
-    "cards/20261223/draft08_03.png",
-    "cards/20261223/draft08_04.png",
-    "cards/20261223/draft08_05.png"
+    "cards/20261224/draft08_01.png",
+    "cards/20261224/draft08_02.png",
+    "cards/20261224/draft08_03.png",
+    "cards/20261224/draft08_04.png",
+    "cards/20261224/draft08_05.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261223/draft08_01.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261223/draft08_02.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261223/draft08_03.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261223/draft08_04.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261223/draft08_05.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261224/draft08_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261224/draft08_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261224/draft08_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261224/draft08_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261224/draft08_05.png"
   ],
-  "created_at": "2026-12-23T11:34:55+09:00"
+  "created_at": "2026-12-24T11:19:09+09:00"
 }

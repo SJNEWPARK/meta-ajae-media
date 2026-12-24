@@ -1,97 +1,105 @@
 {
   "number": 4,
   "keyword": "AI",
-  "title": "AI, 똑똑할수록 멀어진다",
-  "source": "서울신문 on MSN",
-  "link": "https://www.msn.com/ko-kr/money/topstories/ai-똑똑할수록-멀어진다/ar-AA2k7Iw3",
-  "series_title": "AI 투자 열풍, 금리 인하 발목 잡나",
-  "used_model": "gemini-3.1-flash-lite",
-  "article_count": 3,
-  "article_chars": 9987,
+  "title": "\"99%는 과거에 산다\"…최첨단 AI에 빗장 거는 오픈AI·앤트로픽",
+  "source": "한국경제",
+  "link": "https://www.hankyung.com/article/202612236542i",
+  "series_title": "최첨단 AI에 빗장 거는 오픈AI와 앤트로픽",
+  "used_model": "gemini-3.5-flash-lite",
+  "article_count": 1,
+  "article_chars": 2196,
   "warnings": [
-    "기본 모델이 붐벼서 gemini-3.1-flash-lite(으)로 대신 작성했어요.",
-    "5장 comment가 30자로 길다. 25자 이내로 줄인다."
+    "기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요."
   ],
   "card_titles": [
-    "AI 투자 열풍, 금리 인하 발목 잡나",
-    "AI 인프라 투자, 물가 상승의 주범?",
-    "왜 지금 물가 상승 압력이 커질까",
-    "데이터센터가 삼킬 전력과 자금",
-    "연준의 태도와 물가 지표 확인"
+    "최첨단 AI에 빗장 거는 오픈AI와 앤트로픽",
+    "오픈AI와 앤트로픽의 최신 AI 접근 제한",
+    "AI 격차 심화와 기술 독점 논란의 배경",
+    "안전 확보라는 명분과 사다리 걷어차기 비판",
+    "고액 계약 논의와 디클로드 운동의 확산"
   ],
-  "caption": "📌 AI 투자 열풍, 금리 인하 발목 잡나\n빅테크의 막대한 인프라 지출이 불러온 인플레이션 압력\n\n✔️ AI 인프라 투자, 물가 상승의 주범?\n✔️ 왜 지금 물가 상승 압력이 커질까\n✔️ 데이터센터가 삼킬 전력과 자금\n✔️ 연준의 태도와 물가 지표 확인\n\n💬 메타아재 한마디: AI 초기 비용이 물가에 미칠 영향을 지켜봐야 합니다.\n🗞️ 출처: 뉴시스 · 2026-06-02\n※ 투자 권유가 아닌 정보 제공 목적입니다\n📷 사진: IMarcoHerrera / CC BY-SA 4.0 / Wikimedia Commons\n📷 사진: Nimal udayanga 12 / CC BY-SA 4.0 / Wikimedia Commons\n\n#메타아재 #경제 #카드뉴스 #뉴스정리 #토르스텐슬록 #아폴로글로벌매니지먼트",
+  "caption": "📌 최첨단 AI에 빗장 거는 오픈AI와 앤트로픽\n빅테크의 선별적 접근 제한과 숨은 속내\n\n✔️ 오픈AI와 앤트로픽의 최신 AI 접근 제한\n✔️ AI 격차 심화와 기술 독점 논란의 배경\n✔️ 안전 확보라는 명분과 사다리 걷어차기 비판\n✔️ 고액 계약 논의와 디클로드 운동의 확산\n\n💬 메타아재 한마디: 기술 독점과 안전 사이의 줄다리기가 시작됐어.\n🗞️ 출처: 한국경제 · 2026-12-23\n📷 사진: TechCrunch / CC BY 4.0 / Wikimedia Commons\n📷 사진: Coolcaesar / CC BY-SA 3.0 / Wikimedia Commons\n\n#메타아재 #국제테크 #카드뉴스 #뉴스정리 #오픈AI #앤트로픽",
   "reels": {
     "headline": [
-      "AI 투자 열풍이",
-      "금리 인하 발목 잡는다"
+      "최첨단 AI에 빗장 건",
+      "오픈AI·앤트로픽"
     ],
     "sentences": [
       {
-        "text": "빅테크의 막대한 AI 인프라 지출이 물가 상승을 자극하고 있습니다.",
+        "text": "오픈AI와 앤트로픽이 최첨단 AI 모델에 빗장을 걸었습니다.",
         "caption": [
-          "AI 인프라 지출",
-          "물가 상승 자극"
+          "최첨단 AI 빗장",
+          "선별적 제공 나서"
+        ],
+        "emotion": "surprised",
+        "badge": "최첨단 AI 제한"
+      },
+      {
+        "text": "지난 21일 오픈AI는 보이저를, 앤트로픽은 클로드 오퍼스 5.6을 발표했는데요.",
+        "caption": [
+          "보이저·클로드 출시",
+          "접근 권한 제한"
         ],
         "emotion": "thinking",
-        "badge": "AI 투자 열풍"
+        "badge": "21일 동시 발표"
       },
       {
-        "text": "아폴로 글로벌 매니지먼트에 따르면 올해 주요 기술기업의 AI 자본지출은 최대 7250억달러에 이릅니다.",
+        "text": "이 때문에 후발 기업들은 구형 모델에 의존하며 기술 격차 확대 우려가 커지고 있습니다.",
         "caption": [
-          "올해 AI 자본지출",
-          "최대 7250억달러"
-        ],
-        "emotion": "serious",
-        "badge": "7250억달러"
-      },
-      {
-        "text": "이 때문에 데이터센터 확충과 전력망 수요가 늘어나면서 비용 상승을 부추기는 중입니다.",
-        "caption": [
-          "데이터센터 확충",
-          "전력망 수요 급증"
+          "후발 기업은 구형만",
+          "기술 격차 우려"
         ],
         "emotion": "worried",
-        "badge": "전력 수요 확대"
+        "badge": "기술 격차 심화"
       },
       {
-        "text": "결국 생산성 개선보다 단기적 비용이 먼저 나타나며 연준의 금리 인하 경로를 복잡하게 만들고 있어요.",
+        "text": "기업들은 안전 확보와 무단 증류 차단 목적이라고 해명했어요.",
         "caption": [
-          "단기적 비용 상승",
-          "금리 인하 복잡"
+          "안전 확보 목적",
+          "오용 위험 차단"
         ],
         "emotion": "serious",
-        "badge": "연준 금리"
+        "badge": "안전 확보 명분"
+      },
+      {
+        "text": "결국 개발자들 사이에서는 경쟁사에 기회를 안 주는 사다리 걷어차기라는 비판이 나옵니다.",
+        "caption": [
+          "사다리 걷어차기",
+          "개발자 비판 거세"
+        ],
+        "emotion": "angry",
+        "badge": "사다리 걷어차기"
       }
     ],
-    "credit": "자료: 서울신문 on MSN",
+    "credit": "자료: 한국경제",
     "source": "ai",
     "used_model": "gemini-3.5-flash-lite",
     "backgrounds": [
-      "cards/20261223/draft04_bg1.jpg",
-      "cards/20261223/draft04_bg2.jpg",
-      "cards/20261223/draft04_bg3.jpg"
+      "cards/20261224/draft04_bg1.jpg",
+      "cards/20261224/draft04_bg2.jpg",
+      "cards/20261224/draft04_bg3.jpg"
     ]
   },
   "alt_texts": [
-    "AI 투자 열풍, 금리 인하 발목 잡나.",
-    "AI 인프라 투자, 물가 상승의 주범?. AI 열풍이 연준의 금리 인하 경로를 복잡하게 만듦 / 데이터센터와 반도체 등 대규모 투자가 물가 자극 / 아폴로 글로벌 매니지먼트가 분석한 새로운 변수",
-    "왜 지금 물가 상승 압력이 커질까. 빅테크 기업들의 올해 AI 자본지출 최대 7250억달러 / 데이터센터 확충으로 인한 전력망과 발전 설비 수요 / 반도체와 건설 인력 부족이 비용 상승을 부추기는 중",
-    "데이터센터가 삼킬 전력과 자금. 미국 전력 수요 중 데이터센터 비중 5%에서 10%로 확대 / 2031년까지 AI 인프라에 투입될 비용 7조6000억달러 / 생산성 개선보다 단기적 비용 상승이 먼저 나타나는 상황",
-    "연준의 태도와 물가 지표 확인. AI 생산성 효과가 실제 경제 지표로 확인되는지 관찰 / 1월 말 FOMC 회의에서 나올 연준의 금리 정책 확인 / 반도체와 전력 등 AI 관련 인프라 비용 추이 주시"
+    "최첨단 AI에 빗장 거는 오픈AI와 앤트로픽.",
+    "오픈AI와 앤트로픽의 최신 AI 접근 제한. 오픈AI는 21일 최첨단 모델 제공하는 보이저 발표 / 앤트로픽은 21일 신형 클로드 오퍼스 5.6 출시 / 기업들은 최신 AI 모델 사용 권한을 선별적으로 부여",
+    "AI 격차 심화와 기술 독점 논란의 배경. 17일 투자자 엘라드 길은 AI 격차 심화 전망 제기 / 선두 기업은 최신 AI로 차세대 모델 개발 속도 가속화 / 후발 기업은 구형 모델에 의존하며 기술 격차 확대 우려",
+    "안전 확보라는 명분과 사다리 걷어차기 비판. 앤트로픽 ▸ 외부 확산 시 위험한 AI 통제 어렵다 해명 / 오픈AI ▸ 무단 증류와 안전장치 우회 오용 위험 차단 / 개발자 ▸ 경쟁사에 기회 주지 않는 사다리 걷어차기 비판",
+    "고액 계약 논의와 디클로드 운동의 확산. 일부 기업은 오픈AI와 1억달러 규모의 계약 논의 진행 / 앤트로픽 대상 클로드 사용 중단 디클로드 운동 발생 / 향후 빅테크의 AI 접근권 통제가 시장에 미칠 파장 주시"
   ],
   "image_paths": [
-    "cards/20261223/draft04_01.png",
-    "cards/20261223/draft04_02.png",
-    "cards/20261223/draft04_03.png",
-    "cards/20261223/draft04_04.png",
-    "cards/20261223/draft04_05.png"
+    "cards/20261224/draft04_01.png",
+    "cards/20261224/draft04_02.png",
+    "cards/20261224/draft04_03.png",
+    "cards/20261224/draft04_04.png",
+    "cards/20261224/draft04_05.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261223/draft04_01.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261223/draft04_02.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261223/draft04_03.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261223/draft04_04.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261223/draft04_05.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261224/draft04_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261224/draft04_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261224/draft04_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261224/draft04_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261224/draft04_05.png"
   ],
-  "created_at": "2026-12-23T11:21:40+09:00"
+  "created_at": "2026-12-24T11:10:22+09:00"
 }

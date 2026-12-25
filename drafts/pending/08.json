@@ -4,102 +4,93 @@
   "title": "한국부동산마케팅협회, 분양대행 교육 수료증 진위 확인 서비스 도입",
   "source": "파이낸셜뉴스 on MSN",
   "link": "https://www.msn.com/ko-kr/news/other/한국부동산마케팅협회-분양대행-교육-수료증-진위-확인-서비스-도입/ar-AA2kanYM",
-  "series_title": "수료증 위조에 온라인 진위 확인 도입",
+  "series_title": "분양대행 수료증마저 AI로 위조",
   "used_model": "gemini-3.5-flash-lite",
   "article_count": 3,
-  "article_chars": 1615,
+  "article_chars": 1802,
   "warnings": [
     "기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요."
   ],
   "card_titles": [
-    "수료증 위조에 온라인 진위 확인 도입",
-    "AI 수료증 위조 속출에 진위 확인 개설",
-    "주택법 개정 교육과 미교육자 우려",
-    "위조 수료증 적발 시 강력한 처벌",
-    "로그인 없는 검증으로 불법 차단"
+    "분양대행 수료증마저 AI로 위조",
+    "AI 위조 수료증 적발로 확인 페이지 개설",
+    "주택사업주체들의 검증 요청으로 도입",
+    "처벌 조항과 교육 운영 현황",
+    "올해 수료 인원 1110명으로 감소"
   ],
-  "caption": "📌 수료증 위조에 온라인 진위 확인 도입\nAI 위조 수료증 기승에 한국부동산마케팅협회 대응\n\n✔️ AI 수료증 위조 속출에 진위 확인 개설\n✔️ 주택법 개정 교육과 미교육자 우려\n✔️ 위조 수료증 적발 시 강력한 처벌\n✔️ 로그인 없는 검증으로 불법 차단\n\n💬 메타아재 한마디: 로그인 없이 바로 확인하니 위조가 사라지겠네.\n🗞️ 출처: 파이낸셜뉴스 · 2026-12-22 / 서울경제 · 2026-12-23 / 건설타임즈 · 2026-12-23\n※ 투자 권유가 아닌 정보 제공 목적입니다\n\n#메타아재 #사회정책 #카드뉴스 #뉴스정리 #한국부동산마케팅협회 #사업주체",
+  "caption": "📌 분양대행 수료증마저 AI로 위조\n한국부동산마케팅협회, 온라인 진위 확인 서비스 도입\n\n✔️ AI 위조 수료증 적발로 확인 페이지 개설\n✔️ 주택사업주체들의 검증 요청으로 도입\n✔️ 처벌 조항과 교육 운영 현황\n✔️ 올해 수료 인원 1110명으로 감소\n\n💬 메타아재 한마디: 위조 수료증 제출은 5년 이하 징역형 대상이야.\n🗞️ 출처: 파이낸셜뉴스 · 2026-12-22 / 중앙일보 · 2026-12-23 / 건설타임즈 · 2026-12-23\n※ 투자 권유가 아닌 정보 제공 목적입니다\n📷 사진: M. Weik / Public domain / Wikimedia Commons\n📷 사진: TheSanFranRacer / CC BY-SA 4.0 / Wikimedia Commons\n📷 사진: Imprimerie nationale / Public domain / Wikimedia Commons\n\n#메타아재 #부동산사회 #카드뉴스 #뉴스정리 #한국부동산마케팅협회 #주택사업주체",
   "reels": {
     "headline": [
-      "AI로 분양대행 수료증 위조",
-      "온라인 진위 확인 서비스 도입"
+      "분양대행 수료증마저 AI 위조",
+      "한국부동산마케팅협회 진위 확인 도입"
     ],
     "sentences": [
       {
-        "text": "최근 AI로 위조된 분양대행자 법정교육 수료증이 기승을 부리고 있습니다.",
+        "text": "인공지능으로 위조된 분양대행 교육 수료증이 잇따라 적발됐습니다.",
         "caption": [
-          "AI 위조 수료증 기승",
-          "진위 확인 서비스 도입"
+          "AI로 위조된 수료증 적발",
+          "온라인 진위 확인 도입"
         ],
-        "emotion": "serious",
-        "badge": "AI 수료증 위조"
+        "emotion": "surprised",
+        "badge": "AI 위조 적발"
       },
       {
-        "text": "이 때문에 한국부동산마케팅협회가 온라인 진위 확인 페이지를 새롭게 열었습니다.",
+        "text": "현장 제출 과정에서 위조본이 많이 나오자 주택사업주체들이 검증을 요청했어요.",
         "caption": [
-          "한국부동산마케팅협회",
-          "온라인 진위 확인 개설"
+          "위조본 다수 적발로",
+          "사업주체 검증 요청"
         ],
         "emotion": "thinking",
+        "badge": "검증 요청"
+      },
+      {
+        "text": "결국 한국부동산마케팅협회가 로그인 없이 번호와 이름으로 조회하는 페이지를 열었습니다.",
+        "caption": [
+          "로그인 없이 번호와",
+          "이름으로 조회 가능"
+        ],
+        "emotion": "serious",
         "badge": "진위 확인 페이지"
       },
       {
-        "text": "올해 교육을 마친 수료자는 총 1110명으로 줄었는데, 위조본 검증 요청이 잇따르고 있어요.",
+        "text": "수료증 위조와 행사는 5년 이하 징역형을 받을 수 있으니 주의해야 해요.",
         "caption": [
-          "올해 수료자 1110명",
-          "위조본 검증 요청 잇따라"
+          "수료증 위조 및 행사",
+          "최대 5년 이하 징역"
         ],
         "emotion": "worried",
-        "badge": "수료자 1110명"
-      },
-      {
-        "text": "만약 수료증을 위조하면 5년 이하 징역을 받고, 자격 미달자를 위탁하면 2000만 원의 벌금이 부과됩니다.",
-        "caption": [
-          "수료증 위조 5년 이하 징역",
-          "미달자 위탁 2천만 원 벌금"
-        ],
-        "emotion": "angry",
-        "badge": "징역 5년 · 벌금 2천"
-      },
-      {
-        "text": "로그인 없이 번호와 이름만으로 즉시 확인할 수 있으니 현장의 불법을 철저히 차단합니다.",
-        "caption": [
-          "로그인 없이 바로 확인",
-          "미교육 인력 현장 차단"
-        ],
-        "emotion": "smile",
-        "badge": "번호·이름 조회"
+        "badge": "최대 징역 5년"
       }
     ],
     "credit": "자료: 파이낸셜뉴스 on MSN",
     "source": "ai",
     "used_model": "gemini-3.5-flash-lite",
     "backgrounds": [
-      "cards/20261224/draft08_bg1.jpg",
-      "cards/20261224/draft08_bg2.jpg",
-      "cards/20261224/draft08_bg3.jpg"
+      "cards/20261225/draft08_bg1.jpg",
+      "cards/20261225/draft08_bg2.jpg",
+      "cards/20261225/draft08_bg3.jpg"
     ]
   },
   "alt_texts": [
-    "수료증 위조에 온라인 진위 확인 도입.",
-    "AI 수료증 위조 속출에 진위 확인 개설. 한국부동산마케팅협회는 수료증 진위 확인 페이지를 개설함 / AI로 위조된 분양대행자 법정교육 수료증이 잇따라 적발됨 / 사업주체들이 현장에서 제출받은 위조본 검증을 협회에 요청함",
-    "주택법 개정 교육과 미교육자 우려. 2019년 주택법 개정으로 법정교육이 도입됨 / 모집공고일 전 1년 이내 전문교육을 받아야 함 / 올해 교육 수료자는 1110명으로 감소함",
-    "위조 수료증 적발 시 강력한 처벌. 수료증 위조 시 5년 이하 징역 적용 / 자격 미달자 위탁 시 2000만 원 벌금 / 관리 의무 위반 시 1000만 원 과태료",
-    "로그인 없는 검증으로 불법 차단. 로그인 없이 수료증 진위 확인 페이지 이용 / 번호와 이름으로 자격을 즉시 확인할 수 있음 / 미교육 인력 현장 투입을 막고 투명성 제고"
+    "분양대행 수료증마저 AI로 위조.",
+    "AI 위조 수료증 적발로 확인 페이지 개설. 인공지능으로 위조된 수료증이 잇따라 적발됨 / 한국부동산마케팅협회에서 진위 확인 페이지 개설 / 별도의 로그인 없이 번호와 이름으로 조회 가능",
+    "주택사업주체들의 검증 요청으로 도입. 현장 제출 수료증 확인 과정에서 위조본 다수 적발 / 사업주체들의 요청으로 협회에서 검증 수단 마련 / 주택법에 근거한 분양대행자 법정교육 부실 우려",
+    "처벌 조항과 교육 운영 현황. 수료증 위조와 행사는 5년 이하 징역형 대상 / 자격 미달자 위탁 사업주체는 2년 이하 징역형 / 올해 협회의 분양대행 법정교육은 총 23회 운영",
+    "올해 수료 인원 1110명으로 감소. 올해 수료 인원은 2022년 대비 약 42% 적은 수준 / 분양 물량 감소와 선착순 분양 확대 등이 원인 / 협회는 미교육 인력 현장 투입 가능성을 경고함"
   ],
   "image_paths": [
-    "cards/20261224/draft08_01.png",
-    "cards/20261224/draft08_02.png",
-    "cards/20261224/draft08_03.png",
-    "cards/20261224/draft08_04.png",
-    "cards/20261224/draft08_05.png"
+    "cards/20261225/draft08_01.png",
+    "cards/20261225/draft08_02.png",
+    "cards/20261225/draft08_03.png",
+    "cards/20261225/draft08_04.png",
+    "cards/20261225/draft08_05.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261224/draft08_01.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261224/draft08_02.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261224/draft08_03.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261224/draft08_04.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261224/draft08_05.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261225/draft08_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261225/draft08_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261225/draft08_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261225/draft08_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261225/draft08_05.png"
   ],
-  "created_at": "2026-12-24T11:19:09+09:00"
+  "created_at": "2026-12-25T11:17:38+09:00"
 }

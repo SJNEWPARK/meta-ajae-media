@@ -1,96 +1,96 @@
 {
   "number": 10,
   "keyword": "KBO",
-  "title": "제주도에 전지훈련장 들어서나? KBO 허구연 총재, 위성곤 도지사와 인프라 확충 논의",
-  "source": "머니투데이",
-  "link": "https://www.mt.co.kr/sports/2026/12/24/202612241031774587O",
-  "series_title": "제주도 전지훈련장 추진",
+  "title": "'역대급 유리몸' KBO 12억 먹튀 투수, ML 복귀 노린다→에인절스와 마이너 계약 한국서 준수한 수치 기록",
+  "source": "SPOTV NEWS on MSN",
+  "link": "https://www.msn.com/ko-kr/sports/baseball/역대급-유리몸-kbo-12억-먹튀-투수-ml-복귀-노린다-에인절스와-마이너-계약-한국서-준수한-수치-기록/ar-AA2kicgA",
+  "series_title": "KBO 떠난 야구선수들",
   "used_model": "gemini-3.5-flash-lite",
   "article_count": 3,
-  "article_chars": 2025,
+  "article_chars": 4067,
   "warnings": [
     "기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요."
   ],
   "card_titles": [
-    "제주도 전지훈련장 추진",
-    "제주 오라·강창학야구장 현장 점검",
-    "야구 인프라 확충 본격 추진 배경",
-    "제주 야구 인프라 협력 핵심 수치",
-    "제주 야구 저변 확대와 향후 과제"
+    "KBO 떠난 야구선수들",
+    "로젠버그의 메이저리그 재도전",
+    "잇단 부상과 비자 발급 지연",
+    "역대급 규모 기록한 구자욱",
+    "우려 섞인 시선과 향후 과제"
   ],
-  "caption": "📌 제주도 전지훈련장 추진\nKBO 허구연 총재, 위성곤 제주도지사와 야구 인프라 논의\n\n✔️ 제주 오라·강창학야구장 현장 점검\n✔️ 야구 인프라 확충 본격 추진 배경\n✔️ 제주 야구 인프라 협력 핵심 수치\n✔️ 제주 야구 저변 확대와 향후 과제\n\n💬 메타아재 한마디: 실내야구장 생기면 전지훈련 성지 되겠네\n🗞️ 출처: 머니투데이 · 2026-12-24 / OSEN · 2026-12-24 / 스페셜타임스 · 2026-12-24\n📷 사진: Trainholic / CC BY-SA 4.0 / Wikimedia Commons\n\n#메타아재 #스포츠 #카드뉴스 #뉴스정리 #KBO #허구연",
+  "caption": "📌 KBO 떠난 야구선수들\n로젠버그는 메이저리그 복귀, 구자욱은 역대 최고액 이적\n\n✔️ 로젠버그의 메이저리그 재도전\n✔️ 잇단 부상과 비자 발급 지연\n✔️ 역대급 규모 기록한 구자욱\n✔️ 우려 섞인 시선과 향후 과제\n\n💬 메타아재 한마디: 거액의 계약 뒤에는 늘 무거운 책임감이 따른다.\n🗞️ 출처: SPOTV NEWS · 2026-12-25 / 파이낸셜뉴스 · 2026-12-04\n※ 투자 권유가 아닌 정보 제공 목적입니다\n📷 사진: Trainholic / CC BY-SA 3.0 / Wikimedia Commons\n📷 사진: WiiWii / CC BY 4.0 / Wikimedia Commons\n\n#메타아재 #스포츠 #카드뉴스 #뉴스정리 #케니로젠버그 #LA에인절스",
   "reels": {
     "headline": [
-      "제주도 전지훈련장 추진",
-      "KBO 허구연·위성곤 면담"
+      "KBO 거쳐간 로젠버그",
+      "LA 에인절스 마이너 계약"
     ],
     "sentences": [
       {
-        "text": "KBO 허구연 총재가 위성곤 제주도지사와 만나 야구 인프라 확충을 논의했습니다.",
+        "text": "키움에서 부상으로 20경기만 출전했던 로젠버그가 메이저리그 복귀를 노려요.",
         "caption": [
-          "KBO 허구연 총재와",
-          "제주도지사 면담"
+          "키움에서 20경기 출전",
+          "ML 복귀 노린다"
         ],
         "emotion": "thinking",
-        "badge": "인프라 확충"
+        "badge": "키움 20경기"
       },
       {
-        "text": "지난 23일 두 사람은 제주 오라야구장과 서귀포 강창학야구장 시설을 직접 점검했어요.",
+        "text": "키움에서 2년간 94만 달러를 받았던 투수인데요.",
         "caption": [
-          "오라·강창학야구장",
-          "시설 현장 점검"
+          "2년간 94만 달러",
+          "키움 히어로즈 투수"
         ],
         "emotion": "serious",
-        "badge": "시설 점검"
+        "badge": "94만 달러"
       },
       {
-        "text": "이 자리를 통해 2026년 실내야구장과 전지훈련장 구축 계획을 발표했습니다.",
+        "text": "좌측 대퇴골두 골극 수술과 어깨 부상 등 잇단 부상을 겪었어요.",
         "caption": [
-          "2026년 실내야구장",
-          "전지훈련장 구축 계획"
+          "대퇴골두 골극 수술",
+          "잇단 부상 겪어"
+        ],
+        "emotion": "worried",
+        "badge": "부상 겪어"
+      },
+      {
+        "text": "결국 LA 에인절스와 마이너리그 계약을 맺고 빅리그 복귀에 도전합니다.",
+        "caption": [
+          "LA 에인절스와 계약",
+          "마이너리그 합류"
         ],
         "emotion": "smile",
-        "badge": "2026년 계획"
-      },
-      {
-        "text": "결국 지방자치단체와의 협력으로 제주 지역 야구 저변이 크게 확대될 전망입니다.",
-        "caption": [
-          "지자체 협력으로",
-          "야구 저변 확대"
-        ],
-        "emotion": "happy",
-        "badge": "저변 확대"
+        "badge": "에인절스 계약"
       }
     ],
-    "credit": "자료: 머니투데이",
+    "credit": "자료: SPOTV NEWS on MSN",
     "source": "ai",
     "used_model": "gemini-3.5-flash-lite",
     "backgrounds": [
-      "cards/20261224/draft10_bg1.jpg",
-      "cards/20261224/draft10_bg2.jpg",
-      "cards/20261224/draft10_bg3.jpg"
+      "cards/20261225/draft10_bg1.jpg",
+      "cards/20261225/draft10_bg2.jpg",
+      "cards/20261225/draft10_bg3.jpg"
     ]
   },
   "alt_texts": [
-    "제주도 전지훈련장 추진.",
-    "제주 오라·강창학야구장 현장 점검. 허구연 KBO 총재가 23일 위성곤 제주도지사와 면담 / 제주 오라야구장과 서귀포 강창학야구장 시설 점검 / 실내야구장을 포함한 전지훈련장 조성 방안 논의",
-    "야구 인프라 확충 본격 추진 배경. 2026년 12월 23일 KBO와 제주특별자치도 면담 진행 / 지방자치단체 협력을 통한 지역 야구 인프라 확충 / 제주도 야구 발전을 위한 협력 방안 본격 모색",
-    "제주 야구 인프라 협력 핵심 수치. 2026년 실내 야구장 및 전지훈련장 구축 계획 발표 / 2매의 KBO 허구연 총재와 위성곤 제주도지사 면담 사진 / 23일 실시된 KBO 총재와 제주도지사의 현장 면담 일정",
-    "제주 야구 저변 확대와 향후 과제. 실내야구장 조성을 통한 제주 지역 야구 인프라 확충 / 전지훈련 유치를 통한 제주도 야구 활성화 기대 / 추후 양측 실무진 협의를 통한 세부 계획 구체화"
+    "KBO 떠난 야구선수들.",
+    "로젠버그의 메이저리그 재도전. 키움 히어로즈에서 부상으로 20경기만 출전 / 키움에서 2년간 94만 달러를 받은 투수 로젠버그 / LA 에인절스와 마이너리그 계약으로 빅리그 복귀",
+    "잇단 부상과 비자 발급 지연. 좌측 대퇴골두 골극으로 수술대에 오른 로젠버그 / 어깨 부상당한 와일스 대신 6주 계약으로 재합류 / 비자 발급 문제로 계약 후 3주 지나 마운드 등판",
+    "역대급 규모 기록한 구자욱. SSG 랜더스와 8년 총액 308억원에 FA 계약 체결 / 노시환의 307억원을 넘은 KBO리그 역대 최대 규모 / 308억 원 중 계약금만 150억원에 달하는 초대형 계약",
+    "우려 섞인 시선과 향후 과제. 메이저리그 직장폐쇄로 미국 진출 포기한 구자욱 / 홍준표 전 대구시장의 유리몸 우려와 쓴소리 제기 / 에인절스는 로젠버그를 좌완 불펜 옵션으로 구상"
   ],
   "image_paths": [
-    "cards/20261224/draft10_01.png",
-    "cards/20261224/draft10_02.png",
-    "cards/20261224/draft10_03.png",
-    "cards/20261224/draft10_04.png",
-    "cards/20261224/draft10_05.png"
+    "cards/20261225/draft10_01.png",
+    "cards/20261225/draft10_02.png",
+    "cards/20261225/draft10_03.png",
+    "cards/20261225/draft10_04.png",
+    "cards/20261225/draft10_05.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261224/draft10_01.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261224/draft10_02.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261224/draft10_03.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261224/draft10_04.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261224/draft10_05.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261225/draft10_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261225/draft10_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261225/draft10_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261225/draft10_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261225/draft10_05.png"
   ],
-  "created_at": "2026-12-24T11:20:22+09:00"
+  "created_at": "2026-12-25T11:20:15+09:00"
 }

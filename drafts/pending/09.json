@@ -1,105 +1,106 @@
 {
   "number": 9,
   "keyword": "부동산 분양",
-  "title": "[부동산 특집] 전 가구 남향 역세권… 잔여 선착순 분양",
-  "source": "세계일보 on MSN",
-  "link": "https://www.msn.com/ko-kr/news/other/부동산-특집-전-가구-남향-역세권-잔여-선착순-분양/ar-AA2kbIA6",
-  "series_title": "한화포레나 지제역 선착순 분양",
+  "title": "올해 대구 부동산 미분양 감소·입주물량 급감 \"구조 변화\" 예고",
+  "source": "뉴스1 on MSN",
+  "link": "https://www.msn.com/ko-kr/money/부동산/올해-대구-부동산-미분양-감소-입주물량-급감-구조-변화-예고/ar-AA2khQPu",
+  "series_title": "대구 주택 착공 65% 급감",
   "used_model": "gemini-3.5-flash-lite",
   "article_count": 2,
-  "article_chars": 2477,
+  "article_chars": 1928,
   "warnings": [
-    "기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요."
+    "기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요.",
+    "4장의 숫자 '3740'을(를) 기사 원문에서 그대로 찾을 수 없다. 기사 표기대로 고치거나 뺀다."
   ],
   "card_titles": [
-    "한화포레나 지제역 선착순 분양",
-    "지하 2층 최고 27층 12개동",
-    "삼성전자와 철도 5개 노선 호재",
-    "총 1098가구 규모와 입주 시점",
-    "천장형 충전기와 홈닉 등 특화 설비"
+    "대구 주택 착공 65% 급감",
+    "한 달 만에 꺾인 대구 주택경기 전망",
+    "준공 후 미분양과 치솟은 공사비 부담",
+    "인허가보다 빠르게 줄어든 착공",
+    "PF 건전성 강화와 자금조달 악화"
   ],
-  "caption": "📌 한화포레나 지제역 선착순 분양\n총 1098가구 대단지, 평택지제역세권에 들어선다\n\n✔️ 지하 2층 최고 27층 12개동\n✔️ 삼성전자와 철도 5개 노선 호재\n✔️ 총 1098가구 규모와 입주 시점\n✔️ 천장형 충전기와 홈닉 등 특화 설비\n\n💬 메타아재 한마디: 평택 최상급 생활권에 대단지가 들어선다\n🗞️ 출처: 세계일보 · 2026-12-23 / 경인일보 · 2026-12-22\n※ 투자 권유가 아닌 정보 제공 목적입니다\n📷 사진: William Stairs, Son, and Morrow / Public domain / Wikimedia Commons\n\n#메타아재 #부동산 #카드뉴스 #뉴스정리 #한화건설부문 #주한화건설부문장영기분양소장",
+  "caption": "📌 대구 주택 착공 65% 급감\n준공 후 미분양과 자금줄 경색이 부른 건설시장 한파\n\n✔️ 한 달 만에 꺾인 대구 주택경기 전망\n✔️ 준공 후 미분양과 치솟은 공사비 부담\n✔️ 인허가보다 빠르게 줄어든 착공\n✔️ PF 건전성 강화와 자금조달 악화\n\n💬 메타아재 한마디: 자금줄 막힌 대구 주택시장, 구조 변화 직면\n🗞️ 출처: 뉴스1 · 2026-12-24 / 대구일보 · 2026-12-15\n※ 투자 권유가 아닌 정보 제공 목적입니다\n\n#메타아재 #부동산경제 #카드뉴스 #뉴스정리 #주택산업연구원 #국토교통부",
   "reels": {
     "headline": [
-      "한화포레나 지제역",
-      "잔여 가구 선착순 분양"
+      "대구 주택 착공 65.6% 급감",
+      "짓고도 안 팔린 집 3055가구"
     ],
     "sentences": [
       {
-        "text": "한화 건설부문이 경기 평택시 세교동에 들어서는 한화포레나 지제역 잔여 가구 선착순 분양을 진행합니다.",
+        "text": "대구 주택 착공이 65.6%나 급감하며 건설 시장에 한파가 들이닥쳤습니다.",
         "caption": [
-          "한화포레나 지제역",
-          "잔여 가구 선착순 분양"
+          "대구 주택 착공",
+          "65.6% 급감 한파"
         ],
-        "emotion": "happy",
-        "badge": "1098가구 대단지"
+        "emotion": "surprised",
+        "badge": "착공 65.6% 급감"
       },
       {
-        "text": "이번 단지는 지하 2층부터 최고 27층, 12개동 총 1098가구 규모로 조성됩니다.",
+        "text": "치솟은 공사비 부담에 다 짓고도 안 팔린 악성 미분양이 발목을 잡았습니다.",
         "caption": [
-          "지하 2층 최고 27층",
-          "총 1098가구 규모"
+          "공사비 부담 급증",
+          "준공 후 미분양 적체"
         ],
         "emotion": "thinking",
-        "badge": "최고 27층"
+        "badge": "공사비·미분양"
       },
       {
-        "text": "특히 전용면적 84㎡가 전체의 80% 이상을 차지하며, 2029년 말 입주 예정입니다.",
+        "text": "실제로 10월 대구의 준공 후 미분양은 3055가구로 최다를 기록했는데요.",
         "caption": [
-          "전용 84㎡가 80% 이상",
-          "2029년 말 입주 예정"
+          "준공 후 미분양",
+          "3055가구로 최다"
         ],
-        "emotion": "smile",
-        "badge": "전용 84㎡"
+        "emotion": "worried",
+        "badge": "준공후 3055가구"
       },
       {
-        "text": "단지 반경 5㎞ 이내에 삼성전자 평택캠퍼스가 있고 평택지제역에서 철도 5개 노선을 이용할 수 있습니다.",
+        "text": "결국 금융권 PF 자금줄까지 막혀 1~10월 착공은 789가구에 그쳤습니다.",
         "caption": [
-          "삼성전자 평택캠퍼스",
-          "철도 5개 노선 이용"
+          "PF 자금조달 경색",
+          "착공 실적 789가구"
         ],
-        "emotion": "happy",
-        "badge": "철도 5개 노선"
+        "emotion": "serious",
+        "badge": "착공 789가구"
       },
       {
-        "text": "이 때문에 경기 남부 수요자들의 관심이 집중되고 있습니다.",
+        "text": "이 때문에 12월 대구 주택사업경기전망지수도 84.6으로 꺾이고 말았습니다.",
         "caption": [
-          "경기 남부 수요자들의",
-          "관심 집중"
+          "12월 경기전망 84.6",
+          "부정적 전망 우세"
         ],
-        "emotion": "smile",
-        "badge": "선착순 계약"
+        "emotion": "worried",
+        "badge": "경기전망 84.6"
       }
     ],
-    "credit": "자료: 세계일보 on MSN",
+    "credit": "자료: 뉴스1 on MSN",
     "source": "ai",
-    "used_model": "gemini-3.5-flash-lite",
+    "used_model": "gemini-3.8-flash",
     "backgrounds": [
-      "cards/20261224/draft09_bg1.jpg",
-      "cards/20261224/draft09_bg2.jpg",
-      "cards/20261224/draft09_bg3.jpg"
+      "cards/20261225/draft09_bg1.jpg",
+      "cards/20261225/draft09_bg2.jpg",
+      "cards/20261225/draft09_bg3.jpg"
     ]
   },
   "alt_texts": [
-    "한화포레나 지제역 선착순 분양.",
-    "지하 2층 최고 27층 12개동. 한화 건설부문이 평택 세교동 잔여 가구 분양 중 / 전용면적 84㎡와 116㎡로 총 1098가구 대단지 / 전용면적 84㎡가 전체의 80% 이상을 차지",
-    "삼성전자와 철도 5개 노선 호재. 삼성전자 평택캠퍼스가 반경 5㎞ 이내에 위치 / 평택지제역에서 전철 1호선과 KTX 이용 가능 / GTX-A와 C노선 및 수원발 KTX 연장 추진",
-    "총 1098가구 규모와 입주 시점. 총 1098가구 규모로 지하 2층과 최고 27층 조성 / 전용 84㎡A 타입이 전체 세대 중 가장 많은 452가구 / 2029년 말 입주 예정으로 선착순 동호수 지정 계약",
-    "천장형 충전기와 홈닉 등 특화 설비. 천장형 전기차 충전 시스템 EV에어스테이션 설치 / 삼성물산 홈 플랫폼 홈닉과 순환형 구조 도입 / 동탄과 수원 등 경기 남부 수요자의 관심 집중"
+    "대구 주택 착공 65% 급감.",
+    "한 달 만에 꺾인 대구 주택경기 전망. 12월 대구 주택사업경기전망지수 84.6 기록 / 전월 95.6에서 한 달 만에 11.0포인트 하락 / 기준선 100을 밑돌며 부정적 전망 우세",
+    "준공 후 미분양과 치솟은 공사비 부담. 10월 대구 준공 후 미분양 3055가구로 최다 / 미분양 적체로 준공 후 사업비 회수 지연 발생 / 10월 건설공사비지수 139.16으로 전년비 상승",
+    "인허가보다 빠르게 줄어든 착공. 올해 1~10월 대구 주택 인허가 3740가구 / 같은 기간 주택 착공 실적 789가구에 그쳐 / 착공 감소율 65.6%로 인허가 감소의 3배",
+    "PF 건전성 강화와 자금조달 악화. 금융권 PF 건전성 강화로 신규 자금공급 위축 / 이달 전국 주택사업자 자금조달지수 65.6 기록 / 자재수급 지수 하락과 건설 자재 공급 위축 지속"
   ],
   "image_paths": [
-    "cards/20261224/draft09_01.png",
-    "cards/20261224/draft09_02.png",
-    "cards/20261224/draft09_03.png",
-    "cards/20261224/draft09_04.png",
-    "cards/20261224/draft09_05.png"
+    "cards/20261225/draft09_01.png",
+    "cards/20261225/draft09_02.png",
+    "cards/20261225/draft09_03.png",
+    "cards/20261225/draft09_04.png",
+    "cards/20261225/draft09_05.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261224/draft09_01.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261224/draft09_02.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261224/draft09_03.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261224/draft09_04.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261224/draft09_05.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261225/draft09_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261225/draft09_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261225/draft09_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261225/draft09_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261225/draft09_05.png"
   ],
-  "created_at": "2026-12-24T11:19:48+09:00"
+  "created_at": "2026-12-25T11:19:43+09:00"
 }

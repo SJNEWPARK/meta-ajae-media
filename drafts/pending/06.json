@@ -1,103 +1,97 @@
 {
   "number": 6,
   "keyword": "수도권 청약",
-  "title": "수도권도 청약 한파…경기 역대 최저·서울 31개월 만에 최저",
-  "source": "더팩트",
-  "link": "https://news.tf.co.kr/read/economy/2402682.htm",
-  "series_title": "수도권 청약마저 얼어붙었다",
-  "used_model": "gemini-3.8-flash",
+  "title": "[분양 캘린더] 12월 다섯째 주 3432가구 청약…수도권·지방 분양 잇따라",
+  "source": "아시아타임즈",
+  "link": "https://www.asiatime.co.kr/article/20261224500210",
+  "series_title": "연말 막바지 분양 시장",
+  "used_model": "gemini-3.5-flash-lite",
   "article_count": 3,
-  "article_chars": 11018,
-  "warnings": [],
-  "card_titles": [
-    "수도권 청약마저 얼어붙었다",
-    "경기 2대1 붕괴 서울 급락",
-    "금리 부담과 집값 둔화 여파",
-    "열 곳 중 여섯 곳 미달 사태",
-    "금리 추가 인상과 관망세"
+  "article_chars": 8756,
+  "warnings": [
+    "기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요.",
+    "5장에 금지 표현 '주목된다'이 있다. 이 뉴스의 구체적인 사실로 바꾼다."
   ],
-  "caption": "📌 수도권 청약마저 얼어붙었다\n경기 역대 최저에 서울 31개월 만의 최저치 기록\n\n✔️ 경기 2대1 붕괴 서울 급락\n✔️ 금리 부담과 집값 둔화 여파\n✔️ 열 곳 중 여섯 곳 미달 사태\n✔️ 금리 추가 인상과 관망세\n\n💬 메타아재 한마디: 이자 감당 어려운 단지부터 외면받는 현실.\n🗞️ 출처: 더팩트 · 2026-12-18 / ETODAY · 2026-12-18 / 이비엔(EBN)뉴스센터 · 2026-12-10\n※ 투자 권유가 아닌 정보 제공 목적입니다\n📷 사진: 문형중 / CC BY-SA 4.0 / Wikimedia Commons\n📷 사진: Mostly1 / Public domain / Wikimedia Commons\n📷 사진: Minseong Kim / CC BY-SA 4.0 / Wikimedia Commons\n\n#메타아재 #부동산 #카드뉴스 #뉴스정리 #리얼하우스 #한국부동산원청약홈",
+  "card_titles": [
+    "연말 막바지 분양 시장",
+    "수도권과 지방의 마지막 청약",
+    "진주와 청주의 분양 열기",
+    "수도권 주요 단지별 공급 현황",
+    "당첨자 발표와 정당계약 일정"
+  ],
+  "caption": "📌 연말 막바지 분양 시장\n전국 10곳에서 3432가구 청약 접수\n\n✔️ 수도권과 지방의 마지막 청약\n✔️ 진주와 청주의 분양 열기\n✔️ 수도권 주요 단지별 공급 현황\n✔️ 당첨자 발표와 정당계약 일정\n\n💬 메타아재 한마디: 올해 마지막 주 청약 시장의 향방이 주목된다\n🗞️ 출처: 아시아타임즈 · 2026-12-24 / 위클리오늘 · 2026-12-24 / 한스경제 · 2026-12-25\n※ 투자 권유가 아닌 정보 제공 목적입니다\n📷 사진: TheSanFranRacer / CC BY-SA 4.0 / Wikimedia Commons\n📷 사진: Kang Byeong Kee / CC BY 3.0 / Wikimedia Commons\n📷 사진: Cameron Henderson / Public domain / Wikimedia Commons\n\n#메타아재 #부동산 #카드뉴스 #뉴스정리 #리얼투데이 #자이에스앤디",
   "reels": {
     "headline": [
-      "수도권도 청약 한파",
-      "경기 최저·서울 급감"
+      "연말 마지막 청약",
+      "전국 3432가구 공급"
     ],
     "sentences": [
       {
-        "text": "수도권 청약마저 얼어붙으면서 경기 경쟁률이 역대 최저로 떨어졌습니다.",
+        "text": "12월 다섯째 주 전국 10곳에서 총 3432가구의 청약 접수가 진행됩니다.",
         "caption": [
-          "수도권 청약마저 얼어붙어",
-          "경기 경쟁률 역대 최저"
+          "12월 다섯째 주 청약",
+          "전국 3432가구 접수"
         ],
-        "emotion": "serious",
-        "badge": "경기 1.65대 1"
+        "emotion": "smile",
+        "badge": "3432가구 청약"
       },
       {
-        "text": "서울 역시 31개월 만에 가장 낮은 수치를 기록하며 전국 1순위 접수 건수가 85.9% 급감했습니다.",
+        "text": "수도권 5곳에서 1698가구, 지방 5곳에서 1734가구의 신규 분양이 이어집니다.",
         "caption": [
-          "서울도 31개월 만에 최저",
-          "1순위 접수 85.9% 급감"
+          "수도권 1698가구",
+          "지방 1734가구 공급"
         ],
         "emotion": "thinking",
-        "badge": "접수 85.9% 급감"
+        "badge": "수도권·지방 분양"
       },
       {
-        "text": "올해 기준금리가 세 차례 오른 데다 집값 상승세도 둔화했기 때문입니다.",
+        "text": "인천에서는 검단 서해그랑블 라비에 620가구와 영종 에테르 자이르네 438가구가 공급됩니다.",
         "caption": [
-          "올해 기준금리 세 차례 인상",
-          "집값 상승세 둔화 여파"
+          "인천 검단 620가구",
+          "영종 438가구 공급"
         ],
-        "emotion": "worried",
-        "badge": "금리 3회 인상"
+        "emotion": "smile",
+        "badge": "인천 주요 단지"
       },
       {
-        "text": "결국 공급한 열 곳 중 여섯 곳이 미달 사태를 빚었습니다.",
+        "text": "이 밖에 수원당수지구 B-3블록 공공분양 394가구도 청약 접수를 앞두고 있습니다.",
         "caption": [
-          "열 곳 중 여섯 곳 미달",
-          "미분양 주택 6만 가구 넘어"
+          "수원당수지구 B-3블록",
+          "공공분양 394가구 접수"
         ],
-        "emotion": "serious",
-        "badge": "17곳 1순위 미달"
-      },
-      {
-        "text": "이 때문에 금리 추가 인상 우려 속에서 당분간 관망세가 이어질 전망입니다.",
-        "caption": [
-          "금리 추가 인상 우려",
-          "당분간 관망세 지속"
-        ],
-        "emotion": "thinking",
-        "badge": "관망세 확산"
+        "emotion": "happy",
+        "badge": "수원당수 공공분양"
       }
     ],
-    "credit": "자료: 더팩트",
+    "credit": "자료: 아시아타임즈",
     "source": "ai",
     "used_model": "gemini-3.5-flash-lite",
     "backgrounds": [
-      "cards/20261224/draft06_bg1.jpg",
-      "cards/20261224/draft06_bg2.jpg",
-      "cards/20261224/draft06_bg3.jpg"
+      "cards/20261225/draft06_bg1.jpg",
+      "cards/20261225/draft06_bg2.jpg",
+      "cards/20261225/draft06_bg3.jpg"
     ]
   },
   "alt_texts": [
-    "수도권 청약마저 얼어붙었다.",
-    "경기 2대1 붕괴 서울 급락. 경기 경쟁률 1.65대 1로 2021년 조사 이래 최저 / 서울 69.02대 1로 31개월 만에 가장 낮은 수치 / 전국 1순위 접수 건수 전월 대비 85.9% 급감",
-    "금리 부담과 집값 둔화 여파. 올해 기준금리 세 차례 인상으로 대출 이자 부담 가중 / 서울 집값 상승세 둔화로 분양가 감당 심리 위축 / 입주까지 대출이자 버틸 단지 부족해 관망세 확산",
-    "열 곳 중 여섯 곳 미달 사태. 전국 공급 29개 단지 중 17곳 1순위 미달 기록 / 전국 1순위 경쟁률 5.21대 1로 17개월째 한 자릿수 / 10월 말 전국 미분양 주택 6만7412가구로 증가",
-    "금리 추가 인상과 관망세. 기준금리 추가 인상 여부가 분양 시장 핵심 변수로 / 미분양 매입확약 제도의 민간택지 확대 효과 점검 / 내년 초까지 수도권 청약 관망 흐름 지속 여부 관건"
+    "연말 막바지 분양 시장.",
+    "수도권과 지방의 마지막 청약. 리얼투데이에 따르면 연말 전국 분양 실시 / 수도권 5곳에서 1698가구의 물량 공급 / 지방 5곳에서 1734가구의 신규 분양 실시",
+    "진주와 청주의 분양 열기. 2026년 9월 진주 레이크써밋 웰가 분양 / 진주 레이크써밋 웰가 경쟁률 34.95대 1 기록 / 엘리프 진주 등 신규 단지 분양 진행",
+    "수도권 주요 단지별 공급 현황. 인천 검단 서해그랑블 라비에 620가구 공급 / 인천 영종 에테르 자이르네 438가구 청약 / 수원당수지구 B-3블록 공공분양 394가구 접수",
+    "당첨자 발표와 정당계약 일정. 전국 9곳에서 신규 아파트 청약 당첨자 발표 / 전국 10곳에서 분양 계약을 위한 정당계약 실시 / 신정 연휴를 앞두고 견본주택 개관 일정은 미존재"
   ],
   "image_paths": [
-    "cards/20261224/draft06_01.png",
-    "cards/20261224/draft06_02.png",
-    "cards/20261224/draft06_03.png",
-    "cards/20261224/draft06_04.png",
-    "cards/20261224/draft06_05.png"
+    "cards/20261225/draft06_01.png",
+    "cards/20261225/draft06_02.png",
+    "cards/20261225/draft06_03.png",
+    "cards/20261225/draft06_04.png",
+    "cards/20261225/draft06_05.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261224/draft06_01.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261224/draft06_02.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261224/draft06_03.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261224/draft06_04.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261224/draft06_05.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261225/draft06_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261225/draft06_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261225/draft06_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261225/draft06_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261225/draft06_05.png"
   ],
-  "created_at": "2026-12-24T11:17:40+09:00"
+  "created_at": "2026-12-25T11:13:34+09:00"
 }

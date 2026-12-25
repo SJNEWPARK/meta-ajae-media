@@ -80,7 +80,13 @@
       "cards/20261225/draft02_bg1.jpg",
       "cards/20261225/draft02_bg2.jpg",
       "cards/20261225/draft02_bg3.jpg"
-    ]
+    ],
+    "video_path": "reels/20261225/draft02.mp4",
+    "video_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261225/draft02.mp4",
+    "cover_path": "reels/20261225/draft02_cover.jpg",
+    "cover_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261225/draft02_cover.jpg",
+    "duration": 27.15,
+    "rendered_at": "2026-12-25T12:23:55+09:00"
   },
   "alt_texts": [
     "당진시 경제회복지원금 17만 원 확정.",

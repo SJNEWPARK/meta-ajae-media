@@ -1,106 +1,98 @@
 {
   "number": 9,
   "keyword": "부동산 분양",
-  "title": "올해 대구 부동산 미분양 감소·입주물량 급감 \"구조 변화\" 예고",
-  "source": "뉴스1 on MSN",
-  "link": "https://www.msn.com/ko-kr/money/부동산/올해-대구-부동산-미분양-감소-입주물량-급감-구조-변화-예고/ar-AA2khQPu",
-  "series_title": "대구 주택 착공 65% 급감",
+  "title": "올해 12월 마지막 분양…전국 3432가구 청약",
+  "source": "딜사이트",
+  "link": "https://dealsite.co.kr/articles/175325",
+  "series_title": "올해 마지막 분양",
   "used_model": "gemini-3.5-flash-lite",
-  "article_count": 2,
-  "article_chars": 1928,
+  "article_count": 3,
+  "article_chars": 2294,
   "warnings": [
     "기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요.",
-    "4장의 숫자 '3740'을(를) 기사 원문에서 그대로 찾을 수 없다. 기사 표기대로 고치거나 뺀다."
+    "4장 role이 '양측 입장'인데 입장 대비(A ▸ / B ▸)가 없다. 대비할 당사자가 없으면 role을 '숫자로 보기'로 바꾼다.",
+    "'10곳'이(가) 2장과 5장에 반복된다. 한 장에만 쓰고 다른 장은 새 정보로 바꾼다."
   ],
   "card_titles": [
-    "대구 주택 착공 65% 급감",
-    "한 달 만에 꺾인 대구 주택경기 전망",
-    "준공 후 미분양과 치솟은 공사비 부담",
-    "인허가보다 빠르게 줄어든 착공",
-    "PF 건전성 강화와 자금조달 악화"
+    "올해 마지막 분양",
+    "올해 마지막 주 3432가구 청약",
+    "수도권과 지방 주요 단지 청약",
+    "숫자로 보기",
+    "당첨자 발표 9곳과 정당계약 10곳"
   ],
-  "caption": "📌 대구 주택 착공 65% 급감\n준공 후 미분양과 자금줄 경색이 부른 건설시장 한파\n\n✔️ 한 달 만에 꺾인 대구 주택경기 전망\n✔️ 준공 후 미분양과 치솟은 공사비 부담\n✔️ 인허가보다 빠르게 줄어든 착공\n✔️ PF 건전성 강화와 자금조달 악화\n\n💬 메타아재 한마디: 자금줄 막힌 대구 주택시장, 구조 변화 직면\n🗞️ 출처: 뉴스1 · 2026-12-24 / 대구일보 · 2026-12-15\n※ 투자 권유가 아닌 정보 제공 목적입니다\n\n#메타아재 #부동산경제 #카드뉴스 #뉴스정리 #주택산업연구원 #국토교통부",
+  "caption": "📌 올해 마지막 분양\n전국 3432가구 청약 돌입\n\n✔️ 올해 마지막 주 3432가구 청약\n✔️ 수도권과 지방 주요 단지 청약\n✔️ 숫자로 보기\n✔️ 당첨자 발표 9곳과 정당계약 10곳\n\n💬 메타아재 한마디: 올해 마지막 청약 일정 꼼꼼히 챙기자\n🗞️ 출처: 딜사이트 · 2026-12-26 / 연합뉴스 · 2026-12-26\n※ 투자 권유가 아닌 정보 제공 목적입니다\n📷 사진: TheSanFranRacer / CC BY-SA 4.0 / Wikimedia Commons\n📷 사진: Wilfredo Rodríguez (Wilfredor) / CC0 / Wikimedia Commons\n\n#메타아재 #부동산 #카드뉴스 #뉴스정리 #리얼투데이 #자이에스앤디",
   "reels": {
     "headline": [
-      "대구 주택 착공 65.6% 급감",
-      "짓고도 안 팔린 집 3055가구"
+      "올해 마지막 12월 분양",
+      "전국 3432가구 청약 돌입"
     ],
     "sentences": [
       {
-        "text": "대구 주택 착공이 65.6%나 급감하며 건설 시장에 한파가 들이닥쳤습니다.",
+        "text": "올해 마지막 주에 전국에서 총 3432가구의 청약 접수가 시작됐습니다.",
         "caption": [
-          "대구 주택 착공",
-          "65.6% 급감 한파"
+          "올해 마지막 주",
+          "전국 3432가구 청약"
         ],
-        "emotion": "surprised",
-        "badge": "착공 65.6% 급감"
+        "emotion": "happy",
+        "badge": "3432가구 청약"
       },
       {
-        "text": "치솟은 공사비 부담에 다 짓고도 안 팔린 악성 미분양이 발목을 잡았습니다.",
+        "text": "이번 청약은 전국 10곳에서 진행되며 수도권에서는 5개 단지가 공급됩니다.",
         "caption": [
-          "공사비 부담 급증",
-          "준공 후 미분양 적체"
+          "전국 10곳 청약 진행",
+          "수도권 5개 단지 공급"
         ],
         "emotion": "thinking",
-        "badge": "공사비·미분양"
+        "badge": "수도권 1698가구"
       },
       {
-        "text": "실제로 10월 대구의 준공 후 미분양은 3055가구로 최다를 기록했는데요.",
+        "text": "특히 29일에는 영종 에테르 자이르네와 엘리프 진주 등의 1순위 접수가 진행돼요.",
         "caption": [
-          "준공 후 미분양",
-          "3055가구로 최다"
+          "영종 에테르 자이르네",
+          "엘리프 진주 1순위 접수"
         ],
-        "emotion": "worried",
-        "badge": "준공후 3055가구"
+        "emotion": "smile",
+        "badge": "12월 29일 접수"
       },
       {
-        "text": "결국 금융권 PF 자금줄까지 막혀 1~10월 착공은 789가구에 그쳤습니다.",
+        "text": "이 밖에도 당첨자 발표 9곳과 정당계약 10곳의 일정이 함께 진행됩니다.",
         "caption": [
-          "PF 자금조달 경색",
-          "착공 실적 789가구"
+          "당첨자 발표 9곳",
+          "정당계약 10곳 진행"
         ],
         "emotion": "serious",
-        "badge": "착공 789가구"
-      },
-      {
-        "text": "이 때문에 12월 대구 주택사업경기전망지수도 84.6으로 꺾이고 말았습니다.",
-        "caption": [
-          "12월 경기전망 84.6",
-          "부정적 전망 우세"
-        ],
-        "emotion": "worried",
-        "badge": "경기전망 84.6"
+        "badge": "발표·계약 일정"
       }
     ],
-    "credit": "자료: 뉴스1 on MSN",
+    "credit": "자료: 딜사이트",
     "source": "ai",
-    "used_model": "gemini-3.8-flash",
+    "used_model": "gemini-3.5-flash-lite",
     "backgrounds": [
-      "cards/20261225/draft09_bg1.jpg",
-      "cards/20261225/draft09_bg2.jpg",
-      "cards/20261225/draft09_bg3.jpg"
+      "cards/20261226/draft09_bg1.jpg",
+      "cards/20261226/draft09_bg2.jpg",
+      "cards/20261226/draft09_bg3.jpg"
     ]
   },
   "alt_texts": [
-    "대구 주택 착공 65% 급감.",
-    "한 달 만에 꺾인 대구 주택경기 전망. 12월 대구 주택사업경기전망지수 84.6 기록 / 전월 95.6에서 한 달 만에 11.0포인트 하락 / 기준선 100을 밑돌며 부정적 전망 우세",
-    "준공 후 미분양과 치솟은 공사비 부담. 10월 대구 준공 후 미분양 3055가구로 최다 / 미분양 적체로 준공 후 사업비 회수 지연 발생 / 10월 건설공사비지수 139.16으로 전년비 상승",
-    "인허가보다 빠르게 줄어든 착공. 올해 1~10월 대구 주택 인허가 3740가구 / 같은 기간 주택 착공 실적 789가구에 그쳐 / 착공 감소율 65.6%로 인허가 감소의 3배",
-    "PF 건전성 강화와 자금조달 악화. 금융권 PF 건전성 강화로 신규 자금공급 위축 / 이달 전국 주택사업자 자금조달지수 65.6 기록 / 자재수급 지수 하락과 건설 자재 공급 위축 지속"
+    "올해 마지막 분양.",
+    "올해 마지막 주 3432가구 청약. 12월 다섯째 주 전국 10곳 청약 진행 / 수도권 5개 단지에서 1698가구 공급 / 지방에서는 청주와 진주 등에서 분양",
+    "수도권과 지방 주요 단지 청약. 29일 영종 에테르 자이르네 1순위 접수 / 29일 엘리프 진주 전량 일반분양 접수 / 에르노 클래식 청주 1순위 접수 진행",
+    "숫자로 보기. 영종 에테르 자이르네 총 438가구 규모 / 엘리프 진주 총 588가구 일반분양 공급 / 에르노 클래식 청주 아파트 612가구 조성",
+    "당첨자 발표 9곳과 정당계약 10곳. 전국 당첨자 발표 9곳에서 일정 진행 / 전국 정당계약 10곳에서 일정 진행 / 신정 연휴 앞두고 신규 개관 단지 없음"
   ],
   "image_paths": [
-    "cards/20261225/draft09_01.png",
-    "cards/20261225/draft09_02.png",
-    "cards/20261225/draft09_03.png",
-    "cards/20261225/draft09_04.png",
-    "cards/20261225/draft09_05.png"
+    "cards/20261226/draft09_01.png",
+    "cards/20261226/draft09_02.png",
+    "cards/20261226/draft09_03.png",
+    "cards/20261226/draft09_04.png",
+    "cards/20261226/draft09_05.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261225/draft09_01.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261225/draft09_02.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261225/draft09_03.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261225/draft09_04.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261225/draft09_05.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261226/draft09_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261226/draft09_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261226/draft09_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261226/draft09_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261226/draft09_05.png"
   ],
-  "created_at": "2026-12-25T11:19:43+09:00"
+  "created_at": "2026-12-26T11:16:15+09:00"
 }

@@ -1,107 +1,105 @@
 {
   "number": 4,
   "keyword": "AI",
-  "title": "국민이 직접 AI 개발…4개월간 프로젝트 2만5천여건 탄생",
-  "source": "연합뉴스",
-  "link": "https://www.yna.co.kr/view/AKR20261222171100017",
-  "series_title": "국민이 직접 만든 AI 서비스",
-  "used_model": "gemini-3.8-flash",
+  "title": "[AI 대격변 2026] 에이전틱 AI가 바꾼 인프라 지형…CPU의 재부상",
+  "source": "IT 조선 on MSN",
+  "link": "https://www.msn.com/ko-kr/news/other/ai-대격변-2026-에이전틱-ai가-바꾼-인프라-지형-cpu의-재부상/ar-AA2klafa",
+  "series_title": "2026년 IT 대격변과 AI",
+  "used_model": "gemini-3.5-flash-lite",
   "article_count": 3,
-  "article_chars": 5737,
+  "article_chars": 9411,
   "warnings": [
-    "3장 bullet '2026년 8월 ▸ 국민 대상 교육·개발 지원 사업 첫 출범'이 33자로 길다. 28자 이내로 줄인다.",
-    "3장 bullet '2026년 10월 ▸ 실험실 가입자 중 20·30대 비중 57.7% 달성'이 40자로 길다. 28자 이내로 줄인다.",
-    "3장 bullet '2026년 12월 ▸ 경진대회 거쳐 4325건 서비스 공식 공개'이 35자로 길다. 28자 이내로 줄인다."
+    "기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요."
   ],
   "card_titles": [
-    "국민이 직접 만든 AI 서비스",
-    "4개월 만에 AI 프로젝트 2만5천건",
-    "배움터에서 실험실로 이어진 여정",
-    "사회문제 해결로 이어진 현장 수치",
-    "모바일 개발 환경과 거점 확대"
+    "2026년 IT 대격변과 AI",
+    "에이전틱 AI와 SW 시장 균열",
+    "천문학적 인프라 투자의 도래",
+    "데이터로 보는 인프라 투자 현황",
+    "전력 병목과 수익성 검증이 남긴 과제"
   ],
-  "caption": "📌 국민이 직접 만든 AI 서비스\n과기정통부 프로젝트 4개월 만에 2만5천건 돌파\n\n✔️ 4개월 만에 AI 프로젝트 2만5천건\n✔️ 배움터에서 실험실로 이어진 여정\n✔️ 사회문제 해결로 이어진 현장 수치\n✔️ 모바일 개발 환경과 거점 확대\n\n💬 메타아재 한마디: 코딩 몰라도 폰으로 AI 만드는 세상\n🗞️ 출처: 연합뉴스 · 2026-12-23 / 디지털투데이 · 2026-12-23\n📷 사진: Wei-Te Wong from Taipei City, Taiwan, Re / CC BY-SA 2.0 / Wikimedia Commons\n📷 사진: Europäische Kommission - Audiovisueller  / CC BY 4.0 / Wikimedia Commons\n\n#메타아재 #IT정책 #카드뉴스 #뉴스정리 #과학기술정보통신부 #배경훈부총리겸과기정통부장관",
+  "caption": "📌 2026년 IT 대격변과 AI\n설비투자 780조 원 돌파와 사스포칼립스의 충격\n\n✔️ 에이전틱 AI와 SW 시장 균열\n✔️ 천문학적 인프라 투자의 도래\n✔️ 데이터로 보는 인프라 투자 현황\n✔️ 전력 병목과 수익성 검증이 남긴 과제\n\n💬 메타아재 한마디: 투자가 수익으로 이어질지 봐야 해.\n🗞️ 출처: IT조선 · 2026-12-20 / 아이티데일리 · 2026-11-27\n※ 투자 권유가 아닌 정보 제공 목적입니다\n📷 사진: HaeB / CC BY-SA 4.0 / Wikimedia Commons\n📷 사진: Swilsonmc / CC BY-SA 3.0 / Wikimedia Commons\n\n#메타아재 #IT경제 #카드뉴스 #뉴스정리 #마이크로소프트 #구글",
   "reels": {
     "headline": [
-      "국민이 직접 만든 AI",
-      "4개월 만에 2만5천 건"
+      "빅테크 설비투자 780조 원",
+      "AI 인프라 대격변 2026"
     ],
     "sentences": [
       {
-        "text": "과기정통부의 AI 프로젝트가 출범 4개월 만에 놀라운 성과를 거뒀습니다.",
+        "text": "올해 미국 빅테크의 설비투자가 780조 원을 돌파했습니다.",
         "caption": [
-          "출범 4개월 만에",
-          "2만5천 건 돌파"
+          "미국 빅테크 설비투자",
+          "780조 원 돌파"
         ],
         "emotion": "surprised",
-        "badge": "2만5519개"
+        "badge": "780조 원"
       },
       {
-        "text": "국민이 직접 AI 개발에 나서면서 관련 프로젝트가 2만5519개나 추진됐어요.",
+        "text": "그런데 에이전틱 AI 확산으로 소프트웨어 시장에 균열이 생겼습니다.",
         "caption": [
-          "국민 주도 AI 개발",
-          "2만5519개 추진"
+          "에이전틱 AI 확산",
+          "소프트웨어 시장 균열"
         ],
         "emotion": "thinking",
-        "badge": "국민 주도"
+        "badge": "SW 시장"
       },
       {
-        "text": "특히 실험실 가입자 중 20대와 30대가 57.7%를 차지하며 큰 호응을 얻었습니다.",
+        "text": "이 때문에 서비스형 소프트웨어 업계에서 시총 1조 달러가 증발했습니다.",
         "caption": [
-          "20·30대 비중",
-          "57.7% 달성"
+          "시총 1조 달러 증발",
+          "사스포칼립스 충격"
+        ],
+        "emotion": "serious",
+        "badge": "1조 달러"
+      },
+      {
+        "text": "결국 자체 자금 한계로 외부 조달과 재무 부담이 확대될 우려가 나옵니다.",
+        "caption": [
+          "자체 자금 한계 직면",
+          "재무 부담 확대 우려"
+        ],
+        "emotion": "worried",
+        "badge": "재무 부담"
+      },
+      {
+        "text": "가트너는 올해 전 세계 AI 지출이 2조 7000억 달러에 이를 것으로 전망합니다.",
+        "caption": [
+          "전 세계 AI 지출",
+          "2조 7000억 달러"
         ],
         "emotion": "smile",
-        "badge": "57.7%"
-      },
-      {
-        "text": "온오프라인 플랫폼 누적 방문도 71만5천여 건을 기록하며 성황을 이뤘어요.",
-        "caption": [
-          "플랫폼 누적 방문",
-          "71만5천여 건"
-        ],
-        "emotion": "happy",
-        "badge": "71만5천여 건"
-      },
-      {
-        "text": "정부는 우수 프로젝트 10개 팀에 1억 원을 지원하고 거점을 확대할 계획입니다.",
-        "caption": [
-          "우수 팀 1억 원 지원",
-          "오프라인 거점 확대"
-        ],
-        "emotion": "smile",
-        "badge": "총 1억 원"
+        "badge": "2조 7000억 달러"
       }
     ],
-    "credit": "자료: 연합뉴스",
+    "credit": "자료: IT 조선 on MSN",
     "source": "ai",
     "used_model": "gemini-3.5-flash-lite",
     "backgrounds": [
-      "cards/20261225/draft04_bg1.jpg",
-      "cards/20261225/draft04_bg2.jpg",
-      "cards/20261225/draft04_bg3.jpg"
+      "cards/20261226/draft04_bg1.jpg",
+      "cards/20261226/draft04_bg2.jpg",
+      "cards/20261226/draft04_bg3.jpg"
     ]
   },
   "alt_texts": [
-    "국민이 직접 만든 AI 서비스.",
-    "4개월 만에 AI 프로젝트 2만5천건. 과기정통부, 성장사다리 프로젝트 성과보고회 개최 / 출범 4개월 만에 국민 주도 개발 2만5519개 추진 / 온·오프라인 플랫폼 누적 방문 71만5천여건 기록",
-    "배움터에서 실험실로 이어진 여정. 2026년 8월 ▸ 국민 대상 교육·개발 지원 사업 첫 출범 / 2026년 10월 ▸ 실험실 가입자 중 20·30대 비중 57.7% 달성 / 2026년 12월 ▸ 경진대회 거쳐 4325건 서비스 공식 공개",
-    "사회문제 해결로 이어진 현장 수치. 배움터 포털 28만명 방문, 652개 교육 과정 운영 / 집중 지원 229개 중 116개 사회문제 해결 주제 / 경진대회 아이디어 390건 접수, 대상에 챙겨드림",
-    "모바일 개발 환경과 거점 확대. 우수 프로젝트 10개 팀에 총 1억원 사업화 지원 / 오프라인 교육 거점 라운지 전국 5곳에서 20곳 확대 / 스마트폰 바이브 코딩 기능 도입으로 개발 문턱 완화"
+    "2026년 IT 대격변과 AI.",
+    "에이전틱 AI와 SW 시장 균열. 에이전틱 AI 확산으로 자율 실행 플랫폼 급부상 / 앤트로픽 클로드 코워크 출시로 사스포칼립스 발생 / 서비스형 소프트웨어 업계 시총 1조 달러 증발",
+    "천문학적 인프라 투자의 도래. 2023년 1494억 달러였던 미국 빅테크 설비투자 급증 / 올해 3분기 누적 미국 빅테크 설비투자 5569억달러 기록 / 메모리 증설 여파로 서버용 D램 가격 급등 겪어",
+    "데이터로 보는 인프라 투자 현황. 나이스신용평가, 빅테크 자체 자금 한계 지적 / 외부 조달과 리스 약정으로 재무 부담 확대 우려 / 전력망 병목과 투자 수익성 검증 시험대 직면",
+    "전력 병목과 수익성 검증이 남긴 과제. 동남권 AIDC 증설이 전력망 포화로 일본 이전 검토 / 가트너, 전 세계 AI 지출 2조7000억 달러 전망 / 실제 매출 창출과 재무 부담 상쇄 여부 주목"
   ],
   "image_paths": [
-    "cards/20261225/draft04_01.png",
-    "cards/20261225/draft04_02.png",
-    "cards/20261225/draft04_03.png",
-    "cards/20261225/draft04_04.png",
-    "cards/20261225/draft04_05.png"
+    "cards/20261226/draft04_01.png",
+    "cards/20261226/draft04_02.png",
+    "cards/20261226/draft04_03.png",
+    "cards/20261226/draft04_04.png",
+    "cards/20261226/draft04_05.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261225/draft04_01.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261225/draft04_02.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261225/draft04_03.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261225/draft04_04.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261225/draft04_05.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261226/draft04_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261226/draft04_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261226/draft04_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261226/draft04_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261226/draft04_05.png"
   ],
-  "created_at": "2026-12-25T11:12:23+09:00"
+  "created_at": "2026-12-26T11:09:00+09:00"
 }

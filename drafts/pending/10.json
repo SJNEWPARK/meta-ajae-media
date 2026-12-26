@@ -1,96 +1,105 @@
 {
   "number": 10,
   "keyword": "KBO",
-  "title": "'역대급 유리몸' KBO 12억 먹튀 투수, ML 복귀 노린다→에인절스와 마이너 계약 한국서 준수한 수치 기록",
-  "source": "SPOTV NEWS on MSN",
-  "link": "https://www.msn.com/ko-kr/sports/baseball/역대급-유리몸-kbo-12억-먹튀-투수-ml-복귀-노린다-에인절스와-마이너-계약-한국서-준수한-수치-기록/ar-AA2kicgA",
-  "series_title": "KBO 떠난 야구선수들",
+  "title": "'1년 10억' 한화와 '전격 계약' 진짜 이유 → KBO 최강 외야진 탄생하나",
+  "source": "머니투데이",
+  "link": "https://www.mt.co.kr/sports/2026/12/26/2026122514592968044",
+  "series_title": "노시환 한화 복귀와 페어차일드 영입",
   "used_model": "gemini-3.5-flash-lite",
-  "article_count": 3,
-  "article_chars": 4067,
+  "article_count": 2,
+  "article_chars": 4975,
   "warnings": [
     "기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요."
   ],
   "card_titles": [
-    "KBO 떠난 야구선수들",
-    "로젠버그의 메이저리그 재도전",
-    "잇단 부상과 비자 발급 지연",
-    "역대급 규모 기록한 구자욱",
-    "우려 섞인 시선과 향후 과제"
+    "노시환 한화 복귀와 페어차일드 영입",
+    "노시환 MLB 계약 무산, 한화로 복귀",
+    "직장폐쇄 앞둔 MLB와 계약 불발",
+    "노시환 통산 성적과 페어차일드 계약",
+    "한화 이글스 외야진 재편과 전망"
   ],
-  "caption": "📌 KBO 떠난 야구선수들\n로젠버그는 메이저리그 복귀, 구자욱은 역대 최고액 이적\n\n✔️ 로젠버그의 메이저리그 재도전\n✔️ 잇단 부상과 비자 발급 지연\n✔️ 역대급 규모 기록한 구자욱\n✔️ 우려 섞인 시선과 향후 과제\n\n💬 메타아재 한마디: 거액의 계약 뒤에는 늘 무거운 책임감이 따른다.\n🗞️ 출처: SPOTV NEWS · 2026-12-25 / 파이낸셜뉴스 · 2026-12-04\n※ 투자 권유가 아닌 정보 제공 목적입니다\n📷 사진: Trainholic / CC BY-SA 3.0 / Wikimedia Commons\n📷 사진: WiiWii / CC BY 4.0 / Wikimedia Commons\n\n#메타아재 #스포츠 #카드뉴스 #뉴스정리 #케니로젠버그 #LA에인절스",
+  "caption": "📌 노시환 한화 복귀와 페어차일드 영입\n메이저리그 도전 멈춘 노시환, 307억 계약 발동\n\n✔️ 노시환 MLB 계약 무산, 한화로 복귀\n✔️ 직장폐쇄 앞둔 MLB와 계약 불발\n✔️ 노시환 통산 성적과 페어차일드 계약\n✔️ 한화 이글스 외야진 재편과 전망\n\n💬 메타아재 한마디: 노시환 복귀로 한화 전력 안정\n🗞️ 출처: 머니투데이 · 위키트리 / 2026-12-01\n※ 투자 권유가 아닌 정보 제공 목적입니다\n\n#메타아재 #증권경제 #카드뉴스 #뉴스정리 #한화이글스 #노시환",
   "reels": {
     "headline": [
-      "KBO 거쳐간 로젠버그",
-      "LA 에인절스 마이너 계약"
+      "노시환 307억 한화 복귀",
+      "페어차일드 10억 영입"
     ],
     "sentences": [
       {
-        "text": "키움에서 부상으로 20경기만 출전했던 로젠버그가 메이저리그 복귀를 노려요.",
+        "text": "메이저리그 도전에 나섰던 노시환 선수가 끝내 오퍼를 받지 못하고 한화로 복귀했습니다.",
         "caption": [
-          "키움에서 20경기 출전",
-          "ML 복귀 노린다"
+          "노시환 선수",
+          "한화로 복귀"
         ],
         "emotion": "thinking",
-        "badge": "키움 20경기"
+        "badge": "한화 복귀"
       },
       {
-        "text": "키움에서 2년간 94만 달러를 받았던 투수인데요.",
+        "text": "이 때문에 포스팅 마감 시한을 넘기며 11년 최대 307억 원 계약이 그대로 발동됐습니다.",
         "caption": [
-          "2년간 94만 달러",
-          "키움 히어로즈 투수"
+          "11년 최대 307억 원",
+          "계약 발동"
         ],
         "emotion": "serious",
-        "badge": "94만 달러"
+        "badge": "307억 원"
       },
       {
-        "text": "좌측 대퇴골두 골극 수술과 어깨 부상 등 잇단 부상을 겪었어요.",
+        "text": "당시 MLB는 직장폐쇄 가능성으로 대형 영입이 정체되면서 계약이 불발됐습니다.",
         "caption": [
-          "대퇴골두 골극 수술",
-          "잇단 부상 겪어"
+          "MLB 직장폐쇄",
+          "계약 불발"
         ],
         "emotion": "worried",
-        "badge": "부상 겪어"
+        "badge": "직장폐쇄 임박"
       },
       {
-        "text": "결국 LA 에인절스와 마이너리그 계약을 맺고 빅리그 복귀에 도전합니다.",
+        "text": "결국 한화는 외야수 페어차일드까지 80만 달러, 약 10억 7000만 원에 영입했습니다.",
         "caption": [
-          "LA 에인절스와 계약",
-          "마이너리그 합류"
+          "페어차일드 영입",
+          "약 10억 7000만 원"
+        ],
+        "emotion": "happy",
+        "badge": "80만 달러"
+      },
+      {
+        "text": "이로써 문현빈, 페어차일드, 강백호로 이어지는 외야진이 새롭게 구축됐습니다.",
+        "caption": [
+          "새로운 외야진 구축",
+          "전력 강화"
         ],
         "emotion": "smile",
-        "badge": "에인절스 계약"
+        "badge": "외야진 재편"
       }
     ],
-    "credit": "자료: SPOTV NEWS on MSN",
+    "credit": "자료: 머니투데이",
     "source": "ai",
     "used_model": "gemini-3.5-flash-lite",
     "backgrounds": [
-      "cards/20261225/draft10_bg1.jpg",
-      "cards/20261225/draft10_bg2.jpg",
-      "cards/20261225/draft10_bg3.jpg"
+      "cards/20261226/draft10_bg1.jpg",
+      "cards/20261226/draft10_bg2.jpg",
+      "cards/20261226/draft10_bg3.jpg"
     ]
   },
   "alt_texts": [
-    "KBO 떠난 야구선수들.",
-    "로젠버그의 메이저리그 재도전. 키움 히어로즈에서 부상으로 20경기만 출전 / 키움에서 2년간 94만 달러를 받은 투수 로젠버그 / LA 에인절스와 마이너리그 계약으로 빅리그 복귀",
-    "잇단 부상과 비자 발급 지연. 좌측 대퇴골두 골극으로 수술대에 오른 로젠버그 / 어깨 부상당한 와일스 대신 6주 계약으로 재합류 / 비자 발급 문제로 계약 후 3주 지나 마운드 등판",
-    "역대급 규모 기록한 구자욱. SSG 랜더스와 8년 총액 308억원에 FA 계약 체결 / 노시환의 307억원을 넘은 KBO리그 역대 최대 규모 / 308억 원 중 계약금만 150억원에 달하는 초대형 계약",
-    "우려 섞인 시선과 향후 과제. 메이저리그 직장폐쇄로 미국 진출 포기한 구자욱 / 홍준표 전 대구시장의 유리몸 우려와 쓴소리 제기 / 에인절스는 로젠버그를 좌완 불펜 옵션으로 구상"
+    "노시환 한화 복귀와 페어차일드 영입.",
+    "노시환 MLB 계약 무산, 한화로 복귀. 노시환이 MLB 구단과 계약 없이 KBO 복귀 / 포스팅 마감 시한까지 오퍼는 끝내 나타나지 않음 / 한화와 맺은 11년 최대 307억 원 비FA 계약 발동",
+    "직장폐쇄 앞둔 MLB와 계약 불발. MLB 사무국과 선수노조 협상 평행선으로 직장폐쇄 임박 / 각 구단이 대형 FA 선수 영입에 집중하며 포스팅 정체 / 사토 테루아키 등 경쟁 내야수들은 일찌감치 컵스행",
+    "노시환 통산 성적과 페어차일드 계약. 노시환은 KBO 통산 957경기 타율 2할6푼7리 기록 / 한화가 외야수 페어차일드를 총액 80만 달러에 영입 / 페어차일드 계약은 한화 환산 약 10억 7000만원 규모",
+    "한화 이글스 외야진 재편과 전망. 페어차일드가 중견수로 합류해 수비 안정성 강화 / 문현빈, 페어차일드, 강백호로 이어지는 외야진 구축 / 노시환의 잔류로 한화는 타선 전력 누수 방지"
   ],
   "image_paths": [
-    "cards/20261225/draft10_01.png",
-    "cards/20261225/draft10_02.png",
-    "cards/20261225/draft10_03.png",
-    "cards/20261225/draft10_04.png",
-    "cards/20261225/draft10_05.png"
+    "cards/20261226/draft10_01.png",
+    "cards/20261226/draft10_02.png",
+    "cards/20261226/draft10_03.png",
+    "cards/20261226/draft10_04.png",
+    "cards/20261226/draft10_05.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261225/draft10_01.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261225/draft10_02.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261225/draft10_03.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261225/draft10_04.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261225/draft10_05.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261226/draft10_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261226/draft10_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261226/draft10_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261226/draft10_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261226/draft10_05.png"
   ],
-  "created_at": "2026-12-25T11:20:15+09:00"
+  "created_at": "2026-12-26T11:16:55+09:00"
 }

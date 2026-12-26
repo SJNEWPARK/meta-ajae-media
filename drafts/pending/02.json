@@ -1,113 +1,105 @@
 {
   "number": 2,
   "keyword": "경제",
-  "title": "당진시 경제회복지원금 1인당 17만 원으로 확정",
-  "source": "대전일보 on MSN",
-  "link": "https://www.msn.com/ko-kr/news/other/당진시-경제회복지원금-1인당-17만-원으로-확정/ar-AA2kfGYD",
-  "series_title": "당진시 경제회복지원금 17만 원 확정",
-  "used_model": "gemini-3.1-flash-lite",
-  "article_count": 3,
-  "article_chars": 5696,
+  "title": "AI와 소비로 질주한 美 경제…3년 만에 최고의 분기 '4.3% 성장'",
+  "source": "한국경제",
+  "link": "https://www.hankyung.com/article/202612239223i",
+  "series_title": "미국 3분기 4.3% 성장",
+  "used_model": "gemini-3.5-flash-lite",
+  "article_count": 2,
+  "article_chars": 2812,
   "warnings": [
-    "기본 모델이 붐벼서 gemini-3.1-flash-lite(으)로 대신 작성했어요.",
-    "4장 bullet '2027년도 총 예산안 규모 1조 5794억 5778만 3000원'이 36자로 길다. 28자 이내로 줄인다.",
-    "5장 comment가 38자로 길다. 25자 이내로 줄인다."
+    "기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요."
   ],
   "card_titles": [
-    "당진시 경제회복지원금 17만 원 확정",
-    "지원금 30만 원에서 17만 원으로 축소",
-    "근거 부족 논란에 여야 대립까지 격화",
-    "예산안 조정으로 본 주요 수치",
-    "삭감된 재원은 지역 건설 경기 활성화로"
+    "미국 3분기 4.3% 성장",
+    "상무부 발표한 3분기 GDP 4.3% 성장",
+    "AI 장비 투자와 개인소비가 이끈 호조",
+    "지표로 본 성장 이면과 물가 압력",
+    "성장세 둔화 우려와 추가 금리 압력"
   ],
-  "caption": "📌 당진시 경제회복지원금 17만 원 확정\n당초 30만 원에서 13만 원 삭감, 설 전 지급\n\n✔️ 지원금 30만 원에서 17만 원으로 축소\n✔️ 근거 부족 논란에 여야 대립까지 격화\n✔️ 예산안 조정으로 본 주요 수치\n✔️ 삭감된 재원은 지역 건설 경기 활성화로\n\n💬 메타아재 한마디: 삭감된 예산이 지역 건설 경기를 살리는 마중물이 될지 지켜봐야겠네요.\n🗞️ 출처: 대전일보 · 2026-12-24 / 당진시대 · 2026-12-24 / 굿모닝충청 · 2026-12-24\n※ 투자 권유가 아닌 정보 제공 목적입니다\n\n#메타아재 #사회경제 #카드뉴스 #뉴스정리 #당진시 #당진시의회",
+  "caption": "📌 미국 3분기 4.3% 성장\nAI 투자 열풍과 견조한 소비가 이끈 경제 질주\n\n✔️ 상무부 발표한 3분기 GDP 4.3% 성장\n✔️ AI 장비 투자와 개인소비가 이끈 호조\n✔️ 지표로 본 성장 이면과 물가 압력\n✔️ 성장세 둔화 우려와 추가 금리 압력\n\n💬 메타아재 한마디: 성장 뒤에 숨은 인플레이션 압력을 주시해야 해\n🗞️ 출처: 한국경제 · 2026-12-23 / 연합뉴스 · 2026-11-26\n※ 투자 권유가 아닌 정보 제공 목적입니다\n\n#메타아재 #경제국제 #카드뉴스 #뉴스정리 #미국상무부경제분석국BEA #로이터",
   "reels": {
     "headline": [
-      "당진 지원금 30만 원서",
-      "17만 원으로 삭감 확정"
+      "미국 3분기 4.3% 성장",
+      "3년 만에 최고 분기 기록"
     ],
     "sentences": [
       {
-        "text": "당진시민 1인당 30만 원씩 주려던 경제회복지원금이 17만 원으로 깎였습니다.",
+        "text": "미 상무부가 발표한 3분기 실질 GDP가 4.3% 성장했습니다.",
         "caption": [
-          "당진시 지원금",
-          "30만 원→17만 원 삭감"
+          "미 상무부 3분기 GDP 발표",
+          "실질 GDP 4.3% 성장"
         ],
         "emotion": "surprised",
-        "badge": "1인당 17만 원"
+        "badge": "4.3% 성장"
       },
       {
-        "text": "산출 근거가 부족하다는 지적과 여야 대립 끝에 지원금 예산이 대폭 깎였습니다.",
+        "text": "직전 2분기 성장률의 두 배에 달하며 3년 만에 가장 높은 수치를 기록했어요.",
         "caption": [
-          "근거 부족 논란에",
-          "여야 대립 격화"
-        ],
-        "emotion": "serious",
-        "badge": "근거 부족 논란"
-      },
-      {
-        "text": "이에 따라 지원금 총액은 226억여 원 줄어든 297억 5712만 원으로 확정됐습니다.",
-        "caption": [
-          "지원금 226억 삭감",
-          "총 297억 5712만 원"
-        ],
-        "emotion": "thinking",
-        "badge": "297억 확정"
-      },
-      {
-        "text": "깎인 재원은 소규모 주민 숙원 사업과 지역 건설 경기 활성화에 투입될 예정입니다.",
-        "caption": [
-          "삭감된 예산",
-          "주민 숙원 사업 투입"
-        ],
-        "emotion": "thinking",
-        "badge": "지역 경기 투입"
-      },
-      {
-        "text": "당진시는 행정 절차를 조율해 내년 설 명절 전까지 지원금을 지급한다는 계획입니다.",
-        "caption": [
-          "내년 설 전 지급 목표",
-          "행정 절차 진행 중"
+          "2분기 성장률의 두 배",
+          "3년 만에 가장 높은 수치"
         ],
         "emotion": "smile",
-        "badge": "설 전 지급 목표"
+        "badge": "3년 만에 최고"
+      },
+      {
+        "text": "AI 인프라 구축으로 기업 장비 투자가 22.0% 급증했습니다.",
+        "caption": [
+          "AI 인프라 구축 열풍",
+          "기업 장비 투자 22.0% 급증"
+        ],
+        "emotion": "thinking",
+        "badge": "장비 투자 22.0%"
+      },
+      {
+        "text": "여기에 개인소비지출도 3.9% 증가하며 내수를 든든하게 뒷받침했어요.",
+        "caption": [
+          "개인소비지출 3.9% 증가",
+          "내수를 든든하게 뒷받침"
+        ],
+        "emotion": "happy",
+        "badge": "소비 3.9%"
+      },
+      {
+        "text": "하지만 물가가 자극되면서 추가 금리 인상 압력이 커지고 있습니다.",
+        "caption": [
+          "물가 상승 자극",
+          "추가 금리 인상 압력 확대"
+        ],
+        "emotion": "worried",
+        "badge": "금리 압력"
       }
     ],
-    "credit": "자료: 대전일보 on MSN",
+    "credit": "자료: 한국경제",
     "source": "ai",
-    "used_model": "gemini-3.8-flash",
+    "used_model": "gemini-3.5-flash-lite",
     "backgrounds": [
-      "cards/20261225/draft02_bg1.jpg",
-      "cards/20261225/draft02_bg2.jpg",
-      "cards/20261225/draft02_bg3.jpg"
-    ],
-    "video_path": "reels/20261225/draft02.mp4",
-    "video_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261225/draft02.mp4",
-    "cover_path": "reels/20261225/draft02_cover.jpg",
-    "cover_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261225/draft02_cover.jpg",
-    "duration": 27.15,
-    "rendered_at": "2026-12-25T12:23:55+09:00"
+      "cards/20261226/draft02_bg1.jpg",
+      "cards/20261226/draft02_bg2.jpg",
+      "cards/20261226/draft02_bg3.jpg"
+    ]
   },
   "alt_texts": [
-    "당진시 경제회복지원금 17만 원 확정.",
-    "지원금 30만 원에서 17만 원으로 축소. 당진시의회가 2027년 예산안을 수정 가결함 / 시민 1인당 30만 원 지급안이 17만 원으로 조정 / 내년 설 명절 전 지급을 목표로 절차 진행 중",
-    "근거 부족 논란에 여야 대립까지 격화. 지급 필요성과 산출 근거 부족 지적이 제기됨 / 여야 간 예산안 이견으로 회기 내 처리 불발 / 예결위에서 226억 6368만 원을 삭감하는 절충안 마련",
-    "예산안 조정으로 본 주요 수치. 2027년도 총 예산안 규모 1조 5794억 5778만 3000원 / 일반회계 세출예산 삭감 총액 239억 1105만 2000원 / 최종 확정된 경제회복지원금 총액 297억 5712만 원",
-    "삭감된 재원은 지역 건설 경기 활성화로. 삭감 재원은 소규모 주민 숙원 사업에 투입 예정 / 내년 1월 임시회에서 추경안 처리 방안 검토 중 / 설 명절 전 지급을 위한 행정 절차 조율이 관건"
+    "미국 3분기 4.3% 성장.",
+    "상무부 발표한 3분기 GDP 4.3% 성장. 미 상무부 경제분석국 3분기 실질 GDP 발표 / 직전 2분기 2.2% 성장률의 두 배에 달하는 수치 / 2023년 3분기 이후 가장 높은 분기 성장률 기록",
+    "AI 장비 투자와 개인소비가 이끈 호조. AI 인프라 구축으로 기업 장비 투자 22.0% 급증 / 기업의 비주거용 고정투자 15.4% 증가로 이어짐 / 개인소비지출 증가율 3.9% 기록하며 내수 뒷받침",
+    "지표로 본 성장 이면과 물가 압력. 4분기 GDP 성장률 전망치는 1.5~2.4%로 둔화 예상 / 11월 개인소비지출 물가지수 3.8% 상승으로 예상치 상회 / 근원 PCE 물가지수 3.4% 상승하며 인플레이션 자극",
+    "성장세 둔화 우려와 추가 금리 압력. 투자자들의 AI 기업 수익성 검증으로 투자 둔화 가능성 / 세금 환급 및 주가 상승의 부의 효과 약화 전망 / 수요 견인형 인플레이션으로 추가 금리 인상 압력 확대"
   ],
   "image_paths": [
-    "cards/20261225/draft02_01.png",
-    "cards/20261225/draft02_02.png",
-    "cards/20261225/draft02_03.png",
-    "cards/20261225/draft02_04.png",
-    "cards/20261225/draft02_05.png"
+    "cards/20261226/draft02_01.png",
+    "cards/20261226/draft02_02.png",
+    "cards/20261226/draft02_03.png",
+    "cards/20261226/draft02_04.png",
+    "cards/20261226/draft02_05.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261225/draft02_01.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261225/draft02_02.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261225/draft02_03.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261225/draft02_04.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261225/draft02_05.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261226/draft02_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261226/draft02_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261226/draft02_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261226/draft02_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261226/draft02_05.png"
   ],
-  "created_at": "2026-12-25T11:05:56+09:00"
+  "created_at": "2026-12-26T11:02:08+09:00"
 }

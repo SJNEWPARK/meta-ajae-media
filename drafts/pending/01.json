@@ -1,111 +1,105 @@
 {
   "number": 1,
   "keyword": "경제",
-  "title": "[그래픽] 2027년 3대 경제정책방향",
-  "source": "뉴스1",
-  "link": "https://www.news1.kr/photos/8274578",
-  "series_title": "정부, 민생 안정에 50조 원 투입",
+  "title": "[경제읽기] 미중 무역휴전 연장…뉴욕증시, 연말 산타랠리 재개",
+  "source": "연합뉴스TV on MSN",
+  "link": "https://www.msn.com/ko-kr/money/경제/경제읽기-미중-무역휴전-연장-뉴욕증시-연말-산타랠리-재개/vi-AA2keFoY",
+  "series_title": "미중 무역휴전 연장에 뉴욕증시 산타랠리 시작",
   "used_model": "gemini-3.5-flash-lite",
-  "article_count": 2,
-  "article_chars": 2624,
+  "article_count": 3,
+  "article_chars": 12204,
   "warnings": [
     "기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요."
   ],
   "card_titles": [
-    "정부, 민생 안정에 50조 원 투입",
-    "성장률 3.9%와 50조 원 민생 지원",
-    "수출 호조 속 민생 체감 개선으로",
-    "일자리·금융·주거 분야별 지원 확대",
-    "소비자물가 2.4%와 상반기 세부안"
+    "미중 무역휴전 연장에 뉴욕증시 산타랠리 시작",
+    "미중 무역휴전 6개월 연장에 뉴욕증시 상승",
+    "미중 갈등 완화와 대형주",
+    "주요 지수와 물가 지표",
+    "금리 인상과 규제 변동"
   ],
-  "caption": "📌 정부, 민생 안정에 50조 원 투입\n2027년 경제성장률 3.9%와 3대 민생 프로젝트 발표\n\n✔️ 성장률 3.9%와 50조 원 민생 지원\n✔️ 수출 호조 속 민생 체감 개선으로\n✔️ 일자리·금융·주거 분야별 지원 확대\n✔️ 소비자물가 2.4%와 상반기 세부안\n\n💬 메타아재 한마디: 취업자 22만 명 증가와 물가 안정이 과제야\n🗞️ 출처: 뉴스1 · 2026-12-22 / 시사저널e · 2026-12-23\n※ 투자 권유가 아닌 정보 제공 목적입니다\n📷 사진: Minseong Kim / CC BY-SA 4.0 / Wikimedia Commons\n\n#메타아재 #경제정책 #카드뉴스 #뉴스정리 #정부 #재정경제부",
+  "caption": "📌 미중 무역휴전 연장에 뉴욕증시 산타랠리 시작\n조기 폐장일 주요 지수 일제히 상승 마감\n\n✔️ 미중 무역휴전 6개월 연장에 뉴욕증시 상승\n✔️ 미중 갈등 완화와 대형주\n✔️ 주요 지수와 물가 지표\n✔️ 금리 인상과 규제 변동\n\n💬 메타아재 한마디: 금리 우려 속 산타랠리 지속될지 주목\n🗞️ 출처: 뉴스핌 · 2026-12-25\n※ 투자 권유가 아닌 정보 제공 목적입니다\n📷 사진: Ajay Suresh / CC BY 4.0 / Wikimedia Commons\n📷 사진: U.S. Department of the Treasury / Public domain / Wikimedia Commons\n📷 사진: InvadingInvader / CC BY-SA 4.0 / Wikimedia Commons\n📷 사진: Jeffrey Zeldman from Manhattan, USA / CC BY 2.0 / Wikimedia Commons\n\n#메타아재 #증권경제 #카드뉴스 #뉴스정리 #스콧베센트미국재무장관 #도널드트럼프미국대통령",
   "reels": {
     "headline": [
-      "정부, 민생 안정에",
-      "50조 원 투입 확정"
+      "미중 무역휴전 6개월 연장",
+      "뉴욕증시 산타랠리 시작"
     ],
     "sentences": [
       {
-        "text": "정부가 국무회의에서 2027년 경제정책방향을 확정했습니다.",
+        "text": "미국과 중국의 무역휴전이 6개월 연장되면서 뉴욕증시가 상승했습니다.",
         "caption": [
-          "2027년 경제정책방향 확정",
-          "국무회의 결과 발표"
-        ],
-        "emotion": "serious",
-        "badge": "2027년 경제정책"
-      },
-      {
-        "text": "내년 경제성장률은 3.9%로 전망됐고 민생 안정에 50조 원이 투입됩니다.",
-        "caption": [
-          "경제성장률 3.9% 전망",
-          "민생 안정 50조 원 투입"
-        ],
-        "emotion": "thinking",
-        "badge": "성장률 3.9%"
-      },
-      {
-        "text": "이번 정책으로 약 700만 명이 지원을 받게 됩니다.",
-        "caption": [
-          "약 700만 명 지원",
-          "수혜 인원 목표"
-        ],
-        "emotion": "smile",
-        "badge": "700만 명 지원"
-      },
-      {
-        "text": "일자리와 금융, 주거 분야별 지원이 크게 확대될 예정입니다.",
-        "caption": [
-          "일자리·금융·주거",
-          "분야별 지원 확대"
+          "미중 무역휴전 6개월 연장",
+          "뉴욕증시 상승 마감"
         ],
         "emotion": "happy",
-        "badge": "분야별 지원"
+        "badge": "6개월 연장"
       },
       {
-        "text": "소비자물가 상승률은 2.4%로 하락할 것으로 예상됩니다.",
+        "text": "스콧 베센트 장관이 희토류 유예와 관세 인하를 발표했기 때문입니다.",
         "caption": [
-          "소비자물가 2.4% 전망",
-          "내년 물가 안정 기대"
+          "희토류 유예와 관세 인하",
+          "베센트 장관 발표"
         ],
         "emotion": "thinking",
-        "badge": "물가 상승률 2.4%"
+        "badge": "관세 인하"
+      },
+      {
+        "text": "이 때문에 크리스마스이브 조기 폐장일에 주요 지수가 일제히 올랐습니다.",
+        "caption": [
+          "크리스마스이브 조기 폐장",
+          "주요 지수 일제히 상승"
+        ],
+        "emotion": "smile",
+        "badge": "조기 폐장"
+      },
+      {
+        "text": "다우지수는 0.86% 올랐고 S&P500과 나스닥도 동반 상승했습니다.",
+        "caption": [
+          "다우존스 0.86% 상승",
+          "나스닥·S&P500 동반 상승"
+        ],
+        "emotion": "happy",
+        "badge": "다우 0.86%"
+      },
+      {
+        "text": "다만 11월 근원 PCE가 3.4%를 기록해 금리 인상 우려는 남아있습니다.",
+        "caption": [
+          "11월 근원 PCE 3.4%",
+          "금리 인상 우려 지속"
+        ],
+        "emotion": "worried",
+        "badge": "PCE 3.4%"
       }
     ],
-    "credit": "자료: 뉴스1",
+    "credit": "자료: 연합뉴스TV on MSN",
     "source": "ai",
     "used_model": "gemini-3.5-flash-lite",
     "backgrounds": [
-      "cards/20261225/draft01_bg1.jpg",
-      "cards/20261225/draft01_bg2.jpg",
-      "cards/20261225/draft01_bg3.jpg"
-    ],
-    "video_path": "reels/20261225/draft01.mp4",
-    "video_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261225/draft01.mp4",
-    "cover_path": "reels/20261225/draft01_cover.jpg",
-    "cover_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261225/draft01_cover.jpg",
-    "duration": 22.04,
-    "rendered_at": "2026-12-25T12:22:27+09:00"
+      "cards/20261226/draft01_bg1.jpg",
+      "cards/20261226/draft01_bg2.jpg",
+      "cards/20261226/draft01_bg3.jpg"
+    ]
   },
   "alt_texts": [
-    "정부, 민생 안정에 50조 원 투입.",
-    "성장률 3.9%와 50조 원 민생 지원. 재정경제부의 22일 내년 성장률 3.9% 전망 / 정부의 3대 민생 프로젝트 50조 원 투입 결정 / 약 700만 명 지원을 목표로 삼은 이번 정책",
-    "수출 호조 속 민생 체감 개선으로. 2026-12-22 정부, 국무회의서 경제정책방향 확정 / 반도체 수출·투자 호조 속 회복 격차 해소 필요 / 국민이 체감하는 민생 개선으로 정책 무게중심 이동",
-    "일자리·금융·주거 분야별 지원 확대. 국민일자리 프로젝트에 11조 5000억 원 투입 / 서민금융은 3조 7000억 원 재정으로 31조 원 공급 / 주거 분야는 35조 원으로 공적주택 21만 8000호 공급",
-    "소비자물가 2.4%와 상반기 세부안. 소비자물가 상승률은 올해 2.7%에서 내년 2.4%로 하락 / 취업자 증가폭은 올해 12만 명에서 22만 명으로 확대 / 내년 1월 설 민생안정대책 및 상반기 세부안 발표 예정"
+    "미중 무역휴전 연장에 뉴욕증시 산타랠리 시작.",
+    "미중 무역휴전 6개월 연장에 뉴욕증시 상승. 미국과 중국의 무역휴전 6개월 연장 합의 / 스콧 베센트 장관의 희토류 유예와 관세 인하 발표 / 크리스마스이브 조기 폐장일 뉴욕증시 3대 지수 상승",
+    "미중 갈등 완화와 대형주. 중국의 핵심 희토류 수출통제 유예로 공급 불안 해소 / 미국의 중국산 수입품 관세 인하 조건으로 휴전 수용 / 메타와 알파벳 등 대형 기술주의 상승세 주도",
+    "주요 지수와 물가 지표. 다우존스지수의 0.86% 상승과 5만539.15 기록 / S&P500지수 0.71%와 나스닥 0.63%의 동반 상승 / 11월 근원 PCE 물가 3.4%로 금리 인상 우려 지속",
+    "금리 인상과 규제 변동. 1월 FOMC 기준금리 인상 확률의 85% 반영 / 반도체 수출통제 법안을 둘러싼 불확실성 잔존 / 연말 연휴 거래량 감소로 작은 움직임 유의"
   ],
   "image_paths": [
-    "cards/20261225/draft01_01.png",
-    "cards/20261225/draft01_02.png",
-    "cards/20261225/draft01_03.png",
-    "cards/20261225/draft01_04.png",
-    "cards/20261225/draft01_05.png"
+    "cards/20261226/draft01_01.png",
+    "cards/20261226/draft01_02.png",
+    "cards/20261226/draft01_03.png",
+    "cards/20261226/draft01_04.png",
+    "cards/20261226/draft01_05.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261225/draft01_01.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261225/draft01_02.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261225/draft01_03.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261225/draft01_04.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261225/draft01_05.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261226/draft01_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261226/draft01_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261226/draft01_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261226/draft01_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261226/draft01_05.png"
   ],
-  "created_at": "2026-12-25T11:01:58+09:00"
+  "created_at": "2026-12-26T10:59:07+09:00"
 }

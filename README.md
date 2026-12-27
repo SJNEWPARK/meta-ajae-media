@@ -20,191 +20,250 @@
 
 ---
 
-## 오늘의 카드뉴스 (2026-12-26 12:22 기준)
+## 오늘의 카드뉴스 (2026-12-27 10:33 기준)
 
 **초안 10개**가 올리기를 기다리고 있습니다. 올린 초안은 이 목록에서 사라지고, 올리지 않은 초안은 다음 초안이 만들어질 때 바뀝니다.
 
-### 1. [경제] 미중 무역휴전 연장에 뉴욕증시 산타랠리 시작
+### 1. [경제] 한은 지방 이전 추진에 오세훈 시장 반발
+
+- 기사: [오세훈, 한은 지방 이전에 "경제수도 서울이라면서 중앙은행은 빼나"](https://www.news1.kr/local/moi/6393704) · 뉴스1
+- 작성 모델: `gemini-3.5-flash-lite` · 기사 3건 / 본문 6959자
+- ⚠️ 확인 필요 1건: 기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요.
+
+<p>
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261227/draft01_01.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261227/draft01_02.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261227/draft01_03.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261227/draft01_04.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261227/draft01_05.png" width="150">
+</p>
+
+▶ 릴스 대본 준비됨 (영상은 아직 안 만듦 — Actions → **릴스 만들기**)
+
+<details><summary>장별 제목 보기</summary>
+
+| 장 | 제목 |
+| --- | --- |
+| 1 | 한은 지방 이전 추진에 오세훈 시장 반발 |
+| 2 | 한은 지방 이전 추진에 명단 제외 촉구 |
+| 3 | 경제수도 약속 석 달 만에 이전 논란 |
+| 4 | 정부의 이전 강행과 총재들의 반대 |
+| 5 | 경제수도 공약 신뢰 타격과 향후 일정 |
+
+</details>
+
+<details><summary>🎬 릴스 대본 보기</summary>
+
+- 헤드라인: 한은 지방 이전 추진에 / 오세훈 시장 강력 반발
+- 1. 오세훈 서울시장이 정부의 한국은행 지방 이전 추진에 반대하고 나섰습니다.  _(자막: 한국은행 지방 이전 반대 / 오세훈 서울시장 반발 · 표정: `serious`)_
+- 2. 정부가 사전 협의 없이 공공기관 이전 계획을 강행하고 있다는 비판인데요.  _(자막: 사전 협의 없는 / 공공기관 이전 강행 · 표정: `angry`)_
+- 3. 이재명 대통령이 경제수도 서울을 약속한 지 석 달 만에 논란이 불거졌습니다.  _(자막: 경제수도 약속 / 석 달 만에 논란 · 표정: `thinking`)_
+- 4. 특히 새 본점 건설에 1조 원과 최소 8년이 걸린다는 지적이 이어졌습니다.  _(자막: 새 본점 1조 원 / 최소 8년 소요 · 표정: `worried`)_
+- 5. 결국 오는 23일 정부의 공공기관 이전 최종 명단 발표에 관심이 쏠립니다.  _(자막: 23일 공공기관 이전 / 최종 명단 발표 주목 · 표정: `serious`)_
+
+</details>
+
+<details><summary>인스타 글(캡션) 보기</summary>
+
+```
+📌 한은 지방 이전 추진에 오세훈 시장 반발
+23일 공공기관 이전 발표 명단에서 제외 촉구
+
+✔️ 한은 지방 이전 추진에 명단 제외 촉구
+✔️ 경제수도 약속 석 달 만에 이전 논란
+✔️ 정부의 이전 강행과 총재들의 반대
+✔️ 경제수도 공약 신뢰 타격과 향후 일정
+
+💬 메타아재 한마디: 중앙은행 이전을 두고 갈등이 커지고 있다.
+🗞️ 출처: 뉴스1 · 2026-12-20 / 뉴스핌 · 2026-12-21 / 이데일리 · 2026-12-21
+📷 사진: Jjsehoon / CC BY-SA 4.0 / Wikimedia Commons
+📷 사진: Mostly1 / Public domain / Wikimedia Commons
+📷 사진: Republic of Korea/플리커 / 대한민국 청와대 / CC BY-SA 4.0 / Wikimedia Commons
+
+#메타아재 #시사정책 #카드뉴스 #뉴스정리 #오세훈서울시장 #이재명대통령
+```
+
+</details>
+
+---
+
+### 2. [경제] 미중 무역휴전 연장에 뉴욕증시 산타랠리
 
 - 기사: [[경제읽기] 미중 무역휴전 연장…뉴욕증시, 연말 산타랠리 재개](https://www.msn.com/ko-kr/money/경제/경제읽기-미중-무역휴전-연장-뉴욕증시-연말-산타랠리-재개/vi-AA2keFoY) · 연합뉴스TV on MSN
 - 작성 모델: `gemini-3.5-flash-lite` · 기사 3건 / 본문 12204자
 - ⚠️ 확인 필요 1건: 기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요.
 
 <p>
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261226/draft01_01.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261226/draft01_02.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261226/draft01_03.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261226/draft01_04.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261226/draft01_05.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261227/draft02_01.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261227/draft02_02.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261227/draft02_03.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261227/draft02_04.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261227/draft02_05.png" width="150">
 </p>
 
-▶ [릴스 24초 영상 보기](https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261226/draft01.mp4) <img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261226/draft01_cover.jpg" width="110">
+▶ 릴스 대본 준비됨 (영상은 아직 안 만듦 — Actions → **릴스 만들기**)
 
 <details><summary>장별 제목 보기</summary>
 
 | 장 | 제목 |
 | --- | --- |
-| 1 | 미중 무역휴전 연장에 뉴욕증시 산타랠리 시작 |
-| 2 | 미중 무역휴전 6개월 연장에 뉴욕증시 상승 |
-| 3 | 미중 갈등 완화와 대형주 |
-| 4 | 주요 지수와 물가 지표 |
-| 5 | 금리 인상과 규제 변동 |
+| 1 | 미중 무역휴전 연장에 뉴욕증시 산타랠리 |
+| 2 | 미중 무역휴전 6개월 연장으로 뉴욕증시 상승 |
+| 3 | 관세 인하와 희토류 유예로 무역 갈등 진정 |
+| 4 | 물가 오름세와 지수 상승으로 보는 시장 지표 |
+| 5 | 금리와 반도체 규제 변동성 |
 
 </details>
 
 <details><summary>🎬 릴스 대본 보기</summary>
 
-- 헤드라인: 미중 무역휴전 6개월 연장 / 뉴욕증시 산타랠리 시작
-- 1. 미국과 중국의 무역휴전이 6개월 연장되면서 뉴욕증시가 상승했습니다.  _(자막: 미중 무역휴전 6개월 연장 / 뉴욕증시 상승 마감 · 표정: `happy`)_
-- 2. 스콧 베센트 장관이 희토류 유예와 관세 인하를 발표했기 때문입니다.  _(자막: 희토류 유예와 관세 인하 / 베센트 장관 발표 · 표정: `thinking`)_
-- 3. 이 때문에 크리스마스이브 조기 폐장일에 주요 지수가 일제히 올랐습니다.  _(자막: 크리스마스이브 조기 폐장 / 주요 지수 일제히 상승 · 표정: `smile`)_
-- 4. 다우지수는 0.86% 올랐고 S&P500과 나스닥도 동반 상승했습니다.  _(자막: 다우존스 0.86% 상승 / 나스닥·S&P500 동반 상승 · 표정: `happy`)_
-- 5. 다만 11월 근원 PCE가 3.4%를 기록해 금리 인상 우려는 남아있습니다.  _(자막: 11월 근원 PCE 3.4% / 금리 인상 우려 지속 · 표정: `worried`)_
+- 헤드라인: 미중 무역휴전 6개월 연장 / 다우 5만 돌파·산타랠리 시작
+- 1. 미중이 무역휴전을 6개월 연장하며 뉴욕증시에 산타랠리가 시작됐습니다.  _(자막: 미중 무역휴전 6개월 연장 / 뉴욕증시 산타랠리 시작 · 표정: `happy`)_
+- 2. 중국의 희토류 통제 유예와 미국의 관세 인하 합의가 시장을 움직였습니다.  _(자막: 희토류 통제 유예하고 / 중국산 관세 낮추기로 · 표정: `thinking`)_
+- 3. 그래서 다우지수는 사상 처음 5만 선을 돌파하며 5만539.15로 올랐어요.  _(자막: 다우 5만539.15 마감 / 사상 첫 5만 선 돌파 · 표정: `surprised`)_
+- 4. S&P500도 0.71% 오르며 주요 지수가 일제히 상승 마감했습니다.  _(자막: S&P500 0.71% 상승 / 주요 지수 일제히 상승 · 표정: `smile`)_
+- 5. 그런데 11월 근원 물가가 3.4% 오르고 금리 인상 확률도 85%에 달합니다.  _(자막: 근원 물가 3.4% 상승 / 금리 인상 확률 85% · 표정: `worried`)_
 
 </details>
 
 <details><summary>인스타 글(캡션) 보기</summary>
 
 ```
-📌 미중 무역휴전 연장에 뉴욕증시 산타랠리 시작
-조기 폐장일 주요 지수 일제히 상승 마감
+📌 미중 무역휴전 연장에 뉴욕증시 산타랠리
+주요 지수 일제히 상승하며 2주 연속 주간 상승 확정
 
-✔️ 미중 무역휴전 6개월 연장에 뉴욕증시 상승
-✔️ 미중 갈등 완화와 대형주
-✔️ 주요 지수와 물가 지표
-✔️ 금리 인상과 규제 변동
+✔️ 미중 무역휴전 6개월 연장으로 뉴욕증시 상승
+✔️ 관세 인하와 희토류 유예로 무역 갈등 진정
+✔️ 물가 오름세와 지수 상승으로 보는 시장 지표
+✔️ 금리와 반도체 규제 변동성
 
-💬 메타아재 한마디: 금리 우려 속 산타랠리 지속될지 주목
+💬 메타아재 한마디: 금리 인상 우려와 반도체 규제를 차분히 지켜보자
 🗞️ 출처: 뉴스핌 · 2026-12-25
 ※ 투자 권유가 아닌 정보 제공 목적입니다
 📷 사진: Ajay Suresh / CC BY 4.0 / Wikimedia Commons
-📷 사진: U.S. Department of the Treasury / Public domain / Wikimedia Commons
-📷 사진: InvadingInvader / CC BY-SA 4.0 / Wikimedia Commons
 📷 사진: Jeffrey Zeldman from Manhattan, USA / CC BY 2.0 / Wikimedia Commons
 
-#메타아재 #증권경제 #카드뉴스 #뉴스정리 #스콧베센트미국재무장관 #도널드트럼프미국대통령
+#메타아재 #증권경제 #카드뉴스 #뉴스정리 #미국정부 #중국정부
 ```
 
 </details>
 
 ---
 
-### 2. [경제] 미국 3분기 4.3% 성장
+### 3. [AI] 최시원 탄핵 반대 집회 사진 공유
 
-- 기사: [AI와 소비로 질주한 美 경제…3년 만에 최고의 분기 '4.3% 성장'](https://www.hankyung.com/article/202612239223i) · 한국경제
-- 작성 모델: `gemini-3.5-flash-lite` · 기사 2건 / 본문 2812자
+- 기사: [최시원, ‘탄핵 반대 대학생 행진’ AI 조작 사진 공유?](https://www.msn.com/ko-kr/news/other/최시원-탄핵-반대-대학생-행진-ai-조작-사진-공유/ar-AA2kmMtZ) · 미디어오늘 on MSN
+- 작성 모델: `gemini-3.5-flash-lite` · 기사 2건 / 본문 1075자
 - ⚠️ 확인 필요 1건: 기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요.
 
 <p>
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261226/draft02_01.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261226/draft02_02.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261226/draft02_03.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261226/draft02_04.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261226/draft02_05.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261227/draft03_01.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261227/draft03_02.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261227/draft03_03.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261227/draft03_04.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261227/draft03_05.png" width="150">
 </p>
 
-▶ [릴스 23초 영상 보기](https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261226/draft02.mp4) <img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261226/draft02_cover.jpg" width="110">
+▶ 릴스 대본 준비됨 (영상은 아직 안 만듦 — Actions → **릴스 만들기**)
 
 <details><summary>장별 제목 보기</summary>
 
 | 장 | 제목 |
 | --- | --- |
-| 1 | 미국 3분기 4.3% 성장 |
-| 2 | 상무부 발표한 3분기 GDP 4.3% 성장 |
-| 3 | AI 장비 투자와 개인소비가 이끈 호조 |
-| 4 | 지표로 본 성장 이면과 물가 압력 |
-| 5 | 성장세 둔화 우려와 추가 금리 압력 |
+| 1 | 최시원 탄핵 반대 집회 사진 공유 |
+| 2 | 집회 사진 올렸다가 AI 워터마크 포착 |
+| 3 | 실제 보도사진과 비교해보니 |
+| 4 | 조작 의혹 해명과 최시원의 반응 |
+| 5 | 게시물 교체로 일단락된 해프닝 |
 
 </details>
 
 <details><summary>🎬 릴스 대본 보기</summary>
 
-- 헤드라인: 미국 3분기 4.3% 성장 / 3년 만에 최고 분기 기록
-- 1. 미 상무부가 발표한 3분기 실질 GDP가 4.3% 성장했습니다.  _(자막: 미 상무부 3분기 GDP 발표 / 실질 GDP 4.3% 성장 · 표정: `surprised`)_
-- 2. 직전 2분기 성장률의 두 배에 달하며 3년 만에 가장 높은 수치를 기록했어요.  _(자막: 2분기 성장률의 두 배 / 3년 만에 가장 높은 수치 · 표정: `smile`)_
-- 3. AI 인프라 구축으로 기업 장비 투자가 22.0% 급증했습니다.  _(자막: AI 인프라 구축 열풍 / 기업 장비 투자 22.0% 급증 · 표정: `thinking`)_
-- 4. 여기에 개인소비지출도 3.9% 증가하며 내수를 든든하게 뒷받침했어요.  _(자막: 개인소비지출 3.9% 증가 / 내수를 든든하게 뒷받침 · 표정: `happy`)_
-- 5. 하지만 물가가 자극되면서 추가 금리 인상 압력이 커지고 있습니다.  _(자막: 물가 상승 자극 / 추가 금리 인상 압력 확대 · 표정: `worried`)_
+- 헤드라인: 최시원 탄핵반대 집회 / AI 워터마크 논란
+- 1. 가수 겸 배우 최시원이 대법원장 탄핵 반대 행진 사진을 공유했습니다.  _(자막: 탄핵 반대 행진 사진 공유 / 최시원 SNS 게시물 논란 · 표정: `surprised`)_
+- 2. 그런데 사진 하단에서 구글 제미나이 AI 워터마크가 발견됐습니다.  _(자막: 사진 하단에서 포착된 / 구글 제미나이 워터마크 · 표정: `thinking`)_
+- 3. 이 때문에 인파를 합성한 게 아니냐는 조작 의혹이 불거졌습니다.  _(자막: 인파를 합성한 것일까? / 일각에서 조작 의혹 제기 · 표정: `serious`)_
+- 4. 알고 보니 밝기와 선명도만 보정한 실제 사진으로 밝혀졌습니다.  _(자막: 밝기만 보정한 실제 사진 / 인파 조작은 없었습니다 · 표정: `smile`)_
+- 5. 결국 최시원은 게시물을 내려 실제 보도사진으로 교체했습니다.  _(자막: 보도사진으로 교체하며 / 일단락된 해프닝 · 표정: `thinking`)_
 
 </details>
 
 <details><summary>인스타 글(캡션) 보기</summary>
 
 ```
-📌 미국 3분기 4.3% 성장
-AI 투자 열풍과 견조한 소비가 이끈 경제 질주
+📌 최시원 탄핵 반대 집회 사진 공유
+AI 워터마크 논란에 보도사진으로 교체
 
-✔️ 상무부 발표한 3분기 GDP 4.3% 성장
-✔️ AI 장비 투자와 개인소비가 이끈 호조
-✔️ 지표로 본 성장 이면과 물가 압력
-✔️ 성장세 둔화 우려와 추가 금리 압력
+✔️ 집회 사진 올렸다가 AI 워터마크 포착
+✔️ 실제 보도사진과 비교해보니
+✔️ 조작 의혹 해명과 최시원의 반응
+✔️ 게시물 교체로 일단락된 해프닝
 
-💬 메타아재 한마디: 성장 뒤에 숨은 인플레이션 압력을 주시해야 해
-🗞️ 출처: 한국경제 · 2026-12-23 / 연합뉴스 · 2026-11-26
-※ 투자 권유가 아닌 정보 제공 목적입니다
+💬 메타아재 한마디: AI 보정 기능이 불러온 작은 해프닝
+🗞️ 출처: 미디어오늘 · 2026-12-26 / 파이낸셜뉴스 · 2026-12-27
+📷 사진: Google / Public domain / Wikimedia Commons
 
-#메타아재 #경제국제 #카드뉴스 #뉴스정리 #미국상무부경제분석국BEA #로이터
+#메타아재 #사회 #카드뉴스 #뉴스정리 #최시원 #조희대
 ```
 
 </details>
 
 ---
 
-### 3. [AI] 스스로 진화하는 AI, 'RSI' 화두
+### 4. [AI] AI의 자체 진화 RSI, 인간 통제 위기
 
 - 기사: [[테크톡노트] 도대체 'RSI'가 뭐길래…스스로 진화하는 AI에 우려 증폭](https://www.yna.co.kr/view/AKR20261224158100017) · 연합뉴스
 - 작성 모델: `gemini-3.5-flash-lite` · 기사 1건 / 본문 1689자
-- ⚠️ 확인 필요 1건: 기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요.
+- ⚠️ 확인 필요 2건: 기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요. / 5장에 금지 표현 '중요한'이 있다. 이 뉴스의 구체적인 사실로 바꾼다.
 
 <p>
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261226/draft03_01.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261226/draft03_02.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261226/draft03_03.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261226/draft03_04.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261226/draft03_05.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261227/draft04_01.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261227/draft04_02.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261227/draft04_03.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261227/draft04_04.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261227/draft04_05.png" width="150">
 </p>
 
-▶ [릴스 33초 영상 보기](https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261226/draft03.mp4) <img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261226/draft03_cover.jpg" width="110">
+▶ 릴스 대본 준비됨 (영상은 아직 안 만듦 — Actions → **릴스 만들기**)
 
 <details><summary>장별 제목 보기</summary>
 
 | 장 | 제목 |
 | --- | --- |
-| 1 | 스스로 진화하는 AI, 'RSI' 화두 |
-| 2 | AI가 AI 만드는 '재귀적 자기개선' |
-| 3 | 통제력 확보 나선 글로벌 AI 기업들 |
-| 4 | 기술 발전 기대와 통제 우려 공존 |
-| 5 | 인간의 통제권 유지가 향후 관건 |
+| 1 | AI의 자체 진화 RSI, 인간 통제 위기 |
+| 2 | 스스로 성능 높이는 재귀적 자기개선 등장 |
+| 3 | 이미 시작된 AI의 연구개발 자동화 실험 |
+| 4 | 앤트로픽과 오픈AI의 안전성 확보 대책 |
+| 5 | 발전 속도보다 중요한 인간의 통제권 유지 |
 
 </details>
 
 <details><summary>🎬 릴스 대본 보기</summary>
 
-- 헤드라인: AI가 AI 만드는 'RSI' / 인간 통제 우려 증폭
-- 1. 최근 AI가 스스로 성능을 개선해 후속 AI를 개발하는 재귀적 자기개선, 즉 RSI 기술이 화두로 떠올랐습니다.  _(자막: 스스로 진화하는 AI / RSI 기술 화두 · 표정: `surprised`)_
-- 2. 이 기술은 AI 연구개발을 주도해서 초지능 등장 시기를 앞당길 수 있지만 인간 통제 우려도 함께 커지고 있습니다.  _(자막: 초지능 등장 앞당겨 / 인간 통제 우려 · 표정: `thinking`)_
-- 3. 실제로 구글 딥마인드의 알파 이볼브가 대표적 사례로 꼽히며 발전 속도가 매우 빠릅니다.  _(자막: 구글 딥마인드 / 알파 이볼브 공개 · 표정: `serious`)_
-- 4. 이 때문에 지난 14일 오픈AI는 완전한 RSI를 추구하지 않는다고 발표했고, 앤트로픽도 속도 제한 실험 결과를 공개했습니다.  _(자막: 오픈AI · 앤트로픽 / 통제력 확보 나서 · 표정: `worried`)_
-- 5. 결국 AI가 스스로 개발을 주도하는 시대에 인간의 통제권을 어떻게 유지할지가 향후 핵심 관건입니다.  _(자막: 인간의 통제권 유지 / 향후 핵심 관건 · 표정: `serious`)_
+- 헤드라인: 스스로 진화하는 AI 'RSI' / 인간 통제 위기 우려 증폭
+- 1. 스스로 성능을 높이는 재귀적 자기개선인 RSI가 새로운 화두로 떠올랐습니다.  _(자막: 스스로 성능 높이는 RSI / 새로운 화두로 등장 · 표정: `thinking`)_
+- 2. 개선된 AI가 후속 모델 개발을 주도하면서 초지능 등장 시기를 앞당길 수 있습니다.  _(자막: 후속 모델 개발 주도 / 초지능 등장 앞당겨 · 표정: `surprised`)_
+- 3. 구글 딥마인드는 이미 제미나이 기반 알파 이볼브를 공개해 반도체 설계 등에 활용하고 있어요.  _(자막: 알파 이볼브 공개 / 반도체 설계 등 활용 · 표정: `serious`)_
+- 4. 그런데 앤트로픽이 21일 14일간의 연구 활용 제한 대책을 공개하고 오픈AI도 완전한 RSI 추구 방침을 철회했습니다.  _(자막: 앤트로픽 14일 대기 / 오픈AI RSI 철회 · 표정: `worried`)_
+- 5. 결국 발전 과정에서 AI 판단을 통제하기 어려워질 수 있어 인간의 통제권 유지가 관건입니다.  _(자막: 통제 어려워질 수도 / 인간의 통제권 유지 관건 · 표정: `serious`)_
 
 </details>
 
 <details><summary>인스타 글(캡션) 보기</summary>
 
 ```
-📌 스스로 진화하는 AI, 'RSI' 화두
-기술 발전 기대와 함께 인간 통제 우려 증폭
+📌 AI의 자체 진화 RSI, 인간 통제 위기
+스스로 진화하는 AI에 글로벌 업계 우려 증폭
 
-✔️ AI가 AI 만드는 '재귀적 자기개선'
-✔️ 통제력 확보 나선 글로벌 AI 기업들
-✔️ 기술 발전 기대와 통제 우려 공존
-✔️ 인간의 통제권 유지가 향후 관건
+✔️ 스스로 성능 높이는 재귀적 자기개선 등장
+✔️ 이미 시작된 AI의 연구개발 자동화 실험
+✔️ 앤트로픽과 오픈AI의 안전성 확보 대책
+✔️ 발전 속도보다 중요한 인간의 통제권 유지
 
-💬 메타아재 한마디: 기술 발전만큼 통제권 유지도 중요해.
+💬 메타아재 한마디: 얼마나 뛰어나냐보다 통제할 수 있느냐가 핵심!
 🗞️ 출처: 연합뉴스 · 2026-12-26
 📷 사진: The wub / CC BY-SA 4.0 / Wikimedia Commons
-📷 사진: HaeB / CC BY-SA 4.0 / Wikimedia Commons
-📷 사진: Fumikas Sagisavas / CC0 / Wikimedia Commons
 
 #메타아재 #테크 #카드뉴스 #뉴스정리 #앤트로픽 #오픈AI
 ```
@@ -213,393 +272,18 @@ AI 투자 열풍과 견조한 소비가 이끈 경제 질주
 
 ---
 
-### 4. [AI] 2026년 IT 대격변과 AI
-
-- 기사: [[AI 대격변 2026] 에이전틱 AI가 바꾼 인프라 지형…CPU의 재부상](https://www.msn.com/ko-kr/news/other/ai-대격변-2026-에이전틱-ai가-바꾼-인프라-지형-cpu의-재부상/ar-AA2klafa) · IT 조선 on MSN
-- 작성 모델: `gemini-3.5-flash-lite` · 기사 3건 / 본문 9411자
-- ⚠️ 확인 필요 1건: 기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요.
-
-<p>
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261226/draft04_01.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261226/draft04_02.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261226/draft04_03.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261226/draft04_04.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261226/draft04_05.png" width="150">
-</p>
-
-▶ 릴스 대본 준비됨 (영상은 아직 안 만듦 — Actions → **릴스 만들기**)
-
-<details><summary>장별 제목 보기</summary>
-
-| 장 | 제목 |
-| --- | --- |
-| 1 | 2026년 IT 대격변과 AI |
-| 2 | 에이전틱 AI와 SW 시장 균열 |
-| 3 | 천문학적 인프라 투자의 도래 |
-| 4 | 데이터로 보는 인프라 투자 현황 |
-| 5 | 전력 병목과 수익성 검증이 남긴 과제 |
-
-</details>
-
-<details><summary>🎬 릴스 대본 보기</summary>
-
-- 헤드라인: 빅테크 설비투자 780조 원 / AI 인프라 대격변 2026
-- 1. 올해 미국 빅테크의 설비투자가 780조 원을 돌파했습니다.  _(자막: 미국 빅테크 설비투자 / 780조 원 돌파 · 표정: `surprised`)_
-- 2. 그런데 에이전틱 AI 확산으로 소프트웨어 시장에 균열이 생겼습니다.  _(자막: 에이전틱 AI 확산 / 소프트웨어 시장 균열 · 표정: `thinking`)_
-- 3. 이 때문에 서비스형 소프트웨어 업계에서 시총 1조 달러가 증발했습니다.  _(자막: 시총 1조 달러 증발 / 사스포칼립스 충격 · 표정: `serious`)_
-- 4. 결국 자체 자금 한계로 외부 조달과 재무 부담이 확대될 우려가 나옵니다.  _(자막: 자체 자금 한계 직면 / 재무 부담 확대 우려 · 표정: `worried`)_
-- 5. 가트너는 올해 전 세계 AI 지출이 2조 7000억 달러에 이를 것으로 전망합니다.  _(자막: 전 세계 AI 지출 / 2조 7000억 달러 · 표정: `smile`)_
-
-</details>
-
-<details><summary>인스타 글(캡션) 보기</summary>
-
-```
-📌 2026년 IT 대격변과 AI
-설비투자 780조 원 돌파와 사스포칼립스의 충격
-
-✔️ 에이전틱 AI와 SW 시장 균열
-✔️ 천문학적 인프라 투자의 도래
-✔️ 데이터로 보는 인프라 투자 현황
-✔️ 전력 병목과 수익성 검증이 남긴 과제
-
-💬 메타아재 한마디: 투자가 수익으로 이어질지 봐야 해.
-🗞️ 출처: IT조선 · 2026-12-20 / 아이티데일리 · 2026-11-27
-※ 투자 권유가 아닌 정보 제공 목적입니다
-📷 사진: HaeB / CC BY-SA 4.0 / Wikimedia Commons
-📷 사진: Swilsonmc / CC BY-SA 3.0 / Wikimedia Commons
-
-#메타아재 #IT경제 #카드뉴스 #뉴스정리 #마이크로소프트 #구글
-```
-
-</details>
-
----
-
-### 5. [수도권 청약] 마지막 청약 3432가구 쏟아진다
-
-- 기사: [[분양 한눈에] 올해 마지막 주 전국 3432가구 청약…인천·청주·진주 눈길](https://www.msn.com/ko-kr/news/other/분양-한눈에-올해-마지막-주-전국-3432가구-청약-인천-청주-진주-눈길/ar-AA2klBUS) · 글로벌이코노믹 on MSN
-- 작성 모델: `gemini-3.5-flash-lite` · 기사 3건 / 본문 3728자
-- ⚠️ 확인 필요 2건: 기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요. / 3장 bullet '수도권 5곳에서 1698가구 공급하며 전체의 49.5% 차지'이 33자로 길다. 28자 
-
-<p>
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261226/draft05_01.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261226/draft05_02.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261226/draft05_03.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261226/draft05_04.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261226/draft05_05.png" width="150">
-</p>
-
-▶ 릴스 대본 준비됨 (영상은 아직 안 만듦 — Actions → **릴스 만들기**)
-
-<details><summary>장별 제목 보기</summary>
-
-| 장 | 제목 |
-| --- | --- |
-| 1 | 마지막 청약 3432가구 쏟아진다 |
-| 2 | 전국 10곳에서 진행되는 올해 마지막 청약 |
-| 3 | 29일 하루에만 물량 80% 이상 집중 |
-| 4 | 인천 영종·검단과 청주·진주에 공급 집중 |
-| 5 | 인천 분양가상한제 적용과 청주 주상복합 |
-
-</details>
-
-<details><summary>🎬 릴스 대본 보기</summary>
-
-- 헤드라인: 올해 마지막 청약 3432가구 / 인천·청주·진주에 집중
-- 1. 올해 마지막 주 전국 10곳에서 총 3432가구의 청약이 진행돼요.  _(자막: 올해 마지막 주 청약 / 전국 3432가구 공급 · 표정: `smile`)_
-- 2. 특히 29일 하루 동안 전체 물량의 80.9퍼센트가 집중됐습니다.  _(자막: 29일 하루 동안 / 물량 80.9% 집중 · 표정: `thinking`)_
-- 3. 수도권에서는 인천 영종과 검단 등에 1058가구가 공급돼요.  _(자막: 수도권 인천 지역 / 1058가구 공급 · 표정: `smile`)_
-- 4. 지방에서는 진주 엘리프 진주와 청주 에르노 클래식 등이 청약을 받습니다.  _(자막: 지방 주요 단지 / 청주·진주 청약 진행 · 표정: `thinking`)_
-- 5. 이번 주에는 신정 연휴를 앞두고 견본주택 개관은 없으니 일정을 잘 확인하세요.  _(자막: 신정 연휴 앞두고 / 견본주택 개관 없음 · 표정: `worried`)_
-
-</details>
-
-<details><summary>인스타 글(캡션) 보기</summary>
-
-```
-📌 마지막 청약 3432가구 쏟아진다
-인천·청주·진주 중심의 12월 5주 분양 일정
-
-✔️ 전국 10곳에서 진행되는 올해 마지막 청약
-✔️ 29일 하루에만 물량 80% 이상 집중
-✔️ 인천 영종·검단과 청주·진주에 공급 집중
-✔️ 인천 분양가상한제 적용과 청주 주상복합
-
-💬 메타아재 한마디: 올해 마지막 분양 시장의 향방을 지켜보자
-🗞️ 출처: 글로벌이코노믹 · 2026-12-25 / 위클리오늘 · 2026-12-24 / 한국금융신문 · 2026-12-24
-※ 투자 권유가 아닌 정보 제공 목적입니다
-📷 사진: TheSanFranRacer / CC BY-SA 4.0 / Wikimedia Commons
-📷 사진: Batcheller, Tryphosa Bates, 1878- / Public domain / Wikimedia Commons
-
-#메타아재 #부동산 #카드뉴스 #뉴스정리 #리얼투데이 #자이에스앤디
-```
-
-</details>
-
----
-
-### 6. [수도권 청약] 공급은 늘었는데 청약은 반토막 난 이유
+### 5. [수도권 청약] 공급은 늘었는데 청약은 줄었다
 
 - 기사: [[부동산진단] 공급 늘고 청약 줄고…2026년 수도권 분양시장 ‘엇박자’](https://www.tfmedia.co.kr/news/article.html?no=209670) · 조세금융신문
-- 작성 모델: `gemini-3.5-flash-lite` · 기사 3건 / 본문 11872자
-- ⚠️ 확인 필요 2건: 기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요. / 2장 bullet '수도권 평균 경쟁률 10.54대 1에서 6.31대 1로 하락'이 33자로 길다. 28자 
-
-<p>
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261226/draft06_01.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261226/draft06_02.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261226/draft06_03.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261226/draft06_04.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261226/draft06_05.png" width="150">
-</p>
-
-▶ 릴스 대본 준비됨 (영상은 아직 안 만듦 — Actions → **릴스 만들기**)
-
-<details><summary>장별 제목 보기</summary>
-
-| 장 | 제목 |
-| --- | --- |
-| 1 | 공급은 늘었는데 청약은 반토막 난 이유 |
-| 2 | 공급 12% 증가 속 청약은 33% 줄었다 |
-| 3 | 분양가 상승과 대출 규제 |
-| 4 | 지역별 미달률과 최고 경쟁률 |
-| 5 | 내년 분양시장은 금리와 대출 규제가 좌우한다 |
-
-</details>
-
-<details><summary>🎬 릴스 대본 보기</summary>
-
-- 헤드라인: 수도권 공급 늘었는데 / 청약은 반토막 났다?
-- 1. 올해 수도권 일반공급은 늘었지만 1순위 청약 접수는 크게 줄었습니다.  _(자막: 수도권 공급은 늘었지만 / 청약 접수는 크게 감소 · 표정: `thinking`)_
-- 2. 수도권 평균 경쟁률이 6.31대 1로 하락하며 엇박자를 보였어요.  _(자막: 평균 경쟁률은 하락 / 수도권 청약시장 엇박자 · 표정: `serious`)_
-- 3. 서울 민간아파트 분양가가 1년 새 34% 급등한 탓입니다.  _(자막: 서울 민간아파트 분양가 / 1년 사이 34% 급등 · 표정: `surprised`)_
-- 4. 여기에 대출 규제까지 겹치면서 초기 자금 마련 부담이 커졌어요.  _(자막: 대출 규제까지 겹쳐서 / 자금 마련 부담 가중 · 표정: `worried`)_
-- 5. 결국 당첨 가능성보다 자금 조달 능력을 따지는 시장으로 변했습니다.  _(자막: 당첨 가능성 대신 / 자금 중심 시장으로 변화 · 표정: `serious`)_
-
-</details>
-
-<details><summary>인스타 글(캡션) 보기</summary>
-
-```
-📌 공급은 늘었는데 청약은 반토막 난 이유
-2026년 청약시장 엇박자와 자금 중심 선별 투자 흐름
-
-✔️ 공급 12% 증가 속 청약은 33% 줄었다
-✔️ 분양가 상승과 대출 규제
-✔️ 지역별 미달률과 최고 경쟁률
-✔️ 내년 분양시장은 금리와 대출 규제가 좌우한다
-
-💬 메타아재 한마디: 자금 조달 계획부터 세워야 해
-🗞️ 출처: 조세금융신문 · 2026-12-11 / 서울신문 · 2026-10-06 / ETODAY · 2026-11-15
-※ 투자 권유가 아닌 정보 제공 목적입니다
-
-#메타아재 #부동산시장 #카드뉴스 #뉴스정리 #직방 #한국부동산원
-```
-
-</details>
-
----
-
-### 7. [수도권 청약] 마지막 청약, 전국 3432가구 공급
-
-- 기사: [[주간분양] 올해 마지막 청약 기회…전국 10곳서 3432가구 공급](https://www.msn.com/ko-kr/money/부동산/주간분양-올해-마지막-청약-기회-전국-10곳서-3432가구-공급/ar-AA2kip4V) · 데일리안 on MSN
-- 작성 모델: `gemini-3.5-flash-lite` · 기사 3건 / 본문 2182자
-- ⚠️ 확인 필요 2건: 기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요. / 3장 제목이 25자로 길다. 22자 이내로 줄인다.
-
-<p>
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261226/draft07_01.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261226/draft07_02.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261226/draft07_03.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261226/draft07_04.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261226/draft07_05.png" width="150">
-</p>
-
-▶ 릴스 대본 준비됨 (영상은 아직 안 만듦 — Actions → **릴스 만들기**)
-
-<details><summary>장별 제목 보기</summary>
-
-| 장 | 제목 |
-| --- | --- |
-| 1 | 마지막 청약, 전국 3432가구 공급 |
-| 2 | 12월 5주 전국 10곳서 올해 마지막 청약 |
-| 3 | 수도권 1698가구·비수도권 1734가구 공급 |
-| 4 | 영종·진주·청주 지역별 주요 단지 청약 |
-| 5 | 분양가상한제 적용 단지 중심 관심 집중 |
-
-</details>
-
-<details><summary>🎬 릴스 대본 보기</summary>
-
-- 헤드라인: 올해 마지막 청약 기회 / 전국 10곳서 3432가구 공급
-- 1. 올해 마지막 12월 5주 차 청약이 시작됐습니다.  _(자막: 올해 마지막 청약 시작 / 전국 10곳서 공급 · 표정: `happy`)_
-- 2. 전국 10개 단지에서 총 3432가구가 공급되는데요.  _(자막: 전국 10개 단지에서 / 총 3432가구 청약 · 표정: `thinking`)_
-- 3. 수도권은 1698가구, 비수도권은 1734가구가 나옵니다.  _(자막: 수도권 1698가구 / 비수도권 1734가구 · 표정: `smile`)_
-- 4. 인천 영종과 진주, 청주 등에서 청약 접수가 진행돼요.  _(자막: 영종·진주·청주 등 / 주요 지역 청약 진행 · 표정: `surprised`)_
-
-</details>
-
-<details><summary>인스타 글(캡션) 보기</summary>
-
-```
-📌 마지막 청약, 전국 3432가구 공급
-수도권과 지방에서 진행되는 연말 마지막 청약 일정
-
-✔️ 12월 5주 전국 10곳서 올해 마지막 청약
-✔️ 수도권 1698가구·비수도권 1734가구 공급
-✔️ 영종·진주·청주 지역별 주요 단지 청약
-✔️ 분양가상한제 적용 단지 중심 관심 집중
-
-💬 메타아재 한마디: 올해 마지막 청약 시장의 최종 성적이 발표된다
-🗞️ 출처: 데일리안 · 2026-12-24 / 연합뉴스 · 2026-12-26 / 한국금융신문 · 2026-12-24
-※ 투자 권유가 아닌 정보 제공 목적입니다
-📷 사진: Batcheller, Tryphosa Bates, 1878- / Public domain / Wikimedia Commons
-
-#메타아재 #부동산 #카드뉴스 #뉴스정리 #리얼투데이 #자이에스앤디
-```
-
-</details>
-
----
-
-### 8. [부동산 분양] 분양 단지 조회수 2.5배 급증
-
-- 기사: [집품 내 분양 단지 평균 조회수 147.7% 증가… 상위 3곳 쏠림 뚜렷](https://economist.co.kr/article/view/ecn202612230028) · 이코노미스트
-- 작성 모델: `gemini-3.8-flash` · 기사 3건 / 본문 4649자
-- ⚠️ 확인 필요 2건: '3곳'이(가) 2장과 3장에 반복된다. 한 장에만 쓰고 다른 장은 새 정보로 바꾼다. / 4장 bullet '집품 누적 가입 중개사무소 수는 1월 대비 133.4% 증가'이 33자로 길다. 28자 
-
-<p>
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261226/draft08_01.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261226/draft08_02.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261226/draft08_03.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261226/draft08_04.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261226/draft08_05.png" width="150">
-</p>
-
-▶ 릴스 대본 준비됨 (영상은 아직 안 만듦 — Actions → **릴스 만들기**)
-
-<details><summary>장별 제목 보기</summary>
-
-| 장 | 제목 |
-| --- | --- |
-| 1 | 분양 단지 조회수 2.5배 급증 |
-| 2 | 청약 열기에 조회수 폭증 |
-| 3 | 무순위 줍줍과 거주 후기 확인 |
-| 4 | 플랫폼 통계로 본 청약 시장 |
-| 5 | 공급 조건과 거주 환경 비교 |
-
-</details>
-
-<details><summary>🎬 릴스 대본 보기</summary>
-
-- 헤드라인: 분양 단지 조회수 2.5배 급증 / 상위 3곳 쏠림과 무순위 청약 열풍
-- 1. 부동산 플랫폼 집품에서 분양 단지 평균 조회수가 147.7% 급증했습니다.  _(자막: 집품 분양 단지 조회수 / 147.7% 급증 · 표정: `surprised`)_
-- 2. 조회수 상위 3곳이 나머지 단지 평균의 14.6배에 달하며 쏠림이 뚜렷했는데요.  _(자막: 상위 3곳에 쏠림 뚜렷 / 나머지 평균의 14.6배 · 표정: `thinking`)_
-- 3. 알고 보니 상위 3곳 모두 무순위나 임의공급을 진행한 단지들이었습니다.  _(자막: 상위 3곳 모두 / 무순위·임의공급 진행 · 표정: `serious`)_
-- 4. 실제로 세종시 수루배마을1단지 무순위 청약에는 1만1292명이 몰렸습니다.  _(자막: 수루배마을1단지 1가구 / 1만1292명 몰려 · 표정: `surprised`)_
-- 5. 이 때문에 공고문 외에도 실거주 후기를 검토하는 수요가 급증했습니다.  _(자막: 공고문 외에 / 실거주 후기 검토 급증 · 표정: `smile`)_
-
-</details>
-
-<details><summary>인스타 글(캡션) 보기</summary>
-
-```
-📌 분양 단지 조회수 2.5배 급증
-집품 분석서 상위 3곳 쏠림과 무순위 청약 열풍 확인
-
-✔️ 청약 열기에 조회수 폭증
-✔️ 무순위 줍줍과 거주 후기 확인
-✔️ 플랫폼 통계로 본 청약 시장
-✔️ 공급 조건과 거주 환경 비교
-
-💬 메타아재 한마디: 분양 쏠림일수록 현장 실거주 정보 검토가 핵심이다
-🗞️ 출처: 이코노미스트 · 2026-12-26 / 신아일보 · 2026-12-22 / beSUCCESS · 2026-12-21
-※ 투자 권유가 아닌 정보 제공 목적입니다
-📷 사진: TheSanFranRacer / CC BY-SA 4.0 / Wikimedia Commons
-📷 사진: Vincent van Zeijst / CC BY-SA 4.0 / Wikimedia Commons
-📷 사진: Minseong Kim / CC BY-SA 4.0 / Wikimedia Commons
-📷 사진: Jpbarrass / Public domain / Wikimedia Commons
-
-#메타아재 #부동산 #카드뉴스 #뉴스정리 #넥스트그라운드 #집품
-```
-
-</details>
-
----
-
-### 9. [부동산 분양] 올해 마지막 분양
-
-- 기사: [올해 12월 마지막 분양…전국 3432가구 청약](https://dealsite.co.kr/articles/175325) · 딜사이트
-- 작성 모델: `gemini-3.5-flash-lite` · 기사 3건 / 본문 2294자
-- ⚠️ 확인 필요 3건: 기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요. / 4장 role이 '양측 입장'인데 입장 대비(A ▸ / B ▸)가 없다. 대비할 당사자가 없으면 role을  / '10곳'이(가) 2장과 5장에 반복된다. 한 장에만 쓰고 다른 장은 새 정보로 바꾼다.
-
-<p>
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261226/draft09_01.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261226/draft09_02.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261226/draft09_03.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261226/draft09_04.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261226/draft09_05.png" width="150">
-</p>
-
-▶ 릴스 대본 준비됨 (영상은 아직 안 만듦 — Actions → **릴스 만들기**)
-
-<details><summary>장별 제목 보기</summary>
-
-| 장 | 제목 |
-| --- | --- |
-| 1 | 올해 마지막 분양 |
-| 2 | 올해 마지막 주 3432가구 청약 |
-| 3 | 수도권과 지방 주요 단지 청약 |
-| 4 | 숫자로 보기 |
-| 5 | 당첨자 발표 9곳과 정당계약 10곳 |
-
-</details>
-
-<details><summary>🎬 릴스 대본 보기</summary>
-
-- 헤드라인: 올해 마지막 12월 분양 / 전국 3432가구 청약 돌입
-- 1. 올해 마지막 주에 전국에서 총 3432가구의 청약 접수가 시작됐습니다.  _(자막: 올해 마지막 주 / 전국 3432가구 청약 · 표정: `happy`)_
-- 2. 이번 청약은 전국 10곳에서 진행되며 수도권에서는 5개 단지가 공급됩니다.  _(자막: 전국 10곳 청약 진행 / 수도권 5개 단지 공급 · 표정: `thinking`)_
-- 3. 특히 29일에는 영종 에테르 자이르네와 엘리프 진주 등의 1순위 접수가 진행돼요.  _(자막: 영종 에테르 자이르네 / 엘리프 진주 1순위 접수 · 표정: `smile`)_
-- 4. 이 밖에도 당첨자 발표 9곳과 정당계약 10곳의 일정이 함께 진행됩니다.  _(자막: 당첨자 발표 9곳 / 정당계약 10곳 진행 · 표정: `serious`)_
-
-</details>
-
-<details><summary>인스타 글(캡션) 보기</summary>
-
-```
-📌 올해 마지막 분양
-전국 3432가구 청약 돌입
-
-✔️ 올해 마지막 주 3432가구 청약
-✔️ 수도권과 지방 주요 단지 청약
-✔️ 숫자로 보기
-✔️ 당첨자 발표 9곳과 정당계약 10곳
-
-💬 메타아재 한마디: 올해 마지막 청약 일정 꼼꼼히 챙기자
-🗞️ 출처: 딜사이트 · 2026-12-26 / 연합뉴스 · 2026-12-26
-※ 투자 권유가 아닌 정보 제공 목적입니다
-📷 사진: TheSanFranRacer / CC BY-SA 4.0 / Wikimedia Commons
-📷 사진: Wilfredo Rodríguez (Wilfredor) / CC0 / Wikimedia Commons
-
-#메타아재 #부동산 #카드뉴스 #뉴스정리 #리얼투데이 #자이에스앤디
-```
-
-</details>
-
----
-
-### 10. [KBO] 노시환 한화 복귀와 페어차일드 영입
-
-- 기사: ['1년 10억' 한화와 '전격 계약' 진짜 이유 → KBO 최강 외야진 탄생하나](https://www.mt.co.kr/sports/2026/12/26/2026122514592968044) · 머니투데이
-- 작성 모델: `gemini-3.5-flash-lite` · 기사 2건 / 본문 4975자
+- 작성 모델: `gemini-3.5-flash-lite` · 기사 2건 / 본문 10331자
 - ⚠️ 확인 필요 1건: 기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요.
 
 <p>
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261226/draft10_01.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261226/draft10_02.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261226/draft10_03.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261226/draft10_04.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261226/draft10_05.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261227/draft05_01.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261227/draft05_02.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261227/draft05_03.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261227/draft05_04.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261227/draft05_05.png" width="150">
 </p>
 
 ▶ 릴스 대본 준비됨 (영상은 아직 안 만듦 — Actions → **릴스 만들기**)
@@ -608,41 +292,354 @@ AI 투자 열풍과 견조한 소비가 이끈 경제 질주
 
 | 장 | 제목 |
 | --- | --- |
-| 1 | 노시환 한화 복귀와 페어차일드 영입 |
-| 2 | 노시환 MLB 계약 무산, 한화로 복귀 |
-| 3 | 직장폐쇄 앞둔 MLB와 계약 불발 |
-| 4 | 노시환 통산 성적과 페어차일드 계약 |
-| 5 | 한화 이글스 외야진 재편과 전망 |
+| 1 | 공급은 늘었는데 청약은 줄었다 |
+| 2 | 물량 늘었지만 청약 접수는 33% 급감 |
+| 3 | 강남권 공급 급감과 대출 규제 영향 |
+| 4 | 지역별 엇갈린 성적과 자금 중심 시장 |
+| 5 | 내년 분양시장 가를 핵심 변수들 |
 
 </details>
 
 <details><summary>🎬 릴스 대본 보기</summary>
 
-- 헤드라인: 노시환 307억 한화 복귀 / 페어차일드 10억 영입
-- 1. 메이저리그 도전에 나섰던 노시환 선수가 끝내 오퍼를 받지 못하고 한화로 복귀했습니다.  _(자막: 노시환 선수 / 한화로 복귀 · 표정: `thinking`)_
-- 2. 이 때문에 포스팅 마감 시한을 넘기며 11년 최대 307억 원 계약이 그대로 발동됐습니다.  _(자막: 11년 최대 307억 원 / 계약 발동 · 표정: `serious`)_
-- 3. 당시 MLB는 직장폐쇄 가능성으로 대형 영입이 정체되면서 계약이 불발됐습니다.  _(자막: MLB 직장폐쇄 / 계약 불발 · 표정: `worried`)_
-- 4. 결국 한화는 외야수 페어차일드까지 80만 달러, 약 10억 7000만 원에 영입했습니다.  _(자막: 페어차일드 영입 / 약 10억 7000만 원 · 표정: `happy`)_
-- 5. 이로써 문현빈, 페어차일드, 강백호로 이어지는 외야진이 새롭게 구축됐습니다.  _(자막: 새로운 외야진 구축 / 전력 강화 · 표정: `smile`)_
+- 헤드라인: 수도권 공급 늘었는데 / 청약 접수는 33% 급감
+- 1. 올해 수도권 일반공급은 늘었지만 1순위 청약 접수는 크게 줄었습니다.  _(자막: 일반공급 늘었지만 / 청약 접수 33% 급감 · 표정: `thinking`)_
+- 2. 특히 강남 3구 일반분양 물량이 크게 줄어들었는데요.  _(자막: 강남 3구 분양 물량 / 크게 줄어들었어요 · 표정: `serious`)_
+- 3. 여기에 분양가 상승과 대출 규제가 겹쳐 자금 부담이 커졌습니다.  _(자막: 분양가 상승과 대출 규제 / 자금 부담 커져 · 표정: `worried`)_
+- 4. 결국 입지와 분양가에 따라 지역별 성적이 엇갈리고 있습니다.  _(자막: 입지와 분양가 따라 / 지역별 성적 엇갈려 · 표정: `thinking`)_
+- 5. 이제는 상환 능력을 따지는 자금 중심 시장으로 변하고 있어요.  _(자막: 상환 능력 따지는 / 자금 중심 시장으로 · 표정: `serious`)_
 
 </details>
 
 <details><summary>인스타 글(캡션) 보기</summary>
 
 ```
-📌 노시환 한화 복귀와 페어차일드 영입
-메이저리그 도전 멈춘 노시환, 307억 계약 발동
+📌 공급은 늘었는데 청약은 줄었다
+2026년 수도권 아파트 분양시장 대변화
 
-✔️ 노시환 MLB 계약 무산, 한화로 복귀
-✔️ 직장폐쇄 앞둔 MLB와 계약 불발
-✔️ 노시환 통산 성적과 페어차일드 계약
-✔️ 한화 이글스 외야진 재편과 전망
+✔️ 물량 늘었지만 청약 접수는 33% 급감
+✔️ 강남권 공급 급감과 대출 규제 영향
+✔️ 지역별 엇갈린 성적과 자금 중심 시장
+✔️ 내년 분양시장 가를 핵심 변수들
 
-💬 메타아재 한마디: 노시환 복귀로 한화 전력 안정
-🗞️ 출처: 머니투데이 · 위키트리 / 2026-12-01
+💬 메타아재 한마디: 청약도 이제 철저한 자금 계산이 필수인 시대!
+🗞️ 출처: 조세금융신문 · 2026-12-11 / ETODAY · 2026-11-15
+※ 투자 권유가 아닌 정보 제공 목적입니다
+📷 사진: TheSanFranRacer / CC BY-SA 4.0 / Wikimedia Commons
+📷 사진: 안우석 / CC BY-SA 3.0 / Wikimedia Commons
+
+#메타아재 #부동산 #카드뉴스 #뉴스정리 #직방 #한국부동산원청약홈
+```
+
+</details>
+
+---
+
+### 6. [수도권 청약] 서울은 31개월 만에 최저
+
+- 기사: [“서울은 청약 흥행, 경기는 미달되거나 쏠림”…11월 분양시장 ‘온도차’](https://www.msn.com/ko-kr/news/other/서울은-청약-흥행-경기는-미달되거나-쏠림-11월-분양시장-온도차/ar-AA2iEOOP) · 매일경제 on MSN
+- 작성 모델: `gemini-3.5-flash-lite` · 기사 3건 / 본문 3854자
+- ⚠️ 확인 필요 1건: 기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요.
+
+<p>
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261227/draft06_01.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261227/draft06_02.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261227/draft06_03.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261227/draft06_04.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261227/draft06_05.png" width="150">
+</p>
+
+▶ 릴스 대본 준비됨 (영상은 아직 안 만듦 — Actions → **릴스 만들기**)
+
+<details><summary>장별 제목 보기</summary>
+
+| 장 | 제목 |
+| --- | --- |
+| 1 | 서울은 31개월 만에 최저 |
+| 2 | 전국 아파트 10곳 중 6곳 1순위 미달 |
+| 3 | 금리 인상과 집값 둔화로 관망세 확산 |
+| 4 | 경기 청약 경쟁률 역대 최저 |
+| 5 | 내년 초까지 이어질 청약시장 관망세 |
+
+</details>
+
+<details><summary>🎬 릴스 대본 보기</summary>
+
+- 헤드라인: 수도권마저 얼어붙은 / 11월 아파트 청약시장
+- 1. 지난달 전국 아파트 10곳 중 6곳이 1순위 미달을 기록했습니다.  _(자막: 전국 아파트 10곳 중 6곳 / 1순위 미달 기록 · 표정: `serious`)_
+- 2. 전국 청약 경쟁률이 5.21대 1로 떨어진 가운데, 서울은 31개월 만에 최저치를 기록했어요.  _(자막: 전국 경쟁률 5.21대 1 / 서울은 31개월 만에 최저 · 표정: `thinking`)_
+- 3. 특히 경기의 청약 경쟁률은 1.65대 1로 조사 이래 가장 낮았습니다.  _(자막: 경기 청약 경쟁률 1.65대 1 / 조사 이래 가장 낮아 · 표정: `serious`)_
+- 4. 결국 올해 기준금리가 세 차례 오르고 집값 상승세가 둔화되면서 관망세가 확산된 건데요.  _(자막: 기준금리 세 차례 인상 / 집값 둔화로 관망세 확산 · 표정: `worried`)_
+- 5. 이런 미분양 증가 흐름은 내년 초까지 이어질 것으로 전망됩니다.  _(자막: 미분양 증가 흐름 / 내년 초까지 지속 전망 · 표정: `thinking`)_
+
+</details>
+
+<details><summary>인스타 글(캡션) 보기</summary>
+
+```
+📌 서울은 31개월 만에 최저
+수도권마저 얼어붙은 11월 분양시장
+
+✔️ 전국 아파트 10곳 중 6곳 1순위 미달
+✔️ 금리 인상과 집값 둔화로 관망세 확산
+✔️ 경기 청약 경쟁률 역대 최저
+✔️ 내년 초까지 이어질 청약시장 관망세
+
+💬 메타아재 한마디: 금리 부담에 수도권도 얼어붙었다오
+🗞️ 출처: 파이낸셜뉴스 · 2026-12-18 / 더팩트 · 2026-12-18
+※ 투자 권유가 아닌 정보 제공 목적입니다
+📷 사진: TheSanFranRacer / CC BY-SA 4.0 / Wikimedia Commons
+📷 사진: Mostly1 / Public domain / Wikimedia Commons
+
+#메타아재 #부동산경제 #카드뉴스 #뉴스정리 #리얼하우스 #국토교통부
+```
+
+</details>
+
+---
+
+### 7. [수도권 청약] 경기 청약 2대 1 붕괴
+
+- 기사: [수도권 청약시장도 식었다…경기 2대 1 붕괴·서울 31개월 만에 최저](https://www.etoday.co.kr/news/view/2662620) · 이투데이
+- 작성 모델: `gemini-3.5-flash-lite` · 기사 3건 / 본문 9367자
+- ⚠️ 확인 필요 1건: 기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요.
+
+<p>
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261227/draft07_01.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261227/draft07_02.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261227/draft07_03.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261227/draft07_04.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261227/draft07_05.png" width="150">
+</p>
+
+▶ 릴스 대본 준비됨 (영상은 아직 안 만듦 — Actions → **릴스 만들기**)
+
+<details><summary>장별 제목 보기</summary>
+
+| 장 | 제목 |
+| --- | --- |
+| 1 | 경기 청약 2대 1 붕괴 |
+| 2 | 전국 청약 단지 절반 이상이 미달 |
+| 3 | 금리 인상 여파에 17개월째 한 자릿수 |
+| 4 | 대출 부담 커진 실수요와 분양시장 |
+| 5 | 내년 초까지 이어질 청약 관망세 |
+
+</details>
+
+<details><summary>🎬 릴스 대본 보기</summary>
+
+- 헤드라인: 경기 청약 2대 1 붕괴 / 서울은 31개월 만에 최저
+- 1. 11월 전국 아파트 1순위 평균 경쟁률이 5.21대 1을 기록했습니다.  _(자막: 11월 전국 청약 경쟁률 / 5.21대 1 기록 · 표정: `serious`)_
+- 2. 그런데 수도권인 경기 지역은 경쟁률이 1.65대 1로 떨어져 사상 처음 2대 1 아래로 무너졌습니다.  _(자막: 경기 지역 경쟁률 1.65대 1 / 사상 첫 2대 1 붕괴 · 표정: `surprised`)_
+- 3. 서울 역시 평균 69.02대 1로 둔화하며 31개월 만에 최저치를 기록했습니다.  _(자막: 서울 평균 69.02대 1 / 31개월 만에 최저 · 표정: `thinking`)_
+- 4. 이 때문에 전국 모집공고 단지의 58.6퍼센트가 모집 가구 수를 채우지 못하고 미달됐습니다.  _(자막: 전국 모집 단지 중 / 58.6%가 미달 · 표정: `worried`)_
+- 5. 결국 올해 기준금리가 세 차례 오른 여파로 실수요자들이 청약 시장에서 관망세를 택하고 있습니다.  _(자막: 올해 기준금리 3회 인상 / 이어지는 청약 관망세 · 표정: `serious`)_
+
+</details>
+
+<details><summary>인스타 글(캡션) 보기</summary>
+
+```
+📌 경기 청약 2대 1 붕괴
+서울마저 31개월 만에 최저치 기록한 이유는
+
+✔️ 전국 청약 단지 절반 이상이 미달
+✔️ 금리 인상 여파에 17개월째 한 자릿수
+✔️ 대출 부담 커진 실수요와 분양시장
+✔️ 내년 초까지 이어질 청약 관망세
+
+💬 메타아재 한마디: 금리 인상과 대출 부담에 청약시장 얼어붙어
+🗞️ 출처: ETODAY · 2026-12-18 / M이코노미뉴스 · 2026-12-18
 ※ 투자 권유가 아닌 정보 제공 목적입니다
 
-#메타아재 #증권경제 #카드뉴스 #뉴스정리 #한화이글스 #노시환
+#메타아재 #부동산 #카드뉴스 #뉴스정리 #리얼하우스 #한국부동산원청약홈
+```
+
+</details>
+
+---
+
+### 8. [부동산 분양] 10대 건설사 분양 목표 65% 그쳐
+
+- 기사: [10대 건설사 분양 목표 65% 그쳐…내년 공급도 ‘안갯속’](https://www.dt.co.kr/article/12102482) · 디지털타임스
+- 작성 모델: `gemini-3.5-flash-lite` · 기사 1건 / 본문 1738자
+- ⚠️ 확인 필요 1건: 기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요.
+
+<p>
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261227/draft08_01.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261227/draft08_02.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261227/draft08_03.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261227/draft08_04.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261227/draft08_05.png" width="150">
+</p>
+
+▶ 릴스 대본 준비됨 (영상은 아직 안 만듦 — Actions → **릴스 만들기**)
+
+<details><summary>장별 제목 보기</summary>
+
+| 장 | 제목 |
+| --- | --- |
+| 1 | 10대 건설사 분양 목표 65% 그쳐 |
+| 2 | 올해 계획 대비 공급률 3년째 하락 |
+| 3 | 공사비 상승과 각종 규제로 미뤄져 |
+| 4 | 대형사 내년 물량 확대와 주요 계획 |
+| 5 | 분양가 상승 압박과 시장 활기 한계 |
+
+</details>
+
+<details><summary>🎬 릴스 대본 보기</summary>
+
+- 헤드라인: 10대 건설사 분양 목표 / 65% 그쳐…내년 공급도 안갯속
+- 1. 10대 건설사의 올해 분양 물량이 당초 계획한 13만 가구의 65.5% 수준에 그쳤습니다.  _(자막: 10대 건설사 올해 분양 / 계획의 65.5% 그쳐 · 표정: `serious`)_
+- 2. 공급률은 3년째 하락하고 있는데, 2020년 대비 올해 9월 건설공사비 지수가 39.5%나 급등했습니다.  _(자막: 3년째 하락하는 공급률 / 건설공사비 39.5% 급등 · 표정: `thinking`)_
+- 3. 여기에 이주비 대출 제한과 조합원 지위양도 제한 규정까지 겹치면서 민간 분양이 크게 위축됐습니다.  _(자막: 대출 제한과 각종 규제 / 민간 분양 시장 위축 · 표정: `worried`)_
+- 4. 결국 같은 공사를 해도 더 비싼 값에 팔아야 하는 구조라 분양가 올라갈 가능성이 큽니다.  _(자막: 더 비싼 값에 팔아야 / 분양가 상승 가능성 · 표정: `serious`)_
+- 5. 이 때문에 전문가들은 내년에도 분양시장이 활기를 띠거나 공급이 대폭 늘어나긴 어렵다고 봅니다.  _(자막: 내년에도 공급 대폭 / 증가 기대는 힘든 시점 · 표정: `thinking`)_
+
+</details>
+
+<details><summary>인스타 글(캡션) 보기</summary>
+
+```
+📌 10대 건설사 분양 목표 65% 그쳐
+공사비 상승과 규제에 내년 공급도 안갯속
+
+✔️ 올해 계획 대비 공급률 3년째 하락
+✔️ 공사비 상승과 각종 규제로 미뤄져
+✔️ 대형사 내년 물량 확대와 주요 계획
+✔️ 분양가 상승 압박과 시장 활기 한계
+
+💬 메타아재 한마디: 공사비와 규제가 풀리지 않으면 공급 가뭄은 계속된다
+🗞️ 출처: 디지털타임스 · 2026-12-27
+※ 투자 권유가 아닌 정보 제공 목적입니다
+
+#메타아재 #부동산 #카드뉴스 #뉴스정리 #디지털타임스 #부동산R114
+```
+
+</details>
+
+---
+
+### 9. [부동산 분양] 내년 민간아파트 18만6천호 분양
+
+- 기사: [내년 전국 민간아파트 분양 18만6천호…올해보다 3.5% 감소](https://www.yna.co.kr/view/AKR20261226048400003) · 연합뉴스
+- 작성 모델: `gemini-3.5-flash-lite` · 기사 3건 / 본문 6686자
+- ⚠️ 확인 필요 1건: 기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요.
+
+<p>
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261227/draft09_01.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261227/draft09_02.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261227/draft09_03.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261227/draft09_04.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261227/draft09_05.png" width="150">
+</p>
+
+▶ 릴스 대본 준비됨 (영상은 아직 안 만듦 — Actions → **릴스 만들기**)
+
+<details><summary>장별 제목 보기</summary>
+
+| 장 | 제목 |
+| --- | --- |
+| 1 | 내년 민간아파트 18만6천호 분양 |
+| 2 | 100대 건설사 내년 분양 18만6천가구 |
+| 3 | 과거 평균에 못 미치는 공급 수준 |
+| 4 | 금리 인상과 정비사업 쏠림 현상 |
+| 5 | 분양 계획이 실제 공급으로 이어질까 |
+
+</details>
+
+<details><summary>🎬 릴스 대본 보기</summary>
+
+- 헤드라인: 내년 민간분양 18만 가구 / 올해보다 3.5% 줄어 공급 가뭄
+- 1. 내년 100대 건설사의 전국 민간 아파트 분양이 18만 6천여 가구에 그칩니다.  _(자막: 내년 민간 아파트 분양 / 18만 6,461가구 그쳐 · 표정: `surprised`)_
+- 2. 올해 실적보다 3.5% 줄었고 과거 5년 연평균 실적의 70%에도 못 미쳐요.  _(자막: 올해보다 3.5% 감소 / 과거 평균 70% 미만 · 표정: `thinking`)_
+- 3. 그런데 전체 물량의 53.5%가 수도권이고, 재개발·재건축 비중이 절반을 넘습니다.  _(자막: 수도권 비중 53.5% / 정비사업만 55.8% · 표정: `serious`)_
+- 4. 특히 서울은 전체 분양 물량 가운데 무려 87.8%가 정비사업에 집중됐습니다.  _(자막: 서울 분양 물량 중 / 87.8%가 재개발·재건축 · 표정: `worried`)_
+- 5. 결국 기준금리가 연 3.25%까지 오른 데다 대출 규제로 실제 공급은 바뀔 수 있습니다.  _(자막: 기준금리 연 3.25% / 실제 분양 변동 가능성 · 표정: `serious`)_
+
+</details>
+
+<details><summary>인스타 글(캡션) 보기</summary>
+
+```
+📌 내년 민간아파트 18만6천호 분양
+올해보다 3.5% 줄고 수도권·정비사업에 집중
+
+✔️ 100대 건설사 내년 분양 18만6천가구
+✔️ 과거 평균에 못 미치는 공급 수준
+✔️ 금리 인상과 정비사업 쏠림 현상
+✔️ 분양 계획이 실제 공급으로 이어질까
+
+💬 메타아재 한마디: 금리와 대출 규제 속 실제 공급을 지켜보자
+🗞️ 출처: 연합뉴스 · 2026-12-27 / 조선비즈 · 2026-12-27
+※ 투자 권유가 아닌 정보 제공 목적입니다
+📷 사진: TheSanFranRacer / CC BY-SA 4.0 / Wikimedia Commons
+📷 사진: Unknown author Unknown author or not pro / Public domain / Wikimedia Commons
+📷 사진: Mostly1 / Public domain / Wikimedia Commons
+
+#메타아재 #부동산경제 #카드뉴스 #뉴스정리 #연합뉴스 #부동산114
+```
+
+</details>
+
+---
+
+### 10. [KBO] KIA 퇴출 위즈덤, 한신행
+
+- 기사: [35홈런 치고도 KIA서 퇴출, 그런데 일본행… 美도 우려 "공격 생산성 떨어졌었어, KBO리그서 삼진율 29.2%"](https://www.msn.com/ko-kr/sports/baseball/35홈런-치고도-kia서-퇴출-그런데-일본행-美도-우려-공격-생산성-떨어졌었어-kbo리그서-삼진율-29-2/ar-AA2koe9d) · SPOTV NEWS on MSN
+- 작성 모델: `gemini-3.5-flash-lite` · 기사 2건 / 본문 2389자
+- ⚠️ 확인 필요 1건: 기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요.
+
+<p>
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261227/draft10_01.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261227/draft10_02.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261227/draft10_03.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261227/draft10_04.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261227/draft10_05.png" width="150">
+</p>
+
+▶ 릴스 대본 준비됨 (영상은 아직 안 만듦 — Actions → **릴스 만들기**)
+
+<details><summary>장별 제목 보기</summary>
+
+| 장 | 제목 |
+| --- | --- |
+| 1 | KIA 퇴출 위즈덤, 한신행 |
+| 2 | 한신 타이거즈와 1년 계약 |
+| 3 | KIA 35홈런 뒤 미국 복귀 |
+| 4 | 삼진율과 계약 규모 수치 |
+| 5 | 아시아 양대 리그 기록 도전 |
+
+</details>
+
+<details><summary>🎬 릴스 대본 보기</summary>
+
+- 헤드라인: KIA서 35홈런 치고 퇴출 / 위즈덤, 일본 한신행
+- 1. KIA에서 35홈런을 치고도 퇴출당했던 패트릭 위즈덤이 일본 무대로 향했습니다.  _(자막: KIA서 35홈런 치고 퇴출 / 패트릭 위즈덤 일본행 · 표정: `surprised`)_
+- 2. 한신 타이거즈는 위즈덤과 1년 계약을 체결하고 등번호 26번을 달 예정이라고 발표했습니다.  _(자막: 한신 타이거즈 1년 계약 / 등번호 26번 확정 · 표정: `thinking`)_
+- 3. 하지만 미국 매체에서는 KBO리그 시절 삼진율이 29.2%에 달했다며 공격 생산성을 우려했습니다.  _(자막: KBO리그 삼진율 29.2% / 미국 매체 공격력 우려 · 표정: `worried`)_
+- 4. 결국 아시아 양대 리그에서 30홈런을 달성하는 기록을 세울지 관심이 모이고 있습니다.  _(자막: 양국 30홈런 기록 / 새로운 도전 시작 · 표정: `smile`)_
+
+</details>
+
+<details><summary>인스타 글(캡션) 보기</summary>
+
+```
+📌 KIA 퇴출 위즈덤, 한신행
+35홈런 치고도 떠났던 타자의 일본 무대 입성
+
+✔️ 한신 타이거즈와 1년 계약
+✔️ KIA 35홈런 뒤 미국 복귀
+✔️ 삼진율과 계약 규모 수치
+✔️ 아시아 양대 리그 기록 도전
+
+💬 메타아재 한마디: 타이거즈 인연 안에서 새 역사 쓸까
+🗞️ 출처: SPOTV NEWS on MSN · 2026-12-26 / 머니투데이 · 2026-12-26
+📷 사진: 百楽兎 / CC BY-SA 3.0 / Wikimedia Commons
+📷 사진: MyName ( Cacophony ) / CC BY-SA 3.0 / Wikimedia Commons
+📷 사진: 작자 미상 / Public domain / Wikimedia Commons
+
+#메타아재 #스포츠 #카드뉴스 #뉴스정리 #패트릭위즈덤 #한신타이거즈
 ```
 
 </details>

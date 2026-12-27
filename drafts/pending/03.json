@@ -1,111 +1,105 @@
 {
   "number": 3,
   "keyword": "AI",
-  "title": "[테크톡노트] 도대체 'RSI'가 뭐길래…스스로 진화하는 AI에 우려 증폭",
-  "source": "연합뉴스",
-  "link": "https://www.yna.co.kr/view/AKR20261224158100017",
-  "series_title": "스스로 진화하는 AI, 'RSI' 화두",
+  "title": "최시원, ‘탄핵 반대 대학생 행진’ AI 조작 사진 공유?",
+  "source": "미디어오늘 on MSN",
+  "link": "https://www.msn.com/ko-kr/news/other/최시원-탄핵-반대-대학생-행진-ai-조작-사진-공유/ar-AA2kmMtZ",
+  "series_title": "최시원 탄핵 반대 집회 사진 공유",
   "used_model": "gemini-3.5-flash-lite",
-  "article_count": 1,
-  "article_chars": 1689,
+  "article_count": 2,
+  "article_chars": 1075,
   "warnings": [
     "기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요."
   ],
   "card_titles": [
-    "스스로 진화하는 AI, 'RSI' 화두",
-    "AI가 AI 만드는 '재귀적 자기개선'",
-    "통제력 확보 나선 글로벌 AI 기업들",
-    "기술 발전 기대와 통제 우려 공존",
-    "인간의 통제권 유지가 향후 관건"
+    "최시원 탄핵 반대 집회 사진 공유",
+    "집회 사진 올렸다가 AI 워터마크 포착",
+    "실제 보도사진과 비교해보니",
+    "조작 의혹 해명과 최시원의 반응",
+    "게시물 교체로 일단락된 해프닝"
   ],
-  "caption": "📌 스스로 진화하는 AI, 'RSI' 화두\n기술 발전 기대와 함께 인간 통제 우려 증폭\n\n✔️ AI가 AI 만드는 '재귀적 자기개선'\n✔️ 통제력 확보 나선 글로벌 AI 기업들\n✔️ 기술 발전 기대와 통제 우려 공존\n✔️ 인간의 통제권 유지가 향후 관건\n\n💬 메타아재 한마디: 기술 발전만큼 통제권 유지도 중요해.\n🗞️ 출처: 연합뉴스 · 2026-12-26\n📷 사진: The wub / CC BY-SA 4.0 / Wikimedia Commons\n📷 사진: HaeB / CC BY-SA 4.0 / Wikimedia Commons\n📷 사진: Fumikas Sagisavas / CC0 / Wikimedia Commons\n\n#메타아재 #테크 #카드뉴스 #뉴스정리 #앤트로픽 #오픈AI",
+  "caption": "📌 최시원 탄핵 반대 집회 사진 공유\nAI 워터마크 논란에 보도사진으로 교체\n\n✔️ 집회 사진 올렸다가 AI 워터마크 포착\n✔️ 실제 보도사진과 비교해보니\n✔️ 조작 의혹 해명과 최시원의 반응\n✔️ 게시물 교체로 일단락된 해프닝\n\n💬 메타아재 한마디: AI 보정 기능이 불러온 작은 해프닝\n🗞️ 출처: 미디어오늘 · 2026-12-26 / 파이낸셜뉴스 · 2026-12-27\n📷 사진: Google / Public domain / Wikimedia Commons\n\n#메타아재 #사회 #카드뉴스 #뉴스정리 #최시원 #조희대",
   "reels": {
     "headline": [
-      "AI가 AI 만드는 'RSI'",
-      "인간 통제 우려 증폭"
+      "최시원 탄핵반대 집회",
+      "AI 워터마크 논란"
     ],
     "sentences": [
       {
-        "text": "최근 AI가 스스로 성능을 개선해 후속 AI를 개발하는 재귀적 자기개선, 즉 RSI 기술이 화두로 떠올랐습니다.",
+        "text": "가수 겸 배우 최시원이 대법원장 탄핵 반대 행진 사진을 공유했습니다.",
         "caption": [
-          "스스로 진화하는 AI",
-          "RSI 기술 화두"
+          "탄핵 반대 행진 사진 공유",
+          "최시원 SNS 게시물 논란"
         ],
         "emotion": "surprised",
-        "badge": "RSI 기술"
+        "badge": "탄핵 반대 행진"
       },
       {
-        "text": "이 기술은 AI 연구개발을 주도해서 초지능 등장 시기를 앞당길 수 있지만 인간 통제 우려도 함께 커지고 있습니다.",
+        "text": "그런데 사진 하단에서 구글 제미나이 AI 워터마크가 발견됐습니다.",
         "caption": [
-          "초지능 등장 앞당겨",
-          "인간 통제 우려"
+          "사진 하단에서 포착된",
+          "구글 제미나이 워터마크"
         ],
         "emotion": "thinking",
-        "badge": "초지능"
+        "badge": "AI 워터마크"
       },
       {
-        "text": "실제로 구글 딥마인드의 알파 이볼브가 대표적 사례로 꼽히며 발전 속도가 매우 빠릅니다.",
+        "text": "이 때문에 인파를 합성한 게 아니냐는 조작 의혹이 불거졌습니다.",
         "caption": [
-          "구글 딥마인드",
-          "알파 이볼브 공개"
+          "인파를 합성한 것일까?",
+          "일각에서 조작 의혹 제기"
         ],
         "emotion": "serious",
-        "badge": "알파 이볼브"
+        "badge": "조작 의혹"
       },
       {
-        "text": "이 때문에 지난 14일 오픈AI는 완전한 RSI를 추구하지 않는다고 발표했고, 앤트로픽도 속도 제한 실험 결과를 공개했습니다.",
+        "text": "알고 보니 밝기와 선명도만 보정한 실제 사진으로 밝혀졌습니다.",
         "caption": [
-          "오픈AI · 앤트로픽",
-          "통제력 확보 나서"
+          "밝기만 보정한 실제 사진",
+          "인파 조작은 없었습니다"
         ],
-        "emotion": "worried",
-        "badge": "안전성 대응"
+        "emotion": "smile",
+        "badge": "실제 사진"
       },
       {
-        "text": "결국 AI가 스스로 개발을 주도하는 시대에 인간의 통제권을 어떻게 유지할지가 향후 핵심 관건입니다.",
+        "text": "결국 최시원은 게시물을 내려 실제 보도사진으로 교체했습니다.",
         "caption": [
-          "인간의 통제권 유지",
-          "향후 핵심 관건"
+          "보도사진으로 교체하며",
+          "일단락된 해프닝"
         ],
-        "emotion": "serious",
-        "badge": "통제권 유지"
+        "emotion": "thinking",
+        "badge": "보도사진 교체"
       }
     ],
-    "credit": "자료: 연합뉴스",
+    "credit": "자료: 미디어오늘 on MSN",
     "source": "ai",
     "used_model": "gemini-3.5-flash-lite",
     "backgrounds": [
-      "cards/20261226/draft03_bg1.jpg",
-      "cards/20261226/draft03_bg2.jpg",
-      "cards/20261226/draft03_bg3.jpg"
-    ],
-    "video_path": "reels/20261226/draft03.mp4",
-    "video_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261226/draft03.mp4",
-    "cover_path": "reels/20261226/draft03_cover.jpg",
-    "cover_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261226/draft03_cover.jpg",
-    "duration": 33.23,
-    "rendered_at": "2026-12-26T12:22:52+09:00"
+      "cards/20261227/draft03_bg1.jpg",
+      "cards/20261227/draft03_bg2.jpg",
+      "cards/20261227/draft03_bg3.jpg"
+    ]
   },
   "alt_texts": [
-    "스스로 진화하는 AI, 'RSI' 화두.",
-    "AI가 AI 만드는 '재귀적 자기개선'. AI가 성능을 개선해 후속 AI를 개발하는 과정 / 연구개발 주도해 초지능 등장 시기 앞당길 전망 / 구글 딥마인드의 알파 이볼브가 대표적 사례",
-    "통제력 확보 나선 글로벌 AI 기업들. 14일 오픈AI, 완전한 RSI 추구 안 한다고 발표 / 21일 앤트로픽, 14일간 속도 제한 실험 결과 공개 / AI 발전 속도 추월에 따른 안전성 우려 대응",
-    "기술 발전 기대와 통제 우려 공존. 개발 속도 획기적으로 앞당길 수 있는 기술 존재 / 인간의 안전성 검증 능력을 추월할 가능성 제기 / 연구 내용 이해하고 발전 방향 결정해야 한다는 지적",
-    "인간의 통제권 유지가 향후 관건. AI가 스스로 개발 주도하는 시대 도래 가능 / 발전 과정에 대한 인간의 통제권 유지 필요 / 향후 연구 자동화와 안전성 대책 병행 전망"
+    "최시원 탄핵 반대 집회 사진 공유.",
+    "집회 사진 올렸다가 AI 워터마크 포착. 24일 최시원이 대법원장 탄핵 반대 행진 사진 공유 / 사진 하단에 구글 제미나이 AI 워터마크가 표시됨 / 인파를 합성한 것이 아닌 보정 과정에서 생긴 흔적",
+    "실제 보도사진과 비교해보니. 23일 신촌에서 국회까지 탄핵 반대 행진 진행 / 24일 최시원이 해당 행진 사진을 SNS에 게시 / 보도사진과 대조해 인파 조작이 없음을 확인",
+    "조작 의혹 해명과 최시원의 반응. 일각 ▸ 다리 사진과 인파 규모를 두고 조작 주장 / 업계 ▸ 밝기와 선명도만 보정한 실제 사진이라고 설명 / 최시원 ▸ AI가 실제와 구별하기 어렵다며 소감 밝힘",
+    "게시물 교체로 일단락된 해프닝. 최시원이 기존 게시물을 내려 보도사진으로 교체 / 주최 측 추산 8500명이 참여한 행진 사진 재게시 / 생성형 AI 기술 발전과 이미지 판별에 대한 경각심"
   ],
   "image_paths": [
-    "cards/20261226/draft03_01.png",
-    "cards/20261226/draft03_02.png",
-    "cards/20261226/draft03_03.png",
-    "cards/20261226/draft03_04.png",
-    "cards/20261226/draft03_05.png"
+    "cards/20261227/draft03_01.png",
+    "cards/20261227/draft03_02.png",
+    "cards/20261227/draft03_03.png",
+    "cards/20261227/draft03_04.png",
+    "cards/20261227/draft03_05.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261226/draft03_01.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261226/draft03_02.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261226/draft03_03.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261226/draft03_04.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261226/draft03_05.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261227/draft03_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261227/draft03_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261227/draft03_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261227/draft03_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261227/draft03_05.png"
   ],
-  "created_at": "2026-12-26T11:04:22+09:00"
+  "created_at": "2026-12-27T10:19:36+09:00"
 }

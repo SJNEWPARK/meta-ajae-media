@@ -1,105 +1,96 @@
 {
   "number": 10,
   "keyword": "KBO",
-  "title": "'1년 10억' 한화와 '전격 계약' 진짜 이유 → KBO 최강 외야진 탄생하나",
-  "source": "머니투데이",
-  "link": "https://www.mt.co.kr/sports/2026/12/26/2026122514592968044",
-  "series_title": "노시환 한화 복귀와 페어차일드 영입",
+  "title": "35홈런 치고도 KIA서 퇴출, 그런데 일본행… 美도 우려 \"공격 생산성 떨어졌었어, KBO리그서 삼진율 29.2%\"",
+  "source": "SPOTV NEWS on MSN",
+  "link": "https://www.msn.com/ko-kr/sports/baseball/35홈런-치고도-kia서-퇴출-그런데-일본행-美도-우려-공격-생산성-떨어졌었어-kbo리그서-삼진율-29-2/ar-AA2koe9d",
+  "series_title": "KIA 퇴출 위즈덤, 한신행",
   "used_model": "gemini-3.5-flash-lite",
   "article_count": 2,
-  "article_chars": 4975,
+  "article_chars": 2389,
   "warnings": [
     "기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요."
   ],
   "card_titles": [
-    "노시환 한화 복귀와 페어차일드 영입",
-    "노시환 MLB 계약 무산, 한화로 복귀",
-    "직장폐쇄 앞둔 MLB와 계약 불발",
-    "노시환 통산 성적과 페어차일드 계약",
-    "한화 이글스 외야진 재편과 전망"
+    "KIA 퇴출 위즈덤, 한신행",
+    "한신 타이거즈와 1년 계약",
+    "KIA 35홈런 뒤 미국 복귀",
+    "삼진율과 계약 규모 수치",
+    "아시아 양대 리그 기록 도전"
   ],
-  "caption": "📌 노시환 한화 복귀와 페어차일드 영입\n메이저리그 도전 멈춘 노시환, 307억 계약 발동\n\n✔️ 노시환 MLB 계약 무산, 한화로 복귀\n✔️ 직장폐쇄 앞둔 MLB와 계약 불발\n✔️ 노시환 통산 성적과 페어차일드 계약\n✔️ 한화 이글스 외야진 재편과 전망\n\n💬 메타아재 한마디: 노시환 복귀로 한화 전력 안정\n🗞️ 출처: 머니투데이 · 위키트리 / 2026-12-01\n※ 투자 권유가 아닌 정보 제공 목적입니다\n\n#메타아재 #증권경제 #카드뉴스 #뉴스정리 #한화이글스 #노시환",
+  "caption": "📌 KIA 퇴출 위즈덤, 한신행\n35홈런 치고도 떠났던 타자의 일본 무대 입성\n\n✔️ 한신 타이거즈와 1년 계약\n✔️ KIA 35홈런 뒤 미국 복귀\n✔️ 삼진율과 계약 규모 수치\n✔️ 아시아 양대 리그 기록 도전\n\n💬 메타아재 한마디: 타이거즈 인연 안에서 새 역사 쓸까\n🗞️ 출처: SPOTV NEWS on MSN · 2026-12-26 / 머니투데이 · 2026-12-26\n📷 사진: 百楽兎 / CC BY-SA 3.0 / Wikimedia Commons\n📷 사진: MyName ( Cacophony ) / CC BY-SA 3.0 / Wikimedia Commons\n📷 사진: 작자 미상 / Public domain / Wikimedia Commons\n\n#메타아재 #스포츠 #카드뉴스 #뉴스정리 #패트릭위즈덤 #한신타이거즈",
   "reels": {
     "headline": [
-      "노시환 307억 한화 복귀",
-      "페어차일드 10억 영입"
+      "KIA서 35홈런 치고 퇴출",
+      "위즈덤, 일본 한신행"
     ],
     "sentences": [
       {
-        "text": "메이저리그 도전에 나섰던 노시환 선수가 끝내 오퍼를 받지 못하고 한화로 복귀했습니다.",
+        "text": "KIA에서 35홈런을 치고도 퇴출당했던 패트릭 위즈덤이 일본 무대로 향했습니다.",
         "caption": [
-          "노시환 선수",
-          "한화로 복귀"
+          "KIA서 35홈런 치고 퇴출",
+          "패트릭 위즈덤 일본행"
+        ],
+        "emotion": "surprised",
+        "badge": "35홈런"
+      },
+      {
+        "text": "한신 타이거즈는 위즈덤과 1년 계약을 체결하고 등번호 26번을 달 예정이라고 발표했습니다.",
+        "caption": [
+          "한신 타이거즈 1년 계약",
+          "등번호 26번 확정"
         ],
         "emotion": "thinking",
-        "badge": "한화 복귀"
+        "badge": "1년 계약"
       },
       {
-        "text": "이 때문에 포스팅 마감 시한을 넘기며 11년 최대 307억 원 계약이 그대로 발동됐습니다.",
+        "text": "하지만 미국 매체에서는 KBO리그 시절 삼진율이 29.2%에 달했다며 공격 생산성을 우려했습니다.",
         "caption": [
-          "11년 최대 307억 원",
-          "계약 발동"
-        ],
-        "emotion": "serious",
-        "badge": "307억 원"
-      },
-      {
-        "text": "당시 MLB는 직장폐쇄 가능성으로 대형 영입이 정체되면서 계약이 불발됐습니다.",
-        "caption": [
-          "MLB 직장폐쇄",
-          "계약 불발"
+          "KBO리그 삼진율 29.2%",
+          "미국 매체 공격력 우려"
         ],
         "emotion": "worried",
-        "badge": "직장폐쇄 임박"
+        "badge": "삼진율 29.2%"
       },
       {
-        "text": "결국 한화는 외야수 페어차일드까지 80만 달러, 약 10억 7000만 원에 영입했습니다.",
+        "text": "결국 아시아 양대 리그에서 30홈런을 달성하는 기록을 세울지 관심이 모이고 있습니다.",
         "caption": [
-          "페어차일드 영입",
-          "약 10억 7000만 원"
-        ],
-        "emotion": "happy",
-        "badge": "80만 달러"
-      },
-      {
-        "text": "이로써 문현빈, 페어차일드, 강백호로 이어지는 외야진이 새롭게 구축됐습니다.",
-        "caption": [
-          "새로운 외야진 구축",
-          "전력 강화"
+          "양국 30홈런 기록",
+          "새로운 도전 시작"
         ],
         "emotion": "smile",
-        "badge": "외야진 재편"
+        "badge": "양국 30홈런"
       }
     ],
-    "credit": "자료: 머니투데이",
+    "credit": "자료: SPOTV NEWS on MSN",
     "source": "ai",
     "used_model": "gemini-3.5-flash-lite",
     "backgrounds": [
-      "cards/20261226/draft10_bg1.jpg",
-      "cards/20261226/draft10_bg2.jpg",
-      "cards/20261226/draft10_bg3.jpg"
+      "cards/20261227/draft10_bg1.jpg",
+      "cards/20261227/draft10_bg2.jpg",
+      "cards/20261227/draft10_bg3.jpg"
     ]
   },
   "alt_texts": [
-    "노시환 한화 복귀와 페어차일드 영입.",
-    "노시환 MLB 계약 무산, 한화로 복귀. 노시환이 MLB 구단과 계약 없이 KBO 복귀 / 포스팅 마감 시한까지 오퍼는 끝내 나타나지 않음 / 한화와 맺은 11년 최대 307억 원 비FA 계약 발동",
-    "직장폐쇄 앞둔 MLB와 계약 불발. MLB 사무국과 선수노조 협상 평행선으로 직장폐쇄 임박 / 각 구단이 대형 FA 선수 영입에 집중하며 포스팅 정체 / 사토 테루아키 등 경쟁 내야수들은 일찌감치 컵스행",
-    "노시환 통산 성적과 페어차일드 계약. 노시환은 KBO 통산 957경기 타율 2할6푼7리 기록 / 한화가 외야수 페어차일드를 총액 80만 달러에 영입 / 페어차일드 계약은 한화 환산 약 10억 7000만원 규모",
-    "한화 이글스 외야진 재편과 전망. 페어차일드가 중견수로 합류해 수비 안정성 강화 / 문현빈, 페어차일드, 강백호로 이어지는 외야진 구축 / 노시환의 잔류로 한화는 타선 전력 누수 방지"
+    "KIA 퇴출 위즈덤, 한신행.",
+    "한신 타이거즈와 1년 계약. 한신, 위즈덤과 2027시즌 계약 체결 공식 발표 / 등번호 26번을 달고 일본프로야구 무대 누빌 예정 / 미국 메이저리그와 KIA 거쳐 일본행 확정",
+    "KIA 35홈런 뒤 미국 복귀. 2025시즌 KIA에서 35홈런 기록하고도 퇴출 / 낮은 타율과 삼진 문제로 한 시즌 만에 미국 복귀 / 시애틀 매리너스 거쳐 다시 아시아 무대 선택",
+    "삼진율과 계약 규모 수치. KBO리그 시즌 중 위즈덤의 삼진율 29.2% 기록 / KIA 시절 계약금과 연봉 포함 총액 100만 달러 / 한신 타이거즈와 체결한 계약 기간은 1년",
+    "아시아 양대 리그 기록 도전. 한신에서 30홈런 치면 역대 5번째 양국 30홈런 / 타이론 우즈·이승엽·이대호 뒤를 이을지 주목 / 타이거즈 유니폼 입고 양국 30홈런 두 번째 기록 도전"
   ],
   "image_paths": [
-    "cards/20261226/draft10_01.png",
-    "cards/20261226/draft10_02.png",
-    "cards/20261226/draft10_03.png",
-    "cards/20261226/draft10_04.png",
-    "cards/20261226/draft10_05.png"
+    "cards/20261227/draft10_01.png",
+    "cards/20261227/draft10_02.png",
+    "cards/20261227/draft10_03.png",
+    "cards/20261227/draft10_04.png",
+    "cards/20261227/draft10_05.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261226/draft10_01.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261226/draft10_02.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261226/draft10_03.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261226/draft10_04.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261226/draft10_05.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261227/draft10_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261227/draft10_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261227/draft10_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261227/draft10_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261227/draft10_05.png"
   ],
-  "created_at": "2026-12-26T11:16:55+09:00"
+  "created_at": "2026-12-27T10:33:35+09:00"
 }

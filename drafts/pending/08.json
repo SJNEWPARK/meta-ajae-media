@@ -1,106 +1,105 @@
 {
   "number": 8,
   "keyword": "부동산 분양",
-  "title": "집품 내 분양 단지 평균 조회수 147.7% 증가… 상위 3곳 쏠림 뚜렷",
-  "source": "이코노미스트",
-  "link": "https://economist.co.kr/article/view/ecn202612230028",
-  "series_title": "분양 단지 조회수 2.5배 급증",
-  "used_model": "gemini-3.8-flash",
-  "article_count": 3,
-  "article_chars": 4649,
+  "title": "10대 건설사 분양 목표 65% 그쳐…내년 공급도 ‘안갯속’",
+  "source": "디지털타임스",
+  "link": "https://www.dt.co.kr/article/12102482",
+  "series_title": "10대 건설사 분양 목표 65% 그쳐",
+  "used_model": "gemini-3.5-flash-lite",
+  "article_count": 1,
+  "article_chars": 1738,
   "warnings": [
-    "'3곳'이(가) 2장과 3장에 반복된다. 한 장에만 쓰고 다른 장은 새 정보로 바꾼다.",
-    "4장 bullet '집품 누적 가입 중개사무소 수는 1월 대비 133.4% 증가'이 33자로 길다. 28자 이내로 줄인다."
+    "기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요."
   ],
   "card_titles": [
-    "분양 단지 조회수 2.5배 급증",
-    "청약 열기에 조회수 폭증",
-    "무순위 줍줍과 거주 후기 확인",
-    "플랫폼 통계로 본 청약 시장",
-    "공급 조건과 거주 환경 비교"
+    "10대 건설사 분양 목표 65% 그쳐",
+    "올해 계획 대비 공급률 3년째 하락",
+    "공사비 상승과 각종 규제로 미뤄져",
+    "대형사 내년 물량 확대와 주요 계획",
+    "분양가 상승 압박과 시장 활기 한계"
   ],
-  "caption": "📌 분양 단지 조회수 2.5배 급증\n집품 분석서 상위 3곳 쏠림과 무순위 청약 열풍 확인\n\n✔️ 청약 열기에 조회수 폭증\n✔️ 무순위 줍줍과 거주 후기 확인\n✔️ 플랫폼 통계로 본 청약 시장\n✔️ 공급 조건과 거주 환경 비교\n\n💬 메타아재 한마디: 분양 쏠림일수록 현장 실거주 정보 검토가 핵심이다\n🗞️ 출처: 이코노미스트 · 2026-12-26 / 신아일보 · 2026-12-22 / beSUCCESS · 2026-12-21\n※ 투자 권유가 아닌 정보 제공 목적입니다\n📷 사진: TheSanFranRacer / CC BY-SA 4.0 / Wikimedia Commons\n📷 사진: Vincent van Zeijst / CC BY-SA 4.0 / Wikimedia Commons\n📷 사진: Minseong Kim / CC BY-SA 4.0 / Wikimedia Commons\n📷 사진: Jpbarrass / Public domain / Wikimedia Commons\n\n#메타아재 #부동산 #카드뉴스 #뉴스정리 #넥스트그라운드 #집품",
+  "caption": "📌 10대 건설사 분양 목표 65% 그쳐\n공사비 상승과 규제에 내년 공급도 안갯속\n\n✔️ 올해 계획 대비 공급률 3년째 하락\n✔️ 공사비 상승과 각종 규제로 미뤄져\n✔️ 대형사 내년 물량 확대와 주요 계획\n✔️ 분양가 상승 압박과 시장 활기 한계\n\n💬 메타아재 한마디: 공사비와 규제가 풀리지 않으면 공급 가뭄은 계속된다\n🗞️ 출처: 디지털타임스 · 2026-12-27\n※ 투자 권유가 아닌 정보 제공 목적입니다\n\n#메타아재 #부동산 #카드뉴스 #뉴스정리 #디지털타임스 #부동산R114",
   "reels": {
     "headline": [
-      "분양 단지 조회수 2.5배 급증",
-      "상위 3곳 쏠림과 무순위 청약 열풍"
+      "10대 건설사 분양 목표",
+      "65% 그쳐…내년 공급도 안갯속"
     ],
     "sentences": [
       {
-        "text": "부동산 플랫폼 집품에서 분양 단지 평균 조회수가 147.7% 급증했습니다.",
+        "text": "10대 건설사의 올해 분양 물량이 당초 계획한 13만 가구의 65.5% 수준에 그쳤습니다.",
         "caption": [
-          "집품 분양 단지 조회수",
-          "147.7% 급증"
-        ],
-        "emotion": "surprised",
-        "badge": "147.7% 증가"
-      },
-      {
-        "text": "조회수 상위 3곳이 나머지 단지 평균의 14.6배에 달하며 쏠림이 뚜렷했는데요.",
-        "caption": [
-          "상위 3곳에 쏠림 뚜렷",
-          "나머지 평균의 14.6배"
-        ],
-        "emotion": "thinking",
-        "badge": "14.6배 차이"
-      },
-      {
-        "text": "알고 보니 상위 3곳 모두 무순위나 임의공급을 진행한 단지들이었습니다.",
-        "caption": [
-          "상위 3곳 모두",
-          "무순위·임의공급 진행"
+          "10대 건설사 올해 분양",
+          "계획의 65.5% 그쳐"
         ],
         "emotion": "serious",
-        "badge": "무순위 열풍"
+        "badge": "65.5% 달성"
       },
       {
-        "text": "실제로 세종시 수루배마을1단지 무순위 청약에는 1만1292명이 몰렸습니다.",
+        "text": "공급률은 3년째 하락하고 있는데, 2020년 대비 올해 9월 건설공사비 지수가 39.5%나 급등했습니다.",
         "caption": [
-          "수루배마을1단지 1가구",
-          "1만1292명 몰려"
+          "3년째 하락하는 공급률",
+          "건설공사비 39.5% 급등"
         ],
-        "emotion": "surprised",
-        "badge": "1만1292명"
+        "emotion": "thinking",
+        "badge": "공사비 39.5%↑"
       },
       {
-        "text": "이 때문에 공고문 외에도 실거주 후기를 검토하는 수요가 급증했습니다.",
+        "text": "여기에 이주비 대출 제한과 조합원 지위양도 제한 규정까지 겹치면서 민간 분양이 크게 위축됐습니다.",
         "caption": [
-          "공고문 외에",
-          "실거주 후기 검토 급증"
+          "대출 제한과 각종 규제",
+          "민간 분양 시장 위축"
         ],
-        "emotion": "smile",
-        "badge": "실거주 후기"
+        "emotion": "worried",
+        "badge": "규제 겹쳐"
+      },
+      {
+        "text": "결국 같은 공사를 해도 더 비싼 값에 팔아야 하는 구조라 분양가 올라갈 가능성이 큽니다.",
+        "caption": [
+          "더 비싼 값에 팔아야",
+          "분양가 상승 가능성"
+        ],
+        "emotion": "serious",
+        "badge": "분양가 상승"
+      },
+      {
+        "text": "이 때문에 전문가들은 내년에도 분양시장이 활기를 띠거나 공급이 대폭 늘어나긴 어렵다고 봅니다.",
+        "caption": [
+          "내년에도 공급 대폭",
+          "증가 기대는 힘든 시점"
+        ],
+        "emotion": "thinking",
+        "badge": "내년 공급도 안갯속"
       }
     ],
-    "credit": "자료: 이코노미스트",
+    "credit": "자료: 디지털타임스",
     "source": "ai",
     "used_model": "gemini-3.5-flash-lite",
     "backgrounds": [
-      "cards/20261226/draft08_bg1.jpg",
-      "cards/20261226/draft08_bg2.jpg",
-      "cards/20261226/draft08_bg3.jpg"
+      "cards/20261227/draft08_bg1.jpg",
+      "cards/20261227/draft08_bg2.jpg",
+      "cards/20261227/draft08_bg3.jpg"
     ]
   },
   "alt_texts": [
-    "분양 단지 조회수 2.5배 급증.",
-    "청약 열기에 조회수 폭증. 집품 내 분양 단지 평균 조회수 147.7% 급증 / 상위 3곳 평균 조회수 나머지 단지의 14.6배 / 조회수 1위는 인천 연수구 더샵송도마리나베이",
-    "무순위 줍줍과 거주 후기 확인. 상위 3곳 모두 무순위나 임의공급 진행 단지로 확인 / 수루배마을1단지 1가구 청약에 1만1292명 몰려 / 공고 외에 실거주자 후기와 주변 환경 검토 수요 급증",
-    "플랫폼 통계로 본 청약 시장. 더샵송도마리나베이 무순위 경쟁률은 173대 1 / 디에트르 더 리체Ⅱ 임의공급 경쟁률은 19.2대 1 / 집품 누적 가입 중개사무소 수는 1월 대비 133.4% 증가",
-    "공급 조건과 거주 환경 비교. 단지 공급 조건과 분양 일정 상세 내역 점검 필요 / 공고문 외에 인근 실거주자 생활 후기 검토 필수 / 월간 이용자 230만명 분석 데이터 기반 쏠림 지속 관찰"
+    "10대 건설사 분양 목표 65% 그쳐.",
+    "올해 계획 대비 공급률 3년째 하락. 시공능력평가 10대 시공사 올해 분양 물량 8만5344가구 / 당초 계획한 13만가구의 65.5% 수준에 머물러 / 건설사 10곳 중 GS건설만 109.6%로 목표 달성",
+    "공사비 상승과 각종 규제로 미뤄져. 2020년 대비 올해 9월 건설공사비 지수 39.5% 급등 / 이주비 대출 제한과 조합원 지위양도 제한 규제 겹쳐 / 재건축초과이익환수 부담금 부과로 민간 분양 위축",
+    "대형사 내년 물량 확대와 주요 계획. 현대건설은 내년에 2만7882가구 공급하겠다는 계획 제시 / 롯데건설은 신월곡1 등 1만7000가구 분양 추진 예정 / 전문가는 공사비 상승 지속으로 공급 증가 회의적 전망",
+    "분양가 상승 압박과 시장 활기 한계. 더 비싼 값에 팔아야 하는 구조로 분양가 올라갈 가능성 / 민간 정비사업 위축으로 분양시장 활기 띠기 어려운 상황 / 전문가 지적대로 내년 공급 대폭 증가 기대는 힘든 시점"
   ],
   "image_paths": [
-    "cards/20261226/draft08_01.png",
-    "cards/20261226/draft08_02.png",
-    "cards/20261226/draft08_03.png",
-    "cards/20261226/draft08_04.png",
-    "cards/20261226/draft08_05.png"
+    "cards/20261227/draft08_01.png",
+    "cards/20261227/draft08_02.png",
+    "cards/20261227/draft08_03.png",
+    "cards/20261227/draft08_04.png",
+    "cards/20261227/draft08_05.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261226/draft08_01.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261226/draft08_02.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261226/draft08_03.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261226/draft08_04.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261226/draft08_05.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261227/draft08_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261227/draft08_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261227/draft08_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261227/draft08_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261227/draft08_05.png"
   ],
-  "created_at": "2026-12-26T11:15:34+09:00"
+  "created_at": "2026-12-27T10:29:41+09:00"
 }

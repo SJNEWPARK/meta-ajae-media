@@ -78,7 +78,13 @@
       "cards/20261227/draft03_bg1.jpg",
       "cards/20261227/draft03_bg2.jpg",
       "cards/20261227/draft03_bg3.jpg"
-    ]
+    ],
+    "video_path": "reels/20261227/draft03.mp4",
+    "video_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261227/draft03.mp4",
+    "cover_path": "reels/20261227/draft03_cover.jpg",
+    "cover_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261227/draft03_cover.jpg",
+    "duration": 19.9,
+    "rendered_at": "2026-12-27T11:51:39+09:00"
   },
   "alt_texts": [
     "최시원 탄핵 반대 집회 사진 공유.",

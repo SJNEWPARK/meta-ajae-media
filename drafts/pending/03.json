@@ -1,111 +1,103 @@
 {
   "number": 3,
   "keyword": "AI",
-  "title": "최시원, ‘탄핵 반대 대학생 행진’ AI 조작 사진 공유?",
-  "source": "미디어오늘 on MSN",
-  "link": "https://www.msn.com/ko-kr/news/other/최시원-탄핵-반대-대학생-행진-ai-조작-사진-공유/ar-AA2kmMtZ",
-  "series_title": "최시원 탄핵 반대 집회 사진 공유",
-  "used_model": "gemini-3.5-flash-lite",
-  "article_count": 2,
-  "article_chars": 1075,
-  "warnings": [
-    "기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요."
-  ],
+  "title": "AI 일상화·개인 취향 중시…내년 사회문화 트렌드 7",
+  "source": "뉴시스",
+  "link": "https://www.newsis.com/view/NISX20261228_0003925557",
+  "series_title": "빅데이터 5억건이 가리킨 2027년",
+  "used_model": "gemini-3.8-flash",
+  "article_count": 3,
+  "article_chars": 10432,
+  "warnings": [],
   "card_titles": [
-    "최시원 탄핵 반대 집회 사진 공유",
-    "집회 사진 올렸다가 AI 워터마크 포착",
-    "실제 보도사진과 비교해보니",
-    "조작 의혹 해명과 최시원의 반응",
-    "게시물 교체로 일단락된 해프닝"
+    "빅데이터 5억건이 가리킨 2027년",
+    "삶의 기준 다시 쓰는 7대 흐름",
+    "기술 범람에 인간의 검증 부각",
+    "지갑 닫고 현금흐름 챙긴다",
+    "골목과 반찬 찾는 외국인 관광"
   ],
-  "caption": "📌 최시원 탄핵 반대 집회 사진 공유\nAI 워터마크 논란에 보도사진으로 교체\n\n✔️ 집회 사진 올렸다가 AI 워터마크 포착\n✔️ 실제 보도사진과 비교해보니\n✔️ 조작 의혹 해명과 최시원의 반응\n✔️ 게시물 교체로 일단락된 해프닝\n\n💬 메타아재 한마디: AI 보정 기능이 불러온 작은 해프닝\n🗞️ 출처: 미디어오늘 · 2026-12-26 / 파이낸셜뉴스 · 2026-12-27\n📷 사진: Google / Public domain / Wikimedia Commons\n\n#메타아재 #사회 #카드뉴스 #뉴스정리 #최시원 #조희대",
+  "caption": "📌 빅데이터 5억건이 가리킨 2027년\n문체부가 새 사회문화 흐름을 발표했다\n\n✔️ 삶의 기준 다시 쓰는 7대 흐름\n✔️ 기술 범람에 인간의 검증 부각\n✔️ 지갑 닫고 현금흐름 챙긴다\n✔️ 골목과 반찬 찾는 외국인 관광\n\n💬 메타아재 한마디: 화려한 유행보다 일상과 실속을 택한 사회\n🗞️ 출처: 뉴시스 · 2026-12-28 / 청년일보 · 2026-12-28\n📷 사진: Minseong Kim / CC BY-SA 4.0 / Wikimedia Commons\n📷 사진: Jouasse / CC BY-SA 4.0 / Wikimedia Commons\n\n#메타아재 #사회 #카드뉴스 #뉴스정리 #문화체육관광부국민소통실 #이정은디지털소통관",
   "reels": {
     "headline": [
-      "최시원 탄핵반대 집회",
-      "AI 워터마크 논란"
+      "빅데이터 5억 건 분석",
+      "2027년 7대 사회문화 흐름"
     ],
     "sentences": [
       {
-        "text": "가수 겸 배우 최시원이 대법원장 탄핵 반대 행진 사진을 공유했습니다.",
+        "text": "문체부가 빅데이터 5억 100만여 건을 분석해 2027년을 이끌 7대 사회문화 흐름을 내놓았습니다.",
         "caption": [
-          "탄핵 반대 행진 사진 공유",
-          "최시원 SNS 게시물 논란"
+          "빅데이터 5억 100만 건 분석",
+          "2027년 7대 사회문화 흐름 발표"
         ],
         "emotion": "surprised",
-        "badge": "탄핵 반대 행진"
+        "badge": "5억 100만 건"
       },
       {
-        "text": "그런데 사진 하단에서 구글 제미나이 AI 워터마크가 발견됐습니다.",
+        "text": "인공지능 일상화로 관련 언급이 57.8% 늘었고, 결과물 검증을 요구하는 판단 키워드는 183.2% 폭증했어요.",
         "caption": [
-          "사진 하단에서 포착된",
-          "구글 제미나이 워터마크"
+          "AI 언급 57.8% 증가",
+          "'판단' 키워드는 183.2% 폭증"
         ],
         "emotion": "thinking",
-        "badge": "AI 워터마크"
+        "badge": "AI와 판단"
       },
       {
-        "text": "이 때문에 인파를 합성한 게 아니냐는 조작 의혹이 불거졌습니다.",
+        "text": "이 때문에 경제생활 언급량이 66.6% 늘며 1위를 차지했고 실용성 키워드는 무려 369.5% 급증했습니다.",
         "caption": [
-          "인파를 합성한 것일까?",
-          "일각에서 조작 의혹 제기"
+          "경제생활 언급 66.6% 늘어 1위",
+          "소비 '실용성' 369.5% 급증"
         ],
         "emotion": "serious",
-        "badge": "조작 의혹"
+        "badge": "실용성 369%"
       },
       {
-        "text": "알고 보니 밝기와 선명도만 보정한 실제 사진으로 밝혀졌습니다.",
+        "text": "외국인 관광에서는 동선 키워드와 함께 기본 반찬 언급량이 251.3% 증가하며 생활문화가 조명받았죠.",
         "caption": [
-          "밝기만 보정한 실제 사진",
-          "인파 조작은 없었습니다"
+          "생활문화 조명한 외국인 관광",
+          "'기본 반찬' 언급 251.3% 증가"
+        ],
+        "emotion": "happy",
+        "badge": "골목과 반찬"
+      },
+      {
+        "text": "문체부는 다양해진 국민의 가치관과 목소리에 귀 기울여 공감과 소통을 강화하겠다고 밝혔습니다.",
+        "caption": [
+          "국민 관심과 가치관 다양화",
+          "공감과 소통 강화 약속"
         ],
         "emotion": "smile",
-        "badge": "실제 사진"
-      },
-      {
-        "text": "결국 최시원은 게시물을 내려 실제 보도사진으로 교체했습니다.",
-        "caption": [
-          "보도사진으로 교체하며",
-          "일단락된 해프닝"
-        ],
-        "emotion": "thinking",
-        "badge": "보도사진 교체"
+        "badge": "문체부 발표"
       }
     ],
-    "credit": "자료: 미디어오늘 on MSN",
+    "credit": "자료: 뉴시스",
     "source": "ai",
-    "used_model": "gemini-3.5-flash-lite",
+    "used_model": "gemini-3.8-flash",
     "backgrounds": [
-      "cards/20261227/draft03_bg1.jpg",
-      "cards/20261227/draft03_bg2.jpg",
-      "cards/20261227/draft03_bg3.jpg"
-    ],
-    "video_path": "reels/20261227/draft03.mp4",
-    "video_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261227/draft03.mp4",
-    "cover_path": "reels/20261227/draft03_cover.jpg",
-    "cover_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261227/draft03_cover.jpg",
-    "duration": 19.9,
-    "rendered_at": "2026-12-27T11:51:39+09:00"
+      "cards/20261228/draft03_bg1.jpg",
+      "cards/20261228/draft03_bg2.jpg",
+      "cards/20261228/draft03_bg3.jpg"
+    ]
   },
   "alt_texts": [
-    "최시원 탄핵 반대 집회 사진 공유.",
-    "집회 사진 올렸다가 AI 워터마크 포착. 24일 최시원이 대법원장 탄핵 반대 행진 사진 공유 / 사진 하단에 구글 제미나이 AI 워터마크가 표시됨 / 인파를 합성한 것이 아닌 보정 과정에서 생긴 흔적",
-    "실제 보도사진과 비교해보니. 23일 신촌에서 국회까지 탄핵 반대 행진 진행 / 24일 최시원이 해당 행진 사진을 SNS에 게시 / 보도사진과 대조해 인파 조작이 없음을 확인",
-    "조작 의혹 해명과 최시원의 반응. 일각 ▸ 다리 사진과 인파 규모를 두고 조작 주장 / 업계 ▸ 밝기와 선명도만 보정한 실제 사진이라고 설명 / 최시원 ▸ AI가 실제와 구별하기 어렵다며 소감 밝힘",
-    "게시물 교체로 일단락된 해프닝. 최시원이 기존 게시물을 내려 보도사진으로 교체 / 주최 측 추산 8500명이 참여한 행진 사진 재게시 / 생성형 AI 기술 발전과 이미지 판별에 대한 경각심"
+    "빅데이터 5억건이 가리킨 2027년.",
+    "삶의 기준 다시 쓰는 7대 흐름. 문체부, 11개월 치 빅데이터 분석 발표 / 881개 핵심어로 2027년 흐름 도출 / 인공지능과 실용 경제생활을 최우선 제시",
+    "기술 범람에 인간의 검증 부각. AI 일상화로 전년 대비 언급 57.8% 급증 / 결과물 검증 요구로 판단 키워드 183.2% 폭증 / 기술 활용 능력보다 책임지는 전문성이 핵심",
+    "지갑 닫고 현금흐름 챙긴다. 경제생활 언급량 66.6% 늘어 전체 1위 / 합리적 소비 추구로 실용성 키워드 369.5% 급증 / 자산 관리 관심 커지며 현금흐름 언급 111.2% 증가",
+    "골목과 반찬 찾는 외국인 관광. 기본 반찬 언급 251.3% 늘며 생활문화 조명 / 동선 관련 키워드 223.9% 증가로 골목 상권 연결 / 개인화된 관계 속 사회적 돌봄 체계 분담 요구 증가"
   ],
   "image_paths": [
-    "cards/20261227/draft03_01.png",
-    "cards/20261227/draft03_02.png",
-    "cards/20261227/draft03_03.png",
-    "cards/20261227/draft03_04.png",
-    "cards/20261227/draft03_05.png"
+    "cards/20261228/draft03_01.png",
+    "cards/20261228/draft03_02.png",
+    "cards/20261228/draft03_03.png",
+    "cards/20261228/draft03_04.png",
+    "cards/20261228/draft03_05.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261227/draft03_01.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261227/draft03_02.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261227/draft03_03.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261227/draft03_04.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261227/draft03_05.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261228/draft03_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261228/draft03_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261228/draft03_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261228/draft03_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261228/draft03_05.png"
   ],
-  "created_at": "2026-12-27T10:19:36+09:00"
+  "created_at": "2026-12-28T10:58:22+09:00"
 }

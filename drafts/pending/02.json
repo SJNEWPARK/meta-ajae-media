@@ -1,111 +1,106 @@
 {
   "number": 2,
   "keyword": "경제",
-  "title": "[경제읽기] 미중 무역휴전 연장…뉴욕증시, 연말 산타랠리 재개",
-  "source": "연합뉴스TV on MSN",
-  "link": "https://www.msn.com/ko-kr/money/경제/경제읽기-미중-무역휴전-연장-뉴욕증시-연말-산타랠리-재개/vi-AA2keFoY",
-  "series_title": "미중 무역휴전 연장에 뉴욕증시 산타랠리",
-  "used_model": "gemini-3.5-flash-lite",
-  "article_count": 3,
-  "article_chars": 12204,
+  "title": "AI와 소비로 질주한 美 경제…3년 만에 최고의 분기 '4.3% 성장'",
+  "source": "한국경제",
+  "link": "https://www.hankyung.com/article/202612239223i",
+  "series_title": "미국 3분기 GDP 4.3% 성장, 3년 만에 최고",
+  "used_model": "gemini-3.1-flash-lite",
+  "article_count": 2,
+  "article_chars": 2812,
   "warnings": [
-    "기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요."
+    "기본 모델이 붐벼서 gemini-3.1-flash-lite(으)로 대신 작성했어요.",
+    "1장(표지) 제목이 28자로 길다. 22자 이내로 줄인다."
   ],
   "card_titles": [
-    "미중 무역휴전 연장에 뉴욕증시 산타랠리",
-    "미중 무역휴전 6개월 연장으로 뉴욕증시 상승",
-    "관세 인하와 희토류 유예로 무역 갈등 진정",
-    "물가 오름세와 지수 상승으로 보는 시장 지표",
-    "금리와 반도체 규제 변동성"
+    "미국 3분기 GDP 4.3% 성장, 3년 만에 최고",
+    "미국 3분기 GDP 성장률 4.3%로 확정",
+    "AI 투자와 소비, 둔화 조짐 나타나",
+    "지표로 보는 미국 경제의 현재와 미래",
+    "금리 인상 압력과 성장 불확실성 확인 필요"
   ],
-  "caption": "📌 미중 무역휴전 연장에 뉴욕증시 산타랠리\n주요 지수 일제히 상승하며 2주 연속 주간 상승 확정\n\n✔️ 미중 무역휴전 6개월 연장으로 뉴욕증시 상승\n✔️ 관세 인하와 희토류 유예로 무역 갈등 진정\n✔️ 물가 오름세와 지수 상승으로 보는 시장 지표\n✔️ 금리와 반도체 규제 변동성\n\n💬 메타아재 한마디: 금리 인상 우려와 반도체 규제를 차분히 지켜보자\n🗞️ 출처: 뉴스핌 · 2026-12-25\n※ 투자 권유가 아닌 정보 제공 목적입니다\n📷 사진: Ajay Suresh / CC BY 4.0 / Wikimedia Commons\n📷 사진: Jeffrey Zeldman from Manhattan, USA / CC BY 2.0 / Wikimedia Commons\n\n#메타아재 #증권경제 #카드뉴스 #뉴스정리 #미국정부 #중국정부",
+  "caption": "📌 미국 3분기 GDP 4.3% 성장, 3년 만에 최고\nAI 투자와 소비가 이끈 고성장, 지속 가능할까?\n\n✔️ 미국 3분기 GDP 성장률 4.3%로 확정\n✔️ AI 투자와 소비, 둔화 조짐 나타나\n✔️ 지표로 보는 미국 경제의 현재와 미래\n✔️ 금리 인상 압력과 성장 불확실성 확인 필요\n\n💬 메타아재 한마디: 고성장 뒤 물가와 금리 변수를 살필 때입니다.\n🗞️ 출처: 한국경제 · 2026-12-23\n※ 투자 권유가 아닌 정보 제공 목적입니다\n📷 사진: IMarcoHerrera / CC BY-SA 4.0 / Wikimedia Commons\n\n#메타아재 #경제 #카드뉴스 #뉴스정리 #미국상무부경제분석국BEA",
   "reels": {
     "headline": [
-      "미중 무역휴전 6개월 연장",
-      "다우 5만 돌파·산타랠리 시작"
+      "미국 3분기 GDP 4.3%",
+      "3년 만에 최고 성장 기록"
     ],
     "sentences": [
       {
-        "text": "미중이 무역휴전을 6개월 연장하며 뉴욕증시에 산타랠리가 시작됐습니다.",
+        "text": "미국 상무부 경제분석국이 발표한 3분기 GDP 확정치가 4.3%를 기록했습니다.",
         "caption": [
-          "미중 무역휴전 6개월 연장",
-          "뉴욕증시 산타랠리 시작"
-        ],
-        "emotion": "happy",
-        "badge": "무역휴전 6개월"
-      },
-      {
-        "text": "중국의 희토류 통제 유예와 미국의 관세 인하 합의가 시장을 움직였습니다.",
-        "caption": [
-          "희토류 통제 유예하고",
-          "중국산 관세 낮추기로"
-        ],
-        "emotion": "thinking",
-        "badge": "관세 인하·희토류"
-      },
-      {
-        "text": "그래서 다우지수는 사상 처음 5만 선을 돌파하며 5만539.15로 올랐어요.",
-        "caption": [
-          "다우 5만539.15 마감",
-          "사상 첫 5만 선 돌파"
+          "미국 3분기 GDP",
+          "확정치 4.3% 기록"
         ],
         "emotion": "surprised",
-        "badge": "다우 5만 돌파"
+        "badge": "3분기 GDP 4.3%"
       },
       {
-        "text": "S&P500도 0.71% 오르며 주요 지수가 일제히 상승 마감했습니다.",
+        "text": "전 분기 2.2%와 비교하면 두 배 가까운 고성장세를 달성한 셈입니다.",
         "caption": [
-          "S&P500 0.71% 상승",
-          "주요 지수 일제히 상승"
+          "전 분기 2.2% 대비",
+          "두 배 가까운 성장"
         ],
-        "emotion": "smile",
-        "badge": "S&P500 0.71%"
+        "emotion": "thinking",
+        "badge": "전 분기 2.2%"
       },
       {
-        "text": "그런데 11월 근원 물가가 3.4% 오르고 금리 인상 확률도 85%에 달합니다.",
+        "text": "특히 AI 인프라 구축 열풍이 불면서 기업 장비 투자가 22%나 늘어났습니다.",
         "caption": [
-          "근원 물가 3.4% 상승",
-          "금리 인상 확률 85%"
+          "AI 인프라 열풍",
+          "기업 장비 투자 22%↑"
+        ],
+        "emotion": "happy",
+        "badge": "장비 투자 22%"
+      },
+      {
+        "text": "하지만 11월 개인소비지출 물가지수는 3.8% 상승하며 인플레이션 압력을 키웠습니다.",
+        "caption": [
+          "개인소비지출 물가지수",
+          "전년 대비 3.8% 상승"
+        ],
+        "emotion": "serious",
+        "badge": "물가지수 3.8%"
+      },
+      {
+        "text": "결국 연준의 추가 금리 인상 가능성과 함께 향후 경기 흐름을 계속 주시해야 합니다.",
+        "caption": [
+          "연준 추가 금리 인상",
+          "불확실성 점검 필요"
         ],
         "emotion": "worried",
-        "badge": "물가 3.4% 상승"
+        "badge": "금리 인상 압력"
       }
     ],
-    "credit": "자료: 연합뉴스TV on MSN",
+    "credit": "자료: 한국경제",
     "source": "ai",
-    "used_model": "gemini-3.8-flash",
+    "used_model": "gemini-3.5-flash-lite",
     "backgrounds": [
-      "cards/20261227/draft02_bg1.jpg",
-      "cards/20261227/draft02_bg2.jpg",
-      "cards/20261227/draft02_bg3.jpg"
-    ],
-    "video_path": "reels/20261227/draft02.mp4",
-    "video_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261227/draft02.mp4",
-    "cover_path": "reels/20261227/draft02_cover.jpg",
-    "cover_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261227/draft02_cover.jpg",
-    "duration": 26.54,
-    "rendered_at": "2026-12-27T11:50:21+09:00"
+      "cards/20261228/draft02_bg1.jpg",
+      "cards/20261228/draft02_bg2.jpg",
+      "cards/20261228/draft02_bg3.jpg"
+    ]
   },
   "alt_texts": [
-    "미중 무역휴전 연장에 뉴욕증시 산타랠리.",
-    "미중 무역휴전 6개월 연장으로 뉴욕증시 상승. 24일(현지시간) 조기 폐장일에 주요 지수 상승 / 무역휴전 6개월 연장 합의로 투자심리 회복 / S&P500은 0.71% 상승하며 거래 마감",
-    "관세 인하와 희토류 유예로 무역 갈등 진정. 중국 희토류 수출통제 유예와 미국의 관세 인하 / 완화된 반도체 수출 규정과 농산물 수출 허용 / 희토류 공급 차질 우려 해소로 관련주 급락",
-    "물가 오름세와 지수 상승으로 보는 시장 지표. 다우지수 5만539.15 기록하며 5만선 돌파 / 나스닥종합지수는 2만5187.15로 거래 마감 / 11월 근원 PCE 물가 3.4% 상승 기록",
-    "금리와 반도체 규제 변동성. 연준 1월 금리 인상 확률 85% 반영 / 반도체 수출통제법안을 둘러싼 갈등 / 저조한 거래량으로 작은 움직임 확대"
+    "미국 3분기 GDP 4.3% 성장, 3년 만에 최고.",
+    "미국 3분기 GDP 성장률 4.3%로 확정. 미국 상무부 경제분석국이 3분기 GDP 확정치 발표 / 전 분기 2.2% 대비 두 배 가까운 고성장세 달성 / AI 인프라 구축 열풍이 기업 장비 투자 22% 견인",
+    "AI 투자와 소비, 둔화 조짐 나타나. AI 기업 수익성 의문으로 기업 투자 증가세 둔화 / 세금 환급 효과 소멸과 주가 하락으로 소비 위축 / 데이터센터 건설을 향한 지역사회 반발도 제약 요소",
+    "지표로 보는 미국 경제의 현재와 미래. 11월 개인소비지출 물가지수 전년 대비 3.8% 상승 / 근원 개인소비지출 물가지수 3.4% 상승하며 시장 상회 / 4분기 GDP 성장률 전망치는 1.5%에서 2.4% 수준",
+    "금리 인상 압력과 성장 불확실성 확인 필요. AI 투자가 유발하는 수요 견인형 인플레이션 주시 / 연준의 추가 금리 인상 가능성과 정책 방향성 점검 / 개인소비지출 둔화에 따른 경기 흐름 변화 확인"
   ],
   "image_paths": [
-    "cards/20261227/draft02_01.png",
-    "cards/20261227/draft02_02.png",
-    "cards/20261227/draft02_03.png",
-    "cards/20261227/draft02_04.png",
-    "cards/20261227/draft02_05.png"
+    "cards/20261228/draft02_01.png",
+    "cards/20261228/draft02_02.png",
+    "cards/20261228/draft02_03.png",
+    "cards/20261228/draft02_04.png",
+    "cards/20261228/draft02_05.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261227/draft02_01.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261227/draft02_02.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261227/draft02_03.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261227/draft02_04.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261227/draft02_05.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261228/draft02_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261228/draft02_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261228/draft02_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261228/draft02_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261228/draft02_05.png"
   ],
-  "created_at": "2026-12-27T10:17:01+09:00"
+  "created_at": "2026-12-28T10:55:22+09:00"
 }

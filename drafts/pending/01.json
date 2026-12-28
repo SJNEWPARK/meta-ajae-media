@@ -4,108 +4,93 @@
   "title": "오세훈, 한은 지방 이전에 \"경제수도 서울이라면서 중앙은행은 빼나\"",
   "source": "뉴스1",
   "link": "https://www.news1.kr/local/moi/6393704",
-  "series_title": "한은 지방 이전 추진에 오세훈 시장 반발",
+  "series_title": "오세훈 시장, 한은 이전에 반대",
   "used_model": "gemini-3.5-flash-lite",
   "article_count": 3,
-  "article_chars": 6959,
+  "article_chars": 5967,
   "warnings": [
     "기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요."
   ],
   "card_titles": [
-    "한은 지방 이전 추진에 오세훈 시장 반발",
-    "한은 지방 이전 추진에 명단 제외 촉구",
-    "경제수도 약속 석 달 만에 이전 논란",
-    "정부의 이전 강행과 총재들의 반대",
-    "경제수도 공약 신뢰 타격과 향후 일정"
+    "오세훈 시장, 한은 이전에 반대",
+    "23일 발표 앞두고 한은 지방 이전 추진",
+    "경제수도 약속 석 달 만에 핵심 흔들려",
+    "정부와 서울시의 팽팽한 대립",
+    "새 본점 1조 원과 최소 8년 소요되는 과제"
   ],
-  "caption": "📌 한은 지방 이전 추진에 오세훈 시장 반발\n23일 공공기관 이전 발표 명단에서 제외 촉구\n\n✔️ 한은 지방 이전 추진에 명단 제외 촉구\n✔️ 경제수도 약속 석 달 만에 이전 논란\n✔️ 정부의 이전 강행과 총재들의 반대\n✔️ 경제수도 공약 신뢰 타격과 향후 일정\n\n💬 메타아재 한마디: 중앙은행 이전을 두고 갈등이 커지고 있다.\n🗞️ 출처: 뉴스1 · 2026-12-20 / 뉴스핌 · 2026-12-21 / 이데일리 · 2026-12-21\n📷 사진: Jjsehoon / CC BY-SA 4.0 / Wikimedia Commons\n📷 사진: Mostly1 / Public domain / Wikimedia Commons\n📷 사진: Republic of Korea/플리커 / 대한민국 청와대 / CC BY-SA 4.0 / Wikimedia Commons\n\n#메타아재 #시사정책 #카드뉴스 #뉴스정리 #오세훈서울시장 #이재명대통령",
+  "caption": "📌 오세훈 시장, 한은 이전에 반대\n중앙은행 빼고 경제수도라 할 수 있나\n\n✔️ 23일 발표 앞두고 한은 지방 이전 추진\n✔️ 경제수도 약속 석 달 만에 핵심 흔들려\n✔️ 정부와 서울시의 팽팽한 대립\n✔️ 새 본점 1조 원과 최소 8년 소요되는 과제\n\n💬 메타아재 한마디: 1조 원과 8년, 의견 수렴이 먼저다\n🗞️ 출처: 뉴스1 · 2026-12-20 / 뉴스핌 · 2026-12-21 / 이데일리 · 2026-12-21\n📷 사진: Mostly1 / Public domain / Wikimedia Commons\n📷 사진: Republic of Korea/플리커 / 대한민국 청와대 / CC BY-SA 4.0 / Wikimedia Commons\n\n#메타아재 #시사정책 #카드뉴스 #뉴스정리 #오세훈서울시장 #이재명대통령",
   "reels": {
     "headline": [
       "한은 지방 이전 추진에",
-      "오세훈 시장 강력 반발"
+      "오세훈 시장 강력 반대"
     ],
     "sentences": [
       {
-        "text": "오세훈 서울시장이 정부의 한국은행 지방 이전 추진에 반대하고 나섰습니다.",
+        "text": "정부가 공공기관 이전 명단에 한국은행을 포함하려 하자 오세훈 서울시장이 강력히 반대하고 나섰습니다.",
         "caption": [
-          "한국은행 지방 이전 반대",
-          "오세훈 서울시장 반발"
+          "한국은행 지방 이전 추진",
+          "오세훈 서울시장 반대"
         ],
         "emotion": "serious",
         "badge": "한은 이전 반대"
       },
       {
-        "text": "정부가 사전 협의 없이 공공기관 이전 계획을 강행하고 있다는 비판인데요.",
+        "text": "이재명 대통령이 경제수도 서울을 약속한 지 석 달 만에 핵심 기관이 흔들린다는 지적입니다.",
         "caption": [
-          "사전 협의 없는",
-          "공공기관 이전 강행"
-        ],
-        "emotion": "angry",
-        "badge": "사전 협의 없음"
-      },
-      {
-        "text": "이재명 대통령이 경제수도 서울을 약속한 지 석 달 만에 논란이 불거졌습니다.",
-        "caption": [
-          "경제수도 약속",
-          "석 달 만에 논란"
+          "경제수도 약속 석 달 만에",
+          "핵심 기관 이전 논란"
         ],
         "emotion": "thinking",
-        "badge": "3개월 만의 논란"
+        "badge": "석 달 만에 논란"
       },
       {
-        "text": "특히 새 본점 건설에 1조 원과 최소 8년이 걸린다는 지적이 이어졌습니다.",
+        "text": "특히 사전 협의 없이 추진된 데다 한국은행법 조항과도 배치된다며 23일 발표 명단에서 빼라고 촉구했습니다.",
         "caption": [
-          "새 본점 1조 원",
-          "최소 8년 소요"
+          "사전 상의 없는 추진",
+          "23일 발표 명단 제외 촉구"
+        ],
+        "emotion": "angry",
+        "badge": "23일 발표 앞두고"
+      },
+      {
+        "text": "새 본점을 짓는 데만 1조 원과 최소 8년이 걸리는 만큼 정부와 서울시의 대립은 계속될 것으로 보입니다.",
+        "caption": [
+          "새 본점 건립 1조 원",
+          "최소 8년 소요 과제"
         ],
         "emotion": "worried",
-        "badge": "1조 원·8년 소요"
-      },
-      {
-        "text": "결국 오는 23일 정부의 공공기관 이전 최종 명단 발표에 관심이 쏠립니다.",
-        "caption": [
-          "23일 공공기관 이전",
-          "최종 명단 발표 주목"
-        ],
-        "emotion": "serious",
-        "badge": "23일 최종 발표"
+        "badge": "1조 원 · 8년 소요"
       }
     ],
     "credit": "자료: 뉴스1",
     "source": "ai",
     "used_model": "gemini-3.5-flash-lite",
     "backgrounds": [
-      "cards/20261227/draft01_bg1.jpg",
-      "cards/20261227/draft01_bg2.jpg",
-      "cards/20261227/draft01_bg3.jpg"
-    ],
-    "video_path": "reels/20261227/draft01.mp4",
-    "video_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261227/draft01.mp4",
-    "cover_path": "reels/20261227/draft01_cover.jpg",
-    "cover_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261227/draft01_cover.jpg",
-    "duration": 23.26,
-    "rendered_at": "2026-12-27T11:48:42+09:00"
+      "cards/20261228/draft01_bg1.jpg",
+      "cards/20261228/draft01_bg2.jpg",
+      "cards/20261228/draft01_bg3.jpg"
+    ]
   },
   "alt_texts": [
-    "한은 지방 이전 추진에 오세훈 시장 반발.",
-    "한은 지방 이전 추진에 명단 제외 촉구. 오세훈 서울시장이 21일 한국은행 지방 이전 반대 / 정부가 사전 협의 없이 공공기관 이전 추진 비판 / 23일 발표될 이전 명단에서 한은을 빼라고 요구",
-    "경제수도 약속 석 달 만에 이전 논란. 2026년 9월 ▸ 이재명 대통령의 경제수도 서울 약속 / 이후 정부가 한국은행 지방 이전 계획을 강행 추진 / 한국은행법에 본점을 서울에 두도록 명시된 상황",
-    "정부의 이전 강행과 총재들의 반대. 오세훈 ▸ 중앙은행은 시장경제 최전선에 있어야 함 / 오세훈 ▸ 새 본점 1조원과 최소 8년 소요 지적 / 정부 측 ▸ 이전 반대하는 한은 입장을 과하다고 평가",
-    "경제수도 공약 신뢰 타격과 향후 일정. 대통령의 경제수도 서울 약속 실효성 논란 심화 / 다수 의석을 통한 관련 법 개정 강행 여부 주목 / 23일 정부의 공공기관 이전 최종 명단 발표 지켜봐야"
+    "오세훈 시장, 한은 이전에 반대.",
+    "23일 발표 앞두고 한은 지방 이전 추진. 정부가 23일 공공기관 이전 명단에 한국은행 포함 추진 / 오세훈 서울시장은 21일 기자회견 열어 강력 반대 표명 / 현직과 역대 총재들까지 반대했으나 정부는 강행 움직임",
+    "경제수도 약속 석 달 만에 핵심 흔들려. 2026년 9월 ▸ 이재명 대통령이 경제수도 서울을 약속 / 정부가 사전 협의 없이 한은 이전을 추진해 논란 가중 / 한국은행법에 본점을 서울에 두도록 명시된 조항과 배치",
+    "정부와 서울시의 팽팽한 대립. 오세훈 ▸ 중앙은행은 서울에 있어야 할 기관 / 서울시 ▸ 사전 상의 없이 법 개정 추진 반발 / 정부 측 ▸ 한은 반발을 과도하다며 명단 포함",
+    "새 본점 1조 원과 최소 8년 소요되는 과제. 한은 추산으로 새 본점 건립에 1조 원 소요 / 금고 갖춘 신축에 최소 8년의 기간 필요 / 23일 발표 명단에 한은이 빠질지 주목"
   ],
   "image_paths": [
-    "cards/20261227/draft01_01.png",
-    "cards/20261227/draft01_02.png",
-    "cards/20261227/draft01_03.png",
-    "cards/20261227/draft01_04.png",
-    "cards/20261227/draft01_05.png"
+    "cards/20261228/draft01_01.png",
+    "cards/20261228/draft01_02.png",
+    "cards/20261228/draft01_03.png",
+    "cards/20261228/draft01_04.png",
+    "cards/20261228/draft01_05.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261227/draft01_01.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261227/draft01_02.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261227/draft01_03.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261227/draft01_04.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261227/draft01_05.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261228/draft01_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261228/draft01_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261228/draft01_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261228/draft01_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261228/draft01_05.png"
   ],
-  "created_at": "2026-12-27T10:11:19+09:00"
+  "created_at": "2026-12-28T10:52:27+09:00"
 }

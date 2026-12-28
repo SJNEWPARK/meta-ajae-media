@@ -1,96 +1,105 @@
 {
   "number": 10,
   "keyword": "KBO",
-  "title": "35홈런 치고도 KIA서 퇴출, 그런데 일본행… 美도 우려 \"공격 생산성 떨어졌었어, KBO리그서 삼진율 29.2%\"",
-  "source": "SPOTV NEWS on MSN",
-  "link": "https://www.msn.com/ko-kr/sports/baseball/35홈런-치고도-kia서-퇴출-그런데-일본행-美도-우려-공격-생산성-떨어졌었어-kbo리그서-삼진율-29-2/ar-AA2koe9d",
-  "series_title": "KIA 퇴출 위즈덤, 한신행",
+  "title": "키움 4년 연속 꼴찌 지분 큰 이 선수, KBO 리턴 없었다…LAA와 마이너 계약 체결",
+  "source": "엑스포츠뉴스",
+  "link": "https://www.xportsnews.com/article/2232929",
+  "series_title": "4년 연속 꼴찌 키움, 55억 지갑 열었다",
   "used_model": "gemini-3.5-flash-lite",
-  "article_count": 2,
-  "article_chars": 2389,
+  "article_count": 3,
+  "article_chars": 6712,
   "warnings": [
     "기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요."
   ],
   "card_titles": [
-    "KIA 퇴출 위즈덤, 한신행",
-    "한신 타이거즈와 1년 계약",
-    "KIA 35홈런 뒤 미국 복귀",
-    "삼진율과 계약 규모 수치",
-    "아시아 양대 리그 기록 도전"
+    "4년 연속 꼴찌 키움, 55억 지갑 열었다",
+    "구단 역대 최고액으로 FA 김호령 영입",
+    "승률 3할대 추락과 샐러리캡 하한액 압박",
+    "김호령의 성적과 키움의 투자 지표",
+    "정철원·함덕주 가세와 탈꼴찌 도전"
   ],
-  "caption": "📌 KIA 퇴출 위즈덤, 한신행\n35홈런 치고도 떠났던 타자의 일본 무대 입성\n\n✔️ 한신 타이거즈와 1년 계약\n✔️ KIA 35홈런 뒤 미국 복귀\n✔️ 삼진율과 계약 규모 수치\n✔️ 아시아 양대 리그 기록 도전\n\n💬 메타아재 한마디: 타이거즈 인연 안에서 새 역사 쓸까\n🗞️ 출처: SPOTV NEWS on MSN · 2026-12-26 / 머니투데이 · 2026-12-26\n📷 사진: 百楽兎 / CC BY-SA 3.0 / Wikimedia Commons\n📷 사진: MyName ( Cacophony ) / CC BY-SA 3.0 / Wikimedia Commons\n📷 사진: 작자 미상 / Public domain / Wikimedia Commons\n\n#메타아재 #스포츠 #카드뉴스 #뉴스정리 #패트릭위즈덤 #한신타이거즈",
+  "caption": "📌 4년 연속 꼴찌 키움, 55억 지갑 열었다\n김호령 영입으로 전면 개편 나선 키움\n\n✔️ 구단 역대 최고액으로 FA 김호령 영입\n✔️ 승률 3할대 추락과 샐러리캡 하한액 압박\n✔️ 김호령의 성적과 키움의 투자 지표\n✔️ 정철원·함덕주 가세와 탈꼴찌 도전\n\n💬 메타아재 한마디: 김호령 영입과 투수 보강이 성적표로 이어질까\n🗞️ 출처: 엑스포츠뉴스 · 2026-12-28 / 파이낸셜뉴스 · 2026-12-21 / 한국일보 · 2026-12-20\n※ 투자 권유가 아닌 정보 제공 목적입니다\n\n#메타아재 #야구KBO #카드뉴스 #뉴스정리 #키움히어로즈 #김호령",
   "reels": {
     "headline": [
-      "KIA서 35홈런 치고 퇴출",
-      "위즈덤, 일본 한신행"
+      "키움, 4년 연속 꼴찌 탈출",
+      "55억 지갑 열고 대수술"
     ],
     "sentences": [
       {
-        "text": "KIA에서 35홈런을 치고도 퇴출당했던 패트릭 위즈덤이 일본 무대로 향했습니다.",
+        "text": "키움 히어로즈가 4년 연속 꼴찌를 탈출하기 위해 FA 외야수 김호령을 영입했습니다.",
         "caption": [
-          "KIA서 35홈런 치고 퇴출",
-          "패트릭 위즈덤 일본행"
-        ],
-        "emotion": "surprised",
-        "badge": "35홈런"
-      },
-      {
-        "text": "한신 타이거즈는 위즈덤과 1년 계약을 체결하고 등번호 26번을 달 예정이라고 발표했습니다.",
-        "caption": [
-          "한신 타이거즈 1년 계약",
-          "등번호 26번 확정"
+          "4년 연속 꼴찌 키움",
+          "김호령 영입"
         ],
         "emotion": "thinking",
-        "badge": "1년 계약"
+        "badge": "4년 연속 꼴찌"
       },
       {
-        "text": "하지만 미국 매체에서는 KBO리그 시절 삼진율이 29.2%에 달했다며 공격 생산성을 우려했습니다.",
+        "text": "계약 조건은 4년 총액 55억 원으로, 구단 역대 최고액 외부 FA 영입입니다.",
         "caption": [
-          "KBO리그 삼진율 29.2%",
-          "미국 매체 공격력 우려"
+          "4년 총액 55억 원",
+          "구단 역대 최고액"
         ],
-        "emotion": "worried",
-        "badge": "삼진율 29.2%"
+        "emotion": "surprised",
+        "badge": "55억 원"
       },
       {
-        "text": "결국 아시아 양대 리그에서 30홈런을 달성하는 기록을 세울지 관심이 모이고 있습니다.",
+        "text": "올해 팀은 승률 3할대에 머물렀고, 2027년 하한액 60억 6,538만 원을 맞추기 위한 대응이기도 합니다.",
         "caption": [
-          "양국 30홈런 기록",
-          "새로운 도전 시작"
+          "승률 3할대 추락",
+          "샐러리캡 하한액 대응"
+        ],
+        "emotion": "serious",
+        "badge": "60억 6,538만 원"
+      },
+      {
+        "text": "여기에 좌완 투수 함덕주와 2년 총액 12억 원 계약도 체결했습니다.",
+        "caption": [
+          "함덕주 영입",
+          "2년 총액 12억 원"
         ],
         "emotion": "smile",
-        "badge": "양국 30홈런"
+        "badge": "12억 원"
+      },
+      {
+        "text": "결국 키움은 대대적인 전력 보강으로 탈꼴찌에 도전하게 됐습니다.",
+        "caption": [
+          "대대적인 전력 보강",
+          "탈꼴찌 도전"
+        ],
+        "emotion": "happy",
+        "badge": "탈꼴찌 도전"
       }
     ],
-    "credit": "자료: SPOTV NEWS on MSN",
+    "credit": "자료: 엑스포츠뉴스",
     "source": "ai",
     "used_model": "gemini-3.5-flash-lite",
     "backgrounds": [
-      "cards/20261227/draft10_bg1.jpg",
-      "cards/20261227/draft10_bg2.jpg",
-      "cards/20261227/draft10_bg3.jpg"
+      "cards/20261228/draft10_bg1.jpg",
+      "cards/20261228/draft10_bg2.jpg",
+      "cards/20261228/draft10_bg3.jpg"
     ]
   },
   "alt_texts": [
-    "KIA 퇴출 위즈덤, 한신행.",
-    "한신 타이거즈와 1년 계약. 한신, 위즈덤과 2027시즌 계약 체결 공식 발표 / 등번호 26번을 달고 일본프로야구 무대 누빌 예정 / 미국 메이저리그와 KIA 거쳐 일본행 확정",
-    "KIA 35홈런 뒤 미국 복귀. 2025시즌 KIA에서 35홈런 기록하고도 퇴출 / 낮은 타율과 삼진 문제로 한 시즌 만에 미국 복귀 / 시애틀 매리너스 거쳐 다시 아시아 무대 선택",
-    "삼진율과 계약 규모 수치. KBO리그 시즌 중 위즈덤의 삼진율 29.2% 기록 / KIA 시절 계약금과 연봉 포함 총액 100만 달러 / 한신 타이거즈와 체결한 계약 기간은 1년",
-    "아시아 양대 리그 기록 도전. 한신에서 30홈런 치면 역대 5번째 양국 30홈런 / 타이론 우즈·이승엽·이대호 뒤를 이을지 주목 / 타이거즈 유니폼 입고 양국 30홈런 두 번째 기록 도전"
+    "4년 연속 꼴찌 키움, 55억 지갑 열었다.",
+    "구단 역대 최고액으로 FA 김호령 영입. 키움이 외야수 김호령과 4년 총액 55억 원에 계약 체결 / 계약금 15억·연봉 20억·옵션 20억 원 조건 / 원종현·이형종 이후 4년 만에 외부 FA 영입",
+    "승률 3할대 추락과 샐러리캡 하한액 압박. 2023년부터 4년 연속 정규시즌 최하위에 머묾 / 올해 정규시즌 50승 4무 90패 승률 0.357 기록 / 2027년 하한액 60억 6,538만 원 미달 대응",
+    "김호령의 성적과 키움의 투자 지표. 김호령 올해 141경기 출전으로 커리어하이 달성 / 김호령 올해 13홈런 터뜨리며 장타력 과시 / 연봉 상위 40명 합계 48억 9,055만 원 기록",
+    "정철원·함덕주 가세와 탈꼴찌 도전. 롯데와의 트레이드로 강속구 불펜 정철원 영입 / 좌완 투수 함덕주와 2년 총액 12억 원 계약 체결 / 안우진 복귀와 신인 하현승 합류로 반등 노림"
   ],
   "image_paths": [
-    "cards/20261227/draft10_01.png",
-    "cards/20261227/draft10_02.png",
-    "cards/20261227/draft10_03.png",
-    "cards/20261227/draft10_04.png",
-    "cards/20261227/draft10_05.png"
+    "cards/20261228/draft10_01.png",
+    "cards/20261228/draft10_02.png",
+    "cards/20261228/draft10_03.png",
+    "cards/20261228/draft10_04.png",
+    "cards/20261228/draft10_05.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261227/draft10_01.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261227/draft10_02.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261227/draft10_03.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261227/draft10_04.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261227/draft10_05.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261228/draft10_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261228/draft10_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261228/draft10_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261228/draft10_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261228/draft10_05.png"
   ],
-  "created_at": "2026-12-27T10:33:35+09:00"
+  "created_at": "2026-12-28T11:21:05+09:00"
 }

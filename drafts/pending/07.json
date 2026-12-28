@@ -1,105 +1,105 @@
 {
   "number": 7,
   "keyword": "수도권 청약",
-  "title": "수도권 청약시장도 식었다…경기 2대 1 붕괴·서울 31개월 만에 최저",
-  "source": "이투데이",
-  "link": "https://www.etoday.co.kr/news/view/2662620",
-  "series_title": "경기 청약 2대 1 붕괴",
+  "title": "올해 마지막 주 전국 3432가구 청약 29일에 2778가구 몰린다",
+  "source": "뉴스클레임",
+  "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088635",
+  "series_title": "올해 마지막 주 청약에 3432가구 쏟아진다",
   "used_model": "gemini-3.5-flash-lite",
   "article_count": 3,
-  "article_chars": 9367,
+  "article_chars": 6030,
   "warnings": [
     "기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요."
   ],
   "card_titles": [
-    "경기 청약 2대 1 붕괴",
-    "전국 청약 단지 절반 이상이 미달",
-    "금리 인상 여파에 17개월째 한 자릿수",
-    "대출 부담 커진 실수요와 분양시장",
-    "내년 초까지 이어질 청약 관망세"
+    "올해 마지막 주 청약에 3432가구 쏟아진다",
+    "전국 10곳서 청약 접수, 29일에 몰려",
+    "신정 연휴 앞두고 견본주택 개관은 없어",
+    "인천 검단·영종과 청주·진주에 물량 집중",
+    "청약통장 자격 조건 미리 챙겨야 할 때"
   ],
-  "caption": "📌 경기 청약 2대 1 붕괴\n서울마저 31개월 만에 최저치 기록한 이유는\n\n✔️ 전국 청약 단지 절반 이상이 미달\n✔️ 금리 인상 여파에 17개월째 한 자릿수\n✔️ 대출 부담 커진 실수요와 분양시장\n✔️ 내년 초까지 이어질 청약 관망세\n\n💬 메타아재 한마디: 금리 인상과 대출 부담에 청약시장 얼어붙어\n🗞️ 출처: ETODAY · 2026-12-18 / M이코노미뉴스 · 2026-12-18\n※ 투자 권유가 아닌 정보 제공 목적입니다\n\n#메타아재 #부동산 #카드뉴스 #뉴스정리 #리얼하우스 #한국부동산원청약홈",
+  "caption": "📌 올해 마지막 주 청약에 3432가구 쏟아진다\n29일 하루에만 전체의 80.9% 집중\n\n✔️ 전국 10곳서 청약 접수, 29일에 몰려\n✔️ 신정 연휴 앞두고 견본주택 개관은 없어\n✔️ 인천 검단·영종과 청주·진주에 물량 집중\n✔️ 청약통장 자격 조건 미리 챙겨야 할 때\n\n💬 메타아재 한마디: 전체 물량의 80.9%가 29일에 집중\n🗞️ 출처: 뉴스클레임 · 2026-12-27 / 한국금융신문 · 2026-12-24\n※ 투자 권유가 아닌 정보 제공 목적입니다\n📷 사진: TheSanFranRacer / CC BY-SA 4.0 / Wikimedia Commons\n\n#메타아재 #부동산 #카드뉴스 #뉴스정리 #리얼투데이 #서해종합건설",
   "reels": {
     "headline": [
-      "경기 청약 2대 1 붕괴",
-      "서울은 31개월 만에 최저"
+      "올해 마지막 주 청약 3432가구",
+      "29일 하루에만 2778가구 집중"
     ],
     "sentences": [
       {
-        "text": "11월 전국 아파트 1순위 평균 경쟁률이 5.21대 1을 기록했습니다.",
+        "text": "올해 마지막 주를 맞아 전국에서 총 3432가구의 청약 접수가 진행됩니다.",
         "caption": [
-          "11월 전국 청약 경쟁률",
-          "5.21대 1 기록"
-        ],
-        "emotion": "serious",
-        "badge": "5.21대 1"
-      },
-      {
-        "text": "그런데 수도권인 경기 지역은 경쟁률이 1.65대 1로 떨어져 사상 처음 2대 1 아래로 무너졌습니다.",
-        "caption": [
-          "경기 지역 경쟁률 1.65대 1",
-          "사상 첫 2대 1 붕괴"
-        ],
-        "emotion": "surprised",
-        "badge": "1.65대 1"
-      },
-      {
-        "text": "서울 역시 평균 69.02대 1로 둔화하며 31개월 만에 최저치를 기록했습니다.",
-        "caption": [
-          "서울 평균 69.02대 1",
-          "31개월 만에 최저"
+          "올해 마지막 청약",
+          "전국 3432가구 공급"
         ],
         "emotion": "thinking",
-        "badge": "31개월 만에 최저"
+        "badge": "3432가구 공급"
       },
       {
-        "text": "이 때문에 전국 모집공고 단지의 58.6퍼센트가 모집 가구 수를 채우지 못하고 미달됐습니다.",
+        "text": "수도권 5곳과 지방 5곳 등 총 10곳에서 물량이 쏟아지는데요.",
         "caption": [
-          "전국 모집 단지 중",
-          "58.6%가 미달"
+          "수도권 5곳 1698가구",
+          "지방 5곳 1734가구"
         ],
-        "emotion": "worried",
-        "badge": "58.6% 미달"
+        "emotion": "surprised",
+        "badge": "전국 10곳"
       },
       {
-        "text": "결국 올해 기준금리가 세 차례 오른 여파로 실수요자들이 청약 시장에서 관망세를 택하고 있습니다.",
+        "text": "특히 29일 하루에만 전체의 80.9퍼센트인 2778가구가 몰려 있습니다.",
         "caption": [
-          "올해 기준금리 3회 인상",
-          "이어지는 청약 관망세"
+          "29일 하루에 집중",
+          "2778가구 청약 접수"
         ],
         "emotion": "serious",
-        "badge": "금리 3회 인상"
+        "badge": "80.9% 집중"
+      },
+      {
+        "text": "인천 검단과 영종, 청주, 진주 등에 물량이 집중될 예정입니다.",
+        "caption": [
+          "인천·청주·진주",
+          "주요 물량 집중"
+        ],
+        "emotion": "smile",
+        "badge": "인천·청주·진주"
+      },
+      {
+        "text": "신정 연휴를 앞두고 견본주택 개관은 없으니 지역별 자격 조건을 미리 챙기세요.",
+        "caption": [
+          "견본주택 개관 없음",
+          "자격 조건 사전 확인"
+        ],
+        "emotion": "worried",
+        "badge": "자격 조건 확인"
       }
     ],
-    "credit": "자료: 이투데이",
+    "credit": "자료: 뉴스클레임",
     "source": "ai",
     "used_model": "gemini-3.5-flash-lite",
     "backgrounds": [
-      "cards/20261227/draft07_bg1.jpg",
-      "cards/20261227/draft07_bg2.jpg",
-      "cards/20261227/draft07_bg3.jpg"
+      "cards/20261228/draft07_bg1.jpg",
+      "cards/20261228/draft07_bg2.jpg",
+      "cards/20261228/draft07_bg3.jpg"
     ]
   },
   "alt_texts": [
-    "경기 청약 2대 1 붕괴.",
-    "전국 청약 단지 절반 이상이 미달. 11월 전국 1순위 평균 경쟁률 5.21대 1 기록 / 전국 모집공고 단지 58.6%가 모집 가구 수 미달 / 수도권 경기 지역은 사상 첫 2대 1 아래로 하락",
-    "금리 인상 여파에 17개월째 한 자릿수. 2021년 조사 이후 경기 지역 경쟁률 최저치 경신 / 서울 11월 평균 경쟁률 69.02대 1로 둔화 / 청약 접수 건수 전월 대비 85.9% 급감",
-    "대출 부담 커진 실수요와 분양시장. 김선아 팀장 ▸ 올해 기준금리 세 차례 인상 분석 / 김선아 팀장 ▸ 서울 집값 상승세 둔화로 이자 부담 가중 / 전문가들 ▸ 추가 금리 인상 우려로 관망세 지속 전망",
-    "내년 초까지 이어질 청약 관망세. 수도권에서도 입주 시까지 이자 감당 단지 감소 / 청약시장 침체로 실수요자 진입 신중해질 전망 / 내년 초까지 청약보다 관망 택하는 흐름 지속"
+    "올해 마지막 주 청약에 3432가구 쏟아진다.",
+    "전국 10곳서 청약 접수, 29일에 몰려. 12월 28~31일 전국 10곳서 3432가구 청약 / 수도권 5곳 1698가구와 지방 5곳 1734가구 공급 / 29일 하루에만 2778가구 청약 접수 집중 진행",
+    "신정 연휴 앞두고 견본주택 개관은 없어. 연말 맞아 전국서 올해 마지막 청약 진행 / 신정 연휴 앞두고 새로 여는 견본주택은 전무 / 당첨자 발표 9곳과 정당계약 일정 진행",
+    "인천 검단·영종과 청주·진주에 물량 집중. 검단 서해그랑블 라비에 620가구 청약 접수 / 영종 에테르 자이르네 438가구 분양가상한제 적용 / 엘리프 진주 588가구 전량 일반분양 물량 공급",
+    "청약통장 자격 조건 미리 챙겨야 할 때. 29일 하루에 전체 80.9% 물량 몰려 주의 필요 / 지역별 자격 조건과 통장 가입 기간 사전 확인 / 신규 분양 단지들의 청약 경쟁률 향방 주목"
   ],
   "image_paths": [
-    "cards/20261227/draft07_01.png",
-    "cards/20261227/draft07_02.png",
-    "cards/20261227/draft07_03.png",
-    "cards/20261227/draft07_04.png",
-    "cards/20261227/draft07_05.png"
+    "cards/20261228/draft07_01.png",
+    "cards/20261228/draft07_02.png",
+    "cards/20261228/draft07_03.png",
+    "cards/20261228/draft07_04.png",
+    "cards/20261228/draft07_05.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261227/draft07_01.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261227/draft07_02.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261227/draft07_03.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261227/draft07_04.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261227/draft07_05.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261228/draft07_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261228/draft07_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261228/draft07_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261228/draft07_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261228/draft07_05.png"
   ],
-  "created_at": "2026-12-27T10:26:48+09:00"
+  "created_at": "2026-12-28T11:13:31+09:00"
 }

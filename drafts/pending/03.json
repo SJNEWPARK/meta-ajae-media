@@ -1,109 +1,120 @@
 {
   "number": 3,
   "keyword": "AI",
-  "title": "AI 일상화·개인 취향 중시…내년 사회문화 트렌드 7",
-  "source": "뉴시스",
-  "link": "https://www.newsis.com/view/NISX20261228_0003925557",
-  "series_title": "빅데이터 5억건이 가리킨 2027년",
+  "title": "논문 100편으로 본 2026년, AI가 AI를 고치기 시작했다 [이승현의 AI 네이티브]",
+  "source": "IT 조선 on MSN",
+  "link": "https://www.msn.com/ko-kr/news/other/논문-100편으로-본-2026년-ai가-ai를-고치기-시작했다-이승현의-ai-네이티브/ar-AA2kv0AL",
+  "series_title": "AI로 논문 200편 뚝딱, 학계가 발칵 뒤집혔다",
   "used_model": "gemini-3.8-flash",
   "article_count": 3,
-  "article_chars": 10432,
-  "warnings": [],
-  "card_titles": [
-    "빅데이터 5억건이 가리킨 2027년",
-    "삶의 기준 다시 쓰는 7대 흐름",
-    "기술 범람에 인간의 검증 부각",
-    "지갑 닫고 현금흐름 챙긴다",
-    "골목과 반찬 찾는 외국인 관광"
+  "article_chars": 7586,
+  "warnings": [
+    "1장(표지) 제목이 27자로 길다. 22자 이내로 줄인다.",
+    "2장 제목이 29자로 길다. 22자 이내로 줄인다.",
+    "2장 bullet '시카고대 폴슨 교수 논문 257편을 학술사이트 SSRN이 삭제'이 34자로 길다. 28자 이내로 줄인다.",
+    "2장 bullet '단기간 비정상적 대량 제출로 연구자 계정까지 전격 동결 조치'이 33자로 길다. 28자 이내로 줄인다.",
+    "3장 제목이 27자로 길다. 22자 이내로 줄인다.",
+    "3장 bullet '2022년 ▸ 챗GPT 출시 직후 글로벌 학술 논문 투고 급증 시작'이 37자로 길다. 28자 이내로 줄인다.",
+    "3장 bullet '2025년 ▸ 엘스비어 논문 투고량 2021년 대비 68% 급증'이 35자로 길다. 28자 이내로 줄인다.",
+    "3장 bullet '2026년 ▸ 국내 우수학술지 허위 인용 5년 전 대비 8배 폭증'이 36자로 길다. 28자 이내로 줄인다.",
+    "4장 제목이 27자로 길다. 22자 이내로 줄인다.",
+    "4장 bullet '폴슨 교수 ▸ AI는 생산적 연구자를 더 생산적으로 만든다 주장'이 35자로 길다. 28자 이내로 줄인다.",
+    "4장 bullet '심사위원진 ▸ 현 시스템이 감당 못 할 저품질 연구 유입 우려'이 34자로 길다. 28자 이내로 줄인다.",
+    "4장 bullet '학술 플랫폼 ▸ AI 활용 사실 미공개와 비정상 제출량 문제 지적'이 36자로 길다. 28자 이내로 줄인다.",
+    "5장 제목이 28자로 길다. 22자 이내로 줄인다.",
+    "5장 bullet '국내 우수등재 학술지 논문 2000편 중 176편 허위 인용'이 33자로 길다. 28자 이내로 줄인다.",
+    "5장 bullet '국내 석박사 학위 논문은 1000건 중 18.5%에서 오류 발견'이 35자로 길다. 28자 이내로 줄인다.",
+    "5장 bullet '허위 문헌 누적으로 학술 데이터 전반의 오염 정화 과제 부상'이 33자로 길다. 28자 이내로 줄인다."
   ],
-  "caption": "📌 빅데이터 5억건이 가리킨 2027년\n문체부가 새 사회문화 흐름을 발표했다\n\n✔️ 삶의 기준 다시 쓰는 7대 흐름\n✔️ 기술 범람에 인간의 검증 부각\n✔️ 지갑 닫고 현금흐름 챙긴다\n✔️ 골목과 반찬 찾는 외국인 관광\n\n💬 메타아재 한마디: 화려한 유행보다 일상과 실속을 택한 사회\n🗞️ 출처: 뉴시스 · 2026-12-28 / 청년일보 · 2026-12-28\n📷 사진: Minseong Kim / CC BY-SA 4.0 / Wikimedia Commons\n📷 사진: Jouasse / CC BY-SA 4.0 / Wikimedia Commons\n\n#메타아재 #사회 #카드뉴스 #뉴스정리 #문화체육관광부국민소통실 #이정은디지털소통관",
+  "card_titles": [
+    "AI로 논문 200편 뚝딱, 학계가 발칵 뒤집혔다",
+    "교수 1명이 9개월간 200편, 결국 논문 대량 삭제",
+    "챗GPT 등장 4년 만에 허위 참고문헌 8배 폭증",
+    "생산적인 도구 활용 vs 저품질 연구의 학계 교란",
+    "국내 우수 논문 8.8% 오염, 석박사 논문도 비상"
+  ],
+  "caption": "📌 AI로 논문 200편 뚝딱, 학계가 발칵 뒤집혔다\n존재하지 않는 유령 문헌 인용까지 번진 학술 오염 실태\n\n✔️ 교수 1명이 9개월간 200편, 결국 논문 대량 삭제\n✔️ 챗GPT 등장 4년 만에 허위 참고문헌 8배 폭증\n✔️ 생산적인 도구 활용 vs 저품질 연구의 학계 교란\n✔️ 국내 우수 논문 8.8% 오염, 석박사 논문도 비상\n\n💬 메타아재 한마디: AI가 쓴 엉터리 각주가 지식 생태계를 흔든다\n🗞️ 출처: IT조선 · 2026-09-24 / 경향신문 · 2026-11-26\n📷 사진: Magdalen_College_Tower..jpg : Alexis O'C / CC BY-SA 2.0 / Wikimedia Commons\n📷 사진: Daniel X. O'Neil from USA / CC BY 2.0 / Wikimedia Commons\n\n#메타아재 #사회 #카드뉴스 #뉴스정리 #니콜라스폴슨시카고대교수 #SSRN",
   "reels": {
     "headline": [
-      "빅데이터 5억 건 분석",
-      "2027년 7대 사회문화 흐름"
+      "AI로 논문 200편 뚝딱",
+      "학계 발칵 뒤집혔다"
     ],
     "sentences": [
       {
-        "text": "문체부가 빅데이터 5억 100만여 건을 분석해 2027년을 이끌 7대 사회문화 흐름을 내놓았습니다.",
+        "text": "시카고대 폴슨 교수가 9개월 동안 논문 200편을 쏟아내면서 학계가 발칵 뒤집혔습니다.",
         "caption": [
-          "빅데이터 5억 100만 건 분석",
-          "2027년 7대 사회문화 흐름 발표"
+          "9개월간 논문 200편",
+          "학계 발칵 뒤집혔다"
         ],
         "emotion": "surprised",
-        "badge": "5억 100만 건"
+        "badge": "9개월간 200편"
       },
       {
-        "text": "인공지능 일상화로 관련 언급이 57.8% 늘었고, 결과물 검증을 요구하는 판단 키워드는 183.2% 폭증했어요.",
+        "text": "결국 학술사이트 SSRN은 유령 문헌 인용 등이 문제가 된 논문 257편을 삭제하고 계정을 동결했어요.",
         "caption": [
-          "AI 언급 57.8% 증가",
-          "'판단' 키워드는 183.2% 폭증"
-        ],
-        "emotion": "thinking",
-        "badge": "AI와 판단"
-      },
-      {
-        "text": "이 때문에 경제생활 언급량이 66.6% 늘며 1위를 차지했고 실용성 키워드는 무려 369.5% 급증했습니다.",
-        "caption": [
-          "경제생활 언급 66.6% 늘어 1위",
-          "소비 '실용성' 369.5% 급증"
+          "논문 257편 삭제",
+          "연구자 계정 동결"
         ],
         "emotion": "serious",
-        "badge": "실용성 369%"
+        "badge": "논문 257편 삭제"
       },
       {
-        "text": "외국인 관광에서는 동선 키워드와 함께 기본 반찬 언급량이 251.3% 증가하며 생활문화가 조명받았죠.",
+        "text": "챗GPT 등장 이후 글로벌 학술 논문 투고량이 68퍼센트나 급증했는데요.",
         "caption": [
-          "생활문화 조명한 외국인 관광",
-          "'기본 반찬' 언급 251.3% 증가"
+          "논문 투고량 68% 급증",
+          "챗GPT 등장 이후"
         ],
-        "emotion": "happy",
-        "badge": "골목과 반찬"
+        "emotion": "thinking",
+        "badge": "투고량 68% 급증"
       },
       {
-        "text": "문체부는 다양해진 국민의 가치관과 목소리에 귀 기울여 공감과 소통을 강화하겠다고 밝혔습니다.",
+        "text": "이 때문에 국내 우수학술지에서도 허위 인용이 5년 전보다 8배 이상 폭증했습니다.",
         "caption": [
-          "국민 관심과 가치관 다양화",
-          "공감과 소통 강화 약속"
+          "국내 우수학술지 허위 인용",
+          "5년 전보다 8배 폭증"
         ],
-        "emotion": "smile",
-        "badge": "문체부 발표"
+        "emotion": "worried",
+        "badge": "8배 이상 폭증"
+      },
+      {
+        "text": "결국 석박사 논문까지 비상이 걸리면서 학술 데이터 오염 정화가 과제로 떠올랐습니다.",
+        "caption": [
+          "석박사 논문까지 비상",
+          "학술 데이터 오염 과제"
+        ],
+        "emotion": "serious",
+        "badge": "석박사 논문 비상"
       }
     ],
-    "credit": "자료: 뉴시스",
+    "credit": "자료: IT 조선 on MSN",
     "source": "ai",
-    "used_model": "gemini-3.8-flash",
+    "used_model": "gemini-3.5-flash-lite",
     "backgrounds": [
-      "cards/20261228/draft03_bg1.jpg",
-      "cards/20261228/draft03_bg2.jpg",
-      "cards/20261228/draft03_bg3.jpg"
-    ],
-    "video_path": "reels/20261228/draft03.mp4",
-    "video_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261228/draft03.mp4",
-    "cover_path": "reels/20261228/draft03_cover.jpg",
-    "cover_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261228/draft03_cover.jpg",
-    "duration": 36.77,
-    "rendered_at": "2026-12-28T12:16:37+09:00"
+      "cards/20261229/draft03_bg1.jpg",
+      "cards/20261229/draft03_bg2.jpg",
+      "cards/20261229/draft03_bg3.jpg"
+    ]
   },
   "alt_texts": [
-    "빅데이터 5억건이 가리킨 2027년.",
-    "삶의 기준 다시 쓰는 7대 흐름. 문체부, 11개월 치 빅데이터 분석 발표 / 881개 핵심어로 2027년 흐름 도출 / 인공지능과 실용 경제생활을 최우선 제시",
-    "기술 범람에 인간의 검증 부각. AI 일상화로 전년 대비 언급 57.8% 급증 / 결과물 검증 요구로 판단 키워드 183.2% 폭증 / 기술 활용 능력보다 책임지는 전문성이 핵심",
-    "지갑 닫고 현금흐름 챙긴다. 경제생활 언급량 66.6% 늘어 전체 1위 / 합리적 소비 추구로 실용성 키워드 369.5% 급증 / 자산 관리 관심 커지며 현금흐름 언급 111.2% 증가",
-    "골목과 반찬 찾는 외국인 관광. 기본 반찬 언급 251.3% 늘며 생활문화 조명 / 동선 관련 키워드 223.9% 증가로 골목 상권 연결 / 개인화된 관계 속 사회적 돌봄 체계 분담 요구 증가"
+    "AI로 논문 200편 뚝딱, 학계가 발칵 뒤집혔다.",
+    "교수 1명이 9개월간 200편, 결국 논문 대량 삭제. 시카고대 폴슨 교수 논문 257편을 학술사이트 SSRN이 삭제 / 올해 9개월 동안 논문 200편과 책 14권을 쏟아낸 여파 / 단기간 비정상적 대량 제출로 연구자 계정까지 전격 동결 조치",
+    "챗GPT 등장 4년 만에 허위 참고문헌 8배 폭증. 2022년 ▸ 챗GPT 출시 직후 글로벌 학술 논문 투고 급증 시작 / 2025년 ▸ 엘스비어 논문 투고량 2021년 대비 68% 급증 / 2026년 ▸ 국내 우수학술지 허위 인용 5년 전 대비 8배 폭증",
+    "생산적인 도구 활용 vs 저품질 연구의 학계 교란. 폴슨 교수 ▸ AI는 생산적 연구자를 더 생산적으로 만든다 주장 / 심사위원진 ▸ 현 시스템이 감당 못 할 저품질 연구 유입 우려 / 학술 플랫폼 ▸ AI 활용 사실 미공개와 비정상 제출량 문제 지적",
+    "국내 우수 논문 8.8% 오염, 석박사 논문도 비상. 국내 우수등재 학술지 논문 2000편 중 176편 허위 인용 / 국내 석박사 학위 논문은 1000건 중 18.5%에서 오류 발견 / 허위 문헌 누적으로 학술 데이터 전반의 오염 정화 과제 부상"
   ],
   "image_paths": [
-    "cards/20261228/draft03_01.png",
-    "cards/20261228/draft03_02.png",
-    "cards/20261228/draft03_03.png",
-    "cards/20261228/draft03_04.png",
-    "cards/20261228/draft03_05.png"
+    "cards/20261229/draft03_01.png",
+    "cards/20261229/draft03_02.png",
+    "cards/20261229/draft03_03.png",
+    "cards/20261229/draft03_04.png",
+    "cards/20261229/draft03_05.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261228/draft03_01.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261228/draft03_02.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261228/draft03_03.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261228/draft03_04.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261228/draft03_05.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261229/draft03_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261229/draft03_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261229/draft03_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261229/draft03_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261229/draft03_05.png"
   ],
-  "created_at": "2026-12-28T10:58:22+09:00"
+  "created_at": "2026-12-29T13:13:40+09:00"
 }

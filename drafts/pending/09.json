@@ -1,106 +1,105 @@
 {
   "number": 9,
   "keyword": "부동산 분양",
-  "title": "연초부터 아파트 분양 쏟아진다…1월 1.6만가구 공급",
-  "source": "이데일리",
-  "link": "https://www.edaily.co.kr/News/Read?newsId=01997526645683112",
-  "series_title": "연초부터 아파트 분양 쏟아진다",
+  "title": "내년 전국 민간아파트 분양 18만6천호…올해보다 3.5% 감소",
+  "source": "연합뉴스",
+  "link": "https://www.yna.co.kr/view/AKR20261226048400003",
+  "series_title": "내년 민간 분양 18만 가구",
   "used_model": "gemini-3.5-flash-lite",
   "article_count": 3,
-  "article_chars": 3865,
+  "article_chars": 9920,
   "warnings": [
-    "기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요.",
-    "'1만'이(가) 2장과 3장에 반복된다. 한 장에만 쓰고 다른 장은 새 정보로 바꾼다."
+    "기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요."
   ],
   "card_titles": [
-    "연초부터 아파트 분양 쏟아진다",
-    "내년 1월 전국 아파트 1.6만가구 분양",
-    "연초 공급 증가 이끈 과천과 수도권",
-    "지역별 분양 예정 물량 상세 분석",
-    "금리와 자금 조달 조건이 청약 갈라"
+    "내년 민간 분양 18만 가구",
+    "내년 분양 18만 가구로 감소",
+    "수도권과 정비사업 쏠림",
+    "과거 연평균의 70% 밑돌아",
+    "금리 변수로 남은 공급"
   ],
-  "caption": "📌 연초부터 아파트 분양 쏟아진다\n2027년 1월 전국 1.6만가구 공급\n\n✔️ 내년 1월 전국 아파트 1.6만가구 분양\n✔️ 연초 공급 증가 이끈 과천과 수도권\n✔️ 지역별 분양 예정 물량 상세 분석\n✔️ 금리와 자금 조달 조건이 청약 갈라\n\n💬 메타아재 한마디: 자금 부담 속 입지 경쟁력이 핵심이네\n🗞️ 출처: 이데일리 · 파이낸셜뉴스 · 중앙신문 (2026-12-28)\n※ 투자 권유가 아닌 정보 제공 목적입니다\n📷 사진: TheSanFranRacer / CC BY-SA 4.0 / Wikimedia Commons\n📷 사진: Hyolee2 / CC BY-SA 3.0 / Wikimedia Commons\n📷 사진: Mobius6 / CC BY-SA 4.0 / Wikimedia Commons\n\n#메타아재 #부동산시장 #카드뉴스 #뉴스정리 #직방 #건설사",
+  "caption": "📌 내년 민간 분양 18만 가구\n올해보다 줄어든 시공평가 100위권 분양 계획\n\n✔️ 내년 분양 18만 가구로 감소\n✔️ 수도권과 정비사업 쏠림\n✔️ 과거 연평균의 70% 밑돌아\n✔️ 금리 변수로 남은 공급\n\n💬 메타아재 한마디: 금리 인상과 대출 규정 속 실제 공급을 지켜보자\n🗞️ 출처: 연합뉴스 · 2026-12-27 / 뉴스핌 · 2026-12-28 / 조선비즈 · 2026-12-27\n※ 투자 권유가 아닌 정보 제공 목적입니다\n\n#메타아재 #부동산 #카드뉴스 #뉴스정리 #부동산114 #시공능력평가100위권건설사",
   "reels": {
     "headline": [
-      "연초부터 아파트 분양 쏟아진다",
-      "2027년 1월 1.6만가구 공급"
+      "내년 민간 분양 18만 가구",
+      "올해보다 3.5% 줄어듭니다"
     ],
     "sentences": [
       {
-        "text": "직방 조사에 따르면 2027년 1월 전국 아파트 분양 예정 물량이 1만5878가구로 집계됐습니다.",
+        "text": "내년 전국 민간 아파트 분양 계획은 18만6461가구로 집계됐습니다.",
         "caption": [
-          "2027년 1월 아파트 분양",
-          "전국 1만5878가구 공급"
-        ],
-        "emotion": "surprised",
-        "badge": "1.6만가구 공급"
-      },
-      {
-        "text": "일반분양은 9329가구로 전년 대비 140%나 급증했어요.",
-        "caption": [
-          "일반분양 9329가구",
-          "전년 대비 140% 급증"
+          "내년 민간 아파트 분양",
+          "18만6461가구 집계"
         ],
         "emotion": "thinking",
-        "badge": "일반분양 140%↑"
+        "badge": "18만6461가구"
       },
       {
-        "text": "올해 분양 예정 물량이 이월되면서 수도권에 전체의 73%인 1만1583가구가 집중됐습니다.",
+        "text": "이는 올해 분양 실적 19만3277가구보다 3.5% 줄어든 수준입니다.",
         "caption": [
-          "수도권에 물량 집중",
-          "전체의 73%인 1.1만가구"
+          "올해 실적 19만3277가구",
+          "3.5% 줄어든 수치"
         ],
         "emotion": "serious",
-        "badge": "수도권 73% 집중"
+        "badge": "3.5% 감소"
       },
       {
-        "text": "특히 경기도가 9504가구로 전국에서 가장 많은 물량을 선보입니다.",
+        "text": "특히 수도권 물량이 전체의 53.5%를 차지하고 있습니다.",
         "caption": [
-          "경기도 9504가구",
-          "전국 최다 물량 공급"
+          "수도권 물량 9만9745가구",
+          "전체의 53.5% 차지"
         ],
-        "emotion": "smile",
-        "badge": "경기 9504가구"
+        "emotion": "thinking",
+        "badge": "수도권 53.5%"
       },
       {
-        "text": "다만 금리와 대출 규제로 자금 조달 부담은 여전해서 입지와 분양가 경쟁력에 따라 성적이 갈릴 전망입니다.",
+        "text": "하지만 과거 연평균 26만9천가구와 비교하면 70%에도 미치지 못합니다.",
         "caption": [
-          "금리와 대출 규제 지속",
-          "입지별 성적 갈릴 전망"
+          "과거 연평균 비교 시",
+          "70%에도 못 미쳐"
         ],
         "emotion": "worried",
-        "badge": "자금 부담 여전"
+        "badge": "70% 미만"
+      },
+      {
+        "text": "결국 정비사업은 이주비 대출 규제와 금리 변화에 영향을 받습니다.",
+        "caption": [
+          "기준금리 연 3.25%",
+          "실제 공급 주목 필요"
+        ],
+        "emotion": "serious",
+        "badge": "금리 변수"
       }
     ],
-    "credit": "자료: 이데일리",
+    "credit": "자료: 연합뉴스",
     "source": "ai",
     "used_model": "gemini-3.5-flash-lite",
     "backgrounds": [
-      "cards/20261228/draft09_bg1.jpg",
-      "cards/20261228/draft09_bg2.jpg",
-      "cards/20261228/draft09_bg3.jpg"
+      "cards/20261229/draft09_bg1.jpg",
+      "cards/20261229/draft09_bg2.jpg",
+      "cards/20261229/draft09_bg3.jpg"
     ]
   },
   "alt_texts": [
-    "연초부터 아파트 분양 쏟아진다.",
-    "내년 1월 전국 아파트 1.6만가구 분양. 직방 조사 2027년 1월 전국 23개 단지 공급 / 총 분양 예정 물량은 1만5878가구로 집계됨 / 일반분양 9329가구로 전년 대비 140% 급증",
-    "연초 공급 증가 이끈 과천과 수도권. 올해 분양 예정 물량이 내년 초로 이월됨 / 수도권에 전체의 73%인 1만1583가구 집중 / 경기 과천 두 단지에서 4071가구 대량 공급",
-    "지역별 분양 예정 물량 상세 분석. 경기도 9504가구로 전국에서 가장 많은 물량 / 서울은 강북구 번동 등 1543가구 공급 예정 / 지방은 전남광주와 충북 등 4295가구 공급",
-    "금리와 자금 조달 조건이 청약 갈라. 전셋값과 월세 부담으로 실수요자 관심 지속 / 금리와 대출 규제로 자금 조달 부담은 여전함 / 입지와 분양가 경쟁력에 따라 성적 차별화"
+    "내년 민간 분양 18만 가구.",
+    "내년 분양 18만 가구로 감소. 부동산114가 100위권 건설사 분양 계획 조사 / 내년 전국 민간 아파트 분양 18만6461가구 / 올해 분양 실적 19만3277가구보다 3.5% 줄어",
+    "수도권과 정비사업 쏠림. 수도권 물량이 9만9745가구로 전체의 53.5% 차지 / 서울은 2만9644가구로 올해 실적보다 51.6% 증가 / 재개발·재건축 정비사업이 전체 분양의 55.8% 집중",
+    "과거 연평균의 70% 밑돌아. 과거 2017~2021년 연평균 26만9천가구에 못 미쳐 / 전문가 \"과거 실적 대비 70%에도 미치지 못하는 수준\" / 서울 분양의 87.8%가 정비사업 물량으로 편중",
+    "금리 변수로 남은 공급. 정비사업은 이주비 대출 규제와 금리 변화에 민감 / 기준금리가 세 차례 올라 연 3.25% 기록 중 / 계획 물량이 실제 공급으로 이어질지 주목 필요"
   ],
   "image_paths": [
-    "cards/20261228/draft09_01.png",
-    "cards/20261228/draft09_02.png",
-    "cards/20261228/draft09_03.png",
-    "cards/20261228/draft09_04.png",
-    "cards/20261228/draft09_05.png"
+    "cards/20261229/draft09_01.png",
+    "cards/20261229/draft09_02.png",
+    "cards/20261229/draft09_03.png",
+    "cards/20261229/draft09_04.png",
+    "cards/20261229/draft09_05.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261228/draft09_01.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261228/draft09_02.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261228/draft09_03.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261228/draft09_04.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261228/draft09_05.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261229/draft09_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261229/draft09_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261229/draft09_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261229/draft09_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261229/draft09_05.png"
   ],
-  "created_at": "2026-12-28T11:18:30+09:00"
+  "created_at": "2026-12-29T13:21:06+09:00"
 }

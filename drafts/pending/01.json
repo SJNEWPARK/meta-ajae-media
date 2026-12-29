@@ -1,102 +1,106 @@
 {
   "number": 1,
   "keyword": "경제",
-  "title": "오세훈, 한은 지방 이전에 \"경제수도 서울이라면서 중앙은행은 빼나\"",
-  "source": "뉴스1",
-  "link": "https://www.news1.kr/local/moi/6393704",
-  "series_title": "오세훈 시장, 한은 이전에 반대",
+  "title": "이란전과 다른 쿠바 공습…글로벌 경제 충격 제한적인 이유는",
+  "source": "헤럴드경제 on MSN",
+  "link": "https://www.msn.com/ko-kr/money/경제/이란전과-다른-쿠바-공습-글로벌-경제-충격-제한적인-이유는/ar-AA2ktCNO",
+  "series_title": "트럼프, 쿠바 전격 폭격",
   "used_model": "gemini-3.5-flash-lite",
   "article_count": 3,
-  "article_chars": 5967,
+  "article_chars": 7965,
   "warnings": [
-    "기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요."
+    "기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요.",
+    "4장 bullet '11월 13일 기준 미 국방부가 집계한 이란전 전비 483억달러'이 35자로 길다. 28자 이내로 줄인다."
   ],
   "card_titles": [
-    "오세훈 시장, 한은 이전에 반대",
-    "23일 발표 앞두고 한은 지방 이전 추진",
-    "경제수도 약속 석 달 만에 핵심 흔들려",
-    "정부와 서울시의 팽팽한 대립",
-    "새 본점 1조 원과 최소 8년 소요되는 과제"
+    "트럼프, 쿠바 전격 폭격",
+    "아바나 공습 감행한 미국",
+    "국정 난맥 속 정치적 승리 집착",
+    "전비와 피해로 본 전쟁 실상",
+    "경제적 파장과 불투명한 출구전략"
   ],
-  "caption": "📌 오세훈 시장, 한은 이전에 반대\n중앙은행 빼고 경제수도라 할 수 있나\n\n✔️ 23일 발표 앞두고 한은 지방 이전 추진\n✔️ 경제수도 약속 석 달 만에 핵심 흔들려\n✔️ 정부와 서울시의 팽팽한 대립\n✔️ 새 본점 1조 원과 최소 8년 소요되는 과제\n\n💬 메타아재 한마디: 1조 원과 8년, 의견 수렴이 먼저다\n🗞️ 출처: 뉴스1 · 2026-12-20 / 뉴스핌 · 2026-12-21 / 이데일리 · 2026-12-21\n📷 사진: Mostly1 / Public domain / Wikimedia Commons\n📷 사진: Republic of Korea/플리커 / 대한민국 청와대 / CC BY-SA 4.0 / Wikimedia Commons\n\n#메타아재 #시사정책 #카드뉴스 #뉴스정리 #오세훈서울시장 #이재명대통령",
+  "caption": "📌 트럼프, 쿠바 전격 폭격\n이란전 실패 덮으려 '정권교체' 칼 빼들었다\n\n✔️ 아바나 공습 감행한 미국\n✔️ 국정 난맥 속 정치적 승리 집착\n✔️ 전비와 피해로 본 전쟁 실상\n✔️ 경제적 파장과 불투명한 출구전략\n\n💬 메타아재 한마디: 제2의 이란전 우려 속 출구전략이 보이지 않는다\n🗞️ 출처: 헤럴드경제 on MSN · 2026-12-28 / 뉴시안 · 2026-12-29 / 뉴스핌 · 2026-12-29\n📷 사진: Daniel Torok / Public domain / Wikimedia Commons\n📷 사진: From top, clockwise: File:Capitolio, Hab / CC BY-SA 3.0 / Wikimedia Commons\n📷 사진: U.S. Department of State / Public domain / Wikimedia Commons\n📷 사진: Touch Of Light / CC BY-SA 4.0 / Wikimedia Commons\n📷 사진: Kmusser / CC BY-SA 3.0 / Wikimedia Commons\n\n#메타아재 #국제정치 #카드뉴스 #뉴스정리 #도널드트럼프 #마코루비오",
   "reels": {
     "headline": [
-      "한은 지방 이전 추진에",
-      "오세훈 시장 강력 반대"
+      "트럼프, 쿠바 전격 폭격",
+      "이란전 이어 추가 개입"
     ],
     "sentences": [
       {
-        "text": "정부가 공공기관 이전 명단에 한국은행을 포함하려 하자 오세훈 서울시장이 강력히 반대하고 나섰습니다.",
+        "text": "미국 트럼프 대통령이 쿠바 수도 아바나를 전격 공습했습니다.",
         "caption": [
-          "한국은행 지방 이전 추진",
-          "오세훈 서울시장 반대"
+          "미국 트럼프 대통령",
+          "쿠바 수도 아바나 공습"
         ],
-        "emotion": "serious",
-        "badge": "한은 이전 반대"
+        "emotion": "surprised",
+        "badge": "아바나 공습"
       },
       {
-        "text": "이재명 대통령이 경제수도 서울을 약속한 지 석 달 만에 핵심 기관이 흔들린다는 지적입니다.",
+        "text": "물가 안정 실패와 이란전 여론 악화를 덮으려는 의도입니다.",
         "caption": [
-          "경제수도 약속 석 달 만에",
-          "핵심 기관 이전 논란"
+          "물가 안정 및 정책 실패",
+          "이란전 여론 악화"
         ],
         "emotion": "thinking",
-        "badge": "석 달 만에 논란"
+        "badge": "정치적 승리"
       },
       {
-        "text": "특히 사전 협의 없이 추진된 데다 한국은행법 조항과도 배치된다며 23일 발표 명단에서 빼라고 촉구했습니다.",
+        "text": "이란전 전비는 483억달러에 달하고 미군 11명이 숨졌습니다.",
         "caption": [
-          "사전 상의 없는 추진",
-          "23일 발표 명단 제외 촉구"
+          "이란전 전비 483억달러",
+          "숨진 미군 병력 11명"
+        ],
+        "emotion": "serious",
+        "badge": "이란전 피해"
+      },
+      {
+        "text": "결국 쿠바 지도부가 단교를 선언하며 긴장이 고조됐습니다.",
+        "caption": [
+          "쿠바 지도부 반발",
+          "단교 선언"
         ],
         "emotion": "angry",
-        "badge": "23일 발표 앞두고"
+        "badge": "단교 선언"
       },
       {
-        "text": "새 본점을 짓는 데만 1조 원과 최소 8년이 걸리는 만큼 정부와 서울시의 대립은 계속될 것으로 보입니다.",
+        "text": "이 때문에 카리브해 운송 차질 등 경제 파장이 우려됩니다.",
         "caption": [
-          "새 본점 건립 1조 원",
-          "최소 8년 소요 과제"
+          "카리브해 해상 운송 차질",
+          "경제 파장 확대 우려"
         ],
         "emotion": "worried",
-        "badge": "1조 원 · 8년 소요"
+        "badge": "경제 파장"
       }
     ],
-    "credit": "자료: 뉴스1",
+    "credit": "자료: 헤럴드경제 on MSN",
     "source": "ai",
     "used_model": "gemini-3.5-flash-lite",
     "backgrounds": [
-      "cards/20261228/draft01_bg1.jpg",
-      "cards/20261228/draft01_bg2.jpg",
-      "cards/20261228/draft01_bg3.jpg"
-    ],
-    "video_path": "reels/20261228/draft01.mp4",
-    "video_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261228/draft01.mp4",
-    "cover_path": "reels/20261228/draft01_cover.jpg",
-    "cover_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261228/draft01_cover.jpg",
-    "duration": 25.05,
-    "rendered_at": "2026-12-28T12:13:13+09:00"
+      "cards/20261229/draft01_bg1.jpg",
+      "cards/20261229/draft01_bg2.jpg",
+      "cards/20261229/draft01_bg3.jpg"
+    ]
   },
   "alt_texts": [
-    "오세훈 시장, 한은 이전에 반대.",
-    "23일 발표 앞두고 한은 지방 이전 추진. 정부가 23일 공공기관 이전 명단에 한국은행 포함 추진 / 오세훈 서울시장은 21일 기자회견 열어 강력 반대 표명 / 현직과 역대 총재들까지 반대했으나 정부는 강행 움직임",
-    "경제수도 약속 석 달 만에 핵심 흔들려. 2026년 9월 ▸ 이재명 대통령이 경제수도 서울을 약속 / 정부가 사전 협의 없이 한은 이전을 추진해 논란 가중 / 한국은행법에 본점을 서울에 두도록 명시된 조항과 배치",
-    "정부와 서울시의 팽팽한 대립. 오세훈 ▸ 중앙은행은 서울에 있어야 할 기관 / 서울시 ▸ 사전 상의 없이 법 개정 추진 반발 / 정부 측 ▸ 한은 반발을 과도하다며 명단 포함",
-    "새 본점 1조 원과 최소 8년 소요되는 과제. 한은 추산으로 새 본점 건립에 1조 원 소요 / 금고 갖춘 신축에 최소 8년의 기간 필요 / 23일 발표 명단에 한은이 빠질지 주목"
+    "트럼프, 쿠바 전격 폭격.",
+    "아바나 공습 감행한 미국. 도널드 트럼프 미국 대통령이 쿠바 수도 아바나를 공습함 / 트럼프 대통령이 공습을 1단계로 규정하고 끝까지 경고함 / 쿠바 지도부가 정권 이양 압박을 거부하며 단교를 선언함",
+    "국정 난맥 속 정치적 승리 집착. 물가 안정 및 제조업 부흥 정책이 실패를 거듭함 / 이란 전쟁이 미군 군사력의 한계를 드러내며 여론이 악화함 / 마코 루비오 국무장관의 오랜 정권교체 집념이 작용함",
+    "전비와 피해로 본 전쟁 실상. 11월 13일 기준 미 국방부가 집계한 이란전 전비 483억달러 / 이란전 교전 과정에서 숨진 미군 병력 11명 기록 / 당초 4주 예상과 달리 이란전이 300일 넘게 장기화됨",
+    "경제적 파장과 불투명한 출구전략. 지난해 쿠바 국내총생산은 110억달러 규모로 추산됨 / 카리브해 해상 운송 차질로 경제 파장이 확대될 우려가 있음 / 이란전처럼 쿠바 개입 역시 종료 시점이 불투명함"
   ],
   "image_paths": [
-    "cards/20261228/draft01_01.png",
-    "cards/20261228/draft01_02.png",
-    "cards/20261228/draft01_03.png",
-    "cards/20261228/draft01_04.png",
-    "cards/20261228/draft01_05.png"
+    "cards/20261229/draft01_01.png",
+    "cards/20261229/draft01_02.png",
+    "cards/20261229/draft01_03.png",
+    "cards/20261229/draft01_04.png",
+    "cards/20261229/draft01_05.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261228/draft01_01.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261228/draft01_02.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261228/draft01_03.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261228/draft01_04.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261228/draft01_05.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261229/draft01_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261229/draft01_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261229/draft01_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261229/draft01_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261229/draft01_05.png"
   ],
-  "created_at": "2026-12-28T10:52:27+09:00"
+  "created_at": "2026-12-29T13:05:57+09:00"
 }

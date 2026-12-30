@@ -67,7 +67,13 @@
       "cards/20261230/draft01_bg1.jpg",
       "cards/20261230/draft01_bg2.jpg",
       "cards/20261230/draft01_bg3.jpg"
-    ]
+    ],
+    "video_path": "reels/20261230/draft01.mp4",
+    "video_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261230/draft01.mp4",
+    "cover_path": "reels/20261230/draft01_cover.jpg",
+    "cover_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261230/draft01_cover.jpg",
+    "duration": 22.5,
+    "rendered_at": "2026-12-30T12:44:50+09:00"
   },
   "alt_texts": [
     "중견기업 경기전망 86.4로 하락.",

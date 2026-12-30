@@ -1,105 +1,96 @@
 {
   "number": 4,
   "keyword": "AI",
-  "title": "[기획] 피클·버드 대약진… ‘AI 비서’ 토종의 반란",
-  "source": "디지털타임스",
-  "link": "https://www.dt.co.kr/article/12102835",
-  "series_title": "피클·버드 대약진",
-  "used_model": "gemini-3.5-flash-lite",
+  "title": "CES 2027 혁신상 과학학습 AI ‘에어노바’ 1월 6일 출시…\"AI의 답변, 출처·근거도 확인\"",
+  "source": "동아사이언스",
+  "link": "https://www.dongascience.com/ko/news/81641",
+  "series_title": "CES 2027 달군 K-혁신 기술",
+  "used_model": "gemini-3.8-flash",
   "article_count": 3,
-  "article_chars": 6205,
+  "article_chars": 11790,
   "warnings": [
-    "기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요."
+    "'10만'이(가) 3장과 4장에 반복된다. 한 장에만 쓰고 다른 장은 새 정보로 바꾼다."
   ],
   "card_titles": [
-    "피클·버드 대약진",
-    "피클 300만명 돌파",
-    "마케팅과 플랫폼 효과",
-    "주요 앱 이용자 현황",
-    "공공 프로젝트와 과제"
+    "CES 2027 달군 K-혁신 기술",
+    "전파 로봇부터 AI까지 혁신상 수상",
+    "연구실 기술이 시장으로 나온 배경",
+    "수치로 입증한 한국 테크의 성과",
+    "글로벌 시장 진출과 교육 현장의 변화"
   ],
-  "caption": "📌 피클·버드 대약진\n개인용 AI 비서 시장 휩쓴 토종 앱의 반란\n\n✔️ 피클 300만명 돌파\n✔️ 마케팅과 플랫폼 효과\n✔️ 주요 앱 이용자 현황\n✔️ 공공 프로젝트와 과제\n\n💬 메타아재 한마디: 토종 AI 비서가 정부 지원과 맞물린다.\n🗞️ 출처: 디지털타임스 · 2026-12-28 / 매일경제 · 2026-12-28 / 연합뉴스 · 2026-12-28\n📷 사진: Maskkwon / CC BY-SA 4.0 / Wikimedia Commons\n\n#메타아재 #IT테크 #카드뉴스 #뉴스정리 #피클 #네이버",
+  "caption": "📌 CES 2027 달군 K-혁신 기술\n한국 기술이 CES 최고혁신상을 거머쥐었다\n\n✔️ 전파 로봇부터 AI까지 혁신상 수상\n✔️ 연구실 기술이 시장으로 나온 배경\n✔️ 수치로 입증한 한국 테크의 성과\n✔️ 글로벌 시장 진출과 교육 현장의 변화\n\n💬 메타아재 한마디: 논문 속 연구가 산업 현장의 무기가 됐다\n🗞️ 출처: 동아사이언스 · 2026-12-30 / 한국대학신문 · 2026-12-28 / 아이뉴스24 · 2026-12-29\n📷 사진: Jack145945 / CC BY-SA 4.0 / Wikimedia Commons\n📷 사진: revi / CC BY 2.0 kr / Wikimedia Commons\n\n#메타아재 #IT과학 #카드뉴스 #뉴스정리 #KAIST #밀리트랙",
   "reels": {
     "headline": [
-      "토종 AI 비서 '피클'",
-      "주간 이용자 300만 돌파"
+      "CES 2027 빛낸",
+      "한국 테크 혁신상 휩쓸다"
     ],
     "sentences": [
       {
-        "text": "국내 개인용 AI 비서 시장에서 토종 앱들이 거침없는 대약진을 보여주고 있습니다.",
+        "text": "미국 라스베이거스에서 열리는 CES 2027 개막을 앞두고 한국 기술들이 최고혁신상을 거머쥐었습니다.",
         "caption": [
-          "토종 AI 비서 대약진",
-          "시장 휩쓴 반란"
+          "CES 2027 개막 앞두고",
+          "한국 기술 혁신상 수상"
         ],
-        "emotion": "surprised",
-        "badge": "토종 AI 비서"
+        "emotion": "happy",
+        "badge": "CES 2027"
       },
       {
-        "text": "특히 AI 비서 피클은 주간 이용자 314만 명을 넘어서며 선두 자리를 굳혔어요.",
+        "text": "전파 기반 센서로 3cm 정밀도를 자랑하는 밀리트랙과 AI 음원 편집 믹스룸 등이 세계적으로 인정받았어요.",
         "caption": [
-          "피클 주간 이용자",
-          "314만 명 돌파"
+          "밀리트랙과 믹스룸 등",
+          "세계적으로 인정받아"
         ],
         "emotion": "smile",
-        "badge": "피클 314만명"
+        "badge": "최고혁신상"
       },
       {
-        "text": "여기에 네이버 버드도 일주일 만에 164% 급증하며 4위로 올라섰습니다.",
+        "text": "특히 동아사이언스는 40년간 축적한 10만여 건의 기사를 학습한 과학 학습 AI 에어노바를 공개했습니다.",
         "caption": [
-          "네이버 버드 급증",
-          "일주일 새 164%↑"
-        ],
-        "emotion": "surprised",
-        "badge": "네이버 버드 164%"
-      },
-      {
-        "text": "네이버가 진행한 2천 원 포인트 마케팅과 기존 생태계 연동이 효과를 냈는데요.",
-        "caption": [
-          "네이버페이 이벤트",
-          "생태계 연동 효과"
+          "40년 10만 건 기사 학습",
+          "과학 학습 AI 에어노바"
         ],
         "emotion": "thinking",
-        "badge": "2천원 이벤트"
+        "badge": "10만여 건"
       },
       {
-        "text": "결국 이용자 대신 식당을 예약하는 실행력이 토종 앱들의 인기를 이끌었습니다.",
+        "text": "결국 연구실의 기술들이 시장으로 나와 글로벌 투자 유치와 교육 현장의 변화를 이끌어내고 있습니다.",
         "caption": [
-          "식당 예약 실행력",
-          "토종 앱 인기 비결"
+          "연구실 기술이 시장으로",
+          "글로벌 투자 유치 타진"
         ],
         "emotion": "smile",
-        "badge": "실행력 선두"
+        "badge": "글로벌 진출"
       }
     ],
-    "credit": "자료: 디지털타임스",
+    "credit": "자료: 동아사이언스",
     "source": "ai",
     "used_model": "gemini-3.5-flash-lite",
     "backgrounds": [
-      "cards/20261229/draft04_bg1.jpg",
-      "cards/20261229/draft04_bg2.jpg",
-      "cards/20261229/draft04_bg3.jpg"
+      "cards/20261230/draft04_bg1.jpg",
+      "cards/20261230/draft04_bg2.jpg",
+      "cards/20261230/draft04_bg3.jpg"
     ]
   },
   "alt_texts": [
-    "피클·버드 대약진.",
-    "피클 300만명 돌파. 21~27일 피클 주간 이용자 314만명 기록 / 이용자 대신 식당 예약하는 실행력으로 선두 / 네이버 버드도 일주일 새 164% 급증하며 4위",
-    "마케팅과 플랫폼 효과. 21일 네이버, 양측 2천원 지급 이벤트 진행 / 네이버페이 포인트 마케팅으로 이용자 급증 / 검색·쇼핑 등 기존 생태계 연동으로 편의성 강화",
-    "주요 앱 이용자 현황. 메타 뮤즈 주간 이용자 172만명으로 2위 유지 / SK텔레콤 에이닷올 주간 이용자 119만명 기록 / 앤트로픽 클로드 듀엣은 9.6% 감소하며 6위",
-    "공공 프로젝트와 과제. 내년 정부 공공 AX 프로젝트로 서비스 30개 공개 / 피클, 미국 법인 소재지와 보안 규제 강화가 과제 / 자체 모델 부재에 따른 외부 비용 증가 해결 필요"
+    "CES 2027 달군 K-혁신 기술.",
+    "전파 로봇부터 AI까지 혁신상 수상. 밀리트랙, 전파 기반 센서로 최고혁신상 차지 / 믹스룸, AI 음원 편집으로 2개 부문 혁신상 수상 / 동아사이언스, 기사 기반 학습 AI 에어노바 공개",
+    "연구실 기술이 시장으로 나온 배경. 1986년 ▸ 과학동아 창간 후 검증 기사 10만 건 축적 / 2024년 ▸ 대학 창업 지원 전략 비욘드 래버러토리 가동 / 2027년 ▸ 라스베이거스서 1월 6일 CES 공식 개막",
+    "수치로 입증한 한국 테크의 성과. 3cm 정밀도 ▸ 연기 속에서도 로봇 위치를 측정 / 9개 사 ▸ KAIST관 111㎡ 부스에서 신기술 시연 / 40년 취재 ▸ 에어노바가 학습한 10만 건 기사 데이터",
+    "글로벌 시장 진출과 교육 현장의 변화. 밀리트랙, 제조 및 물류 옥외 현장 자동화로 확대 / 에어노바, 2029년 PISA AI 리터러시 평가 대비 / KAIST, 현지 테크 세션 통해 글로벌 투자 유치 타진"
   ],
   "image_paths": [
-    "cards/20261229/draft04_01.png",
-    "cards/20261229/draft04_02.png",
-    "cards/20261229/draft04_03.png",
-    "cards/20261229/draft04_04.png",
-    "cards/20261229/draft04_05.png"
+    "cards/20261230/draft04_01.png",
+    "cards/20261230/draft04_02.png",
+    "cards/20261230/draft04_03.png",
+    "cards/20261230/draft04_04.png",
+    "cards/20261230/draft04_05.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261229/draft04_01.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261229/draft04_02.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261229/draft04_03.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261229/draft04_04.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261229/draft04_05.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261230/draft04_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261230/draft04_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261230/draft04_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261230/draft04_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261230/draft04_05.png"
   ],
-  "created_at": "2026-12-29T13:15:15+09:00"
+  "created_at": "2026-12-30T11:40:05+09:00"
 }

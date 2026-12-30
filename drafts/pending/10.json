@@ -1,105 +1,96 @@
 {
   "number": 10,
   "keyword": "KBO",
-  "title": "“KBO리그 최초” 깜짝 발표 전했던 김강민, NC 1·2·재활군 총괄한다…‘한화행’ 진종길 코치 자리는 지석훈 코치가",
-  "source": "스포탈코리아",
-  "link": "https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553818626",
-  "series_title": "김강민, NC 코디네이터로 합류",
+  "title": "[단독] 근거도 없이 \"내부고발했지?\" '직장 내 괴롭힘 의혹' KBO 자회사 대표 해임, 팀장은 정직 6개월 징계",
+  "source": "경향신문 on MSN",
+  "link": "https://www.msn.com/ko-kr/news/national/단독-근거도-없이-내부고발했지-직장-내-괴롭힘-의혹-kbo-자회사-대표-해임-팀장은-정직-6개월-징계/ar-AA2kz82m",
+  "series_title": "KBO 자회사 대표 해임",
   "used_model": "gemini-3.5-flash-lite",
-  "article_count": 1,
-  "article_chars": 1634,
+  "article_count": 3,
+  "article_chars": 6330,
   "warnings": [
     "기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요."
   ],
   "card_titles": [
-    "김강민, NC 코디네이터로 합류",
-    "KBO 최초 외야 코디네이터 맡아",
-    "은퇴와 전력강화위원 거쳐 현장으로",
-    "데이터 접목한 맞춤형 수비 강화",
-    "진종길 이직 빈자리 지석훈이 채워"
+    "KBO 자회사 대표 해임",
+    "KBO 자회사 대표 해임과 팀장 정직",
+    "노동부 매뉴얼 개정과 조사 기준 강화",
+    "공정성 높이는 조사 절차와 기업 실무",
+    "조직 여건 점검과 내부 규정 정비 필요"
   ],
-  "caption": "📌 김강민, NC 코디네이터로 합류\nKBO리그 최초 외야 코디네이터 제도 도입\n\n✔️ KBO 최초 외야 코디네이터 맡아\n✔️ 은퇴와 전력강화위원 거쳐 현장으로\n✔️ 데이터 접목한 맞춤형 수비 강화\n✔️ 진종길 이직 빈자리 지석훈이 채워\n\n💬 메타아재 한마디: 레전드 수비수의 노하우가 NC 외야를 바꿀지 주목!\n🗞️ 출처: 스포탈코리아 · 2026-12-28\n📷 사진: KIYOUNG KIM / CC BY 2.0 / Wikimedia Commons\n📷 사진: 장지용 (Jang Jiyong) / CC BY-SA 3.0 / Wikimedia Commons\n📷 사진: Rienzi / CC BY-SA 4.0 / Wikimedia Commons\n\n#메타아재 #스포츠 #카드뉴스 #뉴스정리 #NC다이노스 #김강민코디네이터",
+  "caption": "📌 KBO 자회사 대표 해임\n직장 내 괴롭힘 혐의로 중징계 처분\n\n✔️ KBO 자회사 대표 해임과 팀장 정직\n✔️ 노동부 매뉴얼 개정과 조사 기준 강화\n✔️ 공정성 높이는 조사 절차와 기업 실무\n✔️ 조직 여건 점검과 내부 규정 정비 필요\n\n💬 메타아재 한마디: 괴롭힘 예방과 공정한 조사가 기업의 필수 과제\n🗞️ 출처: 경향신문 · 2026-12-29 / 브릿지경제 · 2026-10-20\n\n#메타아재 #사회이슈 #카드뉴스 #뉴스정리 #한국야구위원회 #조계원",
   "reels": {
     "headline": [
-      "김강민, NC 코디네이터 합류",
-      "KBO리그 최초 외야 총괄"
+      "KBO 자회사 대표 해임",
+      "직장 내 괴롭힘 혐의"
     ],
     "sentences": [
       {
-        "text": "NC가 KBO리그 최초로 외야 코디네이터 제도를 도입했습니다.",
+        "text": "체육당국의 중징계 요구에 따라 KBO 자회사 대표이사가 직장 내 괴롭힘 혐의로 해임됐습니다.",
         "caption": [
-          "KBO리그 최초 도입",
-          "외야 코디네이터"
-        ],
-        "emotion": "surprised",
-        "badge": "최초 도입"
-      },
-      {
-        "text": "은퇴 후 해설위원과 전력강화위원으로 활동했던 김강민이 그 자리를 맡았어요.",
-        "caption": [
-          "김강민 코디네이터",
-          "1·2·재활군 총괄"
-        ],
-        "emotion": "thinking",
-        "badge": "김강민 선임"
-      },
-      {
-        "text": "김강민은 1군과 2군, 재활군을 오가며 외야수들의 성장을 돕게 됩니다.",
-        "caption": [
-          "마무리캠프부터 합류",
-          "맞춤형 수비 강화"
-        ],
-        "emotion": "smile",
-        "badge": "전체 총괄"
-      },
-      {
-        "text": "결국 풍부한 선수 경험과 분석 역량을 바탕으로 데이터 접목 육성을 이끌 예정입니다.",
-        "caption": [
-          "데이터 접목 육성",
-          "이호준 감독과 호흡"
+          "KBO 자회사 대표 해임",
+          "직장 내 괴롭힘 혐의"
         ],
         "emotion": "serious",
-        "badge": "데이터 육성"
+        "badge": "대표이사 해임"
       },
       {
-        "text": "이와 함께 한화로 이직한 진종길 코치의 빈자리는 지석훈 코치가 채우게 됐어요.",
+        "text": "함께 연루된 팀장도 정직 6개월 처분을 받았는데, 이 때문에 조직 내 갈등이 수면 위로 드러났습니다.",
         "caption": [
-          "지석훈 1군 수비",
-          "코칭스태프 재편"
+          "팀장 연루 정직 6개월",
+          "조직 내 갈등 발생"
         ],
-        "emotion": "smile",
-        "badge": "코치진 개편"
+        "emotion": "angry",
+        "badge": "정직 6개월"
+      },
+      {
+        "text": "고용노동부는 최근 예방 매뉴얼을 개정하고 사용자를 조사 과정에서 배제하는 등 절차를 강화했어요.",
+        "caption": [
+          "고용노동부 매뉴얼 개정",
+          "조사 과정 사용자 배제"
+        ],
+        "emotion": "thinking",
+        "badge": "노동부 매뉴얼"
+      },
+      {
+        "text": "결국 기업들은 개정된 기준에 맞춰 사내 규정을 점검하고 공정한 사건 처리를 마련해야 합니다.",
+        "caption": [
+          "기업들의 사내 규정 점검",
+          "공정한 사건 처리 마련"
+        ],
+        "emotion": "worried",
+        "badge": "규정 정비"
       }
     ],
-    "credit": "자료: 스포탈코리아",
+    "credit": "자료: 경향신문 on MSN",
     "source": "ai",
     "used_model": "gemini-3.5-flash-lite",
     "backgrounds": [
-      "cards/20261229/draft10_bg1.jpg",
-      "cards/20261229/draft10_bg2.jpg",
-      "cards/20261229/draft10_bg3.jpg"
+      "cards/20261230/draft10_bg1.jpg",
+      "cards/20261230/draft10_bg2.jpg",
+      "cards/20261230/draft10_bg3.jpg"
     ]
   },
   "alt_texts": [
-    "김강민, NC 코디네이터로 합류.",
-    "KBO 최초 외야 코디네이터 맡아. NC, 28일 2027시즌 코칭스태프 구성 발표 / 김강민, NC의 1·2·재활군 외야 육성 총괄 / 마무리캠프부터 합류해 선수별 맞춤형 지도",
-    "은퇴와 전력강화위원 거쳐 현장으로. 2024시즌 끝으로 선수 생활 은퇴한 김강민 / 이후 해설위원과 KBO 전력강화위원으로 활동 / 분석 역량과 수비 노하우 높이 평가받아 합류",
-    "데이터 접목한 맞춤형 수비 강화. NC, 데이터와 현장 경험 접목한 육성 계획 / 외야 담당 코치들과 협업해 일관된 코칭 관리 / SK 시절 동료 이호준 감독과 함께 호흡",
-    "진종길 이직 빈자리 지석훈이 채워. 한화 이직한 진종길 코치 대신 지석훈이 1군 수비 / 지석훈 코치, 2025년 1군 거쳐 올해 2군 지도 / 김재율·윤해진·정진기 코치도 2군에 새로 합류"
+    "KBO 자회사 대표 해임.",
+    "KBO 자회사 대표 해임과 팀장 정직. 체육당국 중징계 요구에 자회사 임직원 징계 / 직장 내 괴롭힘 혐의로 대표이사 해임 조치 / 함께 연루된 팀장은 정직 6개월 처분 받아",
+    "노동부 매뉴얼 개정과 조사 기준 강화. 2023 ▸ 고용노동부 괴롭힘 예방 매뉴얼 발표 / 2026년 7월 ▸ 노동부, 표준취업규칙 개정 / 2026년 10월 ▸ 대한상의, 웨비나 개최",
+    "공정성 높이는 조사 절차와 기업 실무. 행위자 신고 시 사용자를 조사 과정에서 배제 / 신고인에게도 조사 결과와 판단 근거 통지 권고 / 감사 중심 객관적인 독립 조사위원회 구성 허용",
+    "조직 여건 점검과 내부 규정 정비 필요. 기업들은 개정 매뉴얼 토대로 내부 규정 점검 / 사내 규정과 실제 운영 일치 여부 확인 필수 / 공정한 사건 처리를 위한 절차 마련에 집중"
   ],
   "image_paths": [
-    "cards/20261229/draft10_01.png",
-    "cards/20261229/draft10_02.png",
-    "cards/20261229/draft10_03.png",
-    "cards/20261229/draft10_04.png",
-    "cards/20261229/draft10_05.png"
+    "cards/20261230/draft10_01.png",
+    "cards/20261230/draft10_02.png",
+    "cards/20261230/draft10_03.png",
+    "cards/20261230/draft10_04.png",
+    "cards/20261230/draft10_05.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261229/draft10_01.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261229/draft10_02.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261229/draft10_03.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261229/draft10_04.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261229/draft10_05.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261230/draft10_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261230/draft10_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261230/draft10_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261230/draft10_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261230/draft10_05.png"
   ],
-  "created_at": "2026-12-29T13:21:33+09:00"
+  "created_at": "2026-12-30T11:56:42+09:00"
 }

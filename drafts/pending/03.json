@@ -1,126 +1,103 @@
 {
   "number": 3,
   "keyword": "AI",
-  "title": "논문 100편으로 본 2026년, AI가 AI를 고치기 시작했다 [이승현의 AI 네이티브]",
-  "source": "IT 조선 on MSN",
-  "link": "https://www.msn.com/ko-kr/news/other/논문-100편으로-본-2026년-ai가-ai를-고치기-시작했다-이승현의-ai-네이티브/ar-AA2kv0AL",
-  "series_title": "AI로 논문 200편 뚝딱, 학계가 발칵 뒤집혔다",
+  "title": "AI가 돈 벌고 인간은 노래?…메타 29세 AI 수장이 내다본 미래",
+  "source": "서울신문 on MSN",
+  "link": "https://www.msn.com/ko-kr/money/일반/ai가-돈-벌고-인간은-노래-메타-29세-ai-수장이-내다본-미래/ar-AA2kA0eZ",
+  "series_title": "인간은 멍청, 사업은 AI 몫",
   "used_model": "gemini-3.8-flash",
   "article_count": 3,
-  "article_chars": 7586,
-  "warnings": [
-    "1장(표지) 제목이 27자로 길다. 22자 이내로 줄인다.",
-    "2장 제목이 29자로 길다. 22자 이내로 줄인다.",
-    "2장 bullet '시카고대 폴슨 교수 논문 257편을 학술사이트 SSRN이 삭제'이 34자로 길다. 28자 이내로 줄인다.",
-    "2장 bullet '단기간 비정상적 대량 제출로 연구자 계정까지 전격 동결 조치'이 33자로 길다. 28자 이내로 줄인다.",
-    "3장 제목이 27자로 길다. 22자 이내로 줄인다.",
-    "3장 bullet '2022년 ▸ 챗GPT 출시 직후 글로벌 학술 논문 투고 급증 시작'이 37자로 길다. 28자 이내로 줄인다.",
-    "3장 bullet '2025년 ▸ 엘스비어 논문 투고량 2021년 대비 68% 급증'이 35자로 길다. 28자 이내로 줄인다.",
-    "3장 bullet '2026년 ▸ 국내 우수학술지 허위 인용 5년 전 대비 8배 폭증'이 36자로 길다. 28자 이내로 줄인다.",
-    "4장 제목이 27자로 길다. 22자 이내로 줄인다.",
-    "4장 bullet '폴슨 교수 ▸ AI는 생산적 연구자를 더 생산적으로 만든다 주장'이 35자로 길다. 28자 이내로 줄인다.",
-    "4장 bullet '심사위원진 ▸ 현 시스템이 감당 못 할 저품질 연구 유입 우려'이 34자로 길다. 28자 이내로 줄인다.",
-    "4장 bullet '학술 플랫폼 ▸ AI 활용 사실 미공개와 비정상 제출량 문제 지적'이 36자로 길다. 28자 이내로 줄인다.",
-    "5장 제목이 28자로 길다. 22자 이내로 줄인다.",
-    "5장 bullet '국내 우수등재 학술지 논문 2000편 중 176편 허위 인용'이 33자로 길다. 28자 이내로 줄인다.",
-    "5장 bullet '국내 석박사 학위 논문은 1000건 중 18.5%에서 오류 발견'이 35자로 길다. 28자 이내로 줄인다.",
-    "5장 bullet '허위 문헌 누적으로 학술 데이터 전반의 오염 정화 과제 부상'이 33자로 길다. 28자 이내로 줄인다."
-  ],
+  "article_chars": 6292,
+  "warnings": [],
   "card_titles": [
-    "AI로 논문 200편 뚝딱, 학계가 발칵 뒤집혔다",
-    "교수 1명이 9개월간 200편, 결국 논문 대량 삭제",
-    "챗GPT 등장 4년 만에 허위 참고문헌 8배 폭증",
-    "생산적인 도구 활용 vs 저품질 연구의 학계 교란",
-    "국내 우수 논문 8.8% 오염, 석박사 논문도 비상"
+    "인간은 멍청, 사업은 AI 몫",
+    "실리콘밸리 비공개 행사 발언 유출",
+    "일자리는 AI에, 인간은 노래만?",
+    "19세 창업부터 143억 달러 영입까지",
+    "기술 엘리트가 예고한 일자리 증발"
   ],
-  "caption": "📌 AI로 논문 200편 뚝딱, 학계가 발칵 뒤집혔다\n존재하지 않는 유령 문헌 인용까지 번진 학술 오염 실태\n\n✔️ 교수 1명이 9개월간 200편, 결국 논문 대량 삭제\n✔️ 챗GPT 등장 4년 만에 허위 참고문헌 8배 폭증\n✔️ 생산적인 도구 활용 vs 저품질 연구의 학계 교란\n✔️ 국내 우수 논문 8.8% 오염, 석박사 논문도 비상\n\n💬 메타아재 한마디: AI가 쓴 엉터리 각주가 지식 생태계를 흔든다\n🗞️ 출처: IT조선 · 2026-09-24 / 경향신문 · 2026-11-26\n📷 사진: Magdalen_College_Tower..jpg : Alexis O'C / CC BY-SA 2.0 / Wikimedia Commons\n📷 사진: Daniel X. O'Neil from USA / CC BY 2.0 / Wikimedia Commons\n\n#메타아재 #사회 #카드뉴스 #뉴스정리 #니콜라스폴슨시카고대교수 #SSRN",
+  "caption": "📌 인간은 멍청, 사업은 AI 몫\n메타 29세 AI 수장 알렉산더 왕의 폭탄 발언\n\n✔️ 실리콘밸리 비공개 행사 발언 유출\n✔️ 일자리는 AI에, 인간은 노래만?\n✔️ 19세 창업부터 143억 달러 영입까지\n✔️ 기술 엘리트가 예고한 일자리 증발\n\n💬 메타아재 한마디: 기술 개발자가 먼저 일자리 종말을 경고한다\n🗞️ 출처: 경향신문 · 2026-12-30 / 서울신문 · 2026-12-29\n📷 사진: Meta Platforms, Inc. / CC BY-SA 4.0 / Wikimedia Commons\n📷 사진: Charles Ransom Miller / Public domain / Wikimedia Commons\n📷 사진: InvadingInvader / CC BY-SA 4.0 / Wikimedia Commons\n\n#메타아재 #국제 #카드뉴스 #뉴스정리 #알렉산더왕 #메타",
   "reels": {
     "headline": [
-      "AI로 논문 200편 뚝딱",
-      "학계 발칵 뒤집혔다"
+      "\"인간은 멍청, 사업은 AI 몫\"",
+      "메타 29세 수장의 폭탄 발언"
     ],
     "sentences": [
       {
-        "text": "시카고대 폴슨 교수가 9개월 동안 논문 200편을 쏟아내면서 학계가 발칵 뒤집혔습니다.",
+        "text": "메타의 29세 AI 수장이 \"인간은 멍청하다\"며 비공개 폭탄 발언을 쏟아냈습니다.",
         "caption": [
-          "9개월간 논문 200편",
-          "학계 발칵 뒤집혔다"
+          "\"인간은 정말 멍청하다\"",
+          "메타 29세 수장 폭탄 발언"
         ],
         "emotion": "surprised",
-        "badge": "9개월간 200편"
+        "badge": "29세 AI 수장"
       },
       {
-        "text": "결국 학술사이트 SSRN은 유령 문헌 인용 등이 문제가 된 논문 257편을 삭제하고 계정을 동결했어요.",
+        "text": "외신에 따르면 그는 AI가 사업을 다 하고 인간은 노래나 부르게 될 거라 말했는데요.",
         "caption": [
-          "논문 257편 삭제",
-          "연구자 계정 동결"
-        ],
-        "emotion": "serious",
-        "badge": "논문 257편 삭제"
-      },
-      {
-        "text": "챗GPT 등장 이후 글로벌 학술 논문 투고량이 68퍼센트나 급증했는데요.",
-        "caption": [
-          "논문 투고량 68% 급증",
-          "챗GPT 등장 이후"
+          "\"사업은 AI가 더 잘해\"",
+          "인간은 노래나 부를 것"
         ],
         "emotion": "thinking",
-        "badge": "투고량 68% 급증"
+        "badge": "녹음 발언 유출"
       },
       {
-        "text": "이 때문에 국내 우수학술지에서도 허위 인용이 5년 전보다 8배 이상 폭증했습니다.",
+        "text": "이 발언을 한 알렉산더 왕은 메타가 143억 달러를 투자해 영입한 거물입니다.",
         "caption": [
-          "국내 우수학술지 허위 인용",
-          "5년 전보다 8배 폭증"
-        ],
-        "emotion": "worried",
-        "badge": "8배 이상 폭증"
-      },
-      {
-        "text": "결국 석박사 논문까지 비상이 걸리면서 학술 데이터 오염 정화가 과제로 떠올랐습니다.",
-        "caption": [
-          "석박사 논문까지 비상",
-          "학술 데이터 오염 과제"
+          "143억 달러 투자 영입",
+          "최연소 자수성가 억만장자"
         ],
         "emotion": "serious",
-        "badge": "석박사 논문 비상"
+        "badge": "143억 달러 영입"
+      },
+      {
+        "text": "그런데 다른 AI 엘리트들도 향후 사무직 일자리가 최대 절반 줄어든다고 경고했어요.",
+        "caption": [
+          "사무직 업무 자동화 경고",
+          "일자리 최대 절반 감소"
+        ],
+        "emotion": "worried",
+        "badge": "일자리 절반 감소"
+      },
+      {
+        "text": "결국 청년층의 진입로가 막히면서 중산층이 텅 비게 될 거라는 우려가 커지고 있습니다.",
+        "caption": [
+          "청년층 진입로 차단",
+          "중산층 붕괴 위기 우려"
+        ],
+        "emotion": "sad",
+        "badge": "중산층 붕괴 우려"
       }
     ],
-    "credit": "자료: IT 조선 on MSN",
+    "credit": "자료: 서울신문 on MSN",
     "source": "ai",
-    "used_model": "gemini-3.5-flash-lite",
+    "used_model": "gemini-3.8-flash",
     "backgrounds": [
-      "cards/20261229/draft03_bg1.jpg",
-      "cards/20261229/draft03_bg2.jpg",
-      "cards/20261229/draft03_bg3.jpg"
-    ],
-    "video_path": "reels/20261229/draft03.mp4",
-    "video_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261229/draft03.mp4",
-    "cover_path": "reels/20261229/draft03_cover.jpg",
-    "cover_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261229/draft03_cover.jpg",
-    "duration": 27.57,
-    "rendered_at": "2026-12-29T13:55:44+09:00"
+      "cards/20261230/draft03_bg1.jpg",
+      "cards/20261230/draft03_bg2.jpg",
+      "cards/20261230/draft03_bg3.jpg"
+    ]
   },
   "alt_texts": [
-    "AI로 논문 200편 뚝딱, 학계가 발칵 뒤집혔다.",
-    "교수 1명이 9개월간 200편, 결국 논문 대량 삭제. 시카고대 폴슨 교수 논문 257편을 학술사이트 SSRN이 삭제 / 올해 9개월 동안 논문 200편과 책 14권을 쏟아낸 여파 / 단기간 비정상적 대량 제출로 연구자 계정까지 전격 동결 조치",
-    "챗GPT 등장 4년 만에 허위 참고문헌 8배 폭증. 2022년 ▸ 챗GPT 출시 직후 글로벌 학술 논문 투고 급증 시작 / 2025년 ▸ 엘스비어 논문 투고량 2021년 대비 68% 급증 / 2026년 ▸ 국내 우수학술지 허위 인용 5년 전 대비 8배 폭증",
-    "생산적인 도구 활용 vs 저품질 연구의 학계 교란. 폴슨 교수 ▸ AI는 생산적 연구자를 더 생산적으로 만든다 주장 / 심사위원진 ▸ 현 시스템이 감당 못 할 저품질 연구 유입 우려 / 학술 플랫폼 ▸ AI 활용 사실 미공개와 비정상 제출량 문제 지적",
-    "국내 우수 논문 8.8% 오염, 석박사 논문도 비상. 국내 우수등재 학술지 논문 2000편 중 176편 허위 인용 / 국내 석박사 학위 논문은 1000건 중 18.5%에서 오류 발견 / 허위 문헌 누적으로 학술 데이터 전반의 오염 정화 과제 부상"
+    "인간은 멍청, 사업은 AI 몫.",
+    "실리콘밸리 비공개 행사 발언 유출. NYT, 왕의 비공개 행사 녹음 발언 단독 보도 / AI가 인간 노동 대체하고 돈 더 잘 번다 언급 / 메타의 인간 보조 방침과 정반대 내용으로 논란",
+    "일자리는 AI에, 인간은 노래만?. 인간은 멍청하며 AI가 사업 더 잘한다고 단언 / 막대한 부를 정부가 재분배하는 사회 구조 제시 / 생산 떠난 인간의 일로 지역사회 노래 부르기 지목",
+    "19세 창업부터 143억 달러 영입까지. 19세에 MIT 중퇴 후 스케일AI 공동 창업 / 24세에 세계 최연소 자수성가 억만장자 등극 / 메타가 143억 달러 투자하며 CAIO로 영입",
+    "기술 엘리트가 예고한 일자리 증발. 아모데이, 향후 5년 내 초급 사무직 절반 축소 경고 / 술레이만, 사무직 업무 18개월 내 자동화 전망 / 사이먼 존슨, 청년층 진입로 막혀 중산층 붕괴 우려"
   ],
   "image_paths": [
-    "cards/20261229/draft03_01.png",
-    "cards/20261229/draft03_02.png",
-    "cards/20261229/draft03_03.png",
-    "cards/20261229/draft03_04.png",
-    "cards/20261229/draft03_05.png"
+    "cards/20261230/draft03_01.png",
+    "cards/20261230/draft03_02.png",
+    "cards/20261230/draft03_03.png",
+    "cards/20261230/draft03_04.png",
+    "cards/20261230/draft03_05.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261229/draft03_01.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261229/draft03_02.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261229/draft03_03.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261229/draft03_04.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261229/draft03_05.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261230/draft03_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261230/draft03_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261230/draft03_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261230/draft03_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261230/draft03_05.png"
   ],
-  "created_at": "2026-12-29T13:13:40+09:00"
+  "created_at": "2026-12-30T11:35:25+09:00"
 }

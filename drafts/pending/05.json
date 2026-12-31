@@ -1,105 +1,105 @@
 {
   "number": 5,
   "keyword": "수도권 청약",
-  "title": "서울·경기 40곳 꽉 막혔는데…청약 136% 폭주한 지역은 어디?",
-  "source": "매일경제",
-  "link": "https://www.mk.co.kr/news/realestate/12245011",
-  "series_title": "규제 피한 비규제지역으로 청약 136% 폭주",
-  "used_model": "gemini-3.5-flash-lite",
-  "article_count": 3,
-  "article_chars": 11531,
+  "title": "수도권 분양가 19.78% 상승… ‘광교 자연앤 센트레빌’ 가격 경쟁력 주목",
+  "source": "미디어파인",
+  "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97704",
+  "series_title": "분양가 폭등에 5만 명 몰렸다",
+  "used_model": "gemini-3.8-flash",
+  "article_count": 1,
+  "article_chars": 1846,
   "warnings": [
-    "기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요."
+    "5장 comment가 32자로 길다. 25자 이내로 줄인다."
   ],
   "card_titles": [
-    "규제 피한 비규제지역으로 청약 136% 폭주",
-    "규제지역 확대되자 비규제지역으로 쏠림",
-    "대출 한도와 청약 요건에서 갈린 명암",
-    "거래량과 청약 경쟁률로 본 시장 변화",
-    "전국 미분양 증가와 내년 청약 시장 전망"
+    "분양가 폭등에 5만 명 몰렸다",
+    "수도권 분양가 1년 새 급등세",
+    "공사비 부담이 밀어올린 분양가",
+    "국내 첫 지분적립형 청약 성적",
+    "지분적립형 계약과 분양 일정"
   ],
-  "caption": "📌 규제 피한 비규제지역으로 청약 136% 폭주\n수도권 규제 강화에 엇갈린 부동산 시장\n\n✔️ 규제지역 확대되자 비규제지역으로 쏠림\n✔️ 대출 한도와 청약 요건에서 갈린 명암\n✔️ 거래량과 청약 경쟁률로 본 시장 변화\n✔️ 전국 미분양 증가와 내년 청약 시장 전망\n\n💬 메타아재 한마디: 금리 인상과 규제 속에 청약시장도 옥석 가리기 시작\n🗞️ 출처: 매일경제 · 2026-12-29 / ETODAY · 2026-12-18\n※ 투자 권유가 아닌 정보 제공 목적입니다\n📷 사진: TheSanFranRacer / CC BY-SA 4.0 / Wikimedia Commons\n📷 사진: Tdorante10 / CC BY-SA 4.0 / Wikimedia Commons\n📷 사진: Chongkian / CC BY-SA 4.0 / Wikimedia Commons\n\n#메타아재 #부동산 #카드뉴스 #뉴스정리 #정부 #국토교통부",
+  "caption": "📌 분양가 폭등에 5만 명 몰렸다\n수도권 분양가 19.78% 오르자 광교 공공분양 완판\n\n✔️ 수도권 분양가 1년 새 급등세\n✔️ 공사비 부담이 밀어올린 분양가\n✔️ 국내 첫 지분적립형 청약 성적\n✔️ 지분적립형 계약과 분양 일정\n\n💬 메타아재 한마디: 내 집 마련 초기 부담은 줄었지만 10년 묶이는 조건 확인\n🗞️ 출처: 미디어파인 · 2026-12-31\n※ 투자 권유가 아닌 정보 제공 목적입니다\n📷 사진: urbannomad kim / CC BY-SA 2.0 / Wikimedia Commons\n\n#메타아재 #부동산 #카드뉴스 #뉴스정리 #주택도시보증공사HUG #한국건설기술연구원",
   "reels": {
     "headline": [
-      "규제 피한 비규제지역",
-      "청약 136% 폭주했어요"
+      "수도권 분양가 19.78% 폭등",
+      "광교 공공분양 5만 명 몰렸다"
     ],
     "sentences": [
       {
-        "text": "정부가 서울과 경기 40곳을 규제지역으로 묶었습니다.",
+        "text": "수도권 민간 아파트 분양가가 1년 전보다 19.78%나 급등했습니다.",
         "caption": [
-          "서울·경기 40곳",
-          "규제지역 지정"
+          "수도권 분양가",
+          "19.78% 급등"
         ],
         "emotion": "surprised",
-        "badge": "규제지역 40곳"
+        "badge": "19.78% 상승"
       },
       {
-        "text": "대출과 청약 문턱이 높아지면서 규제지역 거래량은 42.9% 급감했어요.",
+        "text": "건설 공사비가 오르면서 민간 분양가가 치솟자, 상대적으로 저렴한 공공분양에 수요가 쏠리고 있어요.",
         "caption": [
-          "규제지역 거래량",
-          "42.9% 급감"
-        ],
-        "emotion": "worried",
-        "badge": "거래량 42.9%↓"
-      },
-      {
-        "text": "반면에 규제를 피한 비규제지역은 아파트 거래량이 50.8% 늘어났습니다.",
-        "caption": [
-          "비규제지역은",
-          "거래량 50.8% 증가"
-        ],
-        "emotion": "surprised",
-        "badge": "거래량 50.8%↑"
-      },
-      {
-        "text": "이 때문에 비규제지역의 1순위 청약 접수 건수는 136.3%나 폭주했어요.",
-        "caption": [
-          "1순위 청약 접수",
-          "136.3% 폭주"
-        ],
-        "emotion": "surprised",
-        "badge": "청약 136.3%↑"
-      },
-      {
-        "text": "결국 전국 미분양 주택은 6만7412가구로 늘어나 꼼꼼한 확인이 필요합니다.",
-        "caption": [
-          "전국 미분양 주택",
-          "6만7412가구"
+          "공사비 인상으로",
+          "공공분양 쏠림"
         ],
         "emotion": "thinking",
-        "badge": "미분양 6만7412가구"
+        "badge": "공사비 부담"
+      },
+      {
+        "text": "실제로 광교 자연앤 센트레빌 청약에는 무려 5만 1,939건이 접수됐습니다.",
+        "caption": [
+          "광교 센트레빌",
+          "5만 명 청약"
+        ],
+        "emotion": "surprised",
+        "badge": "5만 1,939건"
+      },
+      {
+        "text": "특히 국내 첫 지분적립형 주택은 124대 1의 높은 경쟁률을 기록했는데요.",
+        "caption": [
+          "지분적립형 주택",
+          "124대 1 경쟁률"
+        ],
+        "emotion": "serious",
+        "badge": "124.46대 1"
+      },
+      {
+        "text": "전용 59㎡ 지분적립형 계약은 내년 1월 25일부터 27일까지 진행될 예정입니다.",
+        "caption": [
+          "1월 25일~27일",
+          "정당계약 진행"
+        ],
+        "emotion": "smile",
+        "badge": "1월 계약"
       }
     ],
-    "credit": "자료: 매일경제",
+    "credit": "자료: 미디어파인",
     "source": "ai",
-    "used_model": "gemini-3.5-flash-lite",
+    "used_model": "gemini-3.1-flash-lite",
     "backgrounds": [
-      "cards/20261230/draft05_bg1.jpg",
-      "cards/20261230/draft05_bg2.jpg",
-      "cards/20261230/draft05_bg3.jpg"
+      "cards/20261231/draft05_bg1.jpg",
+      "cards/20261231/draft05_bg2.jpg",
+      "cards/20261231/draft05_bg3.jpg"
     ]
   },
   "alt_texts": [
-    "규제 피한 비규제지역으로 청약 136% 폭주.",
-    "규제지역 확대되자 비규제지역으로 쏠림. 정부 규제지역 확대로 서울 25곳과 경기 15곳 지정 / 대출과 청약 문턱 높아진 규제지역 거래량 급감 / 대출과 청약 상대적으로 수월한 비규제지역 인기",
-    "대출 한도와 청약 요건에서 갈린 명암. 규제지역 LTV 40% 제한에 실수요자 자금 부담 가중 / 비규제지역은 LTV 최대 70%로 자금 마련 유리 / 비규제지역은 1년 이상 가입 시 유주택자도 1순위 가능",
-    "거래량과 청약 경쟁률로 본 시장 변화. 경기 12개 규제지역 아파트 거래량 42.9% 급감 / 경기 비규제지역 아파트 거래량 50.8% 증가 / 11월 경기 12개월 이동평균 청약 경쟁률 1.65대 1",
-    "전국 미분양 증가와 내년 청약 시장 전망. 10월 말 기준 전국 미분양 주택 6만7412가구로 증가 / 금리 인상 우려로 수도권에서도 관망세 지속 전망 / 실수요자라면 분양가와 계약금 조건 꼼꼼히 따져야"
+    "분양가 폭등에 5만 명 몰렸다.",
+    "수도권 분양가 1년 새 급등세. 11월 수도권 민간 분양가 1년 전보다 19.78% 급등 / 수도권 ㎡당 평균 분양가 1121만5000원으로 집계 / 광교 자연앤 센트레빌 청약에 총 5만1939건 몰려",
+    "공사비 부담이 밀어올린 분양가. 10월 건설공사비지수 139.16으로 5.45% 상승 / 12월 분양가격 전망지수 102.9로 기준선 초과 / 민간 분양가 급등으로 분양가 상한제 단지에 수요 집중",
+    "국내 첫 지분적립형 청약 성적. 전용 84㎡ 일반공급 90세대 모집에 225.94대 1 / 초초 공급 전용 59㎡ 지분적립형 124.46대 1 기록 / 초기 분양가의 25% 지분만 매입해 입주하는 공급 방식",
+    "지분적립형 계약과 분양 일정. 전용 84㎡ 공공분양 360세대는 정당계약 완료 / 전용 59㎡ 지분적립형 240세대 1월 25~27일 계약 / 거주의무기간 5년 및 전매제한 기간 10년 조건 적용"
   ],
   "image_paths": [
-    "cards/20261230/draft05_01.png",
-    "cards/20261230/draft05_02.png",
-    "cards/20261230/draft05_03.png",
-    "cards/20261230/draft05_04.png",
-    "cards/20261230/draft05_05.png"
+    "cards/20261231/draft05_01.png",
+    "cards/20261231/draft05_02.png",
+    "cards/20261231/draft05_03.png",
+    "cards/20261231/draft05_04.png",
+    "cards/20261231/draft05_05.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261230/draft05_01.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261230/draft05_02.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261230/draft05_03.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261230/draft05_04.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261230/draft05_05.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261231/draft05_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261231/draft05_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261231/draft05_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261231/draft05_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261231/draft05_05.png"
   ],
-  "created_at": "2026-12-30T11:48:35+09:00"
+  "created_at": "2026-12-31T11:15:45+09:00"
 }

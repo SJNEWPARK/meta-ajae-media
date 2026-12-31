@@ -1,100 +1,106 @@
 {
   "number": 1,
   "keyword": "경제",
-  "title": "경제 허리 중견기업 내년 초 경기전망 '부정적'",
-  "source": "연합뉴스",
-  "link": "https://www.yna.co.kr/view/AKR20261230063800003",
-  "series_title": "중견기업 경기전망 86.4로 하락",
-  "used_model": "gemini-3.8-flash",
+  "title": "수출 웃고 내수 울었던 韓경제..중동전쟁 충격 딛고 반도체 질주 [2026결산]",
+  "source": "파이낸셜뉴스 on MSN",
+  "link": "https://www.msn.com/ko-kr/news/other/수출-웃고-내수-울었던-韓경제-중동전쟁-충격-딛고-반도체-질주-2026결산/ar-AA2kDu4R",
+  "series_title": "수출 1조달러 돌파한 2026년 한국 경제",
+  "used_model": "gemini-3.5-flash-lite",
   "article_count": 3,
-  "article_chars": 6811,
-  "warnings": [],
-  "card_titles": [
-    "중견기업 경기전망 86.4로 하락",
-    "4분기 만에 꺾인 기업 체감경기",
-    "1년 내내 기준선 100 밑돌아",
-    "제조업과 비제조업 동반 위축세",
-    "자금난에 신규 투자·고용 위축"
+  "article_chars": 3604,
+  "warnings": [
+    "기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요.",
+    "'1조'이(가) 2장과 4장에 반복된다. 한 장에만 쓰고 다른 장은 새 정보로 바꾼다."
   ],
-  "caption": "📌 중견기업 경기전망 86.4로 하락\n중견련이 800곳 조사 결과 발표\n\n✔️ 4분기 만에 꺾인 기업 체감경기\n✔️ 1년 내내 기준선 100 밑돌아\n✔️ 제조업과 비제조업 동반 위축세\n✔️ 자금난에 신규 투자·고용 위축\n\n💬 메타아재 한마디: 거시 지표 훈풍에도 현장 기업 지갑은 꽁꽁\n🗞️ 출처: 연합뉴스 · 2026-12-30 / 뉴스핌 · 2026-12-30 / 파이낸셜뉴스 · 2026-12-30\n※ 투자 권유가 아닌 정보 제공 목적입니다\n\n#메타아재 #경제 #카드뉴스 #뉴스정리 #한국중견기업연합회 #중견기업800곳",
+  "card_titles": [
+    "수출 1조달러 돌파한 2026년 한국 경제",
+    "전쟁과 환율 위기를 딛고 세운 수출 기록",
+    "반도체 수출 급증이 지탱한 성장세",
+    "반도체 착시 속에 드러난 내수의 그림자",
+    "수출 온기가 내수로 확산할지가 과제"
+  ],
+  "caption": "📌 수출 1조달러 돌파한 2026년 한국 경제\n중동전쟁 충격과 반도체 호황이 교차한 기록\n\n✔️ 전쟁과 환율 위기를 딛고 세운 수출 기록\n✔️ 반도체 수출 급증이 지탱한 성장세\n✔️ 반도체 착시 속에 드러난 내수의 그림자\n✔️ 수출 온기가 내수로 확산할지가 과제\n\n💬 메타아재 한마디: 반도체 질주 속 자영업자 한숨은 깊어졌다\n🗞️ 출처: 파이낸셜뉴스 · 2026-12-31\n※ 투자 권유가 아닌 정보 제공 목적입니다\n📷 사진: Sean Young (@assanges) / CC BY 4.0 / Wikimedia Commons\n📷 사진: Eunmi Park / CC BY-SA 4.0 / Wikimedia Commons\n📷 사진: Oskar Alexanderson / CC BY-SA 2.0 / Wikimedia Commons\n\n#메타아재 #경제결산 #카드뉴스 #뉴스정리 #정부 #김대종세종대교수",
   "reels": {
     "headline": [
-      "중견기업 경기전망 86.4",
-      "4분기 만에 하락세 돌아섰다"
+      "수출 1조달러 돌파 2026년",
+      "반도체 웃고 내수 울었다"
     ],
     "sentences": [
       {
-        "text": "한국중견기업연합회가 800곳을 조사한 결과 내년 1분기 경기전망지수가 86.4를 기록했습니다.",
+        "text": "2026년 한국 경제가 중동전쟁 위기를 딛고 연간 누적 수출 1조달러를 돌파했습니다.",
         "caption": [
-          "중견기업 경기전망지수 86.4",
-          "기업 800곳 대상 조사 결과"
+          "수출 1조달러 돌파",
+          "중동전쟁 위기 극복"
+        ],
+        "emotion": "surprised",
+        "badge": "수출 1조달러"
+      },
+      {
+        "text": "상반기 미국과 이란 전쟁으로 환율이 1500원을 넘었지만 AI 투자로 반도체 수출이 162.6% 급증했어요.",
+        "caption": [
+          "환율 1500원 돌파",
+          "반도체 162.6% 급증"
         ],
         "emotion": "thinking",
-        "badge": "86.4 기록"
+        "badge": "반도체 162.6%"
       },
       {
-        "text": "직전 분기보다 4.1포인트 떨어지며 4분기 만에 하락세로 꺾였습니다.",
+        "text": "이 때문에 실질 GDP 성장률은 3.8%를 기록하며 성장세를 보였습니다.",
         "caption": [
-          "전분기 대비 4.1포인트 하락",
-          "4분기 만에 꺾인 체감경기"
+          "실질 GDP 성장률",
+          "3.8% 기록"
         ],
-        "emotion": "serious",
-        "badge": "4.1p 하락"
+        "emotion": "happy",
+        "badge": "GDP 3.8%"
       },
       {
-        "text": "제조업과 비제조업이 동반 위축된 가운데 자금전망지수가 6.6포인트 급락했습니다.",
+        "text": "하지만 반도체 착시 속에 3분기 가계 실질 소득은 2.1% 감소하며 내수는 큰 어려움을 겪었어요.",
         "caption": [
-          "제조업·비제조업 동반 위축",
-          "자금전망지수 6.6포인트 급락"
+          "가계 실질 소득 감소",
+          "내수는 어려움 가중"
         ],
         "emotion": "worried",
-        "badge": "자금난 심화"
+        "badge": "소득 2.1%↓"
       },
       {
-        "text": "결국 내수 부진과 자금난이 겹치면서 신규 투자와 고용이 위축될 우려가 커지고 있습니다.",
+        "text": "결국 수출의 온기가 내수로 확산해 중소기업과 고용에도 긍정적인 영향을 미칠지가 내년 과제입니다.",
         "caption": [
-          "내수 부진과 자금난 심화",
-          "신규 투자 및 고용 위축 우려"
+          "수출 온기 내수 확산",
+          "내년 경제 성장 과제"
         ],
         "emotion": "serious",
-        "badge": "투자·고용 위축"
+        "badge": "내수 확산"
       }
     ],
-    "credit": "자료: 연합뉴스",
+    "credit": "자료: 파이낸셜뉴스 on MSN",
     "source": "ai",
     "used_model": "gemini-3.5-flash-lite",
     "backgrounds": [
-      "cards/20261230/draft01_bg1.jpg",
-      "cards/20261230/draft01_bg2.jpg",
-      "cards/20261230/draft01_bg3.jpg"
-    ],
-    "video_path": "reels/20261230/draft01.mp4",
-    "video_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261230/draft01.mp4",
-    "cover_path": "reels/20261230/draft01_cover.jpg",
-    "cover_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261230/draft01_cover.jpg",
-    "duration": 22.5,
-    "rendered_at": "2026-12-30T12:44:50+09:00"
+      "cards/20261231/draft01_bg1.jpg",
+      "cards/20261231/draft01_bg2.jpg",
+      "cards/20261231/draft01_bg3.jpg"
+    ]
   },
   "alt_texts": [
-    "중견기업 경기전망 86.4로 하락.",
-    "4분기 만에 꺾인 기업 체감경기. 중견련이 기업 800곳 대상 전망 조사 발표 / 내년 1분기 경기전망지수 86.4 기록 / 직전 분기 대비 4.1포인트 하락 전환",
-    "1년 내내 기준선 100 밑돌아. 2026년 1분기 ▸ 82.1로 출발해 저점 기록 / 2026년 2·3분기 ▸ 82.8서 87.6으로 회복 / 2026년 4분기 ▸ 90.5 정점 찍고 반락세",
-    "제조업과 비제조업 동반 위축세. 제조업 전망지수 86.7로 3.4p 감소 / 비제조업 전망지수 86.3으로 4.4p 하락 / 자금전망지수 86.5로 6.6p 최대 급락",
-    "자금난에 신규 투자·고용 위축. 내수 부진과 자금난으로 신규 투자 위축 우려 / 기업 수익성 악화에 따른 청년 고용 여력 감소 / 거시 지표 개선 속 현장 규제 합리화 추진 과제"
+    "수출 1조달러 돌파한 2026년 한국 경제.",
+    "전쟁과 환율 위기를 딛고 세운 수출 기록. 2월 미국·이란 전쟁으로 공급망 불안 / 3월 원·달러 환율 1500원 돌파 / 11월 누적 수출 1조달러 달성",
+    "반도체 수출 급증이 지탱한 성장세. 상반기 반도체 수출 1924억달러로 162.6% 증가 / AI 투자로 고성능 메모리 수요 폭증 / 실질 GDP 성장률 3.8%로 상향",
+    "반도체 착시 속에 드러난 내수의 그림자. 김대종 교수, 올해 한국 경제 50점 평가 / 3분기 가계 실질 소득 2.1% 감소 / 외환보유액 1조달러 수준 확충 필요",
+    "수출 온기가 내수로 확산할지가 과제. 내년 실질 GDP 성장률 3.9%로 전망 / 수출과 투자가 내수로 확산 기대 / 중소기업 경영 악화가 고용에 영향"
   ],
   "image_paths": [
-    "cards/20261230/draft01_01.png",
-    "cards/20261230/draft01_02.png",
-    "cards/20261230/draft01_03.png",
-    "cards/20261230/draft01_04.png",
-    "cards/20261230/draft01_05.png"
+    "cards/20261231/draft01_01.png",
+    "cards/20261231/draft01_02.png",
+    "cards/20261231/draft01_03.png",
+    "cards/20261231/draft01_04.png",
+    "cards/20261231/draft01_05.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261230/draft01_01.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261230/draft01_02.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261230/draft01_03.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261230/draft01_04.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261230/draft01_05.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261231/draft01_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261231/draft01_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261231/draft01_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261231/draft01_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261231/draft01_05.png"
   ],
-  "created_at": "2026-12-30T11:27:01+09:00"
+  "created_at": "2026-12-31T11:03:43+09:00"
 }

@@ -1,96 +1,96 @@
 {
   "number": 10,
   "keyword": "KBO",
-  "title": "[단독] 근거도 없이 \"내부고발했지?\" '직장 내 괴롭힘 의혹' KBO 자회사 대표 해임, 팀장은 정직 6개월 징계",
-  "source": "경향신문 on MSN",
-  "link": "https://www.msn.com/ko-kr/news/national/단독-근거도-없이-내부고발했지-직장-내-괴롭힘-의혹-kbo-자회사-대표-해임-팀장은-정직-6개월-징계/ar-AA2kz82m",
-  "series_title": "KBO 자회사 대표 해임",
+  "title": "KBO 출신 외인, 대만행 러시 이어진다! '前 한화' 화이트도 푸방행 가능성 제기",
+  "source": "머니투데이 on MSN",
+  "link": "https://www.msn.com/ko-kr/news/other/kbo-출신-외인-대만행-러시-이어진다-前-한화-화이트도-푸방행-가능성-제기/ar-AA2kCV7T",
+  "series_title": "KBO리그 새 외인 38명 확정",
   "used_model": "gemini-3.5-flash-lite",
   "article_count": 3,
-  "article_chars": 6330,
+  "article_chars": 3765,
   "warnings": [
     "기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요."
   ],
   "card_titles": [
-    "KBO 자회사 대표 해임",
-    "KBO 자회사 대표 해임과 팀장 정직",
-    "노동부 매뉴얼 개정과 조사 기준 강화",
-    "공정성 높이는 조사 절차와 기업 실무",
-    "조직 여건 점검과 내부 규정 정비 필요"
+    "KBO리그 새 외인 38명 확정",
+    "새 시즌 외인 40명 중 38명 낙점",
+    "메이저리그 화려한 이력의 선수들 대거 영입",
+    "구단별 신규 외국인 선수 총액 계약 규모",
+    "대만 무대로 향하는 KBO 출신 외인들"
   ],
-  "caption": "📌 KBO 자회사 대표 해임\n직장 내 괴롭힘 혐의로 중징계 처분\n\n✔️ KBO 자회사 대표 해임과 팀장 정직\n✔️ 노동부 매뉴얼 개정과 조사 기준 강화\n✔️ 공정성 높이는 조사 절차와 기업 실무\n✔️ 조직 여건 점검과 내부 규정 정비 필요\n\n💬 메타아재 한마디: 괴롭힘 예방과 공정한 조사가 기업의 필수 과제\n🗞️ 출처: 경향신문 · 2026-12-29 / 브릿지경제 · 2026-10-20\n\n#메타아재 #사회이슈 #카드뉴스 #뉴스정리 #한국야구위원회 #조계원",
+  "caption": "📌 KBO리그 새 외인 38명 확정\nMLB 올스타부터 164km 강속구까지 총출동\n\n✔️ 새 시즌 외인 40명 중 38명 낙점\n✔️ 메이저리그 화려한 이력의 선수들 대거 영입\n✔️ 구단별 신규 외국인 선수 총액 계약 규모\n✔️ 대만 무대로 향하는 KBO 출신 외인들\n\n💬 메타아재 한마디: 화려한 외인들이 바꿀 새 시즌 판도를 지켜보자\n🗞️ 출처: 머니투데이 / 파이낸셜뉴스 / 스포탈코리아 · 2026-12-31\n※ 투자 권유가 아닌 정보 제공 목적입니다\n\n#메타아재 #스포츠 #카드뉴스 #뉴스정리 #KT위즈 #삼성라이온즈",
   "reels": {
     "headline": [
-      "KBO 자회사 대표 해임",
-      "직장 내 괴롭힘 혐의"
+      "KBO 새 외인 38명 확정",
+      "대만행 러시도 이어진다"
     ],
     "sentences": [
       {
-        "text": "체육당국의 중징계 요구에 따라 KBO 자회사 대표이사가 직장 내 괴롭힘 혐의로 해임됐습니다.",
+        "text": "새 시즌 KBO리그 외국인 선수 40명 중 38명이 계약을 확정했습니다.",
         "caption": [
-          "KBO 자회사 대표 해임",
-          "직장 내 괴롭힘 혐의"
-        ],
-        "emotion": "serious",
-        "badge": "대표이사 해임"
-      },
-      {
-        "text": "함께 연루된 팀장도 정직 6개월 처분을 받았는데, 이 때문에 조직 내 갈등이 수면 위로 드러났습니다.",
-        "caption": [
-          "팀장 연루 정직 6개월",
-          "조직 내 갈등 발생"
-        ],
-        "emotion": "angry",
-        "badge": "정직 6개월"
-      },
-      {
-        "text": "고용노동부는 최근 예방 매뉴얼을 개정하고 사용자를 조사 과정에서 배제하는 등 절차를 강화했어요.",
-        "caption": [
-          "고용노동부 매뉴얼 개정",
-          "조사 과정 사용자 배제"
+          "외국인 선수 40명 중",
+          "38명 계약 확정"
         ],
         "emotion": "thinking",
-        "badge": "노동부 매뉴얼"
+        "badge": "38명 확정"
       },
       {
-        "text": "결국 기업들은 개정된 기준에 맞춰 사내 규정을 점검하고 공정한 사건 처리를 마련해야 합니다.",
+        "text": "이 가운데 KBO리그에 처음 입성하는 선수는 15명에 달합니다.",
         "caption": [
-          "기업들의 사내 규정 점검",
-          "공정한 사건 처리 마련"
+          "KBO리그 첫 입성",
+          "신규 선수는 15명"
         ],
-        "emotion": "worried",
-        "badge": "규정 정비"
+        "emotion": "surprised",
+        "badge": "신규 15명"
+      },
+      {
+        "text": "KT 로렌젠은 통산 57승과 노히트노런을 달성했고 최고 시속 164km의 삼성 마타도 합류했습니다.",
+        "caption": [
+          "MLB 올스타 로렌젠",
+          "최고 시속 164km 마타"
+        ],
+        "emotion": "happy",
+        "badge": "164km 강속구"
+      },
+      {
+        "text": "그런데 한화에서 뛴 오웬 화이트의 대만 푸방 가디언스행 가능성도 제기됐습니다.",
+        "caption": [
+          "前 한화 오웬 화이트",
+          "대만 푸방행 가능성"
+        ],
+        "emotion": "serious",
+        "badge": "대만행 러시"
       }
     ],
-    "credit": "자료: 경향신문 on MSN",
+    "credit": "자료: 머니투데이 on MSN",
     "source": "ai",
     "used_model": "gemini-3.5-flash-lite",
     "backgrounds": [
-      "cards/20261230/draft10_bg1.jpg",
-      "cards/20261230/draft10_bg2.jpg",
-      "cards/20261230/draft10_bg3.jpg"
+      "cards/20261231/draft10_bg1.jpg",
+      "cards/20261231/draft10_bg2.jpg",
+      "cards/20261231/draft10_bg3.jpg"
     ]
   },
   "alt_texts": [
-    "KBO 자회사 대표 해임.",
-    "KBO 자회사 대표 해임과 팀장 정직. 체육당국 중징계 요구에 자회사 임직원 징계 / 직장 내 괴롭힘 혐의로 대표이사 해임 조치 / 함께 연루된 팀장은 정직 6개월 처분 받아",
-    "노동부 매뉴얼 개정과 조사 기준 강화. 2023 ▸ 고용노동부 괴롭힘 예방 매뉴얼 발표 / 2026년 7월 ▸ 노동부, 표준취업규칙 개정 / 2026년 10월 ▸ 대한상의, 웨비나 개최",
-    "공정성 높이는 조사 절차와 기업 실무. 행위자 신고 시 사용자를 조사 과정에서 배제 / 신고인에게도 조사 결과와 판단 근거 통지 권고 / 감사 중심 객관적인 독립 조사위원회 구성 허용",
-    "조직 여건 점검과 내부 규정 정비 필요. 기업들은 개정 매뉴얼 토대로 내부 규정 점검 / 사내 규정과 실제 운영 일치 여부 확인 필수 / 공정한 사건 처리를 위한 절차 마련에 집중"
+    "KBO리그 새 외인 38명 확정.",
+    "새 시즌 외인 40명 중 38명 낙점. 두산을 제외한 KBO 9개 구단이 외인 구성을 마감 / 아시아 쿼터 포함 총 40명 중 38명이 계약을 확정 / 이 가운데 KBO리그에 처음 입성하는 선수는 15명",
+    "메이저리그 화려한 이력의 선수들 대거 영입. KT 로렌젠은 MLB 통산 57승 및 노히트노런을 달성 / 삼성 마타는 마이너리그와 일본 무대를 거쳐 합류 / 한화 페어차일드는 WBC 대만 대표로 한국전 출전",
+    "구단별 신규 외국인 선수 총액 계약 규모. KT 로렌젠과 두산 수아레즈 등은 각각 100만 달러 / 삼성 마타와 NC 우드포드는 각각 90만 달러로 계약 / 한화 페어차일드는 총액 80만 달러에 삼성과 계약",
+    "대만 무대로 향하는 KBO 출신 외인들. 한화에서 뛴 오웬 화이트의 푸방 가디언스행 거론 / 대만 푸방은 기존 투수 3명 외에 추가 영입 추진 중 / KBO 러브콜을 받은 스즈키는 푸방에 잔류를 선택"
   ],
   "image_paths": [
-    "cards/20261230/draft10_01.png",
-    "cards/20261230/draft10_02.png",
-    "cards/20261230/draft10_03.png",
-    "cards/20261230/draft10_04.png",
-    "cards/20261230/draft10_05.png"
+    "cards/20261231/draft10_01.png",
+    "cards/20261231/draft10_02.png",
+    "cards/20261231/draft10_03.png",
+    "cards/20261231/draft10_04.png",
+    "cards/20261231/draft10_05.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261230/draft10_01.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261230/draft10_02.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261230/draft10_03.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261230/draft10_04.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261230/draft10_05.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261231/draft10_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261231/draft10_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261231/draft10_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261231/draft10_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261231/draft10_05.png"
   ],
-  "created_at": "2026-12-30T11:56:42+09:00"
+  "created_at": "2026-12-31T11:29:47+09:00"
 }

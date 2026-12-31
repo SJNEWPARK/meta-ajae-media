@@ -1,109 +1,97 @@
 {
   "number": 3,
   "keyword": "AI",
-  "title": "AI가 돈 벌고 인간은 노래?…메타 29세 AI 수장이 내다본 미래",
-  "source": "서울신문 on MSN",
-  "link": "https://www.msn.com/ko-kr/money/일반/ai가-돈-벌고-인간은-노래-메타-29세-ai-수장이-내다본-미래/ar-AA2kA0eZ",
-  "series_title": "인간은 멍청, 사업은 AI 몫",
-  "used_model": "gemini-3.8-flash",
+  "title": "\"검색 대신 AI에 맡긴다\"…NIA가 꼽은 2027년 12대 디지털 트렌드",
+  "source": "머니투데이 on MSN",
+  "link": "https://www.msn.com/ko-kr/news/techandscience/검색-대신-ai에-맡긴다-nia가-꼽은-2027년-12대-디지털-트렌드/ar-AA2kEmjh",
+  "series_title": "검색 대신 AI 쇼핑 에이전트 시대",
+  "used_model": "gemini-3.5-flash-lite",
   "article_count": 3,
-  "article_chars": 6292,
-  "warnings": [],
-  "card_titles": [
-    "인간은 멍청, 사업은 AI 몫",
-    "실리콘밸리 비공개 행사 발언 유출",
-    "일자리는 AI에, 인간은 노래만?",
-    "19세 창업부터 143억 달러 영입까지",
-    "기술 엘리트가 예고한 일자리 증발"
+  "article_chars": 7599,
+  "warnings": [
+    "기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요.",
+    "3장의 숫자 '05'을(를) 기사 원문에서 그대로 찾을 수 없다. 기사 표기대로 고치거나 뺀다."
   ],
-  "caption": "📌 인간은 멍청, 사업은 AI 몫\n메타 29세 AI 수장 알렉산더 왕의 폭탄 발언\n\n✔️ 실리콘밸리 비공개 행사 발언 유출\n✔️ 일자리는 AI에, 인간은 노래만?\n✔️ 19세 창업부터 143억 달러 영입까지\n✔️ 기술 엘리트가 예고한 일자리 증발\n\n💬 메타아재 한마디: 기술 개발자가 먼저 일자리 종말을 경고한다\n🗞️ 출처: 경향신문 · 2026-12-30 / 서울신문 · 2026-12-29\n📷 사진: Meta Platforms, Inc. / CC BY-SA 4.0 / Wikimedia Commons\n📷 사진: Charles Ransom Miller / Public domain / Wikimedia Commons\n📷 사진: InvadingInvader / CC BY-SA 4.0 / Wikimedia Commons\n\n#메타아재 #국제 #카드뉴스 #뉴스정리 #알렉산더왕 #메타",
+  "card_titles": [
+    "검색 대신 AI 쇼핑 에이전트 시대",
+    "검색창 사라지고 대화로 쇼핑하는 시대 진입",
+    "이커머스 배송 경쟁에서 AI 플랫폼 경쟁으로",
+    "AI 접근을 대하는 유통가의 엇갈린 전략",
+    "AI 확산이 바꿀 광고시장과 유통 생태계"
+  ],
+  "caption": "📌 검색 대신 AI 쇼핑 에이전트 시대\nNIA가 꼽은 2027년 12대 디지털 트렌드\n\n✔️ 검색창 사라지고 대화로 쇼핑하는 시대 진입\n✔️ 이커머스 배송 경쟁에서 AI 플랫폼 경쟁으로\n✔️ AI 접근을 대하는 유통가의 엇갈린 전략\n✔️ AI 확산이 바꿀 광고시장과 유통 생태계\n\n💬 메타아재 한마디: 광고시장도 AI 중심으로 재편 중\n🗞️ 출처: 머니투데이 · 2026-12-30 / ETODAY · 2026-12-28 / 파이낸셜뉴스 · 2026-12-06\n※ 투자 권유가 아닌 정보 제공 목적입니다\n\n#메타아재 #디지털경제 #카드뉴스 #뉴스정리 #한국지능정보사회진흥원NIA #쿠팡",
   "reels": {
     "headline": [
-      "\"인간은 멍청, 사업은 AI 몫\"",
-      "메타 29세 수장의 폭탄 발언"
+      "검색창 사라지고",
+      "AI 쇼핑 시대 온다"
     ],
     "sentences": [
       {
-        "text": "메타의 29세 AI 수장이 \"인간은 멍청하다\"며 비공개 폭탄 발언을 쏟아냈습니다.",
+        "text": "한국지능정보사회진흥원이 2027년 12대 디지털 트렌드를 발표했습니다.",
         "caption": [
-          "\"인간은 정말 멍청하다\"",
-          "메타 29세 수장 폭탄 발언"
-        ],
-        "emotion": "surprised",
-        "badge": "29세 AI 수장"
-      },
-      {
-        "text": "외신에 따르면 그는 AI가 사업을 다 하고 인간은 노래나 부르게 될 거라 말했는데요.",
-        "caption": [
-          "\"사업은 AI가 더 잘해\"",
-          "인간은 노래나 부를 것"
+          "NIA가 꼽은 트렌드",
+          "2027년 12대 디지털"
         ],
         "emotion": "thinking",
-        "badge": "녹음 발언 유출"
+        "badge": "2027년 트렌드"
       },
       {
-        "text": "이 발언을 한 알렉산더 왕은 메타가 143억 달러를 투자해 영입한 거물입니다.",
+        "text": "이제 소비자가 직접 쇼핑몰을 찾는 대신 AI가 상품을 제안합니다.",
         "caption": [
-          "143억 달러 투자 영입",
-          "최연소 자수성가 억만장자"
+          "검색 대신 대화로 쇼핑",
+          "AI가 상품 제안해요"
+        ],
+        "emotion": "smile",
+        "badge": "AI 쇼핑"
+      },
+      {
+        "text": "실제로 미국 블랙프라이데이 때 AI 도구를 통한 웹사이트 유입 트래픽이 100% 증가했습니다.",
+        "caption": [
+          "미국 블랙프라이데이",
+          "AI 유입 트래픽 100%↑"
+        ],
+        "emotion": "surprised",
+        "badge": "유입 100% 증가"
+      },
+      {
+        "text": "이 때문에 유통과 광고 시장도 AI 플랫폼 중심으로 빠르게 바뀌고 있습니다.",
+        "caption": [
+          "유통·광고 시장도",
+          "AI 중심으로 변화"
         ],
         "emotion": "serious",
-        "badge": "143억 달러 영입"
-      },
-      {
-        "text": "그런데 다른 AI 엘리트들도 향후 사무직 일자리가 최대 절반 줄어든다고 경고했어요.",
-        "caption": [
-          "사무직 업무 자동화 경고",
-          "일자리 최대 절반 감소"
-        ],
-        "emotion": "worried",
-        "badge": "일자리 절반 감소"
-      },
-      {
-        "text": "결국 청년층의 진입로가 막히면서 중산층이 텅 비게 될 거라는 우려가 커지고 있습니다.",
-        "caption": [
-          "청년층 진입로 차단",
-          "중산층 붕괴 위기 우려"
-        ],
-        "emotion": "sad",
-        "badge": "중산층 붕괴 우려"
+        "badge": "생태계 변화"
       }
     ],
-    "credit": "자료: 서울신문 on MSN",
+    "credit": "자료: 머니투데이 on MSN",
     "source": "ai",
-    "used_model": "gemini-3.8-flash",
+    "used_model": "gemini-3.5-flash-lite",
     "backgrounds": [
-      "cards/20261230/draft03_bg1.jpg",
-      "cards/20261230/draft03_bg2.jpg",
-      "cards/20261230/draft03_bg3.jpg"
-    ],
-    "video_path": "reels/20261230/draft03.mp4",
-    "video_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261230/draft03.mp4",
-    "cover_path": "reels/20261230/draft03_cover.jpg",
-    "cover_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261230/draft03_cover.jpg",
-    "duration": 26.3,
-    "rendered_at": "2026-12-30T12:47:08+09:00"
+      "cards/20261231/draft03_bg1.jpg",
+      "cards/20261231/draft03_bg2.jpg",
+      "cards/20261231/draft03_bg3.jpg"
+    ]
   },
   "alt_texts": [
-    "인간은 멍청, 사업은 AI 몫.",
-    "실리콘밸리 비공개 행사 발언 유출. NYT, 왕의 비공개 행사 녹음 발언 단독 보도 / AI가 인간 노동 대체하고 돈 더 잘 번다 언급 / 메타의 인간 보조 방침과 정반대 내용으로 논란",
-    "일자리는 AI에, 인간은 노래만?. 인간은 멍청하며 AI가 사업 더 잘한다고 단언 / 막대한 부를 정부가 재분배하는 사회 구조 제시 / 생산 떠난 인간의 일로 지역사회 노래 부르기 지목",
-    "19세 창업부터 143억 달러 영입까지. 19세에 MIT 중퇴 후 스케일AI 공동 창업 / 24세에 세계 최연소 자수성가 억만장자 등극 / 메타가 143억 달러 투자하며 CAIO로 영입",
-    "기술 엘리트가 예고한 일자리 증발. 아모데이, 향후 5년 내 초급 사무직 절반 축소 경고 / 술레이만, 사무직 업무 18개월 내 자동화 전망 / 사이먼 존슨, 청년층 진입로 막혀 중산층 붕괴 우려"
+    "검색 대신 AI 쇼핑 에이전트 시대.",
+    "검색창 사라지고 대화로 쇼핑하는 시대 진입. 소비자가 직접 쇼핑몰을 찾는 대신 AI가 상품을 제안 / 챗GPT와 클로드에서 점포 검색과 재고 조회가 가능 / CU는 외부 AI 플랫폼에 포켓CU MCP 서비스를 도입",
+    "이커머스 배송 경쟁에서 AI 플랫폼 경쟁으로. 2026-03 ▸ 현대차그룹 디자인 개편 돌입 / 2026-05 ▸ 대홍기획 GEO 부스트 선보임 / 2026-09 ▸ 이노션 첫 GEO 매출 발생",
+    "AI 접근을 대하는 유통가의 엇갈린 전략. 쿠팡 ▸ 비인가 AI 접근 제한 방침 마련 / 일부 기업 ▸ 외부 AI 플랫폼 협력에 적극적 / 광고업계 ▸ AI 노출 높이는 GEO 사업 확대",
+    "AI 확산이 바꿀 광고시장과 유통 생태계. 미국 블랙프라이데이 AI 유입 트래픽 100% 증가 / 전통 방송광고비는 올해 2조7744억원으로 13.8% 감소 / 기업 AI 투자가 도입에서 활용 성과로 전환될 전망"
   ],
   "image_paths": [
-    "cards/20261230/draft03_01.png",
-    "cards/20261230/draft03_02.png",
-    "cards/20261230/draft03_03.png",
-    "cards/20261230/draft03_04.png",
-    "cards/20261230/draft03_05.png"
+    "cards/20261231/draft03_01.png",
+    "cards/20261231/draft03_02.png",
+    "cards/20261231/draft03_03.png",
+    "cards/20261231/draft03_04.png",
+    "cards/20261231/draft03_05.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261230/draft03_01.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261230/draft03_02.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261230/draft03_03.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261230/draft03_04.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261230/draft03_05.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261231/draft03_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261231/draft03_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261231/draft03_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261231/draft03_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261231/draft03_05.png"
   ],
-  "created_at": "2026-12-30T11:35:25+09:00"
+  "created_at": "2026-12-31T11:09:12+09:00"
 }

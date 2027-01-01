@@ -76,7 +76,13 @@
       "cards/20270101/draft03_bg1.jpg",
       "cards/20270101/draft03_bg2.jpg",
       "cards/20270101/draft03_bg3.jpg"
-    ]
+    ],
+    "video_path": "reels/20270101/draft03.mp4",
+    "video_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20270101/draft03.mp4",
+    "cover_path": "reels/20270101/draft03_cover.jpg",
+    "cover_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20270101/draft03_cover.jpg",
+    "duration": 27.08,
+    "rendered_at": "2027-01-01T13:04:01+09:00"
   },
   "alt_texts": [
     "국민성장펀드 40조 로봇·피지컬 AI 이동.",

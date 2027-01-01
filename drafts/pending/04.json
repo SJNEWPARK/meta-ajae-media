@@ -1,108 +1,103 @@
 {
   "number": 4,
   "keyword": "AI",
-  "title": "AI가 해고 대상자까지 골랐나… 美 법원, 메타 직원 복직 신청 기각",
-  "source": "IT 조선 on MSN",
-  "link": "https://www.msn.com/ko-kr/money/일반/ai가-해고-대상자까지-골랐나-美-법원-메타-직원-복직-신청-기각/ar-AA2kEeoe",
-  "series_title": "AI가 해고 대상 골랐다?",
-  "used_model": "gemini-3.5-flash-lite",
-  "article_count": 2,
-  "article_chars": 1902,
-  "warnings": [
-    "기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요.",
-    "'26명'이(가) 2장과 4장에 반복된다. 한 장에만 쓰고 다른 장은 새 정보로 바꾼다.",
-    "'8000명'이(가) 3장과 4장에 반복된다. 한 장에만 쓰고 다른 장은 새 정보로 바꾼다.",
-    "'10%'이(가) 3장과 4장에 반복된다. 한 장에만 쓰고 다른 장은 새 정보로 바꾼다."
-  ],
+  "title": "AI 발전 왜 이렇게 빠르지? …작년 업계 바꾼 기술 3개 [테크토크]",
+  "source": "아시아경제 on MSN",
+  "link": "https://www.msn.com/ko-kr/news/other/ai-발전-왜-이렇게-빠르지-작년-업계-바꾼-기술-3개-테크토크/ar-AA2kI3kf",
+  "series_title": "로봇 AI 환상 깨부순 석학",
+  "used_model": "gemini-3.8-flash",
+  "article_count": 3,
+  "article_chars": 9103,
+  "warnings": [],
   "card_titles": [
-    "AI가 해고 대상 골랐다?",
-    "직원 26명, AI 감원 소송 제기",
-    "휴가자 불이익 논란과 구조조정",
-    "소송 인원과 감원 규모",
-    "추가 증거 확보가 최대 쟁점"
+    "로봇 AI 환상 깨부순 석학",
+    "스위스 석학 피지컬 AI 진단",
+    "스케일링 법칙 물리계선 한계",
+    "기업들 격전과 후터의 발자취",
+    "로봇 하드웨어와 지능의 결합"
   ],
-  "caption": "📌 AI가 해고 대상 골랐다?\n미 법원, 메타 직원 복직 신청 기각\n\n✔️ 직원 26명, AI 감원 소송 제기\n✔️ 휴가자 불이익 논란과 구조조정\n✔️ 소송 인원과 감원 규모\n✔️ 추가 증거 확보가 최대 쟁점\n\n💬 메타아재 한마디: AI 인사평가 첫 소송, 다음달 심리가 분수령!\n🗞️ 출처: IT 조선 on MSN · 2026-12-30 / 조세일보 · 2026-07-29\n📷 사진: InvadingInvader / CC BY-SA 4.0 / Wikimedia Commons\n\n#메타아재 #사회법률 #카드뉴스 #뉴스정리 #미국캘리포니아북부연방지방법원 #메타",
+  "caption": "📌 로봇 AI 환상 깨부순 석학\n후터 교수 피지컬 AI 발전 생성형보다 훨씬 느리다 경고\n\n✔️ 스위스 석학 피지컬 AI 진단\n✔️ 스케일링 법칙 물리계선 한계\n✔️ 기업들 격전과 후터의 발자취\n✔️ 로봇 하드웨어와 지능의 결합\n\n💬 메타아재 한마디: 하드웨어와 AI 지능을 함께 키워야 성공한다\n🗞️ 출처: 조선비즈 · 2026-11-15\n\n#메타아재 #IT과학 #카드뉴스 #뉴스정리",
   "reels": {
     "headline": [
-      "AI가 해고 대상 골랐나",
-      "8000명 감원 메타 소송 기각"
+      "\"로봇 AI 환상 깨라\"",
+      "스위스 석학의 뼈아픈 경고"
     ],
     "sentences": [
       {
-        "text": "메타 직원들이 AI가 해고 대상을 골랐다며 법원에 복직 소송을 냈습니다.",
+        "text": "로봇 AI의 발전 속도가 생성형 AI보다 훨씬 더 느릴 거라는 경고가 나왔습니다.",
         "caption": [
-          "AI가 해고 대상 골랐다?",
-          "메타 직원 26명 복직 소송"
+          "\"로봇 AI 발전 속도\"",
+          "생성형보다 훨씬 느리다"
         ],
         "emotion": "surprised",
-        "badge": "메타 AI 해고"
+        "badge": "석학의 경고"
       },
       {
-        "text": "직원들은 메타가 생산성을 점수화하고 휴가자에게 불이익을 줬다고 주장해요.",
+        "text": "스위스 로봇 석학 후터 교수는 모델 규모만 키우는 자율성 기대는 과대평가라고 짚었는데요.",
         "caption": [
-          "생산성 점수화·AI 사용량",
-          "휴가 쓰자 낮은 평가 주장"
-        ],
-        "emotion": "angry",
-        "badge": "인사 평가 논란"
-      },
-      {
-        "text": "소송은 26명이 냈지만 메타의 감원 규모는 전체의 10%인 8000명에 달해요.",
-        "caption": [
-          "소송 제기는 26명",
-          "감원 목표는 10% 8000명"
+          "모델만 키운 자율성",
+          "환상이자 과대평가"
         ],
         "emotion": "thinking",
-        "badge": "10% · 8000명"
+        "badge": "취리히 인터뷰"
       },
       {
-        "text": "그런데 미국 법원은 AI의 부적절한 사용 증거가 부족하다며 복직 신청을 기각했습니다.",
+        "text": "현재 구글 딥마인드는 제미나이 2.5를, 엔비디아는 아이작 그루트 1.7을 내놓으며 경쟁 중입니다.",
         "caption": [
-          "\"증거 부족하다\"",
-          "법원, 복직 신청 기각"
+          "제미나이 2.5 vs",
+          "아이작 그루트 1.7"
         ],
         "emotion": "serious",
-        "badge": "법원 복직 기각"
+        "badge": "빅테크 경쟁"
       },
       {
-        "text": "결국 AI 해고 논란의 향방은 8월 24일 열리는 관련 심리에서 가려질 예정입니다.",
+        "text": "그런데 로봇은 모터와 관절이 직접 닿아야 해서 디지털 법칙만으론 한계가 분명합니다.",
         "caption": [
-          "AI 활용 다룬 첫 소송",
-          "8월 24일 심리 예정"
+          "모터·관절 실접촉 필수",
+          "물리계선 한계 부딪혀"
         ],
         "emotion": "worried",
-        "badge": "8월 24일 심리"
+        "badge": "물리계의 한계"
+      },
+      {
+        "text": "결국 강력한 로봇을 만들려면 AI 지능뿐 아니라 하드웨어도 함께 개발해야 합니다.",
+        "caption": [
+          "AI 지능과 하드웨어",
+          "함께 개발해야 완성"
+        ],
+        "emotion": "thinking",
+        "badge": "동시 개발 필수"
       }
     ],
-    "credit": "자료: IT 조선 on MSN",
+    "credit": "자료: 아시아경제 on MSN",
     "source": "ai",
     "used_model": "gemini-3.8-flash",
     "backgrounds": [
-      "cards/20261231/draft04_bg1.jpg",
-      "cards/20261231/draft04_bg2.jpg",
-      "cards/20261231/draft04_bg3.jpg"
+      "cards/20270101/draft04_bg1.jpg",
+      "cards/20270101/draft04_bg2.jpg",
+      "cards/20270101/draft04_bg3.jpg"
     ]
   },
   "alt_texts": [
-    "AI가 해고 대상 골랐다?.",
-    "직원 26명, AI 감원 소송 제기. 메타 직원 26명, AI가 감원 대상 선정했다고 소송 제기 / 생산성 점수화와 AI 사용량을 인사 평가에 반영했다고 주장 / 미 캘리포니아 북부연방지법, 직원들의 복직 신청 기각",
-    "휴가자 불이익 논란과 구조조정. 메타 직원들이 AI 기반 감원 소송 제기 / 휴가 사용 직원이 낮은 평가를 받았다고 주장 / 메타는 전체 직원의 10%인 8000명 감원 추진",
-    "소송 인원과 감원 규모. 소송 제기 직원은 총 26명 규모 / 메타의 올해 감원 목표는 8000명 / 전체 직원 대비 감원 비율 10%",
-    "추가 증거 확보가 최대 쟁점. 법원, AI 부적절 사용 증거 나오면 재검토 / 관련 심리는 8월 24일에 열려 판단 주목 / AI 활용을 직접 다룬 첫 소송으로 파장"
+    "로봇 AI 환상 깨부순 석학.",
+    "스위스 석학 피지컬 AI 진단. 후터 교수, 13일(현지 시각) 취리히 인터뷰 진행 / 모델 규모만 키우는 자율성 기대는 과대평가로 진단 / 물리 시스템 발전은 생성형보다 훨씬 더 느릴 전망",
+    "스케일링 법칙 물리계선 한계. 디지털과 달리 로봇은 모터·관절 실접촉 필수 수반 / 물체 무게·마찰 고려한 제어와 센서 하드웨어 필요 / 파운데이션 모델과 강화학습·시뮬레이션 결합 제시",
+    "기업들 격전과 후터의 발자취. 후터 교수가 상용화 성공한 4족 보행 로봇 애니멀 / 구글 딥마인드, 지난 10일 제미나이 2.5 공개 / 엔비디아 휴머노이드 VLA 모델 아이작 그루트 1.7",
+    "로봇 하드웨어와 지능의 결합. 더 나은 AI가 하드웨어 대체한다는 가정에 반박 / 로봇 물리 설계가 감지·학습 범위를 직접 결정 / 지능과 하드웨어 동시 개발해야 강력한 제품 완성"
   ],
   "image_paths": [
-    "cards/20261231/draft04_01.png",
-    "cards/20261231/draft04_02.png",
-    "cards/20261231/draft04_03.png",
-    "cards/20261231/draft04_04.png",
-    "cards/20261231/draft04_05.png"
+    "cards/20270101/draft04_01.png",
+    "cards/20270101/draft04_02.png",
+    "cards/20270101/draft04_03.png",
+    "cards/20270101/draft04_04.png",
+    "cards/20270101/draft04_05.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261231/draft04_01.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261231/draft04_02.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261231/draft04_03.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261231/draft04_04.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261231/draft04_05.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270101/draft04_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270101/draft04_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270101/draft04_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270101/draft04_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270101/draft04_05.png"
   ],
-  "created_at": "2026-12-31T11:11:42+09:00"
+  "created_at": "2027-01-01T11:25:14+09:00"
 }

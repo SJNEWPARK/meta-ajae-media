@@ -1,111 +1,103 @@
 {
   "number": 2,
   "keyword": "경제",
-  "title": "AI와 소비로 질주한 美 경제…3년 만에 최고의 분기 '4.3% 성장'",
-  "source": "한국경제",
-  "link": "https://www.hankyung.com/article/202612239223i",
-  "series_title": "미·한 경제 3~4%대 고성장",
-  "used_model": "gemini-3.5-flash-lite",
-  "article_count": 2,
-  "article_chars": 7907,
-  "warnings": [
-    "기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요."
-  ],
+  "title": "조 의장 \"새 시대 담는 개헌 논의... 민생경제 회복 집중\"",
+  "source": "YTN on MSN",
+  "link": "https://www.msn.com/ko-kr/news/other/조-의장-새-시대-담는-개헌-논의-민생경제-회복-집중/ar-AA2kHgnP",
+  "series_title": "조정식 국회의장, 개헌과 민생 집중 선언",
+  "used_model": "gemini-3.8-flash",
+  "article_count": 3,
+  "article_chars": 2193,
+  "warnings": [],
   "card_titles": [
-    "미·한 경제 3~4%대 고성장",
-    "미국 4.3% 성장과 KDI의 3.9% 상향",
-    "AI 인프라 투자와 반도체 수출 호황",
-    "핵심 지표로 보는 2027년 경제 전망",
-    "AI 투자 둔화 우려와 내수 불균형"
+    "조정식 국회의장, 개헌과 민생 집중 선언",
+    "새해 신년사로 국정 운영 구상 공식 발표",
+    "청년 일자리와 개헌 추진 구체적 제시",
+    "숫자로 살펴본 개헌과 의회정치 목표",
+    "대화와 타협으로 민생 체감 성과 창출"
   ],
-  "caption": "📌 미·한 경제 3~4%대 고성장\n3년 만에 최고 성장 기록한 미국과 KDI 전망\n\n✔️ 미국 4.3% 성장과 KDI의 3.9% 상향\n✔️ AI 인프라 투자와 반도체 수출 호황\n✔️ 핵심 지표로 보는 2027년 경제 전망\n✔️ AI 투자 둔화 우려와 내수 불균형\n\n💬 메타아재 한마디: 지표는 좋아졌지만 체감 경기는 살필 때\n🗞️ 출처: 한국경제 · 2026-12-23 / 시사매거진 · 2026-12-29\n※ 투자 권유가 아닌 정보 제공 목적입니다\n📷 사진: Nimal udayanga 12 / CC BY-SA 4.0 / Wikimedia Commons\n📷 사진: IMarcoHerrera / CC BY-SA 4.0 / Wikimedia Commons\n📷 사진: Oskar Alexanderson / CC BY-SA 2.0 / Wikimedia Commons\n\n#메타아재 #경제시장 #카드뉴스 #뉴스정리 #미국상무부경제분석국 #한국개발연구원",
+  "caption": "📌 조정식 국회의장, 개헌과 민생 집중 선언\n신년사 통해 헌법 개정 논의 주도와 경제 회복 밝혀\n\n✔️ 새해 신년사로 국정 운영 구상 공식 발표\n✔️ 청년 일자리와 개헌 추진 구체적 제시\n✔️ 숫자로 살펴본 개헌과 의회정치 목표\n✔️ 대화와 타협으로 민생 체감 성과 창출\n\n💬 메타아재 한마디: 40년 만의 개헌 논의, 대화와 타협이 시험대\n🗞️ 출처: YTN · 2026-12-31 / 남도일보 · 2027-01-01 / 조세금융신문 · 2027-01-01\n\n#메타아재 #정치 #카드뉴스 #뉴스정리 #조정식국회의장 #대한민국국회",
   "reels": {
     "headline": [
-      "미국 3년 만에 최고 성장",
-      "AI·소비로 4.3% 질주"
+      "조정식 국회의장",
+      "\"40년 만에 개헌 논의 주도\""
     ],
     "sentences": [
       {
-        "text": "미국 경제가 3년 만에 최고의 분기를 기록하며 4.3% 성장했습니다.",
+        "text": "조정식 국회의장이 새해를 맞아 개헌 논의를 직접 주도하겠다고 공식 발표했습니다.",
         "caption": [
-          "미국 경제 3년 만에 최고",
-          "4.3% 성장 기록"
+          "조정식 국회의장",
+          "개헌 논의 주도 선언"
         ],
         "emotion": "surprised",
-        "badge": "미국 4.3% 성장"
+        "badge": "2027 신년사"
       },
       {
-        "text": "이 때문에 KDI도 2027년 한국 경제성장률을 3.9%로 상향했습니다.",
+        "text": "현행 헌법이 개정된 1987년 이후 40년 동안 새로운 시대정신이 끊임없이 요구됐기 때문입니다.",
         "caption": [
-          "KDI 2027년 성장률",
-          "3.9%로 상향 조정"
+          "1987년 체제 이후",
+          "40년 만의 개헌 요구"
         ],
         "emotion": "thinking",
-        "badge": "KDI 3.9%"
+        "badge": "40년 만"
       },
       {
-        "text": "실제로 기업의 장비 투자 증가율이 22.0%로 오르며 반도체 수출이 확대됐습니다.",
+        "text": "그래서 국민주권을 더 확립하고 기본권을 두텁게 보장하는 개헌 방향을 제시했는데요.",
         "caption": [
-          "장비 투자 22.0% 증가",
-          "반도체 수출 확대"
+          "국민주권 확립",
+          "기본권 확대 개헌"
+        ],
+        "emotion": "serious",
+        "badge": "개헌 방향"
+      },
+      {
+        "text": "이와 함께 청년 일자리와 주거 문제를 풀고 민생경제 회복에도 모든 역량을 쏟기로 했습니다.",
+        "caption": [
+          "청년 일자리·주거",
+          "민생경제 회복 집중"
+        ],
+        "emotion": "serious",
+        "badge": "민생 회복"
+      },
+      {
+        "text": "결국 대화와 타협을 통해 국민이 체감할 수 있는 민생효능국회를 완성하겠다는 구상입니다.",
+        "caption": [
+          "성과 체감하는",
+          "민생효능국회 약속"
         ],
         "emotion": "smile",
-        "badge": "장비 투자 22.0%"
-      },
-      {
-        "text": "결국 산업연구원은 2027년 총수출액을 1조3,202억 달러로 전망했습니다.",
-        "caption": [
-          "2027년 총수출액",
-          "1조3,202억 달러"
-        ],
-        "emotion": "happy",
-        "badge": "1조3,202억 달러"
-      },
-      {
-        "text": "다만 수출 대기업과 서민경제 체감 경기 간격이 확대되고 있어 주의가 필요합니다.",
-        "caption": [
-          "체감 경기 간격 확대",
-          "내수 불균형 주의"
-        ],
-        "emotion": "worried",
-        "badge": "체감 경기 불균형"
+        "badge": "국정 구상"
       }
     ],
-    "credit": "자료: 한국경제",
+    "credit": "자료: YTN on MSN",
     "source": "ai",
-    "used_model": "gemini-3.5-flash-lite",
+    "used_model": "gemini-3.8-flash",
     "backgrounds": [
-      "cards/20261231/draft02_bg1.jpg",
-      "cards/20261231/draft02_bg2.jpg",
-      "cards/20261231/draft02_bg3.jpg"
-    ],
-    "video_path": "reels/20261231/draft02.mp4",
-    "video_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261231/draft02.mp4",
-    "cover_path": "reels/20261231/draft02_cover.jpg",
-    "cover_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261231/draft02_cover.jpg",
-    "duration": 26.5,
-    "rendered_at": "2026-12-31T12:55:00+09:00"
+      "cards/20270101/draft02_bg1.jpg",
+      "cards/20270101/draft02_bg2.jpg",
+      "cards/20270101/draft02_bg3.jpg"
+    ]
   },
   "alt_texts": [
-    "미·한 경제 3~4%대 고성장.",
-    "미국 4.3% 성장과 KDI의 3.9% 상향. 미 상무부 3분기 GDP 연율 4.3% 발표 / KDI 2027년 한국 성장률 3.9%로 상향 / 반도체와 AI 투자 열풍이 고성장 견인",
-    "AI 인프라 투자와 반도체 수출 호황. 미국 기업의 비주거용 고정투자 15.4% 증가 / 기업 장비 투자 증가율 22.0%로 상향 / 고성능 메모리 수요로 한국 수출 확대",
-    "핵심 지표로 보는 2027년 경제 전망. 산업연구원 2027년 총수출액 1조3,202억 달러 / 반도체 수출 비중 전체의 50.7% 차지 / 미국 11월 개인소비지출 물가지수 3.8% 상승",
-    "AI 투자 둔화 우려와 내수 불균형. AI 밸류에이션 점검 및 기업 투자 둔화 가능성 / 수출 대기업과 서민경제 체감 경기 간격 확대 / 고금리 부담 속 자영업자 영업이익 회복 주시"
+    "조정식 국회의장, 개헌과 민생 집중 선언.",
+    "새해 신년사로 국정 운영 구상 공식 발표. 조정식 국회의장, 새해 맞아 신년사 공식 발표 / 민생경제 회복에 역량 쏟고 개헌 논의 주도 선언 / 대화와 타협 정치문화 조성해 민생효능국회 약속",
+    "청년 일자리와 개헌 추진 구체적 제시. 청년 일자리·주거 해결과 사회안전망 확충 집중 / 국민주권 확립과 기본권 확대 담는 개헌 방향 제시 / 국가균형발전 입법과 국회세종의사당 건립 속도 다짐",
+    "숫자로 살펴본 개헌과 의회정치 목표. 1987년 ▸ 현행 대한민국 헌법 체계가 개정된 해 / 40년 ▸ 헌법 개정 후 새로운 시대정신 요구된 기간 / 2027년 ▸ 도약과 민생효능국회 비전 천명한 정미년",
+    "대화와 타협으로 민생 체감 성과 창출. 정치 갈등 넘어서 국민 삶 개선하는 협치 필요 / 시대 변화 반영해 기본권 확대하는 개헌 논의 / 의회 신뢰 회복 위해 실질적 입법 성과 창출 과제"
   ],
   "image_paths": [
-    "cards/20261231/draft02_01.png",
-    "cards/20261231/draft02_02.png",
-    "cards/20261231/draft02_03.png",
-    "cards/20261231/draft02_04.png",
-    "cards/20261231/draft02_05.png"
+    "cards/20270101/draft02_01.png",
+    "cards/20270101/draft02_02.png",
+    "cards/20270101/draft02_03.png",
+    "cards/20270101/draft02_04.png",
+    "cards/20270101/draft02_05.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261231/draft02_01.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261231/draft02_02.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261231/draft02_03.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261231/draft02_04.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261231/draft02_05.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270101/draft02_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270101/draft02_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270101/draft02_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270101/draft02_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270101/draft02_05.png"
   ],
-  "created_at": "2026-12-31T11:06:23+09:00"
+  "created_at": "2027-01-01T11:23:41+09:00"
 }

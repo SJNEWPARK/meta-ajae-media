@@ -4,93 +4,102 @@
   "title": "당첨보다 자금계획 내 집 마련 청약 전략 다시 짜라 [새해 분양지도③]",
   "source": "이투데이 on MSN",
   "link": "https://www.msn.com/ko-kr/money/경제/당첨보다-자금계획-내-집-마련-청약-전략-다시-짜라-새해-분양지도/ar-AA2kBiam",
-  "series_title": "청약 당첨보다 자금 조달",
+  "series_title": "다우 5만선 붕괴",
   "used_model": "gemini-3.5-flash-lite",
   "article_count": 2,
-  "article_chars": 5613,
+  "article_chars": 5620,
   "warnings": [
     "기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요."
   ],
   "card_titles": [
-    "청약 당첨보다 자금 조달",
-    "고분양가와 대출 규제 강화",
-    "자금 압박 키우는 시장 요인",
-    "새해 분양시장 주요 수치",
-    "현실적인 청약 생존 전략"
+    "다우 5만선 붕괴",
+    "다우지수 5만선 아래로",
+    "반도체 규제와 긴축 우려",
+    "지표로 보는 하락 충격",
+    "앞으로 살펴볼 핵심 변수"
   ],
-  "caption": "📌 청약 당첨보다 자금 조달\n고분양가와 대출 규제 속 내 집 마련 전략\n\n✔️ 고분양가와 대출 규제 강화\n✔️ 자금 압박 키우는 시장 요인\n✔️ 새해 분양시장 주요 수치\n✔️ 현실적인 청약 생존 전략\n\n💬 메타아재 한마디: 잔금대출까지 꼼꼼히 따져봐야 해\n🗞️ 출처: 이투데이 · 2026-12-30\n※ 투자 권유가 아닌 정보 제공 목적입니다\n📷 사진: TheSanFranRacer / CC BY-SA 4.0 / Wikimedia Commons\n📷 사진: Jim.henderson / CC0 / Wikimedia Commons\n\n#메타아재 #부동산청약 #카드뉴스 #뉴스정리 #박원갑KB국민은행수석전문위원 #함영진우리은행부동산리서치랩장",
+  "caption": "📌 다우 5만선 붕괴\n미국 증시를 흔든 두 가지 악재\n\n✔️ 다우지수 5만선 아래로\n✔️ 반도체 규제와 긴축 우려\n✔️ 지표로 보는 하락 충격\n✔️ 앞으로 살펴볼 핵심 변수\n\n💬 메타아재 한마디: 연준 정책과 반도체 규제가 시장 방향을 결정할 듯\n🗞️ 출처: CNBC · 2026-12-30\n※ 투자 권유가 아닌 정보 제공 목적입니다\n📷 사진: Jeffrey Zeldman from Manhattan, USA / CC BY 2.0 / Wikimedia Commons\n📷 사진: 작자 미상 / CC BY-SA 3.0 / Wikimedia Commons\n\n#메타아재 #증권국제 #카드뉴스 #뉴스정리 #뉴욕증권거래소 #미연방준비제도",
   "reels": {
     "headline": [
-      "고분양가·대출 규제 강화",
-      "청약 전략 다시 짜라"
+      "다우지수 5만선 붕괴",
+      "493.43p 급락 마감"
     ],
     "sentences": [
       {
-        "text": "고분양가와 대출 규제가 맞물리면서 청약시장에서 자금 조달의 중요성이 커졌습니다.",
+        "text": "미국 뉴욕증시의 다우지수 5만 선이 결국 무너졌습니다.",
         "caption": [
-          "고분양가·대출 규제 심화",
-          "자금 조달이 중요해졌습니다"
-        ],
-        "emotion": "thinking",
-        "badge": "자금 조달"
-      },
-      {
-        "text": "수도권 인기 단지는 높은 경쟁률을 보여 실수요자의 청약 문턱이 높아졌는데요.",
-        "caption": [
-          "수도권 인기 단지 쏠림",
-          "청약 문턱이 높아졌습니다"
-        ],
-        "emotion": "serious",
-        "badge": "청약 문턱"
-      },
-      {
-        "text": "새해 첫 달 아파트 분양 물량은 1만5878가구이며 과천 지역 공급 물량은 4071가구입니다.",
-        "caption": [
-          "새해 첫 달 아파트 분양",
-          "1만5878가구 공급"
+          "뉴욕증시 다우지수",
+          "5만 선 결국 붕괴"
         ],
         "emotion": "surprised",
-        "badge": "1만5878가구"
+        "badge": "다우 5만 붕괴"
       },
       {
-        "text": "이 때문에 당첨보다 자금 조달 계획을 먼저 세우고 감당 어려운 단지는 과감하게 포기해야 합니다.",
+        "text": "미국의 AI 반도체 수출 규제와 연준의 추가 금리 인상 우려 때문입니다.",
         "caption": [
-          "당첨보다 자금 조달 계획",
-          "철저한 전략이 필요합니다"
+          "AI 반도체 규제 지속",
+          "추가 금리 인상 우려"
         ],
         "emotion": "worried",
-        "badge": "자금 계획"
+        "badge": "2대 악재"
+      },
+      {
+        "text": "이 때문에 다우지수는 493.43포인트 빠진 4만9962.51로 마감했습니다.",
+        "caption": [
+          "493.43p 급락",
+          "4만9962.51 마감"
+        ],
+        "emotion": "serious",
+        "badge": "-493.43p"
+      },
+      {
+        "text": "전 거래일 대비 0.98% 떨어지며 시장 투자심리도 크게 얼어붙었는데요.",
+        "caption": [
+          "전 거래일 대비 0.98%↓",
+          "투자심리 급격히 위축"
+        ],
+        "emotion": "worried",
+        "badge": "0.98% 하락"
+      },
+      {
+        "text": "앞으로 연준의 추가 금리 인상 여부와 반도체 규제 동향을 주시해야 합니다.",
+        "caption": [
+          "금리 인상 가능성과",
+          "반도체 규제 동향 주시"
+        ],
+        "emotion": "thinking",
+        "badge": "핵심 변수"
       }
     ],
     "credit": "자료: 이투데이 on MSN",
     "source": "ai",
-    "used_model": "gemini-3.5-flash-lite",
+    "used_model": "gemini-3.8-flash",
     "backgrounds": [
-      "cards/20261231/draft06_bg1.jpg",
-      "cards/20261231/draft06_bg2.jpg",
-      "cards/20261231/draft06_bg3.jpg"
+      "cards/20270101/draft06_bg1.jpg",
+      "cards/20270101/draft06_bg2.jpg",
+      "cards/20270101/draft06_bg3.jpg"
     ]
   },
   "alt_texts": [
-    "청약 당첨보다 자금 조달.",
-    "고분양가와 대출 규제 강화. 수도권 인기 단지 청약 수요 쏠림 지속 / 높은 경쟁률로 실수요자 청약 문턱 상승 / 분양대금 감당 여부가 핵심 과제로 부상",
-    "자금 압박 키우는 시장 요인. 금리 인상으로 자금 조달 리스크 확대 / 국민평형 분양가 상승으로 서울 진입 축소 / 잔금대출 단계에서의 금융 규제 제약 발생",
-    "새해 분양시장 주요 수치. 1만5878가구는 새해 첫 달 아파트 분양 물량 / 4071가구는 새해 첫 달 과천 지역 공급 물량 / 3기 신도시는 고분양가 피할 대안으로 부각",
-    "현실적인 청약 생존 전략. 가점 낮다면 추첨제와 특별공급 적극 활용 / 중도금 넘어 잔금대출까지 장기 계획 수립 / 감당 어려운 단지는 과감하게 포기 필요"
+    "다우 5만선 붕괴.",
+    "다우지수 5만선 아래로. 30일 뉴욕증시 일제히 하락 마감 / 다우지수 4만9962.51로 거래 마침 / 전 거래일 대비 493.43포인트 하락",
+    "반도체 규제와 긴축 우려. 미국의 AI 반도체 수출 규제 강화 지속 / 미 연방준비제도 추가 금리 인상 부각 / 두 가지 악재로 투자심리 급격히 위축",
+    "지표로 보는 하락 충격. 다우지수 하락률 0.98% 기록 / 경제매체 CNBC방송 통해 상황 전달 / 뉴욕증권거래소 거래 심리 크게 위축",
+    "앞으로 살펴볼 핵심 변수. 미 연준의 추가 금리 인상 가능성 주시 / 미국의 AI 반도체 수출 규제 동향 확인 / 글로벌 증시 투자심리 회복 여부 점검"
   ],
   "image_paths": [
-    "cards/20261231/draft06_01.png",
-    "cards/20261231/draft06_02.png",
-    "cards/20261231/draft06_03.png",
-    "cards/20261231/draft06_04.png",
-    "cards/20261231/draft06_05.png"
+    "cards/20270101/draft06_01.png",
+    "cards/20270101/draft06_02.png",
+    "cards/20270101/draft06_03.png",
+    "cards/20270101/draft06_04.png",
+    "cards/20270101/draft06_05.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261231/draft06_01.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261231/draft06_02.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261231/draft06_03.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261231/draft06_04.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261231/draft06_05.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270101/draft06_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270101/draft06_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270101/draft06_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270101/draft06_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270101/draft06_05.png"
   ],
-  "created_at": "2026-12-31T11:20:11+09:00"
+  "created_at": "2027-01-01T11:29:48+09:00"
 }

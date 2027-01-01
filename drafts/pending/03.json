@@ -1,103 +1,103 @@
 {
   "number": 3,
   "keyword": "AI",
-  "title": "\"검색 대신 AI에 맡긴다\"…NIA가 꼽은 2027년 12대 디지털 트렌드",
-  "source": "머니투데이 on MSN",
-  "link": "https://www.msn.com/ko-kr/news/techandscience/검색-대신-ai에-맡긴다-nia가-꼽은-2027년-12대-디지털-트렌드/ar-AA2kEmjh",
-  "series_title": "검색 대신 AI 쇼핑 에이전트 시대",
-  "used_model": "gemini-3.5-flash-lite",
+  "title": "[AI 선정 2027 핫이슈] 'AI 반도체 2차 패권전쟁'·'피지컬 AI 현장 진입' 등",
+  "source": "전자신문",
+  "link": "https://www.etnews.com/20270101000045",
+  "series_title": "국민성장펀드 40조 로봇·피지컬 AI 이동",
+  "used_model": "gemini-3.8-flash",
   "article_count": 3,
-  "article_chars": 7599,
-  "warnings": [
-    "기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요.",
-    "3장의 숫자 '05'을(를) 기사 원문에서 그대로 찾을 수 없다. 기사 표기대로 고치거나 뺀다."
-  ],
+  "article_chars": 7602,
+  "warnings": [],
   "card_titles": [
-    "검색 대신 AI 쇼핑 에이전트 시대",
-    "검색창 사라지고 대화로 쇼핑하는 시대 진입",
-    "이커머스 배송 경쟁에서 AI 플랫폼 경쟁으로",
-    "AI 접근을 대하는 유통가의 엇갈린 전략",
-    "AI 확산이 바꿀 광고시장과 유통 생태계"
+    "국민성장펀드 40조 로봇·피지컬 AI 이동",
+    "내년 40조 원 로봇과 피지컬 AI에 쏜다",
+    "디지털 화면 벗어나 산업 현장 로봇으로",
+    "숫자로 보는 2027년 국민성장펀드",
+    "파운데이션 모델과 부품 공급망 경쟁 돌입"
   ],
-  "caption": "📌 검색 대신 AI 쇼핑 에이전트 시대\nNIA가 꼽은 2027년 12대 디지털 트렌드\n\n✔️ 검색창 사라지고 대화로 쇼핑하는 시대 진입\n✔️ 이커머스 배송 경쟁에서 AI 플랫폼 경쟁으로\n✔️ AI 접근을 대하는 유통가의 엇갈린 전략\n✔️ AI 확산이 바꿀 광고시장과 유통 생태계\n\n💬 메타아재 한마디: 광고시장도 AI 중심으로 재편 중\n🗞️ 출처: 머니투데이 · 2026-12-30 / ETODAY · 2026-12-28 / 파이낸셜뉴스 · 2026-12-06\n※ 투자 권유가 아닌 정보 제공 목적입니다\n\n#메타아재 #디지털경제 #카드뉴스 #뉴스정리 #한국지능정보사회진흥원NIA #쿠팡",
+  "caption": "📌 국민성장펀드 40조 로봇·피지컬 AI 이동\n정부가 반도체서 피지컬 AI로 투자 축을 넓힌다\n\n✔️ 내년 40조 원 로봇과 피지컬 AI에 쏜다\n✔️ 디지털 화면 벗어나 산업 현장 로봇으로\n✔️ 숫자로 보는 2027년 국민성장펀드\n✔️ 파운데이션 모델과 부품 공급망 경쟁 돌입\n\n💬 메타아재 한마디: 화면 속 AI 경쟁이 현장 로봇 패권으로 번졌다\n🗞️ 출처: 파이낸셜뉴스 · 2026-12-10 / 전자신문 · 2027-01-01\n※ 투자 권유가 아닌 정보 제공 목적입니다\n📷 사진: Narubaru7 / CC BY 4.0 / Wikimedia Commons\n📷 사진: Kenny12021202 / CC BY-SA 4.0 / Wikimedia Commons\n📷 사진: NASA/Bill Stafford, James Blair, Regan G / Public domain / Wikimedia Commons\n\n#메타아재 #경제 #카드뉴스 #뉴스정리 #금융위원회 #한국산업은행",
   "reels": {
     "headline": [
-      "검색창 사라지고",
-      "AI 쇼핑 시대 온다"
+      "국민성장펀드 40조 원",
+      "로봇·피지컬 AI로 전격 이동"
     ],
     "sentences": [
       {
-        "text": "한국지능정보사회진흥원이 2027년 12대 디지털 트렌드를 발표했습니다.",
+        "text": "정부 국민성장펀드가 내년에만 무려 40조 원을 로봇과 피지컬 AI에 쏩니다.",
         "caption": [
-          "NIA가 꼽은 트렌드",
-          "2027년 12대 디지털"
-        ],
-        "emotion": "thinking",
-        "badge": "2027년 트렌드"
-      },
-      {
-        "text": "이제 소비자가 직접 쇼핑몰을 찾는 대신 AI가 상품을 제안합니다.",
-        "caption": [
-          "검색 대신 대화로 쇼핑",
-          "AI가 상품 제안해요"
-        ],
-        "emotion": "smile",
-        "badge": "AI 쇼핑"
-      },
-      {
-        "text": "실제로 미국 블랙프라이데이 때 AI 도구를 통한 웹사이트 유입 트래픽이 100% 증가했습니다.",
-        "caption": [
-          "미국 블랙프라이데이",
-          "AI 유입 트래픽 100%↑"
+          "국민성장펀드 40조",
+          "로봇·피지컬 AI 투입"
         ],
         "emotion": "surprised",
-        "badge": "유입 100% 증가"
+        "badge": "내년 40조 원"
       },
       {
-        "text": "이 때문에 유통과 광고 시장도 AI 플랫폼 중심으로 빠르게 바뀌고 있습니다.",
+        "text": "기존 반도체 중심에서 화면 밖 산업 현장에 투입될 로봇으로 투자 축을 옮기는 겁니다.",
         "caption": [
-          "유통·광고 시장도",
-          "AI 중심으로 변화"
+          "반도체에서 로봇으로",
+          "투자 축 전격 이동"
+        ],
+        "emotion": "thinking",
+        "badge": "투자 축 이동"
+      },
+      {
+        "text": "이 때문에 공급액도 올해보다 22% 늘었고, 민간 자금도 22조 원이나 채워집니다.",
+        "caption": [
+          "올해보다 22% 증액",
+          "민간 자금만 22조"
+        ],
+        "emotion": "happy",
+        "badge": "22% 증액"
+      },
+      {
+        "text": "결국 로봇의 두뇌인 파운데이션 모델과 센서 부품 공급망 기업들이 큰 수혜를 보게 돼요.",
+        "caption": [
+          "로봇 두뇌 파운데이션",
+          "부품 생태계 수혜"
+        ],
+        "emotion": "smile",
+        "badge": "수혜 기업 집중"
+      },
+      {
+        "text": "정부는 내년 상반기까지 10여 개 기업의 투자를 최종 결정해 본격 지원에 나섭니다.",
+        "caption": [
+          "내년 상반기까지",
+          "10여 개 기업 투자 승인"
         ],
         "emotion": "serious",
-        "badge": "생태계 변화"
+        "badge": "10여 개 기업"
       }
     ],
-    "credit": "자료: 머니투데이 on MSN",
+    "credit": "자료: 전자신문",
     "source": "ai",
-    "used_model": "gemini-3.5-flash-lite",
+    "used_model": "gemini-3.8-flash",
     "backgrounds": [
-      "cards/20261231/draft03_bg1.jpg",
-      "cards/20261231/draft03_bg2.jpg",
-      "cards/20261231/draft03_bg3.jpg"
-    ],
-    "video_path": "reels/20261231/draft03.mp4",
-    "video_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261231/draft03.mp4",
-    "cover_path": "reels/20261231/draft03_cover.jpg",
-    "cover_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20261231/draft03_cover.jpg",
-    "duration": 19.98,
-    "rendered_at": "2026-12-31T12:56:08+09:00"
+      "cards/20270101/draft03_bg1.jpg",
+      "cards/20270101/draft03_bg2.jpg",
+      "cards/20270101/draft03_bg3.jpg"
+    ]
   },
   "alt_texts": [
-    "검색 대신 AI 쇼핑 에이전트 시대.",
-    "검색창 사라지고 대화로 쇼핑하는 시대 진입. 소비자가 직접 쇼핑몰을 찾는 대신 AI가 상품을 제안 / 챗GPT와 클로드에서 점포 검색과 재고 조회가 가능 / CU는 외부 AI 플랫폼에 포켓CU MCP 서비스를 도입",
-    "이커머스 배송 경쟁에서 AI 플랫폼 경쟁으로. 2026-03 ▸ 현대차그룹 디자인 개편 돌입 / 2026-05 ▸ 대홍기획 GEO 부스트 선보임 / 2026-09 ▸ 이노션 첫 GEO 매출 발생",
-    "AI 접근을 대하는 유통가의 엇갈린 전략. 쿠팡 ▸ 비인가 AI 접근 제한 방침 마련 / 일부 기업 ▸ 외부 AI 플랫폼 협력에 적극적 / 광고업계 ▸ AI 노출 높이는 GEO 사업 확대",
-    "AI 확산이 바꿀 광고시장과 유통 생태계. 미국 블랙프라이데이 AI 유입 트래픽 100% 증가 / 전통 방송광고비는 올해 2조7744억원으로 13.8% 감소 / 기업 AI 투자가 도입에서 활용 성과로 전환될 전망"
+    "국민성장펀드 40조 로봇·피지컬 AI 이동.",
+    "내년 40조 원 로봇과 피지컬 AI에 쏜다. 금융위가 첨단산업에 내년 40조 원 공급 계획 발표 / 투자 축을 반도체서 로봇과 피지컬 AI로 전격 이동 / 우주항공과 양자를 추가해 14개 첨단산업으로 확대",
+    "디지털 화면 벗어나 산업 현장 로봇으로. 작년 12월 ▸ 150조 원 규모로 펀드 공식 출범 / 올해 7월 ▸ 목표치 200조 원으로 늘려 잡고 승인 / 내년 ▸ 산업 현장 투입용 피지컬 AI 대규모 지원",
+    "숫자로 보는 2027년 국민성장펀드. 공급액 22% 증액, 올해보다 7조 6천억 원 확대 / 민간자금 55% 조달, 전체 중 22조 원 채운다 / 정부 R&D 39.4조 원, 역대 최대 예산 동시 투입",
+    "파운데이션 모델과 부품 공급망 경쟁 돌입. 로봇 두뇌 파운데이션 모델과 모빌리티 기업 수혜 / 센서와 맞춤형 반도체 설계 등 하드웨어 생태계 확장 / 내년 상반기까지 10여 개 기업 투자 승인 최종 결정"
   ],
   "image_paths": [
-    "cards/20261231/draft03_01.png",
-    "cards/20261231/draft03_02.png",
-    "cards/20261231/draft03_03.png",
-    "cards/20261231/draft03_04.png",
-    "cards/20261231/draft03_05.png"
+    "cards/20270101/draft03_01.png",
+    "cards/20270101/draft03_02.png",
+    "cards/20270101/draft03_03.png",
+    "cards/20270101/draft03_04.png",
+    "cards/20270101/draft03_05.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261231/draft03_01.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261231/draft03_02.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261231/draft03_03.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261231/draft03_04.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261231/draft03_05.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270101/draft03_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270101/draft03_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270101/draft03_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270101/draft03_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270101/draft03_05.png"
   ],
-  "created_at": "2026-12-31T11:09:12+09:00"
+  "created_at": "2027-01-01T11:24:28+09:00"
 }

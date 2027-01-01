@@ -1,96 +1,96 @@
 {
   "number": 10,
   "keyword": "KBO",
-  "title": "KBO 출신 외인, 대만행 러시 이어진다! '前 한화' 화이트도 푸방행 가능성 제기",
-  "source": "머니투데이 on MSN",
-  "link": "https://www.msn.com/ko-kr/news/other/kbo-출신-외인-대만행-러시-이어진다-前-한화-화이트도-푸방행-가능성-제기/ar-AA2kCV7T",
-  "series_title": "KBO리그 새 외인 38명 확정",
+  "title": "[신년기획] '308억 대박' 구자욱-'MLB 도전' 곽빈, KBO리그 주목할 한국인 선수 공동 1위!…'유격수 변신' 김도영도 핫 이슈→안우진 ...",
+  "source": "엑스포츠뉴스",
+  "link": "https://www.xportsnews.com/article/2234080",
+  "series_title": "308억 구자욱과 곽빈 KBO 1위",
   "used_model": "gemini-3.5-flash-lite",
-  "article_count": 3,
-  "article_chars": 3765,
+  "article_count": 2,
+  "article_chars": 2876,
   "warnings": [
     "기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요."
   ],
   "card_titles": [
-    "KBO리그 새 외인 38명 확정",
-    "새 시즌 외인 40명 중 38명 낙점",
-    "메이저리그 화려한 이력의 선수들 대거 영입",
-    "구단별 신규 외국인 선수 총액 계약 규모",
-    "대만 무대로 향하는 KBO 출신 외인들"
+    "308억 구자욱과 곽빈 KBO 1위",
+    "기자단 투표 5표로 구자욱·곽빈 공동 1위",
+    "역대 최고액 계약과 메이저리그 도전 배경",
+    "기자들이 주목한 선수들의 핵심 기록",
+    "올시즌 KBO리그와 국제대회 주요 일정"
   ],
-  "caption": "📌 KBO리그 새 외인 38명 확정\nMLB 올스타부터 164km 강속구까지 총출동\n\n✔️ 새 시즌 외인 40명 중 38명 낙점\n✔️ 메이저리그 화려한 이력의 선수들 대거 영입\n✔️ 구단별 신규 외국인 선수 총액 계약 규모\n✔️ 대만 무대로 향하는 KBO 출신 외인들\n\n💬 메타아재 한마디: 화려한 외인들이 바꿀 새 시즌 판도를 지켜보자\n🗞️ 출처: 머니투데이 / 파이낸셜뉴스 / 스포탈코리아 · 2026-12-31\n※ 투자 권유가 아닌 정보 제공 목적입니다\n\n#메타아재 #스포츠 #카드뉴스 #뉴스정리 #KT위즈 #삼성라이온즈",
+  "caption": "📌 308억 구자욱과 곽빈 KBO 1위\n기자 6명이 꼽은 올시즌 가장 뜨거운 선수들\n\n✔️ 기자단 투표 5표로 구자욱·곽빈 공동 1위\n✔️ 역대 최고액 계약과 메이저리그 도전 배경\n✔️ 기자들이 주목한 선수들의 핵심 기록\n✔️ 올시즌 KBO리그와 국제대회 주요 일정\n\n💬 메타아재 한마디: 역대급 FA와 메이저리그 도전에 야구판이 뜨겁다\n🗞️ 출처: 엑스포츠뉴스 · 2027-01-01 / 연합뉴스 · 2026-12-03\n📷 사진: WiiWii / CC BY 4.0 / Wikimedia Commons\n\n#메타아재 #스포츠 #카드뉴스 #뉴스정리 #구자욱 #곽빈",
   "reels": {
     "headline": [
-      "KBO 새 외인 38명 확정",
-      "대만행 러시도 이어진다"
+      "308억 구자욱·곽빈",
+      "KBO리그 주목할 1위"
     ],
     "sentences": [
       {
-        "text": "새 시즌 KBO리그 외국인 선수 40명 중 38명이 계약을 확정했습니다.",
+        "text": "야구 기자들이 올시즌 가장 뜨거운 선수로 구자욱과 곽빈을 꼽았습니다.",
         "caption": [
-          "외국인 선수 40명 중",
-          "38명 계약 확정"
-        ],
-        "emotion": "thinking",
-        "badge": "38명 확정"
-      },
-      {
-        "text": "이 가운데 KBO리그에 처음 입성하는 선수는 15명에 달합니다.",
-        "caption": [
-          "KBO리그 첫 입성",
-          "신규 선수는 15명"
+          "기자 6명이 꼽은",
+          "올시즌 가장 뜨거운 선수"
         ],
         "emotion": "surprised",
-        "badge": "신규 15명"
+        "badge": "공동 1위"
       },
       {
-        "text": "KT 로렌젠은 통산 57승과 노히트노런을 달성했고 최고 시속 164km의 삼성 마타도 합류했습니다.",
+        "text": "기자 6명 투표에서 두 선수가 나란히 5표를 받아 공동 1위를 차지했어요.",
         "caption": [
-          "MLB 올스타 로렌젠",
-          "최고 시속 164km 마타"
+          "기자단 투표 5표로",
+          "나란히 공동 1위"
         ],
-        "emotion": "happy",
-        "badge": "164km 강속구"
+        "emotion": "thinking",
+        "badge": "5표 획득"
       },
       {
-        "text": "그런데 한화에서 뛴 오웬 화이트의 대만 푸방 가디언스행 가능성도 제기됐습니다.",
+        "text": "구자욱은 8년 총액 308억 원에 SSG로 이적해 역대 최고액 계약을 기록했습니다.",
         "caption": [
-          "前 한화 오웬 화이트",
-          "대만 푸방행 가능성"
+          "구자욱 SSG 이적",
+          "8년 총액 308억 원"
         ],
         "emotion": "serious",
-        "badge": "대만행 러시"
+        "badge": "308억 원"
+      },
+      {
+        "text": "곽빈은 160.3km 직구와 탈삼진 197개로 메이저리그 도전을 앞두고 있습니다.",
+        "caption": [
+          "곽빈 160.3km 직구",
+          "메이저리그 포스팅 도전"
+        ],
+        "emotion": "happy",
+        "badge": "MLB 도전"
       }
     ],
-    "credit": "자료: 머니투데이 on MSN",
+    "credit": "자료: 엑스포츠뉴스",
     "source": "ai",
     "used_model": "gemini-3.5-flash-lite",
     "backgrounds": [
-      "cards/20261231/draft10_bg1.jpg",
-      "cards/20261231/draft10_bg2.jpg",
-      "cards/20261231/draft10_bg3.jpg"
+      "cards/20270101/draft10_bg1.jpg",
+      "cards/20270101/draft10_bg2.jpg",
+      "cards/20270101/draft10_bg3.jpg"
     ]
   },
   "alt_texts": [
-    "KBO리그 새 외인 38명 확정.",
-    "새 시즌 외인 40명 중 38명 낙점. 두산을 제외한 KBO 9개 구단이 외인 구성을 마감 / 아시아 쿼터 포함 총 40명 중 38명이 계약을 확정 / 이 가운데 KBO리그에 처음 입성하는 선수는 15명",
-    "메이저리그 화려한 이력의 선수들 대거 영입. KT 로렌젠은 MLB 통산 57승 및 노히트노런을 달성 / 삼성 마타는 마이너리그와 일본 무대를 거쳐 합류 / 한화 페어차일드는 WBC 대만 대표로 한국전 출전",
-    "구단별 신규 외국인 선수 총액 계약 규모. KT 로렌젠과 두산 수아레즈 등은 각각 100만 달러 / 삼성 마타와 NC 우드포드는 각각 90만 달러로 계약 / 한화 페어차일드는 총액 80만 달러에 삼성과 계약",
-    "대만 무대로 향하는 KBO 출신 외인들. 한화에서 뛴 오웬 화이트의 푸방 가디언스행 거론 / 대만 푸방은 기존 투수 3명 외에 추가 영입 추진 중 / KBO 러브콜을 받은 스즈키는 푸방에 잔류를 선택"
+    "308억 구자욱과 곽빈 KBO 1위.",
+    "기자단 투표 5표로 구자욱·곽빈 공동 1위. 야구 기자 6명이 3명씩 투표해 순위 선정 / 구자욱과 곽빈이 나란히 5표를 받아 공동 1위 / MVP 김도영이 4표를 얻어 그 뒤를 추격",
+    "역대 최고액 계약과 메이저리그 도전 배경. 구자욱은 8년 총액 308억 원에 SSG 이적 / 곽빈은 평균자책점 2.24와 탈삼진 197개 기록 / 곽빈은 160.3km 직구로 빅리그 자격 증명",
+    "기자들이 주목한 선수들의 핵심 기록. 구자욱의 1군 통산 타율은 3할2푼2리 기록 / 김도영은 유격수 보직 전환으로 새 도전 시작 / 안우진과 구창모는 각각 키움과 NC의 핵심 투수",
+    "올시즌 KBO리그와 국제대회 주요 일정. 올가을 곽빈의 메이저리그 포스팅 도전 진행 / 11월 프리미어12 대회에서 대표팀 쇼케이스 / SSG의 청라돔 이전과 구자욱의 활약 주목"
   ],
   "image_paths": [
-    "cards/20261231/draft10_01.png",
-    "cards/20261231/draft10_02.png",
-    "cards/20261231/draft10_03.png",
-    "cards/20261231/draft10_04.png",
-    "cards/20261231/draft10_05.png"
+    "cards/20270101/draft10_01.png",
+    "cards/20270101/draft10_02.png",
+    "cards/20270101/draft10_03.png",
+    "cards/20270101/draft10_04.png",
+    "cards/20270101/draft10_05.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261231/draft10_01.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261231/draft10_02.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261231/draft10_03.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261231/draft10_04.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20261231/draft10_05.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270101/draft10_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270101/draft10_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270101/draft10_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270101/draft10_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270101/draft10_05.png"
   ],
-  "created_at": "2026-12-31T11:29:47+09:00"
+  "created_at": "2027-01-01T11:37:52+09:00"
 }

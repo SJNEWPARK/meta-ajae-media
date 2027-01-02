@@ -1,106 +1,103 @@
 {
   "number": 7,
   "keyword": "수도권 청약",
-  "title": "서울·경기 40곳 꽉 막혔는데…청약 136% 폭주한 지역은 어디?",
-  "source": "매일경제",
-  "link": "https://www.mk.co.kr/news/realestate/12245011",
-  "series_title": "규제 묶이자 비규제 청약 136% 폭주",
-  "used_model": "gemini-3.5-flash-lite",
-  "article_count": 3,
-  "article_chars": 7325,
-  "warnings": [
-    "기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요.",
-    "4장 ajae_mood '놀람'이 별세·사고 뉴스 분위기와 맞지 않는다. 추모·슬픔·진지 중에서 고른다."
-  ],
+  "title": "고분양가·대출 부담에 청약시장 양극화…수도권 소규모 단지 '외면'",
+  "source": "뉴스핌",
+  "link": "https://www.newspim.com/news/view/20261224000819",
+  "series_title": "수도권 청약도 100가구 넘게 미계약",
+  "used_model": "gemini-3.8-flash",
+  "article_count": 1,
+  "article_chars": 6000,
+  "warnings": [],
   "card_titles": [
-    "규제 묶이자 비규제 청약 136% 폭주",
-    "서울 공급 실종 속 청약 한파",
-    "잇따른 규제와 대출 문턱에 얼어붙은 시장",
-    "규제지역 거래 급감과 비규제 폭주",
-    "미분양 증가와 관망세 지속"
+    "수도권 청약도 100가구 넘게 미계약",
+    "서울과 수도권 아파트 무순위 청약 속출",
+    "시세 웃도는 분양가와 금리 인상 여파",
+    "청약 경쟁률과 분양 전망지수 동반 급락",
+    "옥석 가리기와 추가 금리 인상 변수 확인"
   ],
-  "caption": "📌 규제 묶이자 비규제 청약 136% 폭주\n규제 피한 수도권으로 향하는 실수요자 발걸음\n\n✔️ 서울 공급 실종 속 청약 한파\n✔️ 잇따른 규제와 대출 문턱에 얼어붙은 시장\n✔️ 규제지역 거래 급감과 비규제 폭주\n✔️ 미분양 증가와 관망세 지속\n\n💬 메타아재 한마디: 규제 강화에 청약보다 관망세 우세\n🗞️ 출처: 매일경제 · 2026-12-29 / 이비엔뉴스센터 · 2026-12-27 / 더팩트 · 2026-12-18\n※ 투자 권유가 아닌 정보 제공 목적입니다\n📷 사진: TheSanFranRacer / CC BY-SA 4.0 / Wikimedia Commons\n📷 사진: Mostly1 / Public domain / Wikimedia Commons\n\n#메타아재 #부동산경제 #카드뉴스 #뉴스정리 #국토교통부 #리얼하우스",
+  "caption": "📌 수도권 청약도 100가구 넘게 미계약\n고분양가와 대출 규제에 수도권 소규모 단지 외면\n\n✔️ 서울과 수도권 아파트 무순위 청약 속출\n✔️ 시세 웃도는 분양가와 금리 인상 여파\n✔️ 청약 경쟁률과 분양 전망지수 동반 급락\n✔️ 옥석 가리기와 추가 금리 인상 변수 확인\n\n💬 메타아재 한마디: 묻지마 청약 끝, 이제 분양가와 입지만 본다\n🗞️ 출처: 뉴스핌 · 2026-12-25\n※ 투자 권유가 아닌 정보 제공 목적입니다\n📷 사진: Tdorante10 / CC BY-SA 4.0 / Wikimedia Commons\n📷 사진: 안우석 / CC BY-SA 3.0 / Wikimedia Commons\n📷 사진: Mostly1 / Public domain / Wikimedia Commons\n\n#메타아재 #부동산 #카드뉴스 #뉴스정리 #GS건설 #효성중공업",
   "reels": {
     "headline": [
-      "서울·경기 40곳 묶이자",
-      "비규제 청약 136% 폭주"
+      "서울 영등포도 128채 미달",
+      "수도권 청약 미계약 속출"
     ],
     "sentences": [
       {
-        "text": "서울과 경기 규제지역 40곳이 꽉 막히자, 비규제지역 청약 접수가 136%나 폭증했습니다.",
+        "text": "서울과 수도권 분양 시장에서 백 가구 넘는 미계약 무순위 청약이 쏟아지고 있습니다.",
         "caption": [
-          "규제지역 40곳 묶이자",
-          "비규제 청약 136% 폭주"
+          "서울·수도권 분양 시장",
+          "100가구 넘는 줍줍 속출"
         ],
         "emotion": "surprised",
-        "badge": "136.3% 폭증"
+        "badge": "무순위 청약 속출"
       },
       {
-        "text": "강화된 대출 규제에 올해 기준금리까지 세 번 오르면서 분양 자금 부담이 커진 탓인데요.",
+        "text": "문래동 분양가가 최고 18억2700만 원에 달한 데다 기준금리 인상까지 겹쳤기 때문입니다.",
         "caption": [
-          "대출 규제와 금리 인상",
-          "분양시장 자금 부담 가중"
+          "영등포 최고 18억대 분양가",
+          "기준금리 인상 여파까지"
         ],
         "emotion": "thinking",
-        "badge": "규제지역 40곳"
+        "badge": "최고 18억 2700만"
       },
       {
-        "text": "이 때문에 경기 규제지역 거래는 42.9% 급감했지만 비규제지역 거래는 50.8% 늘었습니다.",
+        "text": "실제로 영등포 128가구, 안산 156가구, 동탄에서는 무려 553가구가 무순위로 나왔어요.",
         "caption": [
-          "경기 규제지역 -42.9%",
-          "비규제지역 거래 +50.8%"
+          "영등포 128·안산 156가구",
+          "동탄 두 단지 553가구 미달"
         ],
         "emotion": "serious",
-        "badge": "+50.8% 급증"
+        "badge": "수도권 대규모 미달"
       },
       {
-        "text": "경기 청약 경쟁률은 1.65대 1로 역대 최저를 찍었고, 미분양은 6만 7412가구에 달합니다.",
+        "text": "이 여파로 11월 경기 청약 경쟁률은 1.65대 1에 그쳤고 분양전망지수도 68.1로 급락했습니다.",
         "caption": [
-          "경기 1순위 1.65대 1 최저",
-          "전국 미분양 6만7412가구"
+          "경기 경쟁률 1.65대 1",
+          "분양전망지수 68.1 급락"
         ],
         "emotion": "worried",
-        "badge": "1.65대 1 최저"
+        "badge": "경쟁률 1.65대 1"
       },
       {
-        "text": "그래서 규제와 이자 부담을 피하려는 실수요자들의 발걸음이 비규제지역으로 쏠리고 있습니다.",
+        "text": "대출 부담이 계속 커지면서 소규모 단지를 중심으로 냉정한 옥석 가리기가 본격화되고 있습니다.",
         "caption": [
-          "규제 피한 실수요자",
-          "비규제지역으로 이동"
+          "고분양가·대출 부담 가중",
+          "본격화된 옥석 가리기"
         ],
-        "emotion": "thinking",
-        "badge": "실수요 이동"
+        "emotion": "serious",
+        "badge": "옥석 가리기 본격화"
       }
     ],
-    "credit": "자료: 매일경제",
+    "credit": "자료: 뉴스핌",
     "source": "ai",
     "used_model": "gemini-3.8-flash",
     "backgrounds": [
-      "cards/20270101/draft07_bg1.jpg",
-      "cards/20270101/draft07_bg2.jpg",
-      "cards/20270101/draft07_bg3.jpg"
+      "cards/20270102/draft07_bg1.jpg",
+      "cards/20270102/draft07_bg2.jpg",
+      "cards/20270102/draft07_bg3.jpg"
     ]
   },
   "alt_texts": [
-    "규제 묶이자 비규제 청약 136% 폭주.",
-    "서울 공급 실종 속 청약 한파. 12월 마지막 분양시장 서울 아파트 신규 공급 전무 / 경기 1순위 청약 경쟁률 1.65대 1로 역대 최저 기록 / 서울 아파트 청약 경쟁률 31개월 만에 최저치 하락",
-    "잇따른 규제와 대출 문턱에 얼어붙은 시장. 정부 10·15 대책으로 규제지역 전국 40곳으로 확대 / 규제지역 강화된 LTV와 대출 한도로 자금 부담 / 올해 기준금리 세 차례 인상으로 입주 이자 증가",
-    "규제지역 거래 급감과 비규제 폭주. 경기 규제지역 아파트 거래량 42.9% 급감 / 수도권 비규제지역 아파트 거래량 50.8% 증가 / 비규제지역 1순위 청약 접수 136.3% 폭증",
-    "미분양 증가와 관망세 지속. 10월말 전국 미분양 주택 6만7412가구 기록 / 분양가상한제와 이자후불제 단지에 관심 집중 / 금리 인상 우려로 청약보다 관망세 우세"
+    "수도권 청약도 100가구 넘게 미계약.",
+    "서울과 수도권 아파트 무순위 청약 속출. 안산 아르뮤제자이 84㎡ 156가구 무순위 청약 / 영등포 해링턴플레이스문래 128가구 계약 불발 / 화성 동탄 아크메르 두 단지 553가구 무순위 접수",
+    "시세 웃도는 분양가와 금리 인상 여파. 한국은행의 기준금리 인상 조치로 자금 조달 부담 가중 / 10월 건설공사비지수 5.4% 올라 분양가 인하 한계 / 문래 분양가 최고 18억2700만원으로 주변 대비 고가",
+    "청약 경쟁률과 분양 전망지수 동반 급락. 서울 11월 1순위 청약 경쟁률 69.02대 1 기록 / 경기 11월 청약 경쟁률 전월 대비 1.65대 1로 저조 / 수도권 12월 분양전망지수 18.9포인트 하락한 68.1",
+    "옥석 가리기와 추가 금리 인상 변수 확인. 서울과 수도권 집값 상승세 둔화 및 하락 전환 점검 / 한국은행 내년 추가 금리 인상 가능성과 매수력 주시 / 단지 규모 218가구 등 소규모 단지 상품성 검토"
   ],
   "image_paths": [
-    "cards/20270101/draft07_01.png",
-    "cards/20270101/draft07_02.png",
-    "cards/20270101/draft07_03.png",
-    "cards/20270101/draft07_04.png",
-    "cards/20270101/draft07_05.png"
+    "cards/20270102/draft07_01.png",
+    "cards/20270102/draft07_02.png",
+    "cards/20270102/draft07_03.png",
+    "cards/20270102/draft07_04.png",
+    "cards/20270102/draft07_05.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270101/draft07_01.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270101/draft07_02.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270101/draft07_03.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270101/draft07_04.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270101/draft07_05.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270102/draft07_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270102/draft07_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270102/draft07_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270102/draft07_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270102/draft07_05.png"
   ],
-  "created_at": "2027-01-01T11:32:58+09:00"
+  "created_at": "2027-01-02T11:37:58+09:00"
 }

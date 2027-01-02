@@ -1,109 +1,103 @@
 {
   "number": 1,
   "keyword": "경제",
-  "title": "신현송 총재 \"추가 하락 여력 있다\"⋯'정미년' 환율 향방은",
-  "source": "이투데이",
-  "link": "https://www.etoday.co.kr/economy/general",
-  "series_title": "환율 1200원대 열리나",
+  "title": "이란 혁명수비대 \"美, 군사적 패배 후 경제 붕괴 노려…오판시 감당 못할 결과\"",
+  "source": "뉴시스 on MSN",
+  "link": "https://www.msn.com/ko-kr/news/other/이란-혁명수비대-美-군사적-패배-후-경제-붕괴-노려-오판시-감당-못할-결과/ar-AA2kJXjY",
+  "series_title": "미국 타격에 이란 반격 선언",
   "used_model": "gemini-3.8-flash",
-  "article_count": 2,
-  "article_chars": 11927,
+  "article_count": 3,
+  "article_chars": 1205,
   "warnings": [],
   "card_titles": [
-    "환율 1200원대 열리나",
-    "1330원대 환율의 추가 하락 전망",
-    "원화 강세 이끄는 세 가지 요인",
-    "수치로 확인하는 외환시장 지표",
-    "연초 금리 결정과 반등 시나리오"
+    "미국 타격에 이란 반격 선언",
+    "미국 공습에 이란 맞불 타격",
+    "공습 재개로 번진 군사 충돌",
+    "초토화 경고와 반격 총력전",
+    "에너지 인프라 위협 속 긴장"
   ],
-  "caption": "📌 환율 1200원대 열리나\n한은 총재의 하락 발언과 반도체 달러 공급 확대 전망\n\n✔️ 1330원대 환율의 추가 하락 전망\n✔️ 원화 강세 이끄는 세 가지 요인\n✔️ 수치로 확인하는 외환시장 지표\n✔️ 연초 금리 결정과 반등 시나리오\n\n💬 메타아재 한마디: 반도체 달러 유입 속 연준 금리 향방이 변수다\n🗞️ 출처: 이투데이 · 2027-01-01\n※ 투자 권유가 아닌 정보 제공 목적입니다\n📷 사진: Mostly1 / Public domain / Wikimedia Commons\n📷 사진: Secretlondon / CC BY-SA 3.0 / Wikimedia Commons\n\n#메타아재 #경제 #카드뉴스 #뉴스정리 #신현송한국은행총재 #글로벌투자은행IB",
+  "caption": "📌 미국 타격에 이란 반격 선언\n미국 대공습에 혁명수비대 미사일 보복 개시\n\n✔️ 미국 공습에 이란 맞불 타격\n✔️ 공습 재개로 번진 군사 충돌\n✔️ 초토화 경고와 반격 총력전\n✔️ 에너지 인프라 위협 속 긴장\n\n💬 메타아재 한마디: 에너지 시설 타격 여부가 최대 뇌관이다\n🗞️ 출처: 뉴시스 · 2027-01-01 / 연합뉴스 · 2027-01-02 / 뉴데일리 · 2027-01-02\n📷 사진: Daniel Torok / Public domain / Wikimedia Commons\n📷 사진: Mehrad Watson / CC BY-SA 3.0 / Wikimedia Commons\n\n#메타아재 #국제 #카드뉴스 #뉴스정리 #도널드트럼프미국대통령 #이란이슬람혁명수비대IRGC",
   "reels": {
     "headline": [
-      "환율 1200원대 열리나",
-      "한은 총재 \"추가 하락 여력\""
+      "美 '유례없는 대공습'",
+      "이란 '명백한 승리' 보복 개시"
     ],
     "sentences": [
       {
-        "text": "1330원대로 마감한 환율에 대해 한은 총재가 추가 하락 여력을 언급했습니다.",
+        "text": "미국이 이란을 전격 공습하자 이란 혁명수비대가 즉각 맞불 보복에 나섰습니다.",
         "caption": [
-          "1330원대 마감 환율",
-          "한은 총재 \"추가 하락 여력\""
+          "미국의 전격 공습",
+          "이란 즉각 맞불 보복"
         ],
         "emotion": "surprised",
-        "badge": "환율 1200원대?"
+        "badge": "미-이란 충돌"
       },
       {
-        "text": "반도체 두 회사가 1분기에 내놓을 달러 환전 물량만 859억 달러에 달해요.",
+        "text": "트럼프 미국 대통령은 현대 군사 역사상 유례없는 대규모 공습을 가했다고 밝혔습니다.",
         "caption": [
-          "반도체 2개 사 환전",
-          "1분기 859억 달러"
+          "미사일·드론 총동원",
+          "현대사 유례없는 공습"
         ],
         "emotion": "thinking",
-        "badge": "859억 달러"
+        "badge": "트럼프 공습 발표"
       },
       {
-        "text": "이 때문에 글로벌 투자은행들은 4분기 환율이 1290원대까지 떨어질 것으로 봤습니다.",
+        "text": "그러자 이란은 '명백한 승리' 작전으로 미국과 이스라엘에 1차 공격을 감행했습니다.",
         "caption": [
-          "글로벌 IB 환율 전망",
-          "1290원대 진입 관측"
+          "이란 '명백한 승리' 선언",
+          "미·이스라엘 타격"
         ],
-        "emotion": "smile",
-        "badge": "1290원대 전망"
+        "emotion": "angry",
+        "badge": "1차 반격 작전"
       },
       {
-        "text": "심지어 영국 바클레이즈는 올해 말 환율이 1230원까지 내릴 것이라고 전망했죠.",
+        "text": "하지만 미국은 역내 에너지 시설을 공격하면 인프라를 동시 초토화하겠다고 경고했습니다.",
         "caption": [
-          "바클레이즈 전망치",
-          "2027년 말 1230원"
+          "에너지 시설 공격 시",
+          "인프라 동시 초토화 경고"
         ],
-        "emotion": "happy",
-        "badge": "바클레이즈 1230원"
+        "emotion": "serious",
+        "badge": "초토화 경고"
       },
       {
-        "text": "다만 미국의 금리 인상 확률이 83%나 돼 반등 변수도 함께 지켜봐야 합니다.",
+        "text": "이 때문에 군사 충돌이 격화되며 전면 충돌과 인프라 파괴 우려가 갈수록 커지고 있습니다.",
         "caption": [
-          "미 금리 인상 확률 83%",
-          "환율 반등 변수도 주의"
+          "군사 충돌 격화 속",
+          "전면 충돌 우려 확대"
         ],
         "emotion": "worried",
-        "badge": "금리 인상 변수"
+        "badge": "전면 충돌 위기"
       }
     ],
-    "credit": "자료: 이투데이",
+    "credit": "자료: 뉴시스 on MSN",
     "source": "ai",
     "used_model": "gemini-3.8-flash",
     "backgrounds": [
-      "cards/20270101/draft01_bg1.jpg",
-      "cards/20270101/draft01_bg2.jpg",
-      "cards/20270101/draft01_bg3.jpg"
-    ],
-    "video_path": "reels/20270101/draft01.mp4",
-    "video_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20270101/draft01.mp4",
-    "cover_path": "reels/20270101/draft01_cover.jpg",
-    "cover_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20270101/draft01_cover.jpg",
-    "duration": 26.24,
-    "rendered_at": "2027-01-01T13:01:02+09:00"
+      "cards/20270102/draft01_bg1.jpg",
+      "cards/20270102/draft01_bg2.jpg",
+      "cards/20270102/draft01_bg3.jpg"
+    ]
   },
   "alt_texts": [
-    "환율 1200원대 열리나.",
-    "1330원대 환율의 추가 하락 전망. 신현송 한은 총재의 환율 추가 하락 여력 언급 / 작년 연말 1330원대 초중반서 외환 장세 마감 / 글로벌 투자은행 4분기 환율 전망 1290원대",
-    "원화 강세 이끄는 세 가지 요인. 1분기 반도체 2사의 환전 물량 859억달러 / 국민연금과 한은 간 650억달러 외환스왑 연장 / 국민연금 해외주식 배분 축소로 달러 수요 완화",
-    "수치로 확인하는 외환시장 지표. 영국계 바클레이즈의 2027년 말 전망 1230원 / 연준 1월 회의 25bp 금리 인상 확률 83% / 달러지수 연준 점도표 상향 여파로 106선 기록",
-    "연초 금리 결정과 반등 시나리오. 1월 14일 금통위의 기준금리 3.25% 동결 여부 / 미국의 대중국 인공지능 반도체 수출통제 영향 / 하반기 외화 순유출 확대에 따른 반등 가능성"
+    "미국 타격에 이란 반격 선언.",
+    "미국 공습에 이란 맞불 타격. 트럼프, 1일(현지시간) 이란 대규모 타격 공식 발표 / 미사일·드론 총동원해 군사 타격 감행한 미국 / 혁명수비대, 2일(현지시간) 즉각 미사일 보복 나서",
+    "공습 재개로 번진 군사 충돌. 트럼프 ▸ 이란 측의 약속 위반과 핵보유 시도 지적 / 1일 ▸ 부셰르주 회의서 미국의 경제 붕괴 기도 비판 / 2일 ▸ 공습에 맞서 명백한 승리 작전 전격 돌입",
+    "초토화 경고와 반격 총력전. 미국 ▸ 역내 에너지 공격 시 인프라 동시 초토화 경고 / 미국 ▸ 혁명수비대를 제거 대상 암 덩어리로 규정 / 이란 ▸ 미국과 이스라엘 겨냥해 1차 반격 작전 개시",
+    "에너지 인프라 위협 속 긴장. 역내 에너지 시설 피격 시 인프라 타격 위기 직면 / 이란 측 미사일과 드론 공세로 전면 충돌 우려 확대 / 양국 군사 충돌 격화 속 에너지 시설 타격 여부 촉각"
   ],
   "image_paths": [
-    "cards/20270101/draft01_01.png",
-    "cards/20270101/draft01_02.png",
-    "cards/20270101/draft01_03.png",
-    "cards/20270101/draft01_04.png",
-    "cards/20270101/draft01_05.png"
+    "cards/20270102/draft01_01.png",
+    "cards/20270102/draft01_02.png",
+    "cards/20270102/draft01_03.png",
+    "cards/20270102/draft01_04.png",
+    "cards/20270102/draft01_05.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270101/draft01_01.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270101/draft01_02.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270101/draft01_03.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270101/draft01_04.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270101/draft01_05.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270102/draft01_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270102/draft01_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270102/draft01_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270102/draft01_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270102/draft01_05.png"
   ],
-  "created_at": "2027-01-01T11:22:07+09:00"
+  "created_at": "2027-01-02T11:22:00+09:00"
 }

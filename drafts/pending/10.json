@@ -1,96 +1,106 @@
 {
   "number": 10,
   "keyword": "KBO",
-  "title": "[신년기획] '308억 대박' 구자욱-'MLB 도전' 곽빈, KBO리그 주목할 한국인 선수 공동 1위!…'유격수 변신' 김도영도 핫 이슈→안우진 ...",
-  "source": "엑스포츠뉴스",
-  "link": "https://www.xportsnews.com/article/2234080",
-  "series_title": "308억 구자욱과 곽빈 KBO 1위",
+  "title": "\"KBO에서 성공, 지속될지 의문 여전해\"…400억 잭팟→1G 만에 무릎 부상, '前 한화' 슈퍼 에이스 본격 시험대",
+  "source": "미주중앙일보",
+  "link": "https://www.koreadaily.com/article/20270101174128183",
+  "series_title": "400억 폰세, 토론토 시험대 오른 이유",
   "used_model": "gemini-3.5-flash-lite",
-  "article_count": 2,
-  "article_chars": 2876,
+  "article_count": 1,
+  "article_chars": 1697,
   "warnings": [
-    "기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요."
+    "기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요.",
+    "4장 bullet '폰세의 2025 KBO 성적은 17승 1패 평균자책점 1.89'이 34자로 길다. 28자 이내로 줄인다."
   ],
   "card_titles": [
-    "308억 구자욱과 곽빈 KBO 1위",
-    "기자단 투표 5표로 구자욱·곽빈 공동 1위",
-    "역대 최고액 계약과 메이저리그 도전 배경",
-    "기자들이 주목한 선수들의 핵심 기록",
-    "올시즌 KBO리그와 국제대회 주요 일정"
+    "400억 폰세, 토론토 시험대 오른 이유",
+    "토론토 선발진 진입한 폰세",
+    "30대 진입한 나이와 빅리그 불확실성",
+    "계약 규모와 과거 성적으로 본 폰세의 궤적",
+    "부상 회복 여부와 로테이션 영향 전망"
   ],
-  "caption": "📌 308억 구자욱과 곽빈 KBO 1위\n기자 6명이 꼽은 올시즌 가장 뜨거운 선수들\n\n✔️ 기자단 투표 5표로 구자욱·곽빈 공동 1위\n✔️ 역대 최고액 계약과 메이저리그 도전 배경\n✔️ 기자들이 주목한 선수들의 핵심 기록\n✔️ 올시즌 KBO리그와 국제대회 주요 일정\n\n💬 메타아재 한마디: 역대급 FA와 메이저리그 도전에 야구판이 뜨겁다\n🗞️ 출처: 엑스포츠뉴스 · 2027-01-01 / 연합뉴스 · 2026-12-03\n📷 사진: WiiWii / CC BY 4.0 / Wikimedia Commons\n\n#메타아재 #스포츠 #카드뉴스 #뉴스정리 #구자욱 #곽빈",
+  "caption": "📌 400억 폰세, 토론토 시험대 오른 이유\nKBO 폭격 후 메이저리그 복귀전 1경기 만에 찾아온 위기\n\n✔️ 토론토 선발진 진입한 폰세\n✔️ 30대 진입한 나이와 빅리그 불확실성\n✔️ 계약 규모와 과거 성적으로 본 폰세의 궤적\n✔️ 부상 회복 여부와 로테이션 영향 전망\n\n💬 메타아재 한마디: 400억 에이스 부상 공백, 토론토는 버틸까\n🗞️ 출처: 미주중앙일보 · 2027-01-02\n\n#메타아재 #스포츠해외야구 #카드뉴스 #뉴스정리 #블루제이스라운드테이블 #토론토블루제이스",
   "reels": {
     "headline": [
-      "308억 구자욱·곽빈",
-      "KBO리그 주목할 1위"
+      "400억 폰세 1경기 만에",
+      "무릎 부상으로 시즌 아웃"
     ],
     "sentences": [
       {
-        "text": "야구 기자들이 올시즌 가장 뜨거운 선수로 구자욱과 곽빈을 꼽았습니다.",
+        "text": "토론토와 3년 3000만 달러 계약을 맺은 폰세가 메이저리그 복귀전에서 무릎 부상을 당했습니다.",
         "caption": [
-          "기자 6명이 꼽은",
-          "올시즌 가장 뜨거운 선수"
+          "3년 3000만 달러 계약",
+          "복귀전서 무릎 부상"
         ],
         "emotion": "surprised",
-        "badge": "공동 1위"
+        "badge": "400억 계약"
       },
       {
-        "text": "기자 6명 투표에서 두 선수가 나란히 5표를 받아 공동 1위를 차지했어요.",
+        "text": "콜로라도전 수비 도중 오른쪽 전방십자인대 파열 진단을 받으며 곧바로 시즌 아웃됐습니다.",
         "caption": [
-          "기자단 투표 5표로",
-          "나란히 공동 1위"
-        ],
-        "emotion": "thinking",
-        "badge": "5표 획득"
-      },
-      {
-        "text": "구자욱은 8년 총액 308억 원에 SSG로 이적해 역대 최고액 계약을 기록했습니다.",
-        "caption": [
-          "구자욱 SSG 이적",
-          "8년 총액 308억 원"
+          "전방십자인대 파열",
+          "곧바로 시즌 아웃"
         ],
         "emotion": "serious",
-        "badge": "308억 원"
+        "badge": "시즌 아웃"
       },
       {
-        "text": "곽빈은 160.3km 직구와 탈삼진 197개로 메이저리그 도전을 앞두고 있습니다.",
+        "text": "앞서 폰세는 2025시즌 KBO리그에서 17승 1패 평균자책점 1.89를 기록했습니다.",
         "caption": [
-          "곽빈 160.3km 직구",
-          "메이저리그 포스팅 도전"
+          "KBO리그 17승 1패",
+          "평균자책점 1.89"
         ],
-        "emotion": "happy",
-        "badge": "MLB 도전"
+        "emotion": "thinking",
+        "badge": "KBO 활약"
+      },
+      {
+        "text": "하지만 현지 매체는 KBO에서의 성공이 지속될지 의문이라는 시선을 보내고 있습니다.",
+        "caption": [
+          "현지 매체의 의문",
+          "성공 지속성 지적"
+        ],
+        "emotion": "worried",
+        "badge": "현지 반응"
+      },
+      {
+        "text": "결국 폰세가 부상에서 어떻게 회복할지가 토론토 선발진의 중요한 관건이 됐습니다.",
+        "caption": [
+          "부상 회복 여부가",
+          "선발진의 주요 관건"
+        ],
+        "emotion": "serious",
+        "badge": "회복 관건"
       }
     ],
-    "credit": "자료: 엑스포츠뉴스",
+    "credit": "자료: 미주중앙일보",
     "source": "ai",
     "used_model": "gemini-3.5-flash-lite",
     "backgrounds": [
-      "cards/20270101/draft10_bg1.jpg",
-      "cards/20270101/draft10_bg2.jpg",
-      "cards/20270101/draft10_bg3.jpg"
+      "cards/20270102/draft10_bg1.jpg",
+      "cards/20270102/draft10_bg2.jpg",
+      "cards/20270102/draft10_bg3.jpg"
     ]
   },
   "alt_texts": [
-    "308억 구자욱과 곽빈 KBO 1위.",
-    "기자단 투표 5표로 구자욱·곽빈 공동 1위. 야구 기자 6명이 3명씩 투표해 순위 선정 / 구자욱과 곽빈이 나란히 5표를 받아 공동 1위 / MVP 김도영이 4표를 얻어 그 뒤를 추격",
-    "역대 최고액 계약과 메이저리그 도전 배경. 구자욱은 8년 총액 308억 원에 SSG 이적 / 곽빈은 평균자책점 2.24와 탈삼진 197개 기록 / 곽빈은 160.3km 직구로 빅리그 자격 증명",
-    "기자들이 주목한 선수들의 핵심 기록. 구자욱의 1군 통산 타율은 3할2푼2리 기록 / 김도영은 유격수 보직 전환으로 새 도전 시작 / 안우진과 구창모는 각각 키움과 NC의 핵심 투수",
-    "올시즌 KBO리그와 국제대회 주요 일정. 올가을 곽빈의 메이저리그 포스팅 도전 진행 / 11월 프리미어12 대회에서 대표팀 쇼케이스 / SSG의 청라돔 이전과 구자욱의 활약 주목"
+    "400억 폰세, 토론토 시험대 오른 이유.",
+    "토론토 선발진 진입한 폰세. 토론토 소식 매체는 폰세의 성공 지속성에 의문 제기 / 토론토는 아시아 무대 출신 투수 2명으로 4,5선발 구상 / 폰세와 다이라 가이마 모두 검증되지 않은 미지수 평가",
+    "30대 진입한 나이와 빅리그 불확실성. 오는 4월 33세가 되는 폰세의 적지 않은 나이 지적 / 메이저리그 복귀전 콜로라도전 수비 중 무릎 부상 발생 / 오른쪽 전방십자인대 파열 진단으로 곧바로 시즌 아웃",
+    "계약 규모와 과거 성적으로 본 폰세의 궤적. 토론토와 폰세의 계약 규모는 3년 3000만 달러 / 폰세의 2025 KBO 성적은 17승 1패 평균자책점 1.89 / 폰세의 빅리그 첫 두 시즌 성적은 1승 7패 기록",
+    "부상 회복 여부와 로테이션 영향 전망. 폰세가 부상에서 어떻게 회복할지 여부가 주요 관건 / 두 투수 부진 시 로테이션의 40%가 문제로 전락 우려 / 선발진 부진은 불펜의 이닝 소모 가중으로 직결 전망"
   ],
   "image_paths": [
-    "cards/20270101/draft10_01.png",
-    "cards/20270101/draft10_02.png",
-    "cards/20270101/draft10_03.png",
-    "cards/20270101/draft10_04.png",
-    "cards/20270101/draft10_05.png"
+    "cards/20270102/draft10_01.png",
+    "cards/20270102/draft10_02.png",
+    "cards/20270102/draft10_03.png",
+    "cards/20270102/draft10_04.png",
+    "cards/20270102/draft10_05.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270101/draft10_01.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270101/draft10_02.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270101/draft10_03.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270101/draft10_04.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270101/draft10_05.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270102/draft10_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270102/draft10_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270102/draft10_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270102/draft10_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270102/draft10_05.png"
   ],
-  "created_at": "2027-01-01T11:37:52+09:00"
+  "created_at": "2027-01-02T11:44:52+09:00"
 }

@@ -1,103 +1,103 @@
 {
   "number": 4,
   "keyword": "AI",
-  "title": "AI 발전 왜 이렇게 빠르지? …작년 업계 바꾼 기술 3개 [테크토크]",
-  "source": "아시아경제 on MSN",
-  "link": "https://www.msn.com/ko-kr/news/other/ai-발전-왜-이렇게-빠르지-작년-업계-바꾼-기술-3개-테크토크/ar-AA2kI3kf",
-  "series_title": "로봇 AI 환상 깨부순 석학",
+  "title": "\"AI가 새 이론 만들기 시작\"…리만 가설 풀이에 독창성 인정한 英 수학자",
+  "source": "뉴시스 on MSN",
+  "link": "https://www.msn.com/ko-kr/news/world/ai가-새-이론-만들기-시작-리만-가설-풀이에-독창성-인정한-英-수학자/ar-AA2kIEug",
+  "series_title": "AI가 167년 난제 리만 가설 풀었다",
   "used_model": "gemini-3.8-flash",
   "article_count": 3,
-  "article_chars": 9103,
+  "article_chars": 6355,
   "warnings": [],
   "card_titles": [
-    "로봇 AI 환상 깨부순 석학",
-    "스위스 석학 피지컬 AI 진단",
-    "스케일링 법칙 물리계선 한계",
-    "기업들 격전과 후터의 발자취",
-    "로봇 하드웨어와 지능의 결합"
+    "AI가 167년 난제 리만 가설 풀었다",
+    "1700만 줄 코드로 푼 리만 가설",
+    "167년 동안 멈췄던 소수의 비밀",
+    "역사적 이정표와 엄격한 검증론",
+    "순수 학문 연구 방식의 대전환"
   ],
-  "caption": "📌 로봇 AI 환상 깨부순 석학\n후터 교수 피지컬 AI 발전 생성형보다 훨씬 느리다 경고\n\n✔️ 스위스 석학 피지컬 AI 진단\n✔️ 스케일링 법칙 물리계선 한계\n✔️ 기업들 격전과 후터의 발자취\n✔️ 로봇 하드웨어와 지능의 결합\n\n💬 메타아재 한마디: 하드웨어와 AI 지능을 함께 키워야 성공한다\n🗞️ 출처: 조선비즈 · 2026-11-15\n\n#메타아재 #IT과학 #카드뉴스 #뉴스정리",
+  "caption": "📌 AI가 167년 난제 리만 가설 풀었다\n앤스로픽 연구팀이 증명 코드를 전격 공개했습니다\n\n✔️ 1700만 줄 코드로 푼 리만 가설\n✔️ 167년 동안 멈췄던 소수의 비밀\n✔️ 역사적 이정표와 엄격한 검증론\n✔️ 순수 학문 연구 방식의 대전환\n\n💬 메타아재 한마디: AI가 계산기를 넘어 논리의 벽을 깨기 시작했네\n🗞️ 출처: 이데일리 · 2026-11-22 / 조선비즈 · 2026-11-23\n📷 사진: HaeB / CC BY-SA 4.0 / Wikimedia Commons\n📷 사진: 작자 미상 / Public domain / Wikimedia Commons\n\n#메타아재 #국제IT #카드뉴스 #뉴스정리 #레벤트알푀게 #클로드Claude",
   "reels": {
     "headline": [
-      "\"로봇 AI 환상 깨라\"",
-      "스위스 석학의 뼈아픈 경고"
+      "AI, 167년 난제 풀었나",
+      "리만 가설 1700만 줄 코드 공개"
     ],
     "sentences": [
       {
-        "text": "로봇 AI의 발전 속도가 생성형 AI보다 훨씬 더 느릴 거라는 경고가 나왔습니다.",
+        "text": "AI가 167년 동안 안 풀리던 수학 난제 리만 가설을 풀었다고 발표했습니다.",
         "caption": [
-          "\"로봇 AI 발전 속도\"",
-          "생성형보다 훨씬 느리다"
+          "AI가 167년 난제",
+          "리만 가설 풀었다 발표"
         ],
         "emotion": "surprised",
-        "badge": "석학의 경고"
+        "badge": "167년 난제"
       },
       {
-        "text": "스위스 로봇 석학 후터 교수는 모델 규모만 키우는 자율성 기대는 과대평가라고 짚었는데요.",
+        "text": "앤스로픽 알푀게 연구원이 AI 클로드와 함께 증명법을 찾아냈다고 해요.",
         "caption": [
-          "모델만 키운 자율성",
-          "환상이자 과대평가"
+          "앤스로픽 알푀게 연구원",
+          "AI 클로드와 증명 발견"
         ],
         "emotion": "thinking",
-        "badge": "취리히 인터뷰"
+        "badge": "클로드와 연구"
       },
       {
-        "text": "현재 구글 딥마인드는 제미나이 2.5를, 엔비디아는 아이작 그루트 1.7을 내놓으며 경쟁 중입니다.",
+        "text": "공개된 논리 검증 도구 린의 증명 코드만 약 1700만 줄에 달합니다.",
         "caption": [
-          "제미나이 2.5 vs",
-          "아이작 그루트 1.7"
+          "검증 도구 린 활용",
+          "코드만 약 1700만 줄"
+        ],
+        "emotion": "surprised",
+        "badge": "1700만 줄"
+      },
+      {
+        "text": "수학계는 검증된다면 역사적인 이정표가 될 것이라며 크게 주목하고 있죠.",
+        "caption": [
+          "완전 검증 이뤄지면",
+          "역사적인 이정표 평가"
+        ],
+        "emotion": "happy",
+        "badge": "역사적 이정표"
+      },
+      {
+        "text": "다만 현재로선 주장일 뿐이라며 실제 일치 여부 검증이 진행되고 있습니다.",
+        "caption": [
+          "현재는 주장일 뿐",
+          "엄격한 검증 진행 중"
         ],
         "emotion": "serious",
-        "badge": "빅테크 경쟁"
-      },
-      {
-        "text": "그런데 로봇은 모터와 관절이 직접 닿아야 해서 디지털 법칙만으론 한계가 분명합니다.",
-        "caption": [
-          "모터·관절 실접촉 필수",
-          "물리계선 한계 부딪혀"
-        ],
-        "emotion": "worried",
-        "badge": "물리계의 한계"
-      },
-      {
-        "text": "결국 강력한 로봇을 만들려면 AI 지능뿐 아니라 하드웨어도 함께 개발해야 합니다.",
-        "caption": [
-          "AI 지능과 하드웨어",
-          "함께 개발해야 완성"
-        ],
-        "emotion": "thinking",
-        "badge": "동시 개발 필수"
+        "badge": "검증 진행 중"
       }
     ],
-    "credit": "자료: 아시아경제 on MSN",
+    "credit": "자료: 뉴시스 on MSN",
     "source": "ai",
     "used_model": "gemini-3.8-flash",
     "backgrounds": [
-      "cards/20270101/draft04_bg1.jpg",
-      "cards/20270101/draft04_bg2.jpg",
-      "cards/20270101/draft04_bg3.jpg"
+      "cards/20270102/draft04_bg1.jpg",
+      "cards/20270102/draft04_bg2.jpg",
+      "cards/20270102/draft04_bg3.jpg"
     ]
   },
   "alt_texts": [
-    "로봇 AI 환상 깨부순 석학.",
-    "스위스 석학 피지컬 AI 진단. 후터 교수, 13일(현지 시각) 취리히 인터뷰 진행 / 모델 규모만 키우는 자율성 기대는 과대평가로 진단 / 물리 시스템 발전은 생성형보다 훨씬 더 느릴 전망",
-    "스케일링 법칙 물리계선 한계. 디지털과 달리 로봇은 모터·관절 실접촉 필수 수반 / 물체 무게·마찰 고려한 제어와 센서 하드웨어 필요 / 파운데이션 모델과 강화학습·시뮬레이션 결합 제시",
-    "기업들 격전과 후터의 발자취. 후터 교수가 상용화 성공한 4족 보행 로봇 애니멀 / 구글 딥마인드, 지난 10일 제미나이 2.5 공개 / 엔비디아 휴머노이드 VLA 모델 아이작 그루트 1.7",
-    "로봇 하드웨어와 지능의 결합. 더 나은 AI가 하드웨어 대체한다는 가정에 반박 / 로봇 물리 설계가 감지·학습 범위를 직접 결정 / 지능과 하드웨어 동시 개발해야 강력한 제품 완성"
+    "AI가 167년 난제 리만 가설 풀었다.",
+    "1700만 줄 코드로 푼 리만 가설. 알푀게 연구원, AI 클로드와 난제 증명 발표 / 논리 검증 도구 린으로 약 1700만 줄 코드 공개 / 일반화 리만 가설까지 증명 완료했다고 주장",
+    "167년 동안 멈췄던 소수의 비밀. 1859년 ▸ 독일 베른하르트 리만이 소수 규칙 가설 제시 / 2000년 ▸ 클레이수학연구소가 100만달러 난제 지정 / 2026년 ▸ AI 융합 추론으로 167년 만에 해법 제시",
+    "역사적 이정표와 엄격한 검증론. 메이너드 교수 ▸ 검증되면 역사적인 이정표 평가 / 대븐포트 교수 ▸ 현재로서는 어디까지나 주장일 뿐 일축 / 사하 교수 ▸ 수학적 도구들을 뜻밖의 방식으로 연결 호평",
+    "순수 학문 연구 방식의 대전환. 서로 다른 이론 융합해 물리·인문학 연구 방식 변화 / 남은 밀레니엄 5대 난제 해결에 AI 도구 도입 확대 / 린 코드 검증과 실제 리만 가설 일치 여부 확인 진행"
   ],
   "image_paths": [
-    "cards/20270101/draft04_01.png",
-    "cards/20270101/draft04_02.png",
-    "cards/20270101/draft04_03.png",
-    "cards/20270101/draft04_04.png",
-    "cards/20270101/draft04_05.png"
+    "cards/20270102/draft04_01.png",
+    "cards/20270102/draft04_02.png",
+    "cards/20270102/draft04_03.png",
+    "cards/20270102/draft04_04.png",
+    "cards/20270102/draft04_05.png"
   ],
   "image_urls": [
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270101/draft04_01.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270101/draft04_02.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270101/draft04_03.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270101/draft04_04.png",
-    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270101/draft04_05.png"
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270102/draft04_01.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270102/draft04_02.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270102/draft04_03.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270102/draft04_04.png",
+    "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270102/draft04_05.png"
   ],
-  "created_at": "2027-01-01T11:25:14+09:00"
+  "created_at": "2027-01-02T11:35:05+09:00"
 }

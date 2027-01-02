@@ -20,205 +20,21 @@
 
 ---
 
-## 오늘의 카드뉴스 (2027-01-01 13:04 기준)
+## 오늘의 카드뉴스 (2027-01-02 11:44 기준)
 
 **초안 10개**가 올리기를 기다리고 있습니다. 올린 초안은 이 목록에서 사라지고, 올리지 않은 초안은 다음 초안이 만들어질 때 바뀝니다.
 
-### 1. [경제] 환율 1200원대 열리나
+### 1. [경제] 미국 타격에 이란 반격 선언
 
-- 기사: [신현송 총재 "추가 하락 여력 있다"⋯'정미년' 환율 향방은](https://www.etoday.co.kr/economy/general) · 이투데이
-- 작성 모델: `gemini-3.8-flash` · 기사 2건 / 본문 11927자
-
-<p>
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270101/draft01_01.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270101/draft01_02.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270101/draft01_03.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270101/draft01_04.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270101/draft01_05.png" width="150">
-</p>
-
-▶ [릴스 26초 영상 보기](https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20270101/draft01.mp4) <img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20270101/draft01_cover.jpg" width="110">
-
-<details><summary>장별 제목 보기</summary>
-
-| 장 | 제목 |
-| --- | --- |
-| 1 | 환율 1200원대 열리나 |
-| 2 | 1330원대 환율의 추가 하락 전망 |
-| 3 | 원화 강세 이끄는 세 가지 요인 |
-| 4 | 수치로 확인하는 외환시장 지표 |
-| 5 | 연초 금리 결정과 반등 시나리오 |
-
-</details>
-
-<details><summary>🎬 릴스 대본 보기</summary>
-
-- 헤드라인: 환율 1200원대 열리나 / 한은 총재 "추가 하락 여력"
-- 1. 1330원대로 마감한 환율에 대해 한은 총재가 추가 하락 여력을 언급했습니다.  _(자막: 1330원대 마감 환율 / 한은 총재 "추가 하락 여력" · 표정: `surprised`)_
-- 2. 반도체 두 회사가 1분기에 내놓을 달러 환전 물량만 859억 달러에 달해요.  _(자막: 반도체 2개 사 환전 / 1분기 859억 달러 · 표정: `thinking`)_
-- 3. 이 때문에 글로벌 투자은행들은 4분기 환율이 1290원대까지 떨어질 것으로 봤습니다.  _(자막: 글로벌 IB 환율 전망 / 1290원대 진입 관측 · 표정: `smile`)_
-- 4. 심지어 영국 바클레이즈는 올해 말 환율이 1230원까지 내릴 것이라고 전망했죠.  _(자막: 바클레이즈 전망치 / 2027년 말 1230원 · 표정: `happy`)_
-- 5. 다만 미국의 금리 인상 확률이 83%나 돼 반등 변수도 함께 지켜봐야 합니다.  _(자막: 미 금리 인상 확률 83% / 환율 반등 변수도 주의 · 표정: `worried`)_
-
-</details>
-
-<details><summary>인스타 글(캡션) 보기</summary>
-
-```
-📌 환율 1200원대 열리나
-한은 총재의 하락 발언과 반도체 달러 공급 확대 전망
-
-✔️ 1330원대 환율의 추가 하락 전망
-✔️ 원화 강세 이끄는 세 가지 요인
-✔️ 수치로 확인하는 외환시장 지표
-✔️ 연초 금리 결정과 반등 시나리오
-
-💬 메타아재 한마디: 반도체 달러 유입 속 연준 금리 향방이 변수다
-🗞️ 출처: 이투데이 · 2027-01-01
-※ 투자 권유가 아닌 정보 제공 목적입니다
-📷 사진: Mostly1 / Public domain / Wikimedia Commons
-📷 사진: Secretlondon / CC BY-SA 3.0 / Wikimedia Commons
-
-#메타아재 #경제 #카드뉴스 #뉴스정리 #신현송한국은행총재 #글로벌투자은행IB
-```
-
-</details>
-
----
-
-### 2. [경제] 조정식 국회의장, 개헌과 민생 집중 선언
-
-- 기사: [조 의장 "새 시대 담는 개헌 논의... 민생경제 회복 집중"](https://www.msn.com/ko-kr/news/other/조-의장-새-시대-담는-개헌-논의-민생경제-회복-집중/ar-AA2kHgnP) · YTN on MSN
-- 작성 모델: `gemini-3.8-flash` · 기사 3건 / 본문 2193자
+- 기사: [이란 혁명수비대 "美, 군사적 패배 후 경제 붕괴 노려…오판시 감당 못할 결과"](https://www.msn.com/ko-kr/news/other/이란-혁명수비대-美-군사적-패배-후-경제-붕괴-노려-오판시-감당-못할-결과/ar-AA2kJXjY) · 뉴시스 on MSN
+- 작성 모델: `gemini-3.8-flash` · 기사 3건 / 본문 1205자
 
 <p>
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270101/draft02_01.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270101/draft02_02.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270101/draft02_03.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270101/draft02_04.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270101/draft02_05.png" width="150">
-</p>
-
-▶ [릴스 28초 영상 보기](https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20270101/draft02.mp4) <img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20270101/draft02_cover.jpg" width="110">
-
-<details><summary>장별 제목 보기</summary>
-
-| 장 | 제목 |
-| --- | --- |
-| 1 | 조정식 국회의장, 개헌과 민생 집중 선언 |
-| 2 | 새해 신년사로 국정 운영 구상 공식 발표 |
-| 3 | 청년 일자리와 개헌 추진 구체적 제시 |
-| 4 | 숫자로 살펴본 개헌과 의회정치 목표 |
-| 5 | 대화와 타협으로 민생 체감 성과 창출 |
-
-</details>
-
-<details><summary>🎬 릴스 대본 보기</summary>
-
-- 헤드라인: 조정식 국회의장 / "40년 만에 개헌 논의 주도"
-- 1. 조정식 국회의장이 새해를 맞아 개헌 논의를 직접 주도하겠다고 공식 발표했습니다.  _(자막: 조정식 국회의장 / 개헌 논의 주도 선언 · 표정: `surprised`)_
-- 2. 현행 헌법이 개정된 1987년 이후 40년 동안 새로운 시대정신이 끊임없이 요구됐기 때문입니다.  _(자막: 1987년 체제 이후 / 40년 만의 개헌 요구 · 표정: `thinking`)_
-- 3. 그래서 국민주권을 더 확립하고 기본권을 두텁게 보장하는 개헌 방향을 제시했는데요.  _(자막: 국민주권 확립 / 기본권 확대 개헌 · 표정: `serious`)_
-- 4. 이와 함께 청년 일자리와 주거 문제를 풀고 민생경제 회복에도 모든 역량을 쏟기로 했습니다.  _(자막: 청년 일자리·주거 / 민생경제 회복 집중 · 표정: `serious`)_
-- 5. 결국 대화와 타협을 통해 국민이 체감할 수 있는 민생효능국회를 완성하겠다는 구상입니다.  _(자막: 성과 체감하는 / 민생효능국회 약속 · 표정: `smile`)_
-
-</details>
-
-<details><summary>인스타 글(캡션) 보기</summary>
-
-```
-📌 조정식 국회의장, 개헌과 민생 집중 선언
-신년사 통해 헌법 개정 논의 주도와 경제 회복 밝혀
-
-✔️ 새해 신년사로 국정 운영 구상 공식 발표
-✔️ 청년 일자리와 개헌 추진 구체적 제시
-✔️ 숫자로 살펴본 개헌과 의회정치 목표
-✔️ 대화와 타협으로 민생 체감 성과 창출
-
-💬 메타아재 한마디: 40년 만의 개헌 논의, 대화와 타협이 시험대
-🗞️ 출처: YTN · 2026-12-31 / 남도일보 · 2027-01-01 / 조세금융신문 · 2027-01-01
-
-#메타아재 #정치 #카드뉴스 #뉴스정리 #조정식국회의장 #대한민국국회
-```
-
-</details>
-
----
-
-### 3. [AI] 국민성장펀드 40조 로봇·피지컬 AI 이동
-
-- 기사: [[AI 선정 2027 핫이슈] 'AI 반도체 2차 패권전쟁'·'피지컬 AI 현장 진입' 등](https://www.etnews.com/20270101000045) · 전자신문
-- 작성 모델: `gemini-3.8-flash` · 기사 3건 / 본문 7602자
-
-<p>
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270101/draft03_01.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270101/draft03_02.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270101/draft03_03.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270101/draft03_04.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270101/draft03_05.png" width="150">
-</p>
-
-▶ [릴스 27초 영상 보기](https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20270101/draft03.mp4) <img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20270101/draft03_cover.jpg" width="110">
-
-<details><summary>장별 제목 보기</summary>
-
-| 장 | 제목 |
-| --- | --- |
-| 1 | 국민성장펀드 40조 로봇·피지컬 AI 이동 |
-| 2 | 내년 40조 원 로봇과 피지컬 AI에 쏜다 |
-| 3 | 디지털 화면 벗어나 산업 현장 로봇으로 |
-| 4 | 숫자로 보는 2027년 국민성장펀드 |
-| 5 | 파운데이션 모델과 부품 공급망 경쟁 돌입 |
-
-</details>
-
-<details><summary>🎬 릴스 대본 보기</summary>
-
-- 헤드라인: 국민성장펀드 40조 원 / 로봇·피지컬 AI로 전격 이동
-- 1. 정부 국민성장펀드가 내년에만 무려 40조 원을 로봇과 피지컬 AI에 쏩니다.  _(자막: 국민성장펀드 40조 / 로봇·피지컬 AI 투입 · 표정: `surprised`)_
-- 2. 기존 반도체 중심에서 화면 밖 산업 현장에 투입될 로봇으로 투자 축을 옮기는 겁니다.  _(자막: 반도체에서 로봇으로 / 투자 축 전격 이동 · 표정: `thinking`)_
-- 3. 이 때문에 공급액도 올해보다 22% 늘었고, 민간 자금도 22조 원이나 채워집니다.  _(자막: 올해보다 22% 증액 / 민간 자금만 22조 · 표정: `happy`)_
-- 4. 결국 로봇의 두뇌인 파운데이션 모델과 센서 부품 공급망 기업들이 큰 수혜를 보게 돼요.  _(자막: 로봇 두뇌 파운데이션 / 부품 생태계 수혜 · 표정: `smile`)_
-- 5. 정부는 내년 상반기까지 10여 개 기업의 투자를 최종 결정해 본격 지원에 나섭니다.  _(자막: 내년 상반기까지 / 10여 개 기업 투자 승인 · 표정: `serious`)_
-
-</details>
-
-<details><summary>인스타 글(캡션) 보기</summary>
-
-```
-📌 국민성장펀드 40조 로봇·피지컬 AI 이동
-정부가 반도체서 피지컬 AI로 투자 축을 넓힌다
-
-✔️ 내년 40조 원 로봇과 피지컬 AI에 쏜다
-✔️ 디지털 화면 벗어나 산업 현장 로봇으로
-✔️ 숫자로 보는 2027년 국민성장펀드
-✔️ 파운데이션 모델과 부품 공급망 경쟁 돌입
-
-💬 메타아재 한마디: 화면 속 AI 경쟁이 현장 로봇 패권으로 번졌다
-🗞️ 출처: 파이낸셜뉴스 · 2026-12-10 / 전자신문 · 2027-01-01
-※ 투자 권유가 아닌 정보 제공 목적입니다
-📷 사진: Narubaru7 / CC BY 4.0 / Wikimedia Commons
-📷 사진: Kenny12021202 / CC BY-SA 4.0 / Wikimedia Commons
-📷 사진: NASA/Bill Stafford, James Blair, Regan G / Public domain / Wikimedia Commons
-
-#메타아재 #경제 #카드뉴스 #뉴스정리 #금융위원회 #한국산업은행
-```
-
-</details>
-
----
-
-### 4. [AI] 로봇 AI 환상 깨부순 석학
-
-- 기사: [AI 발전 왜 이렇게 빠르지? …작년 업계 바꾼 기술 3개 [테크토크]](https://www.msn.com/ko-kr/news/other/ai-발전-왜-이렇게-빠르지-작년-업계-바꾼-기술-3개-테크토크/ar-AA2kI3kf) · 아시아경제 on MSN
-- 작성 모델: `gemini-3.8-flash` · 기사 3건 / 본문 9103자
-
-<p>
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270101/draft04_01.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270101/draft04_02.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270101/draft04_03.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270101/draft04_04.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270101/draft04_05.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270102/draft01_01.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270102/draft01_02.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270102/draft01_03.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270102/draft01_04.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270102/draft01_05.png" width="150">
 </p>
 
 ▶ 릴스 대본 준비됨 (영상은 아직 안 만듦 — Actions → **릴스 만들기**)
@@ -227,57 +43,308 @@
 
 | 장 | 제목 |
 | --- | --- |
-| 1 | 로봇 AI 환상 깨부순 석학 |
-| 2 | 스위스 석학 피지컬 AI 진단 |
-| 3 | 스케일링 법칙 물리계선 한계 |
-| 4 | 기업들 격전과 후터의 발자취 |
-| 5 | 로봇 하드웨어와 지능의 결합 |
+| 1 | 미국 타격에 이란 반격 선언 |
+| 2 | 미국 공습에 이란 맞불 타격 |
+| 3 | 공습 재개로 번진 군사 충돌 |
+| 4 | 초토화 경고와 반격 총력전 |
+| 5 | 에너지 인프라 위협 속 긴장 |
 
 </details>
 
 <details><summary>🎬 릴스 대본 보기</summary>
 
-- 헤드라인: "로봇 AI 환상 깨라" / 스위스 석학의 뼈아픈 경고
-- 1. 로봇 AI의 발전 속도가 생성형 AI보다 훨씬 더 느릴 거라는 경고가 나왔습니다.  _(자막: "로봇 AI 발전 속도" / 생성형보다 훨씬 느리다 · 표정: `surprised`)_
-- 2. 스위스 로봇 석학 후터 교수는 모델 규모만 키우는 자율성 기대는 과대평가라고 짚었는데요.  _(자막: 모델만 키운 자율성 / 환상이자 과대평가 · 표정: `thinking`)_
-- 3. 현재 구글 딥마인드는 제미나이 2.5를, 엔비디아는 아이작 그루트 1.7을 내놓으며 경쟁 중입니다.  _(자막: 제미나이 2.5 vs / 아이작 그루트 1.7 · 표정: `serious`)_
-- 4. 그런데 로봇은 모터와 관절이 직접 닿아야 해서 디지털 법칙만으론 한계가 분명합니다.  _(자막: 모터·관절 실접촉 필수 / 물리계선 한계 부딪혀 · 표정: `worried`)_
-- 5. 결국 강력한 로봇을 만들려면 AI 지능뿐 아니라 하드웨어도 함께 개발해야 합니다.  _(자막: AI 지능과 하드웨어 / 함께 개발해야 완성 · 표정: `thinking`)_
+- 헤드라인: 美 '유례없는 대공습' / 이란 '명백한 승리' 보복 개시
+- 1. 미국이 이란을 전격 공습하자 이란 혁명수비대가 즉각 맞불 보복에 나섰습니다.  _(자막: 미국의 전격 공습 / 이란 즉각 맞불 보복 · 표정: `surprised`)_
+- 2. 트럼프 미국 대통령은 현대 군사 역사상 유례없는 대규모 공습을 가했다고 밝혔습니다.  _(자막: 미사일·드론 총동원 / 현대사 유례없는 공습 · 표정: `thinking`)_
+- 3. 그러자 이란은 '명백한 승리' 작전으로 미국과 이스라엘에 1차 공격을 감행했습니다.  _(자막: 이란 '명백한 승리' 선언 / 미·이스라엘 타격 · 표정: `angry`)_
+- 4. 하지만 미국은 역내 에너지 시설을 공격하면 인프라를 동시 초토화하겠다고 경고했습니다.  _(자막: 에너지 시설 공격 시 / 인프라 동시 초토화 경고 · 표정: `serious`)_
+- 5. 이 때문에 군사 충돌이 격화되며 전면 충돌과 인프라 파괴 우려가 갈수록 커지고 있습니다.  _(자막: 군사 충돌 격화 속 / 전면 충돌 우려 확대 · 표정: `worried`)_
 
 </details>
 
 <details><summary>인스타 글(캡션) 보기</summary>
 
 ```
-📌 로봇 AI 환상 깨부순 석학
-후터 교수 피지컬 AI 발전 생성형보다 훨씬 느리다 경고
+📌 미국 타격에 이란 반격 선언
+미국 대공습에 혁명수비대 미사일 보복 개시
 
-✔️ 스위스 석학 피지컬 AI 진단
-✔️ 스케일링 법칙 물리계선 한계
-✔️ 기업들 격전과 후터의 발자취
-✔️ 로봇 하드웨어와 지능의 결합
+✔️ 미국 공습에 이란 맞불 타격
+✔️ 공습 재개로 번진 군사 충돌
+✔️ 초토화 경고와 반격 총력전
+✔️ 에너지 인프라 위협 속 긴장
 
-💬 메타아재 한마디: 하드웨어와 AI 지능을 함께 키워야 성공한다
-🗞️ 출처: 조선비즈 · 2026-11-15
+💬 메타아재 한마디: 에너지 시설 타격 여부가 최대 뇌관이다
+🗞️ 출처: 뉴시스 · 2027-01-01 / 연합뉴스 · 2027-01-02 / 뉴데일리 · 2027-01-02
+📷 사진: Daniel Torok / Public domain / Wikimedia Commons
+📷 사진: Mehrad Watson / CC BY-SA 3.0 / Wikimedia Commons
 
-#메타아재 #IT과학 #카드뉴스 #뉴스정리
+#메타아재 #국제 #카드뉴스 #뉴스정리 #도널드트럼프미국대통령 #이란이슬람혁명수비대IRGC
 ```
 
 </details>
 
 ---
 
-### 5. [수도권 청약] 공급 늘어도 수도권 청약 33% 급감
+### 2. [경제] 경제 성적표 세계 2위 쥔 한국
+
+- 기사: [경제 성적표 '세계 2위'라는데…유독 싸늘한 30대의 속내 [신현보의 딥데이터]](https://www.hankyung.com/article/202612313541H) · 한국경제
+- 작성 모델: `gemini-3.5-flash-lite` · 기사 3건 / 본문 4791자
+- ⚠️ 확인 필요 1건: 기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요.
+
+<p>
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270102/draft02_01.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270102/draft02_02.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270102/draft02_03.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270102/draft02_04.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270102/draft02_05.png" width="150">
+</p>
+
+▶ 릴스 대본 준비됨 (영상은 아직 안 만듦 — Actions → **릴스 만들기**)
+
+<details><summary>장별 제목 보기</summary>
+
+| 장 | 제목 |
+| --- | --- |
+| 1 | 경제 성적표 세계 2위 쥔 한국 |
+| 2 | OECD 38개국 중 종합 2위 오른 한국 |
+| 3 | AI 열풍과 반도체 수출이 이끈 성장 |
+| 4 | 숫자로 보는 화려한 성적표와 그늘 |
+| 5 | 반도체 쏠림 해소와 구조개혁 과제 |
+
+</details>
+
+<details><summary>🎬 릴스 대본 보기</summary>
+
+- 헤드라인: 한국 경제 OECD 2위 / 화려한 지표 뒤 그늘은?
+- 1. 한국 경제가 OECD 38개국 중 종합 2위에 올랐습니다.  _(자막: OECD 38개국 중 / 경제 성적표 종합 2위 · 표정: `surprised`)_
+- 2. AI 열풍과 반도체 수출에 힘입어 3분기 GDP 성장률 3.5%를 기록했는데요.  _(자막: AI와 반도체 수출 호조 / 3분기 GDP 성장률 3.5% · 표정: `thinking`)_
+- 3. 연간 수출액은 사상 최초로 1조 달러를 돌파했고 1인당 GNI는 4만5313달러에 달했습니다.  _(자막: 사상 최초 연간 수출 1조 달러 / 1인당 GNI 4만5313달러 · 표정: `happy`)_
+- 4. 하지만 11월 전체 수출의 51.8%를 반도체 한 품목이 차지해 편중이 심각합니다.  _(자막: 반도체 수출 비중 51.8% / 한 품목에 쏠린 구조 · 표정: `serious`)_
+- 5. 결국 반도체 가격이 하락하면 수출과 증시가 동반 충격을 받을 수 있어 우려가 나옵니다.  _(자막: 반도체 가격 하락 시 / 수출·증시 동반 충격 우려 · 표정: `worried`)_
+
+</details>
+
+<details><summary>인스타 글(캡션) 보기</summary>
+
+```
+📌 경제 성적표 세계 2위 쥔 한국
+화려한 지표 뒤에 숨은 명암은?
+
+✔️ OECD 38개국 중 종합 2위 오른 한국
+✔️ AI 열풍과 반도체 수출이 이끈 성장
+✔️ 숫자로 보는 화려한 성적표와 그늘
+✔️ 반도체 쏠림 해소와 구조개혁 과제
+
+💬 메타아재 한마디: 지표는 반짝이지만 서민 가계의 삶은 여전히 무겁다.
+🗞️ 출처: 한국경제 · 주주경제신문 · OBC 더원방송 / 2026-12-21 ~ 2027-01-01
+※ 투자 권유가 아닌 정보 제공 목적입니다
+📷 사진: Oskar Alexanderson / CC BY-SA 2.0 / Wikimedia Commons
+
+#메타아재 #경제국제 #카드뉴스 #뉴스정리 #이코노미스트 #한국은행
+```
+
+</details>
+
+---
+
+### 3. [AI] 도합 291세 석학 3인이 밝힌 AI 공존법
+
+- 기사: [“AI와 공존 가능하지만⋯ 미래 창조는 인간만의 특전”](https://www.kmib.co.kr/article/20261231501682) · 국민일보
+- 작성 모델: `gemini-3.8-flash` · 기사 1건 / 본문 4501자
+- ⚠️ 확인 필요 2건: 4장 bullet '원자핵 발견 뒤 34년 만에 원자탄 등장한 역사적 사례 환기'이 33자로 길다. 28자  / 5장 bullet '전문 영역에 AI 쓸 땐 본인이 먼저 해당 분야 전문가 돼야'이 33자로 길다. 28자 
+
+<p>
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270102/draft03_01.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270102/draft03_02.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270102/draft03_03.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270102/draft03_04.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270102/draft03_05.png" width="150">
+</p>
+
+▶ 릴스 대본 준비됨 (영상은 아직 안 만듦 — Actions → **릴스 만들기**)
+
+<details><summary>장별 제목 보기</summary>
+
+| 장 | 제목 |
+| --- | --- |
+| 1 | 도합 291세 석학 3인이 밝힌 AI 공존법 |
+| 2 | 불안 커진 AI 시대에 띄운 원로들의 답 |
+| 3 | 도구 맹신 경계하고 인간 고유 영역 지켜야 |
+| 4 | 숫자로 짚어본 AI 시대와 인간의 조건 |
+| 5 | 주체성 잃지 말고 스스로 질문하는 힘 길러야 |
+
+</details>
+
+<details><summary>🎬 릴스 대본 보기</summary>
+
+- 헤드라인: 도합 291세 원로 석학 / AI 시대 인간 생존법 밝혔다
+- 1. 나이 합만 291세인 원로 석학 세 분이 신년을 맞아 AI 시대의 공존법을 밝혔습니다.  _(자막: 나이 합만 291세 / 석학 3인의 신년 진단 · 표정: `surprised`)_
+- 2. 세 분 모두 AI와 인류의 공존은 가능하지만 AI는 단순한 도구일 뿐이라고 진단했어요.  _(자막: 공존은 가능하지만 / AI는 단순한 도구 · 표정: `thinking`)_
+- 3. 이 때문에 인류가 밝힌 뇌의 비밀이 겨우 10% 수준이라며 AI 맹신을 경고했습니다.  _(자막: 인간 뇌 규명 10% 불과 / 도구 맹신 강하게 경고 · 표정: `serious`)_
+- 4. 특히 학생들은 AI를 멀리하고 독서로 생각하는 힘부터 길러야 한다고 주문했는데요.  _(자막: 성장기엔 AI 멀리하고 / 독서로 사고력 길러야 · 표정: `worried`)_
+- 5. 결국 AI의 보스는 인간이라며 미래를 창조하는 고유한 특전을 지키자고 당부했습니다.  _(자막: AI의 보스는 사람 / 미래 창조 특전 지켜야 · 표정: `smile`)_
+
+</details>
+
+<details><summary>인스타 글(캡션) 보기</summary>
+
+```
+📌 도합 291세 석학 3인이 밝힌 AI 공존법
+김형석·이시형·조장희 원로가 답한 인류의 미래
+
+✔️ 불안 커진 AI 시대에 띄운 원로들의 답
+✔️ 도구 맹신 경계하고 인간 고유 영역 지켜야
+✔️ 숫자로 짚어본 AI 시대와 인간의 조건
+✔️ 주체성 잃지 말고 스스로 질문하는 힘 길러야
+
+💬 메타아재 한마디: 기술에 휘둘리지 않는 인간의 뿌리가 필요합니다
+🗞️ 출처: 국민일보 · 2026-12-31
+📷 사진: Kimhs5400 / CC BY 4.0 / Wikimedia Commons
+📷 사진: Ksiom / CC BY-SA 3.0 / Wikimedia Commons
+
+#메타아재 #사회 #카드뉴스 #뉴스정리 #김형석107연세대명예교수 #이시형93박사
+```
+
+</details>
+
+---
+
+### 4. [AI] AI가 167년 난제 리만 가설 풀었다
+
+- 기사: ["AI가 새 이론 만들기 시작"…리만 가설 풀이에 독창성 인정한 英 수학자](https://www.msn.com/ko-kr/news/world/ai가-새-이론-만들기-시작-리만-가설-풀이에-독창성-인정한-英-수학자/ar-AA2kIEug) · 뉴시스 on MSN
+- 작성 모델: `gemini-3.8-flash` · 기사 3건 / 본문 6355자
+
+<p>
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270102/draft04_01.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270102/draft04_02.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270102/draft04_03.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270102/draft04_04.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270102/draft04_05.png" width="150">
+</p>
+
+▶ 릴스 대본 준비됨 (영상은 아직 안 만듦 — Actions → **릴스 만들기**)
+
+<details><summary>장별 제목 보기</summary>
+
+| 장 | 제목 |
+| --- | --- |
+| 1 | AI가 167년 난제 리만 가설 풀었다 |
+| 2 | 1700만 줄 코드로 푼 리만 가설 |
+| 3 | 167년 동안 멈췄던 소수의 비밀 |
+| 4 | 역사적 이정표와 엄격한 검증론 |
+| 5 | 순수 학문 연구 방식의 대전환 |
+
+</details>
+
+<details><summary>🎬 릴스 대본 보기</summary>
+
+- 헤드라인: AI, 167년 난제 풀었나 / 리만 가설 1700만 줄 코드 공개
+- 1. AI가 167년 동안 안 풀리던 수학 난제 리만 가설을 풀었다고 발표했습니다.  _(자막: AI가 167년 난제 / 리만 가설 풀었다 발표 · 표정: `surprised`)_
+- 2. 앤스로픽 알푀게 연구원이 AI 클로드와 함께 증명법을 찾아냈다고 해요.  _(자막: 앤스로픽 알푀게 연구원 / AI 클로드와 증명 발견 · 표정: `thinking`)_
+- 3. 공개된 논리 검증 도구 린의 증명 코드만 약 1700만 줄에 달합니다.  _(자막: 검증 도구 린 활용 / 코드만 약 1700만 줄 · 표정: `surprised`)_
+- 4. 수학계는 검증된다면 역사적인 이정표가 될 것이라며 크게 주목하고 있죠.  _(자막: 완전 검증 이뤄지면 / 역사적인 이정표 평가 · 표정: `happy`)_
+- 5. 다만 현재로선 주장일 뿐이라며 실제 일치 여부 검증이 진행되고 있습니다.  _(자막: 현재는 주장일 뿐 / 엄격한 검증 진행 중 · 표정: `serious`)_
+
+</details>
+
+<details><summary>인스타 글(캡션) 보기</summary>
+
+```
+📌 AI가 167년 난제 리만 가설 풀었다
+앤스로픽 연구팀이 증명 코드를 전격 공개했습니다
+
+✔️ 1700만 줄 코드로 푼 리만 가설
+✔️ 167년 동안 멈췄던 소수의 비밀
+✔️ 역사적 이정표와 엄격한 검증론
+✔️ 순수 학문 연구 방식의 대전환
+
+💬 메타아재 한마디: AI가 계산기를 넘어 논리의 벽을 깨기 시작했네
+🗞️ 출처: 이데일리 · 2026-11-22 / 조선비즈 · 2026-11-23
+📷 사진: HaeB / CC BY-SA 4.0 / Wikimedia Commons
+📷 사진: 작자 미상 / Public domain / Wikimedia Commons
+
+#메타아재 #국제IT #카드뉴스 #뉴스정리 #레벤트알푀게 #클로드Claude
+```
+
+</details>
+
+---
+
+### 5. [수도권 청약] 수도권 옥죄자 비규제로 풍선효과
+
+- 기사: [수도권 규제지역 확대에 비규제지역 수요 증가…매매·청약시장 온도차](https://www.lawissue.co.kr/view.php?ud=20261230163650513867191f6c6e_12) · 로이슈
+- 작성 모델: `gemini-3.8-flash` · 기사 2건 / 본문 6437자
+
+<p>
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270102/draft05_01.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270102/draft05_02.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270102/draft05_03.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270102/draft05_04.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270102/draft05_05.png" width="150">
+</p>
+
+▶ 릴스 대본 준비됨 (영상은 아직 안 만듦 — Actions → **릴스 만들기**)
+
+<details><summary>장별 제목 보기</summary>
+
+| 장 | 제목 |
+| --- | --- |
+| 1 | 수도권 옥죄자 비규제로 풍선효과 |
+| 2 | 정부, 수도권 비규제 미분양 사들인다 |
+| 3 | 대출·청약 규제 차이에 자금 쏠린 탓 |
+| 4 | 통계로 갈린 규제지역과 비규제지역 |
+| 5 | 평택·양주 분양 활기 속 미분양 해소 |
+
+</details>
+
+<details><summary>🎬 릴스 대본 보기</summary>
+
+- 헤드라인: 수도권 옥죄자 풍선효과 / 비규제 매매 50% 급증했다
+- 1. 수도권 규제를 옥죄자 비규제지역으로 돈이 쏠리며 시장이 요동치고 있습니다.  _(자막: 수도권 규제 옥죄자 / 비규제지역으로 쏠림 심화 · 표정: `surprised`)_
+- 2. 서울과 경기 마흔 곳의 대출이 사십 퍼센트로 묶이자 규제 없는 곳으로 자금이 옮겨간 건데요.  _(자막: 규제지역 LTV 40% 묶이자 / 비규제지역으로 이동 · 표정: `thinking`)_
+- 3. 이 때문에 경기 규제지역 거래가 사십이 점 구 퍼센트 줄 때 비규제지역은 오십 점 팔 퍼센트나 급증했습니다.  _(자막: 경기 규제지역 매매 42.9% 급감 / 비규제지역 매매 50.8% 급증 · 표정: `serious`)_
+- 4. 청약 접수까지 백삼십육 점 삼 퍼센트 폭증하자 결국 정부가 비규제 미분양 최대 삼천 호를 사들이기로 했습니다.  _(자막: 비규제 청약 136.3% 폭증 / 미분양 최대 3000호 매입 · 표정: `worried`)_
+- 5. 사들인 아파트는 공적임대로 공급되며 내년 일월 사일부터 팔 주 동안 신청을 받습니다.  _(자막: 공적임대로 전환 공급 / 1월 4일부터 8주간 접수 · 표정: `smile`)_
+
+</details>
+
+<details><summary>인스타 글(캡션) 보기</summary>
+
+```
+📌 수도권 옥죄자 비규제로 풍선효과
+비규제 매매 50% 급증에 정부는 미분양 매입 발표
+
+✔️ 정부, 수도권 비규제 미분양 사들인다
+✔️ 대출·청약 규제 차이에 자금 쏠린 탓
+✔️ 통계로 갈린 규제지역과 비규제지역
+✔️ 평택·양주 분양 활기 속 미분양 해소
+
+💬 메타아재 한마디: 비규제로 쏠린 자금, 실수요자 셈법 복잡해져
+🗞️ 출처: 로이슈 · 2026-12-30 / 뉴시스 · 2026-12-30
+※ 투자 권유가 아닌 정보 제공 목적입니다
+📷 사진: Minseong Kim / CC BY-SA 4.0 / Wikimedia Commons
+📷 사진: Narubaru7 / CC BY-SA 4.0 / Wikimedia Commons
+📷 사진: Republic of Korea / CC BY-SA 2.0 / Wikimedia Commons
+📷 사진: 문형중 / CC BY-SA 4.0 / Wikimedia Commons
+
+#메타아재 #부동산 #카드뉴스 #뉴스정리 #국토교통부 #한국토지주택공사LH
+```
+
+</details>
+
+---
+
+### 6. [수도권 청약] 공급 늘어도 통장 안 썼다
 
 - 기사: [[부동산진단] 공급 늘고 청약 줄고…2026년 수도권 분양시장 ‘엇박자’](https://www.tfmedia.co.kr/news/article.html?no=209670) · 조세금융신문
-- 작성 모델: `gemini-3.8-flash` · 기사 2건 / 본문 8749자
+- 작성 모델: `gemini-3.8-flash` · 기사 2건 / 본문 8662자
 
 <p>
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270101/draft05_01.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270101/draft05_02.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270101/draft05_03.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270101/draft05_04.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270101/draft05_05.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270102/draft06_01.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270102/draft06_02.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270102/draft06_03.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270102/draft06_04.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270102/draft06_05.png" width="150">
 </p>
 
 ▶ 릴스 대본 준비됨 (영상은 아직 안 만듦 — Actions → **릴스 만들기**)
@@ -286,59 +353,60 @@
 
 | 장 | 제목 |
 | --- | --- |
-| 1 | 공급 늘어도 수도권 청약 33% 급감 |
-| 2 | 분양 물량 늘었지만 청약자는 13만명 줄었다 |
-| 3 | 대출 조이자 돈 되는 곳으로만 쏠렸다 |
-| 4 | 전체 물량 1.2%에 청약 통장 절반 몰렸다 |
-| 5 | 오른 분양가와 3기 신도시 일정 살펴라 |
+| 1 | 공급 늘어도 통장 안 썼다 |
+| 2 | 물량 풀려도 통장은 얼어붙어 |
+| 3 | 대출 문턱과 분양가에 멈춘 손 |
+| 4 | 상위 1.2% 물량에 절반 쏠려 |
+| 5 | 옥석 가리기와 자금 계획 필수 |
 
 </details>
 
 <details><summary>🎬 릴스 대본 보기</summary>
 
-- 헤드라인: 수도권 공급은 늘었는데 / 청약 접수는 33% 급감
-- 1. 올해 수도권 일반공급 물량이 12.2% 늘었지만 1순위 청약 접수는 32.9% 급감했습니다.  _(자막: 공급 12% 증가 / 청약 접수 33% 급감 · 표정: `thinking`)_
-- 2. 대출 규제로 중도금과 잔금 조달 부담이 커지면서 돈 되는 곳으로만 쏠렸습니다.  _(자막: 대출 규제 부담 / 돈 되는 곳으로만 쏠려 · 표정: `serious`)_
-- 3. 결국 전체 물량의 1.2%인 상위 10개 공고에 청약의 44.7%가 집중됐습니다.  _(자막: 상위 1.2% 공고에 / 청약의 절반 가까이 집중 · 표정: `surprised`)_
-- 4. 서초 아크로 드 서초는 1099대 1을 기록한 반면 미달 물량의 87%는 경기 지역에 편중됐습니다.  _(자막: 서초 1099대 1 / 미달의 87% 경기 편중 · 표정: `worried`)_
+- 헤드라인: 공급 느는데 청약은 급감? / 2026 수도권 청약 33% 뚝
+- 1. 2026년 수도권 아파트 공급은 12% 늘었지만 1순위 청약 접수는 33% 가까이 급감했습니다.  _(자막: 공급 12.2% 늘었지만 / 1순위 청약 32.9% 급감 · 표정: `surprised`)_
+- 2. 대출 규제와 공사비 인상으로 중도금과 잔금 부담이 커지면서 청약 통장을 아낀 겁니다.  _(자막: 대출 규제·공사비 인상 / 중도금·잔금 조달 부담 · 표정: `thinking`)_
+- 3. 결국 전체 청약 접수의 44.7%가 상위 10개 인기 단지로만 쏠리는 현상이 나타났어요.  _(자막: 청약 접수 44.7% / 상위 10개 공고 쏠림 · 표정: `serious`)_
+- 4. 서울 서초 단지는 천 대 일을 넘겼지만, 경기 지역에선 1만 7천여 가구가 미달됐습니다.  _(자막: 서초는 1099대 1 / 경기는 1만 7580가구 미달 · 표정: `worried`)_
+- 5. 지역 간 격차가 더 벌어지는 만큼 입주 시점 대출 한도와 상환 능력을 꼼꼼히 따져봐야 합니다.  _(자막: 분양가·대출 한도 확인 / 실제 상환 능력 필수 · 표정: `serious`)_
 
 </details>
 
 <details><summary>인스타 글(캡션) 보기</summary>
 
 ```
-📌 공급 늘어도 수도권 청약 33% 급감
-분양 물량 늘었지만 1순위 청약 접수 13만건 증발
+📌 공급 늘어도 통장 안 썼다
+수도권 청약 접수 33% 급감하며 양극화 심화
 
-✔️ 분양 물량 늘었지만 청약자는 13만명 줄었다
-✔️ 대출 조이자 돈 되는 곳으로만 쏠렸다
-✔️ 전체 물량 1.2%에 청약 통장 절반 몰렸다
-✔️ 오른 분양가와 3기 신도시 일정 살펴라
+✔️ 물량 풀려도 통장은 얼어붙어
+✔️ 대출 문턱과 분양가에 멈춘 손
+✔️ 상위 1.2% 물량에 절반 쏠려
+✔️ 옥석 가리기와 자금 계획 필수
 
-💬 메타아재 한마디: 묻지마 청약 끝, 이제 철저한 자금 계산이 핵심
-🗞️ 출처: 조세금융신문 · 2026-12-11 / 이비엔(EBN)뉴스센터 · 2026-11-20
+💬 메타아재 한마디: 청약 당첨보다 내 돈으로 잔금 치를지 먼저 계산
+🗞️ 출처: 조세금융신문 · 2026-12-11
 ※ 투자 권유가 아닌 정보 제공 목적입니다
-📷 사진: Mobius6 / CC BY-SA 4.0 / Wikimedia Commons
+📷 사진: Joon Kyu Park / CC BY-SA 3.0 / Wikimedia Commons
+📷 사진: Chongkian / CC BY-SA 4.0 / Wikimedia Commons
 
-#메타아재 #부동산 #카드뉴스 #뉴스정리 #한국부동산원 #직방
+#메타아재 #부동산 #카드뉴스 #뉴스정리 #직방 #한국부동산원청약홈
 ```
 
 </details>
 
 ---
 
-### 6. [수도권 청약] 다우 5만선 붕괴
+### 7. [수도권 청약] 수도권 청약도 100가구 넘게 미계약
 
-- 기사: [당첨보다 자금계획 내 집 마련 청약 전략 다시 짜라 [새해 분양지도③]](https://www.msn.com/ko-kr/money/경제/당첨보다-자금계획-내-집-마련-청약-전략-다시-짜라-새해-분양지도/ar-AA2kBiam) · 이투데이 on MSN
-- 작성 모델: `gemini-3.5-flash-lite` · 기사 2건 / 본문 5620자
-- ⚠️ 확인 필요 1건: 기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요.
+- 기사: [고분양가·대출 부담에 청약시장 양극화…수도권 소규모 단지 '외면'](https://www.newspim.com/news/view/20261224000819) · 뉴스핌
+- 작성 모델: `gemini-3.8-flash` · 기사 1건 / 본문 6000자
 
 <p>
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270101/draft06_01.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270101/draft06_02.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270101/draft06_03.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270101/draft06_04.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270101/draft06_05.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270102/draft07_01.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270102/draft07_02.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270102/draft07_03.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270102/draft07_04.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270102/draft07_05.png" width="150">
 </p>
 
 ▶ 릴스 대본 준비됨 (영상은 아직 안 만듦 — Actions → **릴스 만들기**)
@@ -347,124 +415,61 @@
 
 | 장 | 제목 |
 | --- | --- |
-| 1 | 다우 5만선 붕괴 |
-| 2 | 다우지수 5만선 아래로 |
-| 3 | 반도체 규제와 긴축 우려 |
-| 4 | 지표로 보는 하락 충격 |
-| 5 | 앞으로 살펴볼 핵심 변수 |
+| 1 | 수도권 청약도 100가구 넘게 미계약 |
+| 2 | 서울과 수도권 아파트 무순위 청약 속출 |
+| 3 | 시세 웃도는 분양가와 금리 인상 여파 |
+| 4 | 청약 경쟁률과 분양 전망지수 동반 급락 |
+| 5 | 옥석 가리기와 추가 금리 인상 변수 확인 |
 
 </details>
 
 <details><summary>🎬 릴스 대본 보기</summary>
 
-- 헤드라인: 다우지수 5만선 붕괴 / 493.43p 급락 마감
-- 1. 미국 뉴욕증시의 다우지수 5만 선이 결국 무너졌습니다.  _(자막: 뉴욕증시 다우지수 / 5만 선 결국 붕괴 · 표정: `surprised`)_
-- 2. 미국의 AI 반도체 수출 규제와 연준의 추가 금리 인상 우려 때문입니다.  _(자막: AI 반도체 규제 지속 / 추가 금리 인상 우려 · 표정: `worried`)_
-- 3. 이 때문에 다우지수는 493.43포인트 빠진 4만9962.51로 마감했습니다.  _(자막: 493.43p 급락 / 4만9962.51 마감 · 표정: `serious`)_
-- 4. 전 거래일 대비 0.98% 떨어지며 시장 투자심리도 크게 얼어붙었는데요.  _(자막: 전 거래일 대비 0.98%↓ / 투자심리 급격히 위축 · 표정: `worried`)_
-- 5. 앞으로 연준의 추가 금리 인상 여부와 반도체 규제 동향을 주시해야 합니다.  _(자막: 금리 인상 가능성과 / 반도체 규제 동향 주시 · 표정: `thinking`)_
+- 헤드라인: 서울 영등포도 128채 미달 / 수도권 청약 미계약 속출
+- 1. 서울과 수도권 분양 시장에서 백 가구 넘는 미계약 무순위 청약이 쏟아지고 있습니다.  _(자막: 서울·수도권 분양 시장 / 100가구 넘는 줍줍 속출 · 표정: `surprised`)_
+- 2. 문래동 분양가가 최고 18억2700만 원에 달한 데다 기준금리 인상까지 겹쳤기 때문입니다.  _(자막: 영등포 최고 18억대 분양가 / 기준금리 인상 여파까지 · 표정: `thinking`)_
+- 3. 실제로 영등포 128가구, 안산 156가구, 동탄에서는 무려 553가구가 무순위로 나왔어요.  _(자막: 영등포 128·안산 156가구 / 동탄 두 단지 553가구 미달 · 표정: `serious`)_
+- 4. 이 여파로 11월 경기 청약 경쟁률은 1.65대 1에 그쳤고 분양전망지수도 68.1로 급락했습니다.  _(자막: 경기 경쟁률 1.65대 1 / 분양전망지수 68.1 급락 · 표정: `worried`)_
+- 5. 대출 부담이 계속 커지면서 소규모 단지를 중심으로 냉정한 옥석 가리기가 본격화되고 있습니다.  _(자막: 고분양가·대출 부담 가중 / 본격화된 옥석 가리기 · 표정: `serious`)_
 
 </details>
 
 <details><summary>인스타 글(캡션) 보기</summary>
 
 ```
-📌 다우 5만선 붕괴
-미국 증시를 흔든 두 가지 악재
+📌 수도권 청약도 100가구 넘게 미계약
+고분양가와 대출 규제에 수도권 소규모 단지 외면
 
-✔️ 다우지수 5만선 아래로
-✔️ 반도체 규제와 긴축 우려
-✔️ 지표로 보는 하락 충격
-✔️ 앞으로 살펴볼 핵심 변수
+✔️ 서울과 수도권 아파트 무순위 청약 속출
+✔️ 시세 웃도는 분양가와 금리 인상 여파
+✔️ 청약 경쟁률과 분양 전망지수 동반 급락
+✔️ 옥석 가리기와 추가 금리 인상 변수 확인
 
-💬 메타아재 한마디: 연준 정책과 반도체 규제가 시장 방향을 결정할 듯
-🗞️ 출처: CNBC · 2026-12-30
+💬 메타아재 한마디: 묻지마 청약 끝, 이제 분양가와 입지만 본다
+🗞️ 출처: 뉴스핌 · 2026-12-25
 ※ 투자 권유가 아닌 정보 제공 목적입니다
-📷 사진: Jeffrey Zeldman from Manhattan, USA / CC BY 2.0 / Wikimedia Commons
-📷 사진: 작자 미상 / CC BY-SA 3.0 / Wikimedia Commons
-
-#메타아재 #증권국제 #카드뉴스 #뉴스정리 #뉴욕증권거래소 #미연방준비제도
-```
-
-</details>
-
----
-
-### 7. [수도권 청약] 규제 묶이자 비규제 청약 136% 폭주
-
-- 기사: [서울·경기 40곳 꽉 막혔는데…청약 136% 폭주한 지역은 어디?](https://www.mk.co.kr/news/realestate/12245011) · 매일경제
-- 작성 모델: `gemini-3.5-flash-lite` · 기사 3건 / 본문 7325자
-- ⚠️ 확인 필요 2건: 기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요. / 4장 ajae_mood '놀람'이 별세·사고 뉴스 분위기와 맞지 않는다. 추모·슬픔·진지 중에서 고른다.
-
-<p>
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270101/draft07_01.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270101/draft07_02.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270101/draft07_03.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270101/draft07_04.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270101/draft07_05.png" width="150">
-</p>
-
-▶ 릴스 대본 준비됨 (영상은 아직 안 만듦 — Actions → **릴스 만들기**)
-
-<details><summary>장별 제목 보기</summary>
-
-| 장 | 제목 |
-| --- | --- |
-| 1 | 규제 묶이자 비규제 청약 136% 폭주 |
-| 2 | 서울 공급 실종 속 청약 한파 |
-| 3 | 잇따른 규제와 대출 문턱에 얼어붙은 시장 |
-| 4 | 규제지역 거래 급감과 비규제 폭주 |
-| 5 | 미분양 증가와 관망세 지속 |
-
-</details>
-
-<details><summary>🎬 릴스 대본 보기</summary>
-
-- 헤드라인: 서울·경기 40곳 묶이자 / 비규제 청약 136% 폭주
-- 1. 서울과 경기 규제지역 40곳이 꽉 막히자, 비규제지역 청약 접수가 136%나 폭증했습니다.  _(자막: 규제지역 40곳 묶이자 / 비규제 청약 136% 폭주 · 표정: `surprised`)_
-- 2. 강화된 대출 규제에 올해 기준금리까지 세 번 오르면서 분양 자금 부담이 커진 탓인데요.  _(자막: 대출 규제와 금리 인상 / 분양시장 자금 부담 가중 · 표정: `thinking`)_
-- 3. 이 때문에 경기 규제지역 거래는 42.9% 급감했지만 비규제지역 거래는 50.8% 늘었습니다.  _(자막: 경기 규제지역 -42.9% / 비규제지역 거래 +50.8% · 표정: `serious`)_
-- 4. 경기 청약 경쟁률은 1.65대 1로 역대 최저를 찍었고, 미분양은 6만 7412가구에 달합니다.  _(자막: 경기 1순위 1.65대 1 최저 / 전국 미분양 6만7412가구 · 표정: `worried`)_
-- 5. 그래서 규제와 이자 부담을 피하려는 실수요자들의 발걸음이 비규제지역으로 쏠리고 있습니다.  _(자막: 규제 피한 실수요자 / 비규제지역으로 이동 · 표정: `thinking`)_
-
-</details>
-
-<details><summary>인스타 글(캡션) 보기</summary>
-
-```
-📌 규제 묶이자 비규제 청약 136% 폭주
-규제 피한 수도권으로 향하는 실수요자 발걸음
-
-✔️ 서울 공급 실종 속 청약 한파
-✔️ 잇따른 규제와 대출 문턱에 얼어붙은 시장
-✔️ 규제지역 거래 급감과 비규제 폭주
-✔️ 미분양 증가와 관망세 지속
-
-💬 메타아재 한마디: 규제 강화에 청약보다 관망세 우세
-🗞️ 출처: 매일경제 · 2026-12-29 / 이비엔뉴스센터 · 2026-12-27 / 더팩트 · 2026-12-18
-※ 투자 권유가 아닌 정보 제공 목적입니다
-📷 사진: TheSanFranRacer / CC BY-SA 4.0 / Wikimedia Commons
+📷 사진: Tdorante10 / CC BY-SA 4.0 / Wikimedia Commons
+📷 사진: 안우석 / CC BY-SA 3.0 / Wikimedia Commons
 📷 사진: Mostly1 / Public domain / Wikimedia Commons
 
-#메타아재 #부동산경제 #카드뉴스 #뉴스정리 #국토교통부 #리얼하우스
+#메타아재 #부동산 #카드뉴스 #뉴스정리 #GS건설 #효성중공업
 ```
 
 </details>
 
 ---
 
-### 8. [부동산 분양] 남가주 새집 분양 숨은 비용
+### 8. [부동산 분양] 2027 아파트 분양 18만 가구
 
-- 기사: [[부동산 이야기] 새집 분양, 숨은 비용 따져야](https://www.koreadaily.com/article/20261230182146460) · 미주중앙일보
-- 작성 모델: `gemini-3.5-flash-lite` · 기사 1건 / 본문 1372자
-- ⚠️ 확인 필요 2건: 기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요. / 3장 bullet '입주 후 조경 공사와 창문 커튼 비용까지 예산에 포함해야 함'이 33자로 길다. 28자 
+- 기사: [[2027 분양시장 전망] 민간아파트 18만6000가구 공급 예정…금리·분양가 변수](https://daily.hankooki.com/news/articleView.html?idxno=1439928) · 데일리한국
+- 작성 모델: `gemini-3.8-flash` · 기사 3건 / 본문 6281자
 
 <p>
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270101/draft08_01.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270101/draft08_02.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270101/draft08_03.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270101/draft08_04.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270101/draft08_05.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270102/draft08_01.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270102/draft08_02.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270102/draft08_03.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270102/draft08_04.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270102/draft08_05.png" width="150">
 </p>
 
 ▶ 릴스 대본 준비됨 (영상은 아직 안 만듦 — Actions → **릴스 만들기**)
@@ -473,62 +478,62 @@
 
 | 장 | 제목 |
 | --- | --- |
-| 1 | 남가주 새집 분양 숨은 비용 |
-| 2 | 첫 방문부터 에이전트 동행해야 하는 이유 |
-| 3 | 기본 분양가 외에 추가로 드는 숨은 비용들 |
-| 4 | 추가 세금과 특별 지방세 꼼꼼히 확인하기 |
-| 5 | 자체 융자 혜택 비교하고 냉철하게 계약하기 |
+| 1 | 2027 아파트 분양 18만 가구 |
+| 2 | 전국 분양 예정 물량 3.5% 감소 |
+| 3 | 공사비와 금리 부담에 공급 일정 지연 |
+| 4 | 수도권과 재개발에 집중된 쏠림 현상 |
+| 5 | 청약 시기와 분양가 경쟁력 점검 필수 |
 
 </details>
 
 <details><summary>🎬 릴스 대본 보기</summary>
 
-- 헤드라인: 남가주 새집 분양 / 숨은 비용 따져야
-- 1. 남가주에서 새집 분양을 받을 때 숨은 비용을 꼭 따져봐야 합니다.  _(자막: 남가주 새집 분양 / 숨은 비용 주의 · 표정: `thinking`)_
-- 2. 혼자 모델하우스에 방문해 방명록을 적으면 바이어를 보호할 에이전트 선임이 어려워집니다.  _(자막: 첫 방문부터 / 에이전트 동행 필수 · 표정: `serious`)_
-- 3. 특히 디자인 센터를 업그레이드하면 기본가의 10~20%가 추가로 듭니다.  _(자막: 디자인 업그레이드 / 기본가의 10~20% 추가 · 표정: `surprised`)_
-- 4. 게다가 새집 구매 후 프로퍼티 세금 고지까지 1~2년이 소요되니 예산을 꼼꼼히 세워야 합니다.  _(자막: 세금 고지까지 / 1~2년 소요 · 표정: `worried`)_
+- 헤드라인: 2027년 아파트 분양 / 18만 6천 가구 공급
+- 1. 2027년 전국 민간아파트 분양 예정 물량이 18만6461가구로 집계됐습니다.  _(자막: 2027년 민간아파트 분양 / 18만6461가구 공급 · 표정: `thinking`)_
+- 2. 이는 전년 실적인 19만3277가구보다 3.5% 감소한 수치입니다.  _(자막: 전년 실적 대비 / 3.5% 감소 · 표정: `serious`)_
+- 3. 공사비와 금리 부담 때문에 공급 일정이 지연되고 있기 때문인데요.  _(자막: 공사비와 금리 부담으로 / 공급 일정 지연 · 표정: `worried`)_
+- 4. 수도권과 재개발 등 정비사업으로의 쏠림 현상도 심해졌습니다.  _(자막: 수도권과 정비사업으로 / 쏠림 현상 심화 · 표정: `serious`)_
+- 5. 결국 입지와 분양가 경쟁력을 꼼꼼히 점검해야 합니다.  _(자막: 입지와 분양가 경쟁력 / 꼼꼼한 점검 필수 · 표정: `thinking`)_
 
 </details>
 
 <details><summary>인스타 글(캡션) 보기</summary>
 
 ```
-📌 남가주 새집 분양 숨은 비용
-모델하우스 방문 전 알아야 할 핵심 점검 수칙 4가지
+📌 2027 아파트 분양 18만 가구
+민간 공급 줄고 수도권 정비사업 쏠림 심화
 
-✔️ 첫 방문부터 에이전트 동행해야 하는 이유
-✔️ 기본 분양가 외에 추가로 드는 숨은 비용들
-✔️ 추가 세금과 특별 지방세 꼼꼼히 확인하기
-✔️ 자체 융자 혜택 비교하고 냉철하게 계약하기
+✔️ 전국 분양 예정 물량 3.5% 감소
+✔️ 공사비와 금리 부담에 공급 일정 지연
+✔️ 수도권과 재개발에 집중된 쏠림 현상
+✔️ 청약 시기와 분양가 경쟁력 점검 필수
 
-💬 메타아재 한마디: 설렘만 앞세우면 숨은 비용에 낭패 본다
-🗞️ 출처: 미주중앙일보 · 2026-12-31
+💬 메타아재 한마디: 정비사업 변수 많아 일정 차질 대비해야
+🗞️ 출처: 데일리한국 · 2027.01.02 / 위클리오늘 · 2026.12.28 / 연합뉴스 · 2026.12.27
 ※ 투자 권유가 아닌 정보 제공 목적입니다
-📷 사진: Brian242 / Public domain / Wikimedia Commons
-📷 사진: Images Money / CC BY 2.0 / Wikimedia Commons
-📷 사진: Jim.henderson / CC0 / Wikimedia Commons
-📷 사진: Benh LIEU SONG ( Flickr ) / CC BY-SA 4.0 / Wikimedia Commons
+📷 사진: TheSanFranRacer / CC BY-SA 4.0 / Wikimedia Commons
+📷 사진: Columbus (Ohio) Office of Management and / Public domain / Wikimedia Commons
+📷 사진: Whiteghost.ink / CC BY-SA 4.0 / Wikimedia Commons
 
-#메타아재 #부동산미국 #카드뉴스 #뉴스정리 #미주중앙일보 #건축사
+#메타아재 #부동산 #카드뉴스 #뉴스정리 #부동산R114 #연합뉴스
 ```
 
 </details>
 
 ---
 
-### 9. [부동산 분양] 분양가 평당 1억 육박한 반포 대장주 출격
+### 9. [부동산 분양] 내년 1월 아파트 1.6만 가구 분양
 
-- 기사: [2027년 정초부터 분양 '큰 장'…대장주 '반포124'도 출격](https://www.msn.com/ko-kr/money/일반/2027년-정초부터-분양-큰-장-대장주-반포124-도-출격/ar-AA2kHCgU) · 미디어펜 on MSN
-- 작성 모델: `gemini-3.5-flash-lite` · 기사 3건 / 본문 8804자
-- ⚠️ 확인 필요 3건: 기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요. / 4장 bullet '디에이치 반포124 전용 84㎡ 최고 분양가 34억7710만 원'이 35자로 길다. 28 / 5장 bullet '계약금과 3회차 중도금으로 총 13억9084만 원 조달 필요'이 33자로 길다. 28자 
+- 기사: [새해 첫 달 전국 아파트 분양 1.6만 가구…넷 중 하나는 과천에 [부동산360]](https://www.msn.com/ko-kr/money/부동산/새해-첫-달-전국-아파트-분양-1-6만-가구-넷-중-하나는-과천에-부동산360/ar-AA2krJ4S) · 헤럴드경제 on MSN
+- 작성 모델: `gemini-3.5-flash-lite` · 기사 3건 / 본문 8214자
+- ⚠️ 확인 필요 6건: 기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요. / 2장의 숫자 '1.5'을(를) 기사 원문에서 그대로 찾을 수 없다. 기사 표기대로 고치거나 뺀다. / '1만'이(가) 2장과 4장에 반복된다. 한 장에만 쓰고 다른 장은 새 정보로 바꾼다.
 
 <p>
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270101/draft09_01.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270101/draft09_02.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270101/draft09_03.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270101/draft09_04.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270101/draft09_05.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270102/draft09_01.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270102/draft09_02.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270102/draft09_03.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270102/draft09_04.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270102/draft09_05.png" width="150">
 </p>
 
 ▶ 릴스 대본 준비됨 (영상은 아직 안 만듦 — Actions → **릴스 만들기**)
@@ -537,60 +542,62 @@
 
 | 장 | 제목 |
 | --- | --- |
-| 1 | 분양가 평당 1억 육박한 반포 대장주 출격 |
-| 2 | 총 5007세대 대단지 분양 |
-| 3 | 평당 9768만 원 분양가 확정 |
-| 4 | 전용 84㎡ 최고 분양가 34억 |
-| 5 | 입주 1년 앞두고 자금 필요 |
+| 1 | 내년 1월 아파트 1.6만 가구 분양 |
+| 2 | 새해 첫달 아파트 분양 1.5만 가구 돌파 |
+| 3 | 올해 미뤄진 일정이 내년 초로 집중 |
+| 4 | 수도권에 73% 집중, 과천이 넷 중 하나 |
+| 5 | 자금 조달과 경쟁력 꼼꼼히 따져야 |
 
 </details>
 
 <details><summary>🎬 릴스 대본 보기</summary>
 
-- 헤드라인: 평당 9768만 역대 최고 / 디에이치 반포124 분양
-- 1. 평당 1억에 육박하는 역대 최고 분양가의 반포 대장주가 분양에 나섭니다.  _(자막: 평당 1억 육박 / 역대 최고가 아파트 출격 · 표정: `surprised`)_
-- 2. 반포주공1단지를 재건축한 단지로, 5007세대 중 1801세대를 분양해요.  _(자막: 반포주공1단지 재건축 / 일반분양 1801세대 · 표정: `thinking`)_
-- 3. 전용 84제곱미터가 34억 원대지만 원베일리가 66억9000만 원이라 관심이 쏠립니다.  _(자막: 전용 84㎡ 34억 원대 / 인근 실거래가 66억 원대 · 표정: `surprised`)_
-- 4. 청약은 내년 1월 4일 특별공급을 시작으로 본격적인 일정에 돌입하는데요.  _(자막: 1월 4일 특공 청약 시작 / 정초부터 분양 큰 장 · 표정: `smile`)_
-- 5. 하지만 대출 규제와 빠른 입주로 당장 현금 13억9084만 원이 필요합니다.  _(자막: 주담대 2억 한도 제한 / 현금 13억9084만 원 필요 · 표정: `worried`)_
+- 헤드라인: 새해 첫 달 1.6만 가구 분양 / 넷 중 하나는 과천에 쏟아진다
+- 1. 새해 첫 달 전국 아파트 분양 물량이 1만 5천 가구를 넘어섰습니다.  _(자막: 새해 첫 달 아파트 분양 / 1만 5878가구 돌파 · 표정: `surprised`)_
+- 2. 작년 같은 달과 비교하면 73퍼센트나 대폭 늘어난 수치인데요.  _(자막: 작년 동월 대비 / 73% 대폭 증가 · 표정: `thinking`)_
+- 3. 올해 미뤄졌던 분양 일정이 내년 초로 집중됐기 때문입니다.  _(자막: 올해 미뤄진 일정이 / 내년 초로 집중 · 표정: `serious`)_
+- 4. 특히 전체 물량의 73퍼센트가 수도권에 몰렸고, 과천에서만 4천 가구가 넘게 공급됩니다.  _(자막: 수도권에 73% 집중 / 과천서만 4071가구 · 표정: `surprised`)_
+- 5. 청약을 노리신다면 자금 조달과 분양가 경쟁력을 꼼꼼히 따져보셔야 합니다.  _(자막: 자금 조달과 / 분양가 경쟁력 점검 필수 · 표정: `worried`)_
 
 </details>
 
 <details><summary>인스타 글(캡션) 보기</summary>
 
 ```
-📌 분양가 평당 1억 육박한 반포 대장주 출격
-역대 최고가 기록한 디에이치 반포124 청약 정보
+📌 내년 1월 아파트 1.6만 가구 분양
+작년보다 73% 늘어난 물량, 어디에 몰렸나
 
-✔️ 총 5007세대 대단지 분양
-✔️ 평당 9768만 원 분양가 확정
-✔️ 전용 84㎡ 최고 분양가 34억
-✔️ 입주 1년 앞두고 자금 필요
+✔️ 새해 첫달 아파트 분양 1.5만 가구 돌파
+✔️ 올해 미뤄진 일정이 내년 초로 집중
+✔️ 수도권에 73% 집중, 과천이 넷 중 하나
+✔️ 자금 조달과 경쟁력 꼼꼼히 따져야
 
-💬 메타아재 한마디: 대출 규제 속 철저한 자금 계획 필수
-🗞️ 출처: 미디어펜 on MSN · 2026-12-31 / 소비자가 만드는 신문 · 2026-12-29 / 매일경제 · 2026-12-06
+💬 메타아재 한마디: 대단지 숫자만 믿지 말고 일반분양을 꼭 확인하세요
+🗞️ 출처: 헤럴드경제 · 2026-12-27 / ETODAY · 2026-12-28 / 경제시그널 · 2027-01-02
 ※ 투자 권유가 아닌 정보 제공 목적입니다
-📷 사진: Marcopolis at English Wikipedia / Public domain / Wikimedia Commons
+📷 사진: TheSanFranRacer / CC BY-SA 4.0 / Wikimedia Commons
+📷 사진: Whiteghost.ink / CC BY-SA 4.0 / Wikimedia Commons
+📷 사진: Hyolee2 / CC BY-SA 3.0 / Wikimedia Commons
 
-#메타아재 #부동산청약 #카드뉴스 #뉴스정리 #현대건설 #서초구분양가심사위원회
+#메타아재 #부동산 #카드뉴스 #뉴스정리 #직방 #국토교통부
 ```
 
 </details>
 
 ---
 
-### 10. [KBO] 308억 구자욱과 곽빈 KBO 1위
+### 10. [KBO] 400억 폰세, 토론토 시험대 오른 이유
 
-- 기사: [[신년기획] '308억 대박' 구자욱-'MLB 도전' 곽빈, KBO리그 주목할 한국인 선수 공동 1위!…'유격수 변신' 김도영도 핫 이슈→안우진 ...](https://www.xportsnews.com/article/2234080) · 엑스포츠뉴스
-- 작성 모델: `gemini-3.5-flash-lite` · 기사 2건 / 본문 2876자
-- ⚠️ 확인 필요 1건: 기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요.
+- 기사: ["KBO에서 성공, 지속될지 의문 여전해"…400억 잭팟→1G 만에 무릎 부상, '前 한화' 슈퍼 에이스 본격 시험대](https://www.koreadaily.com/article/20270101174128183) · 미주중앙일보
+- 작성 모델: `gemini-3.5-flash-lite` · 기사 1건 / 본문 1697자
+- ⚠️ 확인 필요 2건: 기본 모델이 붐벼서 gemini-3.5-flash-lite(으)로 대신 작성했어요. / 4장 bullet '폰세의 2025 KBO 성적은 17승 1패 평균자책점 1.89'이 34자로 길다. 28자
 
 <p>
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270101/draft10_01.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270101/draft10_02.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270101/draft10_03.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270101/draft10_04.png" width="150">
-<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270101/draft10_05.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270102/draft10_01.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270102/draft10_02.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270102/draft10_03.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270102/draft10_04.png" width="150">
+<img src="https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/cards/20270102/draft10_05.png" width="150">
 </p>
 
 ▶ 릴스 대본 준비됨 (영상은 아직 안 만듦 — Actions → **릴스 만들기**)
@@ -599,40 +606,40 @@
 
 | 장 | 제목 |
 | --- | --- |
-| 1 | 308억 구자욱과 곽빈 KBO 1위 |
-| 2 | 기자단 투표 5표로 구자욱·곽빈 공동 1위 |
-| 3 | 역대 최고액 계약과 메이저리그 도전 배경 |
-| 4 | 기자들이 주목한 선수들의 핵심 기록 |
-| 5 | 올시즌 KBO리그와 국제대회 주요 일정 |
+| 1 | 400억 폰세, 토론토 시험대 오른 이유 |
+| 2 | 토론토 선발진 진입한 폰세 |
+| 3 | 30대 진입한 나이와 빅리그 불확실성 |
+| 4 | 계약 규모와 과거 성적으로 본 폰세의 궤적 |
+| 5 | 부상 회복 여부와 로테이션 영향 전망 |
 
 </details>
 
 <details><summary>🎬 릴스 대본 보기</summary>
 
-- 헤드라인: 308억 구자욱·곽빈 / KBO리그 주목할 1위
-- 1. 야구 기자들이 올시즌 가장 뜨거운 선수로 구자욱과 곽빈을 꼽았습니다.  _(자막: 기자 6명이 꼽은 / 올시즌 가장 뜨거운 선수 · 표정: `surprised`)_
-- 2. 기자 6명 투표에서 두 선수가 나란히 5표를 받아 공동 1위를 차지했어요.  _(자막: 기자단 투표 5표로 / 나란히 공동 1위 · 표정: `thinking`)_
-- 3. 구자욱은 8년 총액 308억 원에 SSG로 이적해 역대 최고액 계약을 기록했습니다.  _(자막: 구자욱 SSG 이적 / 8년 총액 308억 원 · 표정: `serious`)_
-- 4. 곽빈은 160.3km 직구와 탈삼진 197개로 메이저리그 도전을 앞두고 있습니다.  _(자막: 곽빈 160.3km 직구 / 메이저리그 포스팅 도전 · 표정: `happy`)_
+- 헤드라인: 400억 폰세 1경기 만에 / 무릎 부상으로 시즌 아웃
+- 1. 토론토와 3년 3000만 달러 계약을 맺은 폰세가 메이저리그 복귀전에서 무릎 부상을 당했습니다.  _(자막: 3년 3000만 달러 계약 / 복귀전서 무릎 부상 · 표정: `surprised`)_
+- 2. 콜로라도전 수비 도중 오른쪽 전방십자인대 파열 진단을 받으며 곧바로 시즌 아웃됐습니다.  _(자막: 전방십자인대 파열 / 곧바로 시즌 아웃 · 표정: `serious`)_
+- 3. 앞서 폰세는 2025시즌 KBO리그에서 17승 1패 평균자책점 1.89를 기록했습니다.  _(자막: KBO리그 17승 1패 / 평균자책점 1.89 · 표정: `thinking`)_
+- 4. 하지만 현지 매체는 KBO에서의 성공이 지속될지 의문이라는 시선을 보내고 있습니다.  _(자막: 현지 매체의 의문 / 성공 지속성 지적 · 표정: `worried`)_
+- 5. 결국 폰세가 부상에서 어떻게 회복할지가 토론토 선발진의 중요한 관건이 됐습니다.  _(자막: 부상 회복 여부가 / 선발진의 주요 관건 · 표정: `serious`)_
 
 </details>
 
 <details><summary>인스타 글(캡션) 보기</summary>
 
 ```
-📌 308억 구자욱과 곽빈 KBO 1위
-기자 6명이 꼽은 올시즌 가장 뜨거운 선수들
+📌 400억 폰세, 토론토 시험대 오른 이유
+KBO 폭격 후 메이저리그 복귀전 1경기 만에 찾아온 위기
 
-✔️ 기자단 투표 5표로 구자욱·곽빈 공동 1위
-✔️ 역대 최고액 계약과 메이저리그 도전 배경
-✔️ 기자들이 주목한 선수들의 핵심 기록
-✔️ 올시즌 KBO리그와 국제대회 주요 일정
+✔️ 토론토 선발진 진입한 폰세
+✔️ 30대 진입한 나이와 빅리그 불확실성
+✔️ 계약 규모와 과거 성적으로 본 폰세의 궤적
+✔️ 부상 회복 여부와 로테이션 영향 전망
 
-💬 메타아재 한마디: 역대급 FA와 메이저리그 도전에 야구판이 뜨겁다
-🗞️ 출처: 엑스포츠뉴스 · 2027-01-01 / 연합뉴스 · 2026-12-03
-📷 사진: WiiWii / CC BY 4.0 / Wikimedia Commons
+💬 메타아재 한마디: 400억 에이스 부상 공백, 토론토는 버틸까
+🗞️ 출처: 미주중앙일보 · 2027-01-02
 
-#메타아재 #스포츠 #카드뉴스 #뉴스정리 #구자욱 #곽빈
+#메타아재 #스포츠해외야구 #카드뉴스 #뉴스정리 #블루제이스라운드테이블 #토론토블루제이스
 ```
 
 </details>

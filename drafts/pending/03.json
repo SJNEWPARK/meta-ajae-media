@@ -79,7 +79,13 @@
       "cards/20270102/draft03_bg1.jpg",
       "cards/20270102/draft03_bg2.jpg",
       "cards/20270102/draft03_bg3.jpg"
-    ]
+    ],
+    "video_path": "reels/20270102/draft03.mp4",
+    "video_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20270102/draft03.mp4",
+    "cover_path": "reels/20270102/draft03_cover.jpg",
+    "cover_url": "https://raw.githubusercontent.com/SJNEWPARK/meta-ajae-media/main/reels/20270102/draft03_cover.jpg",
+    "duration": 26.78,
+    "rendered_at": "2027-01-02T13:05:27+09:00"
   },
   "alt_texts": [
     "도합 291세 석학 3인이 밝힌 AI 공존법.",
